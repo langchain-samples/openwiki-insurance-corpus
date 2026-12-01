@@ -1,0 +1,25 @@
+policy_id,renewal_date,underwriter_id,decision,decision_reason,offered_form_edition,offered_endorsement_editions,offered_windstorm_deductible_pct,nonrenewal_notice_date,deductible_notice_date,referred
+P-1001,2027-03-05,U-05,renew,,2023-02,HO-04-20@2016-08;HO-04-90@2027-01,,,,yes
+P-1002,2027-03-13,U-04,renew,,2026-01,,,,,no
+P-1005,2027-03-23,U-02,renew,,2024-03,HO-01-45@2022-01,1,,,no
+P-1006,2027-04-13,U-03,renew,,2024-03,HO-01-09@2023-07,10,,,no
+P-1010,2027-04-15,U-05,renew,,2023-02,HO-04-61@2020-11,,,,no
+P-1012,2027-05-15,U-06,renew,,2024-03,HO-01-09@2023-07;HO-04-20@2016-08;HO-04-61@2020-11,5,,,no
+P-1013,2027-04-14,U-01,renew,,2021-10,HO-04-10@2011-05;HO-04-41@2011-05,,,,no
+P-1016,2027-04-04,U-05,renew,,2026-01,,,,,no
+P-1017,2027-03-27,U-05,renew,,2023-02,,,,,no
+P-1020,2027-07-09,U-02,pending,,2022-06,HO-04-90@2027-01,,,,yes
+P-1023,2027-03-18,U-04,renew,,2023-02,HO-01-09@2023-07;HO-04-20@2016-08;HO-04-61@2020-11,,,,no
+P-1025,2027-03-11,U-03,renew,,2021-10,HO-01-45@2022-01,,,,no
+P-1026,2027-04-18,U-03,pending,,2024-03,HO-01-09@2023-07,5,,,no
+P-1033,2027-04-01,U-03,renew,,2022-06,HO-01-09@2023-07,5,,,no
+P-1037,2027-04-11,U-03,nonrenew,roof age 26 years; inspection found curling and granule loss,,,,,,yes
+P-1038,2027-04-09,U-05,renew,,2024-03,HO-01-09@2023-07;HO-04-10@2011-05;HO-04-20@2016-08,5,,,no
+P-1040,2027-04-13,U-05,renew,,2023-02,HO-01-09@2023-07;HO-04-10@2011-05;HO-04-90@2010-10,,,,no
+P-1041,2027-04-01,U-05,renew,,2024-03,HO-04-90@2027-01,,,,no
+P-1044,2027-05-10,U-06,pending,,2024-03,HO-01-45@2019-01,1,,,no
+P-1046,2027-06-01,U-02,pending,,2022-06,HO-01-09@2023-07;HO-04-10@2011-05,5,,,no
+P-1051,2027-07-17,U-03,nonrenew,roof age 23 years; inspection found curling and granule loss,,,,,,yes
+P-1052,2027-07-28,U-01,nonrenew,roof age 22 years,,,,2027-02-26,,yes
+P-1053,2027-07-05,U-06,nonrenew,roof age 24 years; inspection found curling and granule loss,,,,2027-03-01,,yes
+P-1054,2027-04-20,U-05,renew,,2024-03,HO-01-09@2023-07,5,,2027-02-27,no

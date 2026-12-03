@@ -4,7 +4,7 @@ okf_version: "0.2"
 
 # Files
 
-- [Coverage Wiki Quickstart](quickstart.md) - Compact routing map for moving from a coverage question to the governing edition, assembled policy, state overlay, and separate claims or operational guidance. Includes the HO 04 90 2026-01 water-loss route.
+- [Coverage Wiki Quickstart](quickstart.md) - Route a coverage or operational question by line, state, effective date, declarations, and attachments before opening the governing form or the relevant claims, underwriting, rating, or state page. Use this map to preserve contract, guidance, authority, and evidence boundaries.
 
 # Directories
 

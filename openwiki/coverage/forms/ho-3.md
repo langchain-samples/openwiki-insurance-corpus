@@ -1,13 +1,18 @@
 ---
 type: coverage
-title: HO-3 Form Editions
-description: Edition-aware reference for HO-3 Special Form 2011-05, 2018-09, and 2024-03. Compares their operative coverage language and explains how Declarations, attached endorsements, state forms, filing memoranda, and claim administration interact.
+title: HO-3 Homeowners Special Form Editions
+description: Edition-aware comparison of the HO-3 Special Form 2011-05, 2018-09, and 2024-03 base forms, including how attached HO 04 90 water-backup editions modify the selected base form.
 tags: [homeowners insurance, HO-3, special form, policy editions, coverage comparison]
+verified:
+  - by: openwiki/0.6.1
+    at: 2026-12-03T04:22:18.873Z
 sources:
   - id: openwiki-source-38049e374f54d1eb9a15f4ef
     resource: repo://bulletins/TX/b-2021-08-windstorm-deductibles.md
   - id: openwiki-source-cd26c30cc942869b52618f95
     resource: repo://forms/HO/MS/HO-04-90/2010-10.md
+  - id: openwiki-source-36bcf8e9754ce8cd9b63db52
+    resource: repo://forms/HO/MS/HO-04-90/2026-01.md
   - id: openwiki-source-6a71dbfe57881e21b8a0e5ea
     resource: repo://forms/HO/MS/HO-04-90/2027-01.md
   - id: openwiki-source-a7812317f4b735061e88f5bb
@@ -30,10 +35,7 @@ sources:
     resource: repo://memoranda/HO-3-2018-09.md
   - id: openwiki-source-9a9291b2de270f91ca242ea5
     resource: repo://memoranda/HO-3-2024-03.md
-generated: { by: "openwiki/0.5.2", at: "2026-09-19T07:29:25.602Z" }
-verified:
-  - by: openwiki/0.5.2
-    at: 2026-09-19T07:29:25.602Z
+generated: { by: "openwiki/0.6.1", at: "2026-12-03T04:22:18.873Z" }
 ---
 
 # HO-3 Form Editions
@@ -99,7 +101,11 @@ The 2018 form contains general dwelling replacement-cost and actual-cash-value p
 
 HO 23 74 **modifies** the roof settlement provision only when attached and does not itself broaden a covered peril. The 2018-09 endorsement applies ACV when roof surfacing is 15 years old at loss; the 2025-05 endorsement applies ACV when Roof Age is 12 years or greater. The 2025-05 text also states a 20% payable percentage for an applicable composition-shingle category but later states that the amount payable will not be less than 30% of applicable replacement cost. That apparent internal conflict must be escalated to the carrier or legal authority rather than resolved by assumption. These endorsement editions do not change the base form for a policy to which they are not attached. [HO 23 74 2018-09](repo://forms/HO/MS/HO-23-74/2018-09.md#L13-L27) · [2018 threshold](repo://forms/HO/MS/HO-23-74/2018-09.md#L45-L53) · [HO 23 74 2025-05](repo://forms/HO/MS/HO-23-74/2025-05.md#L13-L23) · [2025 threshold](repo://forms/HO/MS/HO-23-74/2025-05.md#L88-L109) · [2025 20% provision](repo://forms/HO/MS/HO-23-74/2025-05.md#L568-L586) · [2025 30% floor](repo://forms/HO/MS/HO-23-74/2025-05.md#L716-L735)
 
-Water-backup coverage is also endorsement-dependent. HO 04 90 **writes back** the base-form backup boundary only within its attached coverage: the 2010-10 edition covers specified backup or sump discharge/overflow with a $5,000 limit and a $500 deductible, while the 2027-01 edition covers its stated Water Backup and Sump Discharge or Overflow events with a $10,000 limit and a $1,000 deductible. The 2011 base form excludes sewer, drain, sump, and related-equipment backup; the 2024 base form excludes sewer, drain, and sump water unless a water-backup endorsement is attached. Unmodified flood, surface-water, and other policy exclusions remain applicable. [HO 04 90 2010-10 acting document](repo://forms/HO/MS/HO-04-90/2010-10.md#L13-L47) · [2010 limit and deductible](repo://forms/HO/MS/HO-04-90/2010-10.md#L107-L115) · [2010 deductible](repo://forms/HO/MS/HO-04-90/2010-10.md#L157-L167) · [HO 04 90 2027-01 acting document](repo://forms/HO/MS/HO-04-90/2027-01.md#L16-L60) · [2027 coverage](repo://forms/HO/MS/HO-04-90/2027-01.md#L64-L83) · [2027 limit](repo://forms/HO/MS/HO-04-90/2027-01.md#L254-L276) · [2027 deductible](repo://forms/HO/MS/HO-04-90/2027-01.md#L391-L412) · [2011 exclusion](repo://forms/HO/MS/HO-3/2011-05.md#L493-L499) · [2024 exclusions](repo://forms/HO/MS/HO-3/2024-03.md#L591-L601)
+Water-backup coverage is endorsement-dependent. HO 04 90 **writes back** the selected base-form backup boundary only within its attached coverage. The 2010-10 edition covers specified backup or sump discharge/overflow with a $5,000 limit and a $500 deductible; the newly covered 2026-01 edition covers direct physical loss to Coverage A, B, and C property from sewer or drain backup or sump discharge/overflow, with a $10,000 policy-period sublimit (unless the Declarations show more) and a separate $1,000 deductible. The 2026-01 sublimit is part of, not additional to, the applicable Coverage A–C limits, and Coverage C loss is ACV unless the Declarations state otherwise for the endorsement. [HO 04 90 2010-10](repo://forms/HO/MS/HO-04-90/2010-10.md#L13-L47) · [HO 04 90 2026-01](repo://forms/HO/MS/HO-04-90/2026-01.md#L1-L23) · [2026 settlement](repo://forms/HO/MS/HO-04-90/2026-01.md#L49-L56)
+
+The 2026-01 edition adds two material controls: known, unreasonable failure to maintain the relevant sewer, drain, sump, or pump bars endorsement coverage, and finished-below-grade premises require an operable backwater valve or equivalent device at the time of loss. It expressly leaves flood, surface water, waves, tidal water, storm surge, body-of-water overflow, and below-surface water exclusions in force. These are endorsement conditions and exclusions, not changes to the HO-3 base form for policies without the attachment. The 2011 base form excludes sewer, drain, sump, and related-equipment backup; the 2024 base form excludes sewer, drain, and sump water unless a water-backup endorsement is attached. [2026 maintenance and device requirements](repo://forms/HO/MS/HO-04-90/2026-01.md#L25-L47) · [2011 exclusion](repo://forms/HO/MS/HO-3/2011-05.md#L493-L499) · [2024 exclusions](repo://forms/HO/MS/HO-3/2024-03.md#L591-L601)
+
+For comparison, the 2027-01 edition is a later replacement for 2010-10 and must not be substituted for 2026-01 merely because it is newer. Use the edition identified in the issued package and policy effective date; an endorsement does not backdate or silently revise an unattached base form. [2027 HO 04 90](repo://forms/HO/MS/HO-04-90/2027-01.md#L1-L10) · [2026 HO 04 90](repo://forms/HO/MS/HO-04-90/2026-01.md#L1-L4)
 
 HO 23 77 is a deductible endorsement, not a roof valuation schedule. Its 2014-02 edition applies a percentage deductible to covered windstorm or hail loss and controls conflicting policy text only within that scope. When attached, the 2022-07 edition applies the percentage deductible to covered windstorm or hail loss, preserves the remaining policy provisions, and covers wind-driven rain only when wind or hail first creates the opening. The base form and the endorsement must still establish covered direct physical loss; the deductible does not create coverage. [HO 23 77 2014-02](repo://forms/HO/MS/HO-23-77/2014-02.md#L13-L29) · [HO 23 77 2022-07 preamble](repo://forms/HO/MS/HO-23-77/2022-07.md#L13-L77) · [wind-driven opening](repo://forms/HO/MS/HO-23-77/2022-07.md#L83-L95)
 

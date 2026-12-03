@@ -1,8 +1,11 @@
 ---
 type: claims-guidance
 title: "Property Perils and Loss Types"
-description: "Subject-oriented workflows for property claims involving water, roofs, fire, theft, weather, mold, loss of use, and dwelling property. Connects cause, evidence, covered scope, valuation, mitigation, escalation, and consultation of the controlling policy or endorsement."
-tags: [claims, property, perils, water-loss, roof, mold, loss-of-use]
+description: "Claims decision guidance for property water losses, with a focused decision boundary for sewer, drain, and sump events under HO 04 90 Edition 2026-01 and the attached base form."
+tags: [claims, property, perils, water-loss, water-backup, endorsements]
+verified:
+  - by: openwiki/0.6.1
+    at: 2026-12-03T05:42:35.722Z
 sources:
   - id: openwiki-source-7dd90be03dbdd65accd7c766
     resource: repo://bulletins/CA/cdi-2022-03-earthquake-offer.md
@@ -14,6 +17,10 @@ sources:
     resource: repo://forms/HO/MS/HO-04-27/2016-05.md
   - id: openwiki-source-0de2907066d0f023c5c2e68b
     resource: repo://forms/HO/MS/HO-04-81/2018-09.md
+  - id: openwiki-source-cd26c30cc942869b52618f95
+    resource: repo://forms/HO/MS/HO-04-90/2010-10.md
+  - id: openwiki-source-36bcf8e9754ce8cd9b63db52
+    resource: repo://forms/HO/MS/HO-04-90/2026-01.md
   - id: openwiki-source-6a71dbfe57881e21b8a0e5ea
     resource: repo://forms/HO/MS/HO-04-90/2027-01.md
   - id: openwiki-source-5802aac0ff04777c19a4717f
@@ -28,17 +35,14 @@ sources:
     resource: repo://guidelines/claims/water-loss-handling.md
   - id: openwiki-source-77e27410bda4d59c2b779d5e
     resource: repo://manuals/claims/manual.md
-generated: { by: "openwiki/0.5.2", at: "2026-09-19T07:29:25.602Z" }
-verified:
-  - by: openwiki/0.5.2
-    at: 2026-09-19T07:29:25.602Z
+generated: { by: "openwiki/0.6.1", at: "2026-12-03T05:42:35.722Z" }
 ---
 
 # Property Perils and Loss Types
 
 This page is a **claims-handling index**, not a coverage grant. The claims manual supplies the investigation, evidence, mitigation, valuation, authority, payment, and escalation process. The policy form and any applicable endorsement supply coverage, exclusions, limits, deductibles, conditions, and settlement terms. Internal guidance makes the same boundary explicit: it cannot create, expand, restrict, or waive coverage ([water-loss guidance](repo://guidelines/claims/water-loss-handling.md#L13-L17); [roof guidance](repo://guidelines/claims/roof-claim-handling.md#L14-L21); [manual, Chapter 1](repo://manuals/claims/manual.md#L13-L19)).
 
-Always verify the policy and endorsement edition before relying on a provision. The examples below use HO-3 (2024-03), DP-3 (2026-01), HO 04 27 (2016-05), HO 04 81 (2018-09), HO 04 90 (2027-01), and HO 23 74 (2025-05), with California CDI-2022-03 and Colorado DOI-2022-08 as state-rule examples; they are not substitutes for the form, endorsement, or law applicable to the loss.
+Always verify the policy and endorsement edition before relying on a provision. The examples below include HO-3 (2024-03), HO-5 (2022-06), DP-3 (2026-01), HO 04 90 (2010-10 and 2026-01), and other cited forms and guidance; they are not substitutes for the form, endorsement, or law applicable to the loss.
 
 ## Common property-loss lifecycle
 
@@ -77,7 +81,11 @@ Start with the source, path, duration, and affected property. Distinguish an acc
 
 The HO-3 example separately excludes flood, surface water, below-surface water, and sewer, drain, or sump backup unless a water-backup endorsement is attached ([HO-3 X.7-X.8](repo://forms/HO/MS/HO-3/2024-03.md#L681-L685)). The 2016-05 HO 04 27 form must therefore be checked when attached rather than assumed from the base form; it describes limited water-damage coverage and retains exclusions for repeated leakage, maintenance, defective work, seepage, and specified external or drainage causes ([HO 04 27](repo://forms/HO/MS/HO-04-27/2016-05.md#L41-L85); [HO 04 27 exclusions](repo://forms/HO/MS/HO-04-27/2016-05.md#L207-L319)).
 
-For sewer, drain, sump, or related backup, consult the attached edition of HO 04 90. In the 2027-01 example, the endorsement covers direct physical loss to insured property caused by water backing up through a sewer or drain, or by accidental water discharging or overflowing from a sump, sump pump, or related equipment; it also includes reasonable protection and water-removal expenses when necessary to prevent further covered damage ([HO 04 90 W.1](repo://forms/HO/MS/HO-04-90/2027-01.md#L62-L117); [HO 04 90 W.2](repo://forms/HO/MS/HO-04-90/2027-01.md#L254-L316)). The endorsement’s $10,000 limit is the maximum for loss caused by water backup or sump discharge or overflow, regardless of the number of insured persons, claims, or covered-property items; covered protection and removal expenses are included within that limit, not paid as an additional amount ([HO 04 90 W.2](repo://forms/HO/MS/HO-04-90/2027-01.md#L254-L316)). The endorsement also requires the loss to occur during the policy period, keeps other policy exclusions and covered-property requirements in force, and provides a $1,000 deductible for each covered water-backup loss ([HO 04 90 W.1 and W.2](repo://forms/HO/MS/HO-04-90/2027-01.md#L247-L252); [HO 04 90 W.3](repo://forms/HO/MS/HO-04-90/2027-01.md#L391-L412)). Do not infer separate limits from the number of properties or claims, or apply this endorsement without confirming that it is attached.
+For sewer, drain, sump, or related backup, trace the HO-3 grant and exclusions into the attached HO 04 90 edition; do not infer coverage from the endorsement title. HO-3’s base form excludes sewer, drain, and sump backup and sump discharge or overflow unless a water-backup endorsement is attached, while its other exclusions—including flood, surface water, below-surface water, repeated seepage, deterioration, and defective work—remain relevant ([HO-3 X.7-X.11 and X.25-X.37](repo://forms/HO/MS/HO-3/2024-03.md#L593-L653)). HO 04 90 Edition 2026-01 writes back direct physical loss to Coverage A, B, and C property caused by water backing up through sewers or drains or overflowing or discharging from a sump, sump pump, or related equipment, including when the equipment suffers mechanical breakdown; it does not write back flood, surface water, storm surge, body-of-water overflow, or below-surface water exclusions ([HO 04 90 2026-01 W.1 and W.4](repo://forms/HO/MS/HO-04-90/2026-01.md#L6-L33)).
+
+The 2026-01 edition has a $10,000 policy-period sublimit unless the Declarations show a higher amount, and that sublimit is part of—not additional to—the Coverage A, B, and C limits. It has a separate $1,000 deductible for each endorsement loss; the Section I deductible does not apply ([HO 04 90 2026-01 W.2-W.3](repo://forms/HO/MS/HO-04-90/2026-01.md#L13-L23)). It also excludes a loss when a known, remediable maintenance failure caused the backup, and for a residence with finished below-grade area requires an installed and operable backwater valve or equivalent device on the serving sewer line at the time of loss ([HO 04 90 2026-01 W.5-W.6](repo://forms/HO/MS/HO-04-90/2026-01.md#L35-L47)). Coverage A and B settlement follows the attached policy; Coverage C is actual cash value unless the Declarations state otherwise ([HO 04 90 2026-01 W.7](repo://forms/HO/MS/HO-04-90/2026-01.md#L49-L56)).
+
+Edition comparison matters: HO 04 90 2010-10 used a $5,000 limit and $500 deductible and separately excluded precipitation, continuous or repeated seepage, source-system repair, maintenance, and several other conditions; the 2026-01 text replaces those terms with the $10,000/$1,000 structure, an express mechanical-breakdown inclusion, a known-maintenance exclusion, and the new below-grade backflow-prevention requirement ([HO 04 90 2010-10 W.1-W.35](repo://forms/HO/MS/HO-04-90/2010-10.md#L35-L105); [2010-10 limit and exclusions](repo://forms/HO/MS/HO-04-90/2010-10.md#L107-L135); [2010-10 deductible](repo://forms/HO/MS/HO-04-90/2010-10.md#L157-L167); [2026-01](repo://forms/HO/MS/HO-04-90/2026-01.md#L6-L47)). Never apply the 2010 or 2026 terms by date alone without confirming the attached endorsement and policy effective date.
 
 ### Evidence and scope checklist
 

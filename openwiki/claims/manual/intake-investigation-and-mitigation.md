@@ -4,9 +4,11 @@ title: "Claims Intake, Investigation, and Mitigation"
 description: "A concise property-claims workflow for receiving notice, creating and controlling the claim file, developing cause and damage evidence, protecting property, and separating investigation from coverage and payment authority. Internal guidance is not a policy grant or amendment."
 tags: [claims-handling, claim-intake, investigation, mitigation, authority-controls]
 verified:
-  - by: openwiki/0.5.2
-    at: 2026-09-19T07:29:25.602Z
+  - by: openwiki/0.6.1
+    at: 2026-12-03T05:42:35.722Z
 sources:
+  - id: openwiki-source-36bcf8e9754ce8cd9b63db52
+    resource: repo://forms/HO/MS/HO-04-90/2026-01.md
   - id: openwiki-source-6a71dbfe57881e21b8a0e5ea
     resource: repo://forms/HO/MS/HO-04-90/2027-01.md
   - id: openwiki-source-7176aead92778c93cb0441d2
@@ -19,7 +21,7 @@ sources:
     resource: repo://guidelines/claims/water-loss-handling.md
   - id: openwiki-source-77e27410bda4d59c2b779d5e
     resource: repo://manuals/claims/manual.md
-generated: { by: "openwiki/0.5.2", at: "2026-09-19T07:29:25.602Z" }
+generated: { by: "openwiki/0.6.1", at: "2026-12-03T05:42:35.722Z" }
 ---
 
 # Claims Intake, Investigation, and Mitigation
@@ -92,7 +94,8 @@ The key internal timing controls are:
 2. **Reservation of rights:** when known facts may limit or preclude coverage but investigation must continue, use approved language and issue the reservation within **10 days**. State the known facts, potentially applicable policy language, and investigation needed; do not use vague or unsupported language ([Manual 2.X–2.Z](repo://manuals/claims/manual.md#L481-L491); [Water guidance H.6.4–H.6.7](repo://guidelines/claims/water-loss-handling.md#L487-L493)). A reservation is not a denial, acceptance, or payment commitment. Continue fact gathering and necessary mitigation unless an authorized coverage resource directs otherwise ([Manual 2.AB–2.AE](repo://manuals/claims/manual.md#L497-L511)).
 3. **Water mitigation:** the manual directs mitigation to begin promptly and, when covered water affects insured property, within **3 days after discovery** ([Manual 3.A](repo://manuals/claims/manual.md#L709-L715)). The water guidance repeats the instruction to begin reasonable mitigation within 3 days after discovery of water damage ([Water guidance H.6.8–H.6.10](repo://guidelines/claims/water-loss-handling.md#L495-L499)). This is an operational direction to reduce additional damage, not a promise that the resulting expense or claim is covered.
 
-The applicable policy may impose a different or additional insured duty. For example, the attached HO 04 90 endorsement requires notice within 30 days after discovery and requires reasonable protection, access, preservation, evidence, and mitigation ([HO 04 90 W.5.1–W.5.7](repo://forms/HO/MS/HO-04-90/2027-01.md#L791-L819)). That contract language must be analyzed for the policy and endorsement actually in force; the internal three-day handling instruction cannot replace or amend it.
+<!-- openwiki: broken internal link [../../../forms/HO/MS/HO-04-90/2026-01.md#L6-L47] heading anchor "L6-L47" does not exist in "../../../forms/HO/MS/HO-04-90/2026-01.md". Fix the href or restore the target, then delete this comment. -->
+The applicable policy may impose a different or additional insured duty. First identify the edition actually attached. Under HO 04 90 2026-01, the endorsement covers direct physical loss from sewer or drain backup and sump discharge or overflow, subject to its $10,000 policy-period sublimit (unless Declarations show more), a separate $1,000 deductible, exclusions, the known-maintenance condition, and the finished-below-grade backwater-device requirement ([HO 04 90 2026-01 W.1–W.6](../../../forms/HO/MS/HO-04-90/2026-01.md#L6-L47)). The 2026-01 text does not itself state the detailed notice, access, preservation, and evidence duties summarized in the later 2027-01 edition; do not backdate 2027-01 wording to a 2026-01 policy. Apply the policy and attached endorsement in force, and keep the internal three-day handling instruction separate from contractual duties.
 
 For a mold or fungi exposure, note an internal timing conflict rather than silently choosing a contractual deadline: Chapter 3 and the mold guidance direct reasonable mitigation within **3 days after discovery**, while Manual Chapter 9 describes a **5-day-after-discovery** mitigation threshold. These are internal instructions, not policy conditions. Escalate for direction when the conflict affects handling and never communicate either number as a universal insured obligation ([Manual 3.A](repo://manuals/claims/manual.md#L709-L727); [Manual 9.E](repo://manuals/claims/manual.md#L3063-L3079); [Mold Claim Handling](repo://guidelines/claims/mold-claim-handling.md#L37-L43)).
 
@@ -142,7 +145,11 @@ Do not direct nonemergency work beyond authority or require permanent repairs be
 
 The investigation establishes facts; it does not decide what the policy covers. Review the applicable declarations, form edition, endorsements, definitions, grants, exclusions, conditions, deductibles, limits, and settlement terms against verified facts. Keep coverage issues and valuation issues in distinct file entries, and do not treat an estimate as a coverage decision ([Manual 1.F, 1.I–1.J](repo://manuals/claims/manual.md#L45-L73)).
 
-For example, the HO-3 2024-03 form provides direct-physical-loss coverage subject to exclusions and conditions, excludes sewer or drain backup and sump overflow unless a water-backup endorsement is attached, and separately describes accidental plumbing discharge and continuous or repeated leakage ([HO-3 AGR.3, AGR.9](repo://forms/HO/MS/HO-3/2024-03.md#L15-L31); [HO-3 P.29–P.33](repo://forms/HO/MS/HO-3/2024-03.md#L525-L533); [HO-3 X.7–X.9](repo://forms/HO/MS/HO-3/2024-03.md#L593-L599)). If HO 04 90 2027-01 is actually attached, its terms modify the policy where they conflict and provide the stated backup or sump coverage subject to its conditions and limit ([HO 04 90 W.1–W.5](repo://forms/HO/MS/HO-04-90/2027-01.md#L16-L36); [HO 04 90 W.1–W.4](repo://forms/HO/MS/HO-04-90/2027-01.md#L64-L80)). The adjuster must not generalize that example to a policy that does not contain the endorsement.
+<!-- openwiki: broken internal link [../../../forms/HO/MS/HO-3/2024-03.md#L15-L31] heading anchor "L15-L31" does not exist in "../../../forms/HO/MS/HO-3/2024-03.md". Fix the href or restore the target, then delete this comment. -->
+<!-- openwiki: broken internal link [../../../forms/HO/MS/HO-3/2024-03.md#L525-L533] heading anchor "L525-L533" does not exist in "../../../forms/HO/MS/HO-3/2024-03.md". Fix the href or restore the target, then delete this comment. -->
+<!-- openwiki: broken internal link [../../../forms/HO/MS/HO-3/2024-03.md#L593-L599] heading anchor "L593-L599" does not exist in "../../../forms/HO/MS/HO-3/2024-03.md". Fix the href or restore the target, then delete this comment. -->
+<!-- openwiki: broken internal link [../../../forms/HO/MS/HO-04-90/2026-01.md#L6-L47] heading anchor "L6-L47" does not exist in "../../../forms/HO/MS/HO-04-90/2026-01.md". Fix the href or restore the target, then delete this comment. -->
+For example, the HO-3 2024-03 form provides direct-physical-loss coverage subject to exclusions and conditions, excludes sewer or drain backup and sump overflow unless a water-backup endorsement is attached, and separately describes accidental plumbing discharge and continuous or repeated leakage ([HO-3 AGR.3, AGR.9](../../../forms/HO/MS/HO-3/2024-03.md#L15-L31); [HO-3 P.29–P.33](../../../forms/HO/MS/HO-3/2024-03.md#L525-L533); [HO-3 X.7–X.9](../../../forms/HO/MS/HO-3/2024-03.md#L593-L599)). If HO 04 90 2026-01 is attached, use its actual scope and conditions: the endorsement covers backup or sump loss but retains the stated flood and below-ground-water exclusions, conditions coverage on the known-maintenance and finished-below-grade backflow-device provisions, and applies its own sublimit and deductible ([HO 04 90 2026-01 W.1–W.6](../../../forms/HO/MS/HO-04-90/2026-01.md#L6-L47)). The adjuster must not generalize either edition to a policy that does not contain that endorsement.
 
 ### Scope and payment controls
 

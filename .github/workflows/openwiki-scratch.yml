@@ -18,7 +18,7 @@ permissions:
   contents: write
 
 env:
-  OPENWIKI_COMMIT: 45309835d956b0fbc3c6ebd8a7bb998453cd1132
+  OPENWIKI_COMMIT: 7a64bff12a60ecfc789f4fe95604645d2941122a
   OPENWIKI_COMMAND: --init
 
 jobs:

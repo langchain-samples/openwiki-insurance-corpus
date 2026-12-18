@@ -1,0 +1,132 @@
+# Scratch compile: regenerate the whole wiki with OpenWiki main (ad3425d) on this
+# branch only, to compare against the wiki on main. Same model, effort, concurrency
+# and post-processing as openwiki-update.yml; no reset, resume dispatch or callback,
+# and it pushes only to the branch it runs on. Fires when this file changes, so a
+# resume is an edit here (OPENWIKI_COMMAND: --update). Delete with the branch.
+name: OpenWiki Scratch Compile
+
+on:
+  push:
+    branches: ['scratch/openwiki-*']
+    paths: ['.github/workflows/openwiki-scratch.yml']
+
+concurrency:
+  group: openwiki-scratch-${{ github.ref_name }}
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+env:
+  OPENWIKI_COMMIT: ad3425d68cd79bda66f5a279ce8a246b1acb847f
+  OPENWIKI_COMMAND: --init
+
+jobs:
+  compile:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out this branch
+        uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5 # v4
+        with:
+          ref: ${{ github.ref_name }}
+          fetch-depth: 0
+
+      - name: Set up Node.js
+        uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
+        with:
+          node-version: '22'
+
+      - name: Install OpenWiki at the pinned main commit
+        run: |
+          git clone --quiet --no-checkout https://github.com/langchain-ai/openwiki.git /tmp/openwiki
+          git -C /tmp/openwiki checkout --quiet "$OPENWIKI_COMMIT"
+          corepack enable
+          (cd /tmp/openwiki && pnpm install --frozen-lockfile && pnpm run build)
+          npm install --global /tmp/openwiki mermaid@11.16.0 jsdom@29.1.1
+          openwiki --version || true
+
+      - name: Record the previous compile
+        id: prev
+        run: |
+          prev=$(jq -r '.compiled_from // empty' .compile-state.json 2>/dev/null || true)
+          echo "compiled_from=$prev" >> "$GITHUB_OUTPUT"
+
+      - name: Record claim ids before
+        run: ./scripts/claim-diff.sh snapshot /tmp/claims-before.txt
+
+      - name: Run OpenWiki
+        id: openwiki
+        continue-on-error: true
+        run: |
+          set -o pipefail
+          start=$(date +%s)
+          openwiki code $OPENWIKI_COMMAND --print 2>&1 | tee /tmp/openwiki-run.log
+          echo "wall_seconds=$(( $(date +%s) - start ))" | tee -a /tmp/openwiki-run.log
+        env:
+          OPENWIKI_PROVIDER: openai
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          OPENAI_BASE_URL: ${{ secrets.OPENAI_BASE_URL }}
+          OPENWIKI_MODEL_ID: gpt-5.6-luna
+          OPENWIKI_REASONING_EFFORT: low
+          OPENWIKI_PAGE_CONCURRENCY: 6
+          # The wiki on main predates layout fingerprints (#1256); lock its page paths
+          # so the regenerated wiki compares page for page.
+          OPENWIKI_PRESERVE_LAYOUT: 'true'
+          LANGSMITH_API_KEY: ${{ secrets.LANGSMITH_API_KEY }}
+          LANGSMITH_WORKSPACE_ID: ${{ vars.LANGSMITH_WORKSPACE_ID }}
+          LANGCHAIN_PROJECT: openwiki-scratch
+          LANGCHAIN_TRACING_V2: 'true'
+
+      - name: Upload the run log
+        if: ${{ always() }}
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: openwiki-run-log
+          path: /tmp/openwiki-run.log
+
+      - name: Remove transient run state
+        if: ${{ !cancelled() }}
+        run: rm -f -- openwiki/.run.json
+
+      - name: Record claim ids after
+        if: ${{ !cancelled() }}
+        run: ./scripts/claim-diff.sh snapshot /tmp/claims-after.txt
+
+      - name: Build the claims index
+        if: ${{ !cancelled() }}
+        run: python3 scripts/build-claims-index.py
+
+      - name: Build the provisions index
+        if: ${{ !cancelled() }}
+        run: python3 scripts/build-provisions-index.py
+
+      - name: Build the edge artifact
+        if: ${{ !cancelled() }}
+        run: python3 scripts/build-graph-edges.py
+
+      - name: Write and validate the compile state
+        id: state
+        if: ${{ !cancelled() }}
+        run: >
+          ./scripts/claim-diff.sh write-state /tmp/claims-before.txt /tmp/claims-after.txt
+          "${{ steps.openwiki.outcome }}"
+          "${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
+          "${{ github.run_attempt }}"
+          "${{ steps.prev.outputs.compiled_from }}"
+
+      - name: Commit the compiled output to this branch
+        if: ${{ !cancelled() && steps.state.outcome == 'success' }}
+        run: |
+          git config user.name  'openwiki-refresh[bot]'
+          git config user.email 'openwiki-refresh@users.noreply.github.com'
+          git add openwiki .compile-state.json .claims-index.json .provisions-index.json .graph-edges.json
+          ./scripts/assert-write-domain.sh
+          git diff --cached --quiet && { echo "nothing to commit"; exit 0; }
+          git commit -m "scratch: OpenWiki ${OPENWIKI_COMMIT:0:7} $OPENWIKI_COMMAND ($(jq -r .status .compile-state.json))" \
+                     -m "compiled_from $(jq -r .compiled_from .compile-state.json)" \
+                     -m "$(jq -c .claims .compile-state.json 2>/dev/null || echo 'claims: n/a')"
+          git push origin "HEAD:${{ github.ref_name }}"
+
+      - name: Propagate OpenWiki failure
+        if: ${{ steps.openwiki.outcome == 'failure' }}
+        run: exit 1

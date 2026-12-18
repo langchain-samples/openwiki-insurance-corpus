@@ -1,10 +1,10 @@
 ---
-okf_version: "0.2"
+okf_version: "0.3"
 ---
 
 # Files
 
-- [Coverage Wiki Quickstart](quickstart.md) - Route a coverage or operational question by line, state, effective date, declarations, and attachments before opening the governing form or the relevant claims, underwriting, rating, or state page. Use this map to preserve contract, guidance, authority, and evidence boundaries.
+- [Coverage Wiki Quickstart](quickstart.md) - Route a coverage, underwriting, or claims question from the issued policy record to the governing form line, coverage part, peril or subject, state overlay, workflow guidance, and final policy-assembly check. Use the linked authority pages to verify the governing edition and exact provisions before relying on an answer.
 
 # Directories
 

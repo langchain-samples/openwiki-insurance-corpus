@@ -1,141 +1,151 @@
 ---
 type: underwriting-guidance
-title: Manual Renewal, Cancellation, and Nonrenewal Procedures
-description: Internal Rule 700 and Rule 800 controls for reviewing homeowners renewals, escalating changed or unresolved risk, obtaining authority, and processing cancellation or nonrenewal actions. State overlays and controlling policy forms remain separate sources for legally required notice periods, content, delivery, and contract rights.
-tags: [underwriting, renewal, cancellation, nonrenewal, adverse-action, referrals]
+title: Renewal, Cancellation, and Nonrenewal
+description: Operational guidance for manual renewal review, cancellation and nonrenewal decisions, adverse-action controls, documented reasons, notice timing, and Florida and New York escalation. Separates internal underwriting direction and regulatory bulletin duties from contractual policy coverage.
+tags: [underwriting, renewal, cancellation, nonrenewal, adverse action, Florida, New York]
 verified:
-  - by: openwiki/0.5.2
-    at: 2026-09-18T05:47:51.376Z
+  - by: openwiki/0.10.0
+    at: 2026-12-18T19:33:56.229Z
 sources:
   - id: openwiki-source-3e56fc05a722b22e22786e30
     resource: repo://bulletins/FL/oir-2023-04-roof-age-nonrenewal.md
+  - id: openwiki-source-beb58abd88785f1cb2d087d1
+    resource: repo://bulletins/NY/dfs-2010-09-nonrenewal.md
   - id: openwiki-source-68a2db0cd9edccc70901d481
     resource: repo://bulletins/NY/dfs-2016-02-nonrenewal.md
-  - id: openwiki-source-a8c95d71a2a2351aaf8e360c
-    resource: repo://forms/HO/FL/HO-01-09/2023-07.md
-  - id: openwiki-source-0d6a76164fce2d196a0998b8
-    resource: repo://forms/HO/NY/HO-01-31/2016-04.md
+  - id: openwiki-source-243115596013c4ec281c4a90
+    resource: repo://guidelines/appetite/fl-homeowners.md
+  - id: openwiki-source-ff8a10adb5aaa9d147aa506d
+    resource: repo://guidelines/appetite/ny-homeowners.md
   - id: openwiki-source-2b86de67275893a8b33d953b
     resource: repo://manuals/underwriting/manual.md
-generated: { by: "openwiki/0.6.1", at: "2026-10-07T07:41:42.292Z" }
+generated: { by: "openwiki/0.10.0", at: "2026-12-18T19:33:56.229Z" }
 ---
-# Manual Renewal, Cancellation, and Nonrenewal Procedures
 
-## Scope and authority boundary
+# Renewal, Cancellation, and Nonrenewal
 
-This page groups **Personal Lines Underwriting Manual Rule 700 — Renewal Underwriting** and **Rule 800 — Cancellation and Nonrenewal Procedures**. They are internal carrier procedures for risk review, referral, authority, notice preparation, and file control. They are not policy conditions, coverage terms, or regulator mandates. The issued policy, declarations, endorsements, and applicable state requirements control coverage and legal notice obligations; the manual controls the carrier's internal work sequence and approval discipline ([Manual Rules 100.A–100.D](repo://manuals/underwriting/manual.md#L13-L37), [Referral Matrix H.0.1–H.0.6](repo://guidelines/authority/referral-matrix.md#L13-L25)).
+## Scope and boundaries
 
-<!-- openwiki: broken internal link [/openwiki/underwriting/manual/inspection-and-records.md] link "/openwiki/underwriting/manual/inspection-and-records.md" is root-absolute, which no real consumer resolves against the repository root (not a coding agent reading the page, not GitHub's Markdown renderer, not a local viewer); use a path relative to this file instead. Fix the href or restore the target, then delete this comment. -->
-<!-- openwiki: broken internal link [/openwiki/underwriting/manual/authority-referrals-and-clearance.md] link "/openwiki/underwriting/manual/authority-referrals-and-clearance.md" is root-absolute, which no real consumer resolves against the repository root (not a coding agent reading the page, not GitHub's Markdown renderer, not a local viewer); use a path relative to this file instead. Fix the href or restore the target, then delete this comment. -->
-<!-- openwiki: broken internal link [/openwiki/underwriting/guidelines/referral-authority.md] link "/openwiki/underwriting/guidelines/referral-authority.md" is root-absolute, which no real consumer resolves against the repository root (not a coding agent reading the page, not GitHub's Markdown renderer, not a local viewer); use a path relative to this file instead. Fix the href or restore the target, then delete this comment. -->
-Use this page with [Manual Inspections and Documentation Standards](/openwiki/underwriting/manual/inspection-and-records.md) for evidence quality and records, [Manual Binding Authority, Referrals, and Unclearable Conditions](/openwiki/underwriting/manual/authority-referrals-and-clearance.md) for delegated authority and no-clearance conditions, and [Underwriting Referral and Authority Guidance](/openwiki/underwriting/guidelines/referral-authority.md) for the referral package. A referral is a request for direction, not an automatic decline, approval, cancellation, or nonrenewal; silence or informal discussion is not approval ([Referral Matrix H.0.5–H.0.11 and H.0.16–H.0.19](repo://guidelines/authority/referral-matrix.md#L23-L35)).
+This page describes the internal manual workflow for deciding whether a homeowners risk may continue and for routing a cancellation or nonrenewal through controlled review. It is not a policy coverage provision. The [Personal Lines Underwriting Manual](../../../manuals/underwriting/manual.md) supplies internal underwriting guidance; state bulletins supply separate regulatory notice and recordkeeping duties; the issued policy, declarations, endorsements, and applicable law control coverage and contractual rights.
 
-## Control flow
+Keep the instruments separate:
+
+- **Internal guidance**: Rules 700 and 800 direct review, authority, referrals, reasons, approvals, and file controls. The [Florida Homeowners Appetite Guide](../../../guidelines/appetite/fl-homeowners.md) and [New York Homeowners Appetite Guide](../../../guidelines/appetite/ny-homeowners.md) support selection and referral decisions. Neither guide promises renewal, changes a policy, or creates coverage.
+- **State bulletins**: the [Florida OIR-2023-04 bulletin](../../../bulletins/FL/oir-2023-04-roof-age-nonrenewal.md) and [New York DFS-2016-02 bulletin](../../../bulletins/NY/dfs-2016-02-nonrenewal.md) impose state-specific underwriting, notice, delivery, and recordkeeping expectations. A bulletin does not amend an issued policy or supply a coverage grant.
+- **Contract**: Apply the policy and attached forms for coverage, settlement, deductibles, and the policyholder’s contractual rights. Do not use an internal adverse-action reason or a bulletin as if it were policy language.
+
+## Renewal decision workflow
+
+Review every renewal as a current eligibility decision, not as an automatic continuation. Rule 700 requires review of changes affecting eligibility, exposure, valuation, occupancy, and loss potential, followed by a documented outcome and referral basis ([Rule 700](../../../manuals/underwriting/manual.md#rule-700--renewal-underwriting)).
 
 ```mermaid
 flowchart TD
-    start["Start renewal or adverse-action review"] --> facts["Collect and verify policy risk loss inspection and billing facts"]
-    facts --> renewal["Apply Rule 700 renewal review"]
-    renewal --> trigger{"Material change unresolved condition or referral trigger"}
-    trigger -->|"no"| offer["Confirm approved renewal terms and release offer"]
-    trigger -->|"yes"| refer["Hold affected action and prepare documented referral"]
-    refer --> authority{"Authorized direction recorded"}
-    authority -->|"no"| hold["Keep action on hold and complete permitted fact gathering"]
-    hold --> authority
-    authority -->|"yes"| classify["Classify cancellation nonrenewal withdrawal or binding suspension"]
-    classify --> jurisdiction["Check jurisdiction policy form and external notice requirements"]
-    jurisdiction --> approval["Confirm authority approved reason timing form and delivery"]
-    approval --> notice["Issue controlled notice or renewal communication"]
-    notice --> records["Retain notice delivery approval facts and final status"]
-    offer --> records
+    A["Open renewal file"] --> B["Verify parties location policy status and current facts"]
+    B --> C["Review losses occupancy condition valuation inspections and prior actions"]
+    C --> D{"Material concern or missing information?"}
+    D -->|"No"| E["Confirm terms match approved decision"]
+    D -->|"Yes"| F["Refer and hold renewal output"]
+    F --> G{"Resolved and authorized?"}
+    G -->|"Yes"| E
+    G -->|"No"| H["Select supported adverse action or other disposition"]
+    E --> I["Issue renewal and required disclosures"]
+    H --> J["Classify action and prepare controlled notice"]
+    J --> K["Verify timing delivery approval and file record"]
 ```
 
-*This flow shows the internal Rule 700/800 control path; it does not determine coverage or replace state notice law or the attached policy form.*
+*This flow summarizes the internal renewal-to-disposition controls; state notice rules below determine the applicable jurisdictional notice duties.*
 
-## Rule 700: renewal review
+### Minimum renewal review
 
-Rule 700 requires a review of **every renewal file** for changes affecting eligibility, exposure, valuation, occupancy, or loss potential. Resolve material discrepancies before releasing terms and address unresolved underwriting conditions rather than allowing an automatic renewal to bypass review ([Rule 700.A–700.C](repo://manuals/underwriting/manual.md#L9129-L9147)). The reviewer should work from verified facts and record the source and verification date, not rely on an unconfirmed verbal report ([Rule 700.B](repo://manuals/underwriting/manual.md#L9137-L9141), [Rule 700.BD–700.BF](repo://manuals/underwriting/manual.md#L9461-L9477)).
+Record the facts reviewed, sources, contacts, decisions, and any referral contemporaneously. At minimum:
 
-### Minimum renewal checklist
+1. Confirm the named insured, mailing address, risk address, contact information, policy status, ownership or legal interest, mortgagee and other interested-party information.
+2. Review unresolved underwriting conditions, prior exceptions, prior cancellation/nonrenewal/rescission history, payment history where available, and any conflicting system, third-party, inspection, claim, or insured information.
+3. Reassess occupancy and use: owner occupancy where required, vacancy or restricted access, business or short-term-rental activity, household or animal exposure, and other changes that may move the risk outside appetite.
+4. Reassess physical and financial exposure: construction or renovation, replacement cost, protection, maintenance, roof and water intrusion, plumbing/heating/electrical systems, catastrophe damage, environmental conditions, foundation or earth movement, and known loss circumstances.
+5. Review loss activity for cause, severity, recurrence, repairs, mitigation, open claims, and relevant recovery or litigation information. **Refer a renewal risk with 2 paid property claims** for underwriting review under internal Rule 700.D. Do not treat the count as an automatic nonrenewal reason; evaluate the facts and document the disposition.
+6. Confirm inspection currency. An inspection report remains valid for **12 months** under Rule 700.R; obtain updated information when it is older or conditions may have changed. Resolve conflicts before finalizing terms.
+7. Confirm that approved restrictions, conditions, endorsements, eligibility, and rating actions appear accurately in the renewal transaction. Do not continue an exception without confirming its basis, and obtain approval for any renewal outside assigned authority.
 
-Review and document the following areas, referring material or unclear issues:
+If material information remains unavailable after reasonable follow-up, or sources cannot be reconciled, hold the decision and refer it. Do not assume favorable facts or release renewal terms while a material nonrenewal is pending; Rule 800.O requires the renewal output to be blocked until that decision is resolved.
 
-- **Identity and policy data:** named insureds, mailing and risk addresses, contact information, mortgagees, lienholders, additional interests, ownership, trust or estate status, and legal responsibility. Correct known errors and resolve conflicting identity or interest information before renewal ([Rule 700.B and 700.Z–700.AC](repo://manuals/underwriting/manual.md#L9137-L9141), [repo://manuals/underwriting/manual.md#L9281-L9303)).
-- **Losses and claims:** review current-term loss activity and cause, severity, recurrence, corrective action, open claims, recovery or litigation developments, and known circumstances that may lead to a claim. A renewal risk with **2 paid property claims** requires underwriting referral under Rule 700.D; the count is an internal referral threshold, not a policy limit or universal legal rule ([Rule 700.D–700.E](repo://manuals/underwriting/manual.md#L9149-L9159), [Rule 700.AZ–700.BB](repo://manuals/underwriting/manual.md#L9437-L9453)).
-- **Repair and property condition:** verify completion of prior-loss repairs, roof and exterior condition, water intrusion or repeated leakage, plumbing, heating, electrical and mechanical systems, maintenance, environmental conditions, and any catastrophe damage. Unrepaired roof damage, exterior deterioration, water intrusion, repeated water damage, or unsafe systems require referral and sufficient evidence before a disposition ([Rule 700.F and 700.M–700.P](repo://manuals/underwriting/manual.md#L9161-L9165), [repo://manuals/underwriting/manual.md#L9203-L9225)).
-- **Inspection and visual evidence:** review prior inspection findings and relevant photographs. Under Rule 700.R, an inspection report remains valid for **12 months**; obtain updated information when it is older or conditions may have changed. Conflicting inspection, application, claim, policy, third-party, or other reliable information must be resolved before finalizing terms ([Rule 700.Q–700.T](repo://manuals/underwriting/manual.md#L9227-L9243)). This is an internal Rule 700 evidence-validity control, not a promise that an inspection establishes safety, eligibility, or coverage.
-- **Occupancy and use:** confirm required owner occupancy and investigate vacancy, unoccupancy, tenant use, business activity, room or short-term rental, hosted rental, public access, or other changed household activity. These conditions can change property and liability exposure and require referral when outside filed eligibility or carrier appetite ([Rule 700.G–700.I](repo://manuals/underwriting/manual.md#L9167-L9183), [Rule 700.AD–700.AE](repo://manuals/underwriting/manual.md#L9305-L9315)).
-- **Construction, valuation, and protection:** review renovations, additions, demolition, replacement-cost support, protective devices, fire protection, emergency access, geographic hazards, drainage, foundation or earth movement, attractive nuisances, animals, and recreational exposures. Remove unsupported credits and refer values, devices, or conditions that cannot be verified ([Rule 700.J–700.L and 700.AH–700.AO](repo://manuals/underwriting/manual.md#L9185-L9201), [repo://manuals/underwriting/manual.md#L9329-L9375)).
-- **Information integrity and prior decisions:** review prior exceptions, cancellation or nonrenewal history, payment history where relevant, fraud or misrepresentation indicators, returned correspondence, and material information that remains unavailable. Do not assume favorable facts to complete an incomplete file ([Rule 700.V–700.Y and 700.AQ–700.AT](repo://manuals/underwriting/manual.md#L9257-L9279), [repo://manuals/underwriting/manual.md#L9383-L9405)).
+## Classify and control adverse action
 
-A renewal may proceed within authority only when the record supports eligibility and the terms match the approved underwriting disposition. An exception must have current, recorded approval; a prior exception is not automatically reusable ([Rule 700.V and 700.BG–700.BI](repo://manuals/underwriting/manual.md#L9257-L9261), [repo://manuals/underwriting/manual.md#L9479-L9495)).
+Rule 800 requires the file to identify whether the proposed action is **cancellation**, **nonrenewal**, **withdrawal**, or **binding suspension**. Cancellation ends coverage before the current term expires; nonrenewal declines continuation at expiration. Do not substitute a cancellation process or notice for a nonrenewal process ([Rule 800](../../../manuals/underwriting/manual.md#rule-800--cancellation-and-nonrenewal-procedures)).
 
-### Roof-specific separation
+Before preparing a notice:
 
-Roof age, roof condition, inspection evidence, contract settlement, and claim handling are related but distinct questions. Do not turn a roof-age underwriting referral into a coverage denial or assume that a policy's actual-cash-value roof schedule establishes renewal ineligibility. Florida's OIR-2023-04 requires reliable age and condition information, a specific process for older roofs, and a specific roof-related nonrenewal notice; it also requires claims to be investigated independently of roof age ([Florida State Overlay](repo://openwiki/state-overlays/florida.md#L165-L180), [OIR-2023-04 B.2.1–B.3.29](repo://bulletins/FL/oir-2023-04-roof-age-nonrenewal.md#L59-L219)). Apply the policy edition and state overlay applicable to the policy rather than blending a manual threshold with a form settlement provision.
+- verify that the policy is active and that no prior action controls the result;
+- confirm a valid, supportable carrier basis using verified policy, billing, inspection, claim, and applicant information;
+- pause when a material fact, inaccurate-information allegation, disputed inspection, payment, claim, or system status is under review;
+- apply authority limits and obtain the required approval before releasing an outside-authority renewal or adverse action;
+- review jurisdictional requirements and use the approved reason description and delivery channel;
+- state the correct policy identifier, insured name, action, effective event, and factual reason;
+- prevent duplicate or conflicting notices; and
+- retain the notice image, form/version, mailing or transmission evidence, approval, supporting records, and any correction, withdrawal, complaint, or escalation.
 
-## Referral and approval mechanics
+Use neutral, factual language. Do not issue adverse action merely because a customer asked coverage or billing questions, to resolve service dissatisfaction, or on unsupported or irrelevant claim information. Direct questions to authorized servicing; refer disputed reasons, threatened complaints, legal demands, regulatory inquiries, unusual facts, and uncertain authority to underwriting leadership or designated compliance support. Do not backdate, rescind, withdraw, or materially change an issued action without authorized underwriting/compliance approval. If later information changes the stated basis, stop processing and correct or withdraw the action as authorized.
 
-Refer before completing the affected renewal or adverse action when a Rule 700 trigger is present, facts conflict, information is unavailable, or the proposed terms exceed assigned authority. The referral package should identify the requested decision, Rule 700 or Rule 800 trigger, policy status, verified facts and sources, loss and repair evidence, inspection material, conflicts, proposed reason, and requested authority. Preserve the response, approver, exact terms, conditions, and final disposition ([Rule 700.A, 700.W, and 700.BH–700.BI](repo://manuals/underwriting/manual.md#L9131-L9135), [repo://manuals/underwriting/manual.md#L9263-L9267), [repo://manuals/underwriting/manual.md#L9485-L9495), [Rule 800.C–800.D](repo://manuals/underwriting/manual.md#L9511-L9521)).
+### Internal timing and thresholds
 
-While approval is pending, hold the action that requires authority and describe it as pending internal review. Do not issue a renewal offer, cancellation, or nonrenewal notice merely because a referral was submitted. If facts or terms change after approval, obtain renewed direction; do not infer approval from silence or reuse approval from another policy ([Referral Matrix H.7.8 and H.7.12–H.7.24](repo://guidelines/authority/referral-matrix.md#L718-L767)).
+These are internal manual controls, not policy terms and not universal state-law deadlines:
 
-## Rule 800: adverse-action workflow
+| Control | Internal requirement | Handling |
+| --- | --- | --- |
+| Paid property losses | Refer renewal risk with **2 paid property claims** | Review cause, severity, recurrence, repairs, and mitigation; document the final disposition. |
+| Inspection currency | Report valid for **12 months** | Obtain updated information when expired or conditions may have changed. |
+| General nonrenewal workflow | Issue intent-not-to-renew notice at least **45 days** before expiration under Rule 800.G | Use approved reason language, but apply the longer applicable state or policy requirement. |
+| Premium default | Provide **10 days** before cancellation for nonpayment under Rule 800.E | State amount due and available cure method; verify posted payments and arrangements before cancellation. |
+| Roof-age referral matrix | Refer a risk with roof age **25 years or more** for declination processing under Rule 900.D | This is an internal referral threshold, not an automatic nonrenewal and not a policy settlement rule; record any authorized exception. |
 
-Rule 800 begins by classifying the proposed transaction as **cancellation, nonrenewal, withdrawal, or binding suspension**. Verify policy status and confirm that no prior action controls the result. Then confirm that the underwriting basis is supportable, use verified policy, billing, inspection, claim, and applicant information, and obtain the required internal approval before notice preparation ([Rule 800.A–800.D](repo://manuals/underwriting/manual.md#L9497-L9521)).
+The manual’s 45-day general nonrenewal control is a floor for internal processing, not a safe substitute for state-specific requirements. Florida’s current roof-related bulletin can require 120 days, and New York’s current bulletin requires 60 days; use the applicable state rule below and escalate uncertainty before notice issuance.
 
-The classification matters:
+## State-specific escalation and notice duties
 
-- **Cancellation** ends an active policy before its stated expiration and needs a cancellation process.
-- **Nonrenewal** is a decision not to continue at expiration and needs a nonrenewal process.
-- **Withdrawal** or rescission of a pending offer or issued notice needs the appropriate authorized handling; it is not a substitute label for cancellation or nonrenewal.
-- **Binding suspension** is an internal control on new business, increases, or location additions, including catastrophe controls; it is not an adverse termination of an existing policy ([Rule 800.A and 800.I–800.L](repo://manuals/underwriting/manual.md#L9499-L9503), [repo://manuals/underwriting/manual.md#L9547-L9569)).
+### Florida
 
-Before release, Rule 800 requires the operator to use the approved reason description, identify the policy and insured, validate the address and jurisdiction, use an approved delivery channel, and hold the action if required facts or approval are missing ([Rule 800.P–800.S and 800.AQ–800.AR](repo://manuals/underwriting/manual.md#L9589-L9611), [repo://manuals/underwriting/manual.md#L9751-L9761)). Do not use cancellation correspondence as a substitute for renewal review, and block renewal output while a pending nonrenewal is unresolved ([Rule 700.AU](repo://manuals/underwriting/manual.md#L9407-L9411), [Rule 800.N–800.O](repo://manuals/underwriting/manual.md#L9577-L9587)).
+For Florida risks, review the [Florida state overlay](../../state-overlays/florida.md), the [Florida appetite guide](../guidelines/florida-appetite.md), and the applicable policy period. The internal Florida appetite guidance is selection guidance: it treats a roof at **15 years or greater** as requiring inspection before binding and does not support binding at **20 years or greater** without the applicable authorized handling. These are internal appetite controls, not contractual coverage terms and not an automatic renewal or nonrenewal decision. Refer mixed materials, extensive repairs, inconsistent records, unverified condition, active leakage, or unresolved damage.
 
-### Internal timing versus legal notice timing
+The separate [**OIR-2023-04 bulletin**](../../../bulletins/FL/oir-2023-04-roof-age-nonrenewal.md) applies to Florida residential property written by an admitted insurer when roof age is used in underwriting, renewal, or nonrenewal. It requires reliable, relevant roof-age information; identification of material and configuration; distinction between roof age and condition; consistent standards; consideration of credible replacement, repair, inspection, permit, invoice, photograph, affidavit, or alternative evidence; and a meaningful opportunity to submit information. Before finalizing a roof-age-based nonrenewal, review timely information received before the proposed effective date and correct or withdraw the action if the stated basis is inaccurate. A roof-related notice must state the specific supported reason rather than a generic underwriting label. Preserve the evidence, rule version, notice, delivery record, and review disposition.
 
-Rule 800 contains internal timing instructions, including a **10-day** premium-default notice and a **45-day** notice of intent not to renew ([Rule 800.E and 800.G](repo://manuals/underwriting/manual.md#L9523-L9539)). These are internal workflow controls and must never be presented as the applicable legal notice periods. Before issuance, calculate the controlling deadline from the policy form, policy-effective position, jurisdiction, action type, and current regulator requirements. If the external requirement is longer or different, use the controlling external requirement and keep the Rule 800 task as an internal control. Do not shorten a legally required period to meet the manual's internal number.
+For OIR-2023-04 actions, provide the written nonrenewal notice at least **120 days before policy expiration**. For property with a roof **15 years old**, the bulletin requires an inspection before binding and disclosure before premium payment or acceptance that the inspection may affect eligibility, terms, premium, or whether coverage is offered. These are bulletin underwriting and notice duties; they do not themselves alter the policy’s coverage or settlement provisions. Escalate roof-age disputes, incomplete or conflicting evidence, vendor errors, and any timing uncertainty before issuing notice.
 
-### State-specific legal notice checks
+Florida’s bulletin duties are separate from Florida deductible disclosures and from the policy’s contractual roof settlement language. If a renewal changes a deductible, use the applicable approved disclosure and confirm delivery; do not describe an internal threshold or bulletin as a deductible or settlement term.
 
-Use the linked state-overlay page and the cited regulator or policy source for legal notice obligations; do not infer them from Rule 800.
+### New York
 
-- **New York:** for the current DFS-2016-02 position represented in this repository, nonrenewal requires at least **60 days** before expiration, cancellation for a reason other than nonpayment requires at least **20 days**, and nonpayment cancellation requires at least **15 days**. The notice must identify the action, policy, coverage and effective date, and give a specific and accurate reason; claims-based action requires relevant and verified claims information ([New York State Overlay](repo://openwiki/state-overlays/new-york.md#L64-L87), [DFS-2016-02 B.3.1–B.4.14](repo://bulletins/NY/dfs-2016-02-nonrenewal.md#L145-L251), [HO 01 31 2016-04 T.4–T.6](repo://forms/HO/NY/HO-01-31/2016-04.md#L329-L341)). Select the applicable historical position rather than blending the superseded 2010 rule with the current one.
-- **Florida:** the applicable form edition and regulatory overlay must both be checked. The Florida HO 01 09 2023-07 form states **10 days** for nonpayment cancellation, **45 days** for another permitted cancellation, and **135 days** for nonrenewal ([Florida State Overlay](repo://openwiki/state-overlays/florida.md#L99-L117), [HO 01 09 2023-07 T.4–T.6](repo://forms/HO/FL/HO-01-09/2023-07.md#L285-L297)). A roof-age or roof-condition nonrenewal under OIR-2023-04 requires at least **120 days** and specific roof-related content; use the bulletin's requirement for that regulatory action and retain its supporting evidence ([OIR-2023-04 B.3.16–B.3.38](repo://bulletins/FL/oir-2023-04-roof-age-nonrenewal.md#L193-L237)). Do not collapse the form's general nonrenewal term and the bulletin's roof-related requirement into a single universal number; confirm the policy, action, and applicable law.
+For New York risks, review the [New York state overlay](../../state-overlays/new-york.md) and the current policy/form scope. The New York appetite guide applies to new and renewal business and requires consistent treatment of roof condition and documented evidence; it is internal selection guidance, not a policy provision. Escalate incomplete roof information, unusual construction or surfacing, conflicting records, or a condition outside ordinary review. Rule 530.B adds a New York internal referral at **3 paid property claims**; it supplements, rather than replaces, the general Rule 700.D referral at 2 paid property claims. Rule 530.A also refers a Coverage A request above **$750,000** before binding, so route a renewal that requires such a binding or authority decision to the designated reviewer. Rule 530.BC requires recorded underwriting direction before issuing a New York notice of intent not to renew.
 
-### Notice correction, withdrawal, and delivery controls
+The governing notice source for current actions is [**DFS-2016-02**](../../../bulletins/NY/dfs-2016-02-nonrenewal.md), effective 2016-02-22. It applies to cancellation and nonrenewal notices for New York risks, including notices issued through a producer or other representative; the insurer remains responsible. Classify the action correctly, identify the policy and coverage, named insured, insurer and contact information, effective date, and specific supported reason, and use a delivery method with reliable evidence of mailing or transmission. Preserve the notice, form/version, delivery and consent evidence where electronic delivery is used, supporting decision records, and any correction or withdrawal.
 
-Before sending, compare the notice with the approved reason, policy status, named insured, effective date, jurisdiction, and supporting file. Retain the notice image, form version, completed fields, delivery channel, mailing or transmission record, returned-mail handling, approval, and correction history. Rule 800 requires prompt review of returned mail, authorized rescission or withdrawal, nonconflicting replacement notices, and referral of disputed or allegedly inaccurate reasons ([Rule 800.T–800.X](repo://manuals/underwriting/manual.md#L9613-L9641)). A third-party producer, administrator, or vendor may assist with preparation or delivery, but does not assume the carrier's responsibility for correct classification, content, authority, or records ([New York DFS-2016-02 B.1.6–B.1.10](repo://bulletins/NY/dfs-2016-02-nonrenewal.md#L23-L33)).
+Current DFS-2016-02 minimum lead times are:
 
-Claims-based reasons require additional care: distinguish an actual, evaluated claim from an inquiry or unconfirmed report; verify paid status, attribution, cause, and relevance; investigate disputes; and correct the underwriting record or withdraw the action when the reason is unsupported. Rule 800 requires claim relevance review, while New York DFS-2016-02 states the external claims-information controls ([Rule 800.AG](repo://manuals/underwriting/manual.md#L9691-L9695), [DFS-2016-02 B.4.1–B.4.14](repo://bulletins/NY/dfs-2016-02-nonrenewal.md#L223-L251)).
+- **Nonrenewal: 60 days before policy expiration.**
+- **Cancellation for a reason other than nonpayment: 20 days before the cancellation effective date.**
+- **Cancellation for nonpayment: 15 days before the cancellation effective date.**
 
-## File standard and failure checks
+Do not use the superseded [**DFS-2010-09**](../../../bulletins/NY/dfs-2010-09-nonrenewal.md) 45-day nonrenewal period for a current DFS-2016-02 action. The 2010 edition remains relevant only to policies written under its earlier scope; identify the applicable policy and notice regime before using an older template. A notice must not rely solely on an internal code, vague label, or unsupported reason. Review material information received after issuance and correct or withdraw the action when required.
 
-The file should allow a later reviewer to reconstruct what was known, when it was known, where it came from, what conflicted, who approved the action, what notice was used, and what final status resulted. Retain:
+## File closure and escalation checklist
 
-- renewal facts, loss and claim records, repair and mitigation evidence, inspection date and validity review, photographs, occupancy and use information, ownership and interest data, valuation support, and unresolved conditions;
-- the referral trigger, requested decision, evidence supplied, authority response, approver, conditions, exception or restriction, and final renewal disposition;
-- action classification, policy status, verified reason, applicable jurisdiction and policy edition, legal timing analysis, approved form and reason language, notice image, delivery evidence, returned-mail or correction handling, and final policy status ([Rule 700.BI](repo://manuals/underwriting/manual.md#L9491-L9495), [Rule 800.AM–800.AO](repo://manuals/underwriting/manual.md#L9727-L9743), [Rule 610.AF–610.BB](repo://manuals/underwriting/manual.md#L8991-L9127)).
+Before closing a renewal or adverse-action file, confirm:
 
-Failure checks:
+- the action type and policy status are correct;
+- the risk facts, sources, thresholds, inspection status, losses, and referral disposition are recorded;
+- the reason is factual, approved, consistent with the file, and not presented as policy coverage language;
+- the applicable state deadline and recipient/delivery requirements were calculated and met;
+- the notice image, form/version, mailing or transmission evidence, approval, and supporting records are retained;
+- renewal output and servicing transactions do not conflict with a pending adverse action;
+- later information, returned mail, disputes, complaints, or regulatory inquiries have been routed and documented; and
+- required notice, approval, reconciliation, and retention work is complete before the file is closed.
 
-- **Wrong action type:** a cancellation before expiration is processed as nonrenewal, or a binding suspension is described as termination. Reclassify before timing or notice generation ([Rule 800.A](repo://manuals/underwriting/manual.md#L9499-L9503)).
-- **Unverified adverse fact:** an inquiry, disputed claim, stale inspection, returned address, or unconfirmed occupancy statement is treated as established. Hold, verify, and record the conflict ([Rule 700.S, 700.W, and 700.BD](repo://manuals/underwriting/manual.md#L9239-L9243), [repo://manuals/underwriting/manual.md#L9263-L9267), [repo://manuals/underwriting/manual.md#L9461-L9465)).
-- **Internal rule presented as law:** Rule 800's 10-day or 45-day task instruction is placed in customer-facing material without checking state law, regulator guidance, or the policy form ([Rule 800.E and 800.G](repo://manuals/underwriting/manual.md#L9523-L9539)).
-- **Roof and claim conflation:** roof age or a nonrenewal decision is used to deny, limit, or delay a claim. Apply the policy in force at loss and investigate the claim independently ([OIR-2023-04 B.4.1–B.4.27](repo://bulletins/FL/oir-2023-04-roof-age-nonrenewal.md#L239-L293)).
-- **Notice mismatch:** the approved reason, action, policy identifier, effective date, delivery evidence, or final status is missing or inconsistent. Hold issuance or refer the discrepancy under Rule 800 ([Rule 800.P–800.AR](repo://manuals/underwriting/manual.md#L9589-L9611), [repo://manuals/underwriting/manual.md#L9751-L9761)).
-- **Unauthorized continuation or rescission:** renewal output is released while nonrenewal is pending, or an issued notice is withdrawn without approval. Block the conflicting transaction and record authorized direction ([Rule 800.N–800.O and 800.U–800.V](repo://manuals/underwriting/manual.md#L9577-L9587), [repo://manuals/underwriting/manual.md#L9619-L9629)).
+When jurisdiction, authority, policy status, reason support, or notice timing is uncertain, place the action on hold and escalate. Do not create local handling outside approved controls.
 
-## Related pages
+## Related guidance
 
-<!-- openwiki: broken internal link [/openwiki/state-overlays/florida.md] link "/openwiki/state-overlays/florida.md" is root-absolute, which no real consumer resolves against the repository root (not a coding agent reading the page, not GitHub's Markdown renderer, not a local viewer); use a path relative to this file instead. Fix the href or restore the target, then delete this comment. -->
-- [Florida State Overlay](/openwiki/state-overlays/florida.md) — Florida form editions, OIR roof rules, and contract/regulatory/internal boundaries.
-<!-- openwiki: broken internal link [/openwiki/state-overlays/new-york.md] link "/openwiki/state-overlays/new-york.md" is root-absolute, which no real consumer resolves against the repository root (not a coding agent reading the page, not GitHub's Markdown renderer, not a local viewer); use a path relative to this file instead. Fix the href or restore the target, then delete this comment. -->
-- [New York State Overlay](/openwiki/state-overlays/new-york.md) — New York HO 01 31 and DFS notice positions.
-<!-- openwiki: broken internal link [/openwiki/underwriting/guidelines/referral-authority.md] link "/openwiki/underwriting/guidelines/referral-authority.md" is root-absolute, which no real consumer resolves against the repository root (not a coding agent reading the page, not GitHub's Markdown renderer, not a local viewer); use a path relative to this file instead. Fix the href or restore the target, then delete this comment. -->
-- [Underwriting Referral and Authority Guidance](/openwiki/underwriting/guidelines/referral-authority.md) — referral lifecycle and approval controls.
-<!-- openwiki: broken internal link [/openwiki/underwriting/manual/authority-referrals-and-clearance.md] link "/openwiki/underwriting/manual/authority-referrals-and-clearance.md" is root-absolute, which no real consumer resolves against the repository root (not a coding agent reading the page, not GitHub's Markdown renderer, not a local viewer); use a path relative to this file instead. Fix the href or restore the target, then delete this comment. -->
-- [Manual Binding Authority, Referrals, and Unclearable Conditions](/openwiki/underwriting/manual/authority-referrals-and-clearance.md) — delegated authority, mandatory referral, and no-clearance conditions.
-<!-- openwiki: broken internal link [/openwiki/underwriting/manual/inspection-and-records.md] link "/openwiki/underwriting/manual/inspection-and-records.md" is root-absolute, which no real consumer resolves against the repository root (not a coding agent reading the page, not GitHub's Markdown renderer, not a local viewer); use a path relative to this file instead. Fix the href or restore the target, then delete this comment. -->
-- [Manual Inspections and Documentation Standards](/openwiki/underwriting/manual/inspection-and-records.md) — evidence currency, inspection review, and audit-ready records.
+- [Florida State Overlay](../../state-overlays/florida.md)
+- [New York State Overlay](../../state-overlays/new-york.md)
+- [Florida Appetite Guide](../guidelines/florida-appetite.md)
+<!-- openwiki: broken internal link [../guidelines/ny-homeowners.md] file "../guidelines/ny-homeowners.md" does not exist. Fix the href or restore the target, then delete this comment. -->
+- [New York Appetite Guide](../guidelines/ny-homeowners.md)
+- [Personal Lines Underwriting Manual](../../../manuals/underwriting/manual.md)

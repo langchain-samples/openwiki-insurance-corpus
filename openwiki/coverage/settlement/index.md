@@ -1,3 +1,3 @@
 # Files
 
-- [Roof Settlement](roof-settlement.md) - Reconciles roof cause, covered damage, matching, repair or replacement, actual-cash-value schedules, and age and condition evidence across applicable HO forms and HO 23 74 editions. Separates contract settlement from state disclosure duties, underwriting controls, and filing memoranda.
+- [Roof Surfacing Settlement](roof-settlement.md) - Explains actual-cash-value settlement for covered roof surfacing, including repair or replacement scope, roof age and condition, deductible interaction, and the 2018-09 and 2025-05 HO 23 74 endorsement editions. Separates contractual valuation from Colorado disclosure, Florida underwriting, and claims-handling guidance.

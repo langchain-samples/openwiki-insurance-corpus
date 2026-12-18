@@ -1,156 +1,176 @@
 ---
 type: claims-guidance
 title: Mold Claim Handling
-description: Internal guidance for investigating moisture and microbial-loss reports, preserving evidence, directing mitigation, consulting the controlling fungi and water provisions, applying limits, and escalating unresolved or material issues.
-tags: [claims, mold, fungi, moisture, water-loss, mitigation, evidence, escalation]
+description: Internal workflow for investigating, mitigating, valuing, escalating, and closing property claims involving mold, fungi, wet or dry rot, or bacteria. Separates operational handling rules from policy coverage terms and North Carolina disclosure requirements.
+tags: [claims, mold, fungi, property-claims, mitigation, escalation]
 verified:
-  - by: openwiki/0.5.2
-    at: 2026-09-19T07:29:25.602Z
+  - by: openwiki/0.10.0
+    at: 2026-12-18T19:33:56.229Z
 sources:
   - id: openwiki-source-f746f2b2238c7adabef58c79
     resource: repo://bulletins/NC/ncdoi-2018-03-fungi-disclosure.md
-  - id: openwiki-source-af35759075f03e69c4b0c838
-    resource: repo://forms/HO/MS/HO-04-27/2016-05.md
   - id: openwiki-source-0de2907066d0f023c5c2e68b
     resource: repo://forms/HO/MS/HO-04-81/2018-09.md
   - id: openwiki-source-7176aead92778c93cb0441d2
     resource: repo://forms/HO/MS/HO-3/2024-03.md
-  - id: openwiki-source-ea6397bf6ad5bac1c652ab3a
-    resource: repo://forms/HO/MS/HO-4/2021-10.md
   - id: openwiki-source-826017f9c17ff1c446a5e4f6
     resource: repo://guidelines/claims/mold-claim-handling.md
   - id: openwiki-source-77e27410bda4d59c2b779d5e
     resource: repo://manuals/claims/manual.md
-  - id: openwiki-source-a6e7a7f52df2ed58605a3898
-    resource: repo://training/guidance-versus-contract.md
-generated: { by: "openwiki/0.6.1", at: "2026-10-07T07:41:42.292Z" }
+generated: { by: "openwiki/0.10.0", at: "2026-12-18T19:33:56.229Z" }
 ---
+
 # Mold Claim Handling
 
-## Status and governing boundary
+This page is internal claims-handling guidance for reports involving mold, fungi, wet or dry rot, bacteria, microbial growth, odor, staining, or moisture-related damage. It is not a coverage grant or a policy interpretation. The issued policy, endorsements, applicable law, and state requirements control the outcome. For the broader classification of property perils, see [Property perils and loss types](../manual/property-perils-and-loss-types.md); for contract-facing fungi concepts, see [Fungi and bacteria](../../coverage/perils/fungi-and-bacteria.md).
 
-This page is **internal claims-handling guidance**. It organizes intake, investigation, mitigation, evidence, scope, authority, communication, escalation, payment, and closure; it is not a coverage grant, exclusion, limit, waiver, endorsement, or policy interpretation. The issued policy, declarations, attached endorsements, applicable state forms, and applicable law control the coverage result. The claims manual likewise directs internal handling and authority and does not alter coverage ([training on guidance and contract language](repo://training/guidance-versus-contract.md#L13-L23), [claims manual, Chapter 1](repo://manuals/claims/manual.md#L13-L19), [HO-3 agreement](repo://forms/HO/MS/HO-3/2024-03.md#L13-L39)).
+## Operating boundary
 
-Use a vendor label, odor, stain, moisture reading, inspection, testing request, mitigation authorization, reserve, or payment as evidence or handling activity—not as a coverage conclusion. Before communicating a position, assemble the policy form and edition in force, declarations, attached fungi or water endorsements, state amendatory forms, deductible, limits, and relevant conditions. If guidance and contract language appear inconsistent, follow the contract and refer the conflict rather than creating a shortcut ([training](repo://training/guidance-versus-contract.md#L59-L83), [HO 04 81 scope and precedence](repo://forms/HO/MS/HO-04-81/2018-09.md#L13-L43)).
+Keep three questions separate throughout the file:
 
-## Handling lifecycle
+1. **What happened?** Establish the moisture source, chronology, direct physical damage, affected property, and evidence.
+2. **What does the contract cover?** Apply the form and endorsements in effect for the loss, including exclusions, limited coverage, deductibles, conditions, and aggregate limits.
+3. **What must be communicated or escalated?** Apply internal authority rules and any state overlay without presenting either as a change to the contract.
+
+The internal guideline requires early identification when facts suggest moisture, water intrusion, concealed damage, odor, staining, or growth; it also requires review of all applicable forms before communicating a coverage position. The claims manual likewise says to open an exposure review when reported damage suggests moisture-related contamination and not to classify a condition solely from the insured’s description. See the [internal mold guideline](../../../guidelines/claims/mold-claim-handling.md) and [claims manual, Chapter 9](../../../manuals/claims/manual.md).
 
 ```mermaid
 flowchart TD
-    A["Moisture or microbial report"] --> B["Open file and acknowledge"]
-    B --> C["Protect property and separate emergency work"]
-    C --> D["Preserve evidence and inspect"]
-    D --> E["Establish condition source path and duration"]
-    E --> F{"Coverage or authority issue unresolved"}
-    F -->|"yes"| G["Reserve rights or escalate"]
-    F -->|"no"| H["Scope supported covered loss"]
-    G --> H
-    H --> I["Apply contract limit deductible and authority"]
-    I --> J["Explain and pay undisputed covered amount"]
-    J --> K["Close or reopen on material new information"]
+    A["Report suggests moisture or microbial condition"] --> B["Open exposure review and acknowledge claim"]
+    B --> C["Protect property and preserve evidence"]
+    C --> D["Inspect and identify source, chronology, and scope"]
+    D --> E{"Covered cause and covered property established?"}
+    E -->|No or unresolved| F["Document facts and escalate before final position"]
+    E -->|Yes| G["Allocate direct damage, mitigation, and fungi expenses"]
+    G --> H["Apply form, endorsement, deductible, and aggregate limit"]
+    H --> I{"Within authority and no material dispute?"}
+    I -->|No| F
+    I -->|Yes| J["Communicate basis and pay or deny supported items"]
+    F --> K["Record direction and continue evidence preservation"]
+    K --> J
+    J --> L["Close only after outcome, payment basis, open issues, and evidence disposition are recorded"]
 ```
 
-*This diagram shows the internal handling lifecycle; every coverage branch remains subject to the issued policy, endorsements, and applicable law.*
+*This flow shows the internal sequence from first report through evidence preservation, coverage analysis, authority review, disposition, and closure.*
 
-## 1. Intake, notice, and immediate protection
+## 1. Open and stabilize the claim
 
-1. **Open the handling record.** Open a distinct mold or microbial-loss handling file when the report involves visible growth, odor, staining, moisture intrusion, concealed damage, or suspected fungi. Record the reporter, named insured, policy and location, affected property, discovery date, reported date of loss, known source, actions already taken, and facts that remain unverified. Acknowledge the report promptly and document the contact attempt ([internal mold guidance](repo://guidelines/claims/mold-claim-handling.md), [claims manual, intake](repo://manuals/claims/manual.md#L27-L49), [manual, Chapter 9](repo://manuals/claims/manual.md#L3043-L3061)).
-2. **Set conditional expectations.** Explain the investigation, information needed, safety boundary, and next steps without promising payment or denial. State that inspection, mitigation, testing, or payment of an undisputed item does not decide the entire claim or waive policy terms ([claims manual](repo://manuals/claims/manual.md#L63-L73), [HO 04 81 nonwaiver provisions](repo://forms/HO/MS/HO-04-81/2018-09.md#L31-L39)).
-3. **Give immediate protection direction.** Tell the insured to protect covered property from further damage and to take only reasonable, safe emergency measures. Do not direct unsafe work, permanent repair, or broad remediation while cause and coverage remain under review. Record the instruction, recipient, response, and work already performed ([internal guidance](repo://guidelines/claims/mold-claim-handling.md), [claims manual, mitigation authority](repo://manuals/claims/manual.md#L99-L103), [HO 04 81 duties](repo://forms/HO/MS/HO-04-81/2018-09.md#L79-L87)).
-4. **Do not import a universal notice deadline.** Apply the notice and proof requirements of the issued contract. For example, HO 04 81 requires prompt notice of a fungi loss, while other forms and endorsements may use different wording ([HO 04 81 W.1](repo://forms/HO/MS/HO-04-81/2018-09.md#L79-L87), [HO 04 27 conditions](repo://forms/HO/MS/HO-04-27/2016-05.md#L321-L337)).
-5. **Record the internal timing conflict.** The mold guideline directs reasonable mitigation to begin within **3 days after discovery** when prompt action is required. Claims Manual Chapter 9 instead directs explaining a **5-day-after-discovery** threshold. These are conflicting internal instructions, not policy conditions. Do not silently reconcile them or communicate either number as a contractual deadline; identify the applicable authority, escalate for direction when needed, and document the instruction used ([mold guideline](repo://guidelines/claims/mold-claim-handling.md), [manual, Chapter 3](repo://manuals/claims/manual.md#L709-L727), [manual, Chapter 9](repo://manuals/claims/manual.md#L3063-L3079)).
+Open a separate mold or fungi exposure review when the report involves visible growth, odor, staining, moisture intrusion, or suspected fungi. Acknowledge the loss promptly and record the contact attempt. The claims manual’s prompt-payment controls specify acknowledgment within **15 days of receipt**; use the approved acknowledgment, provide accurate contact information, and record the receipt event and delivery record. Ask when the condition was discovered, what caused it, what property is affected, and what the insured or occupants did before reporting.
 
-## 2. Establish condition, source, path, duration, and responsibility
+Direct the insured to take reasonable steps to protect covered property from further damage, but distinguish emergency stabilization from permanent repair, replacement, or remediation. Verify whether emergency services are needed to stop active intrusion or protect the premises, and authorize only reasonable protective work supported by the reported facts and assigned authority. Do not treat a vendor assignment, inspection, mitigation effort, or emergency authorization as a coverage decision.
 
-A current mold label does not establish when or why the condition developed. Investigate the reported condition separately from the initiating water event and record reported facts separately from verified findings.
+There are two source-specific mitigation timing controls that must not be conflated:
 
-- **Identify the condition.** Determine whether the evidence concerns fungi or mold, wet rot, dry rot, bacteria, staining, odor, dampness, deterioration, or another substance. Do not classify solely from an insured’s, contractor’s, hygienist’s, or vendor’s label. Odor, occupant symptoms, and visible growth are not proof of covered property damage ([manual, Chapter 9](repo://manuals/claims/manual.md#L3051-L3061), [manual on odor](repo://manuals/claims/manual.md#L3153-L3157), [mold guidance](repo://guidelines/claims/mold-claim-handling.md)).
-- **Trace the source and path.** Determine whether moisture came from plumbing or an appliance, roof or wall opening, drain, sewer, sump, surface water, groundwater, humidity, condensation, weather, construction, maintenance, or another source. Trace movement through finishes, cavities, floors, ceilings, and adjacent areas rather than assuming the wettest or most visible area is the origin ([manual, water-loss controls](repo://manuals/claims/manual.md#L717-L751), [manual, mold source analysis](repo://manuals/claims/manual.md#L3063-L3097)).
-- **Establish duration and recurrence.** Compare discovery chronology, witness accounts, staining, swelling, corrosion, decay, moisture readings, ventilation, occupancy, prior leaks, repairs, maintenance, weather, and prior claims. Discovery is not necessarily onset. A prior loss or payment does not automatically establish or bar coverage for the current loss; investigate the current facts independently ([manual, prior claims](repo://manuals/claims/manual.md#L3105-L3109), [mold guidance](repo://guidelines/claims/mold-claim-handling.md)).
-- **Connect cause to damage.** Allocate the failed source component, direct physical damage, fungi-related damage, preexisting or recurring damage, maintenance, deterioration, betterment, and unrelated work. Do not infer a covered cause from visible growth, water presence, odor, or a remediation recommendation ([manual, Chapter 9](repo://manuals/claims/manual.md#L3093-L3115), [manual, dwelling losses](repo://manuals/claims/manual.md#L5095-L5141)).
-- **Identify interests and recovery.** Confirm whether the affected property belongs to the insured, tenant, landlord, association, lender, or another party. Preserve information about contractors, property managers, utilities, construction defects, maintenance failures, or other potentially responsible parties ([manual, Chapter 9](repo://manuals/claims/manual.md#L3207-L3217), [manual, recovery controls](repo://manuals/claims/manual.md#L183-L193)).
+- The mold guideline says reasonable mitigation must begin **within 3 days after discovery** when prompt action is required.
+- The claims manual says the insured must be instructed that mitigation must begin **within 5 days after discovery**.
 
-## 3. Evidence and inspection controls
+Record the discovery date, the instruction given, the insured’s response, and any reason the applicable source-specific instruction could not be met. The policy’s own duties after loss remain controlling for the particular claim.
 
-Preserve evidence that can answer cause, duration, scope, value, coverage, and recovery questions. The file should contain, as relevant:
+Preserve damaged materials and records when reasonably possible. Do not authorize disposal before a reasonable inspection opportunity unless immediate removal is necessary to protect people or property. Request photographs or video before removal when safe; preserve samples, removed materials, environmental reports, repair records, invoices, estimates, drying logs, and remediation records when they may bear on cause, duration, scope, or cost.
 
-- the notice, chronology, statements, discovery information, occupancy, maintenance and repair history, prior-loss comparison, and access limitations;
-- photographs or recordings before, during, and after mitigation, including the source, moisture path, affected and representative unaffected areas;
-- failed pipes, hoses, valves, appliances, pumps, removed materials, samples, moisture readings, inspection findings, environmental reports, and laboratory or expert materials;
-- mitigation logs, drying records, containment information, estimates, itemized invoices, receipts, contracts, repair scopes, disposal records, and proof of payment; and
-- ownership, value, mortgagee or lienholder, other-insurance, responsible-party, and recovery information when material.
+## 2. Establish cause, chronology, and scope
 
-Request only information material to the claim decision. Preserve samples and removed materials when they may establish source, extent, or duration. Do not authorize disposal, irreversible demolition, or permanent repair before a reasonable inspection opportunity unless immediate removal is necessary to protect people or property; when emergency work prevents inspection, obtain photographs and records of the prior condition ([manual, evidence preservation](repo://manuals/claims/manual.md#L75-L103), [manual, Chapter 9](repo://manuals/claims/manual.md#L3079-L3085), [manual, photographs and field observations](repo://manuals/claims/manual.md#L3253-L3271), [HO 04 81 evidence duties](repo://forms/HO/MS/HO-04-81/2018-09.md#L79-L87)).
+### Identify the condition without assuming causation
 
-Inspect accessible affected areas promptly. Use qualified experts when source, extent, contamination condition, concealed damage, or repair method cannot be determined reliably from inspection and records. Define the question and assignment scope, review the report against photographs, records, physical findings, and the reported facts, and seek clarification when the opinion is unsupported or outside scope ([manual, Chapter 9](repo://manuals/claims/manual.md#L3135-L3145)).
+Confirm whether the reported condition is mold, fungi, wet or dry rot, bacteria, staining, odor, or another substance. Do not classify it solely from the insured’s description. Inspect accessible affected areas or obtain reliable inspection evidence, documenting visible growth, staining, odor, water migration, damaged materials, moisture readings, inaccessible areas, and the identity of the person who collected each observation.
 
-Testing is not automatically required merely because mold is alleged. Distinguish testing needed for a material coverage or damage question from testing for health, regulatory, restoration, or unrelated purposes. Do not approve testing solely to establish presence when the result will not affect claim handling; document why testing was requested, declined, or relied upon ([manual](repo://manuals/claims/manual.md#L3147-L3151), [internal authority guidance](repo://guidelines/claims/mold-claim-handling.md)). Do not provide medical, environmental, engineering, construction, or legal advice unless authorized and qualified; refer health, illness, contamination, habitability, and bodily-injury allegations ([manual, Chapter 9](repo://manuals/claims/manual.md#L3219-L3241), [mold authority boundaries](repo://guidelines/claims/mold-claim-handling.md)).
+Identify whether the source is active, repaired, isolated, or unknown. Investigate plausible sources such as plumbing or appliance discharge, roof or wall intrusion, surface water, seepage, repeated leakage, humidity, condensation, ventilation, drainage, weather, construction, or maintenance conditions. Growth, odor, or dampness alone does not establish a covered cause.
 
-## 4. Mitigation, remediation, and scope separation
+Obtain a chronology covering discovery, moisture exposure, repairs, mitigation, cleanup, and inspection. Compare the reported timing with repair records, weather information, occupancy information, vendor communications, and the condition of materials. Separate reported facts from assumptions and conclusions.
 
-Authorize and evaluate work by category, not by a single vendor invoice:
+### Investigate buildings and concealed conditions
 
-1. **Emergency protection:** stopping active intrusion, extraction, drying, temporary containment, safe access, and other reasonable measures to prevent additional direct physical damage.
-2. **Investigation:** inspection, limited access, sampling, moisture measurement, and testing that address a material cause, scope, or coverage question.
-3. **Fungi work:** removal, containment, cleaning, treatment, disposal, remediation, tear-out, repair, replacement, restoration, and qualifying post-remediation testing.
-4. **Permanent repair:** reconstruction and source repair, including the failed component, building envelope, plumbing, drainage, ventilation, or other cause.
-5. **Non-loss work:** preventive maintenance, routine cleaning, monitoring without covered direct physical loss, elective renovation, upgrades, redesign, betterment, unrelated contamination, health expenses, and unsupported or duplicate charges.
+Review the components relevant to the reported pathway—roof, flashing, windows, walls, foundation, plumbing, appliances, ventilation, drainage, insulation, decking, framing, flooring, and ceilings—without expanding the inspection beyond issues material to the claim. For roof-related claims, obtain available installation, repair, and replacement records; photograph defects and the relationship between any entry point and interior damage; and do not rely on weather information alone to establish causation. Separate roof condition findings, moisture-source findings, and fungi causation findings in the file.
 
-Match each service to observed conditions, the documented moisture source, the approved scope, and the applicable contract. Require labor, materials, equipment, testing, disposal, access, and other material charges to be itemized. A vendor recommendation does not establish necessity or coverage; review overlapping estimates and supplements against the original cause and scope ([manual, Chapter 9 scope](repo://manuals/claims/manual.md#L3111-L3119), [manual, vendor and estimate controls](repo://manuals/claims/manual.md#L3171-L3187), [mold guidance](repo://guidelines/claims/mold-claim-handling.md)).
+Investigate concealed damage when visible conditions reasonably indicate migration behind walls, flooring, ceilings, cabinets, or other materials. Limit intrusive work to what is reasonably necessary for claim evaluation and document why areas were opened, what was found, and any access limitation. Use a qualified expert when source, extent, contamination condition, or repair method cannot reasonably be determined from inspection and records; define the assignment and the question to be answered before retaining the expert.
 
-Do not treat emergency mitigation as proof that permanent repair or remediation is covered. Conversely, do not deny reasonable mitigation solely because it began before inspection; evaluate the reported circumstances, remaining evidence, necessity, relation to the loss, and applicable policy terms ([manual](repo://manuals/claims/manual.md#L3243-L3253), [claims manual, water-loss controls](repo://manuals/claims/manual.md#L849-L865)).
+Review expert reports against observations, photographs, records, and reported facts. Seek clarification when an opinion is unsupported or outside its assignment. A vendor or expert conclusion assists the adjustment but is not, by itself, a coverage determination.
 
-## 5. Coverage consultation: use the issued policy assembly
+### Review prior losses and responsibility
 
-### Base policy and water cause
+Ask whether similar damage occurred before, identify prior water, leakage, seepage, humidity, odor, staining, fungi, mold, remediation, roof, plumbing, drainage, or ventilation issues, and obtain available prior claim and repair information. Compare current and prior locations, sources, building components, repair recommendations, and timing. Record whether recommended repairs were completed and whether work was performed by the insured, a contractor, tenant, association, or another party.
 
-The base form’s grant, exclusions, definitions, conditions, and property coverage must be read with every attached endorsement. For example, HO-3 2024-03 covers direct physical loss from specified accidental discharge or overflow but excludes continuous or repeated seepage or leakage, several external-water pathways, and loss to the system or appliance from which water escaped; its fungi provisions separately exclude fungi, wet rot, dry rot, and bacteria except as provided by a limited fungi endorsement ([HO-3 water provisions](repo://forms/HO/MS/HO-3/2024-03.md#L485-L545), [HO-3 fungi exclusions](repo://forms/HO/MS/HO-3/2024-03.md#L629-L649)). HO-4 2021-10 has no Coverage A for the dwelling and has its own edition-specific water and fungi wording, including the fungi exclusion in X.32 ([HO-4 Coverage A](repo://forms/HO/MS/HO-4/2021-10.md#L71-L89), [HO-4 water and fungi provisions](repo://forms/HO/MS/HO-4/2021-10.md#L565-L583), [HO-4 fungi exclusion](repo://forms/HO/MS/HO-4/2021-10.md#L707-L715)). Do not import one form’s resulting-loss language, limit, deductible, or endorsement into another edition.
+Do not assume a prior loss bars a new claim, and do not treat a prior payment or closing note as proof that the current loss is covered. Do not call a condition preexisting without supporting facts. Keep prior claim history separate from unsupported suspicions about intent or conduct, document conflicting accounts without assumption, and note material information that remains unavailable after reasonable efforts.
 
-### HO 04 81 (2018-09): narrow limited fungi coverage
+Confirm whether the affected property is building property, personal property, or both. In rental, commercial, shared, condominium, or tenant situations, confirm ownership and responsibility for source repair and mitigation; coordinate relevant communications with landlords, tenants, property managers, lenders, or associations. Refer responsibility disputes or possible recovery from another party.
 
-When **HO 04 81 Limited Fungi, Wet or Dry Rot, or Bacteria Coverage (2018-09)** is actually attached, it modifies the policy only on its express terms. The endorsement requires a covered cause of loss to first cause direct physical loss to covered property, with the fungi-related loss resulting from that direct physical loss. It does not convert an excluded water source or another excluded cause into a covered cause ([HO 04 81 W.0 and W.1](repo://forms/HO/MS/HO-04-81/2018-09.md#L13-L67)).
+## 3. Allocate work and evaluate value
 
-If those requirements are met, the endorsement can address direct fungi-related physical loss and reasonable, necessary costs for removal; tear-out and replacement needed to access or repair covered property; remediation; and air or property testing after covered removal, repair, replacement, restoration, or remediation when there is reason to believe fungi remain. The endorsement excludes, among other things, fungi arising from constant or repeated seepage or leakage, constant or repeated discharge or overflow, flood, preexisting conditions, deterioration, neglect, inadequate maintenance, defective work, preventive monitoring, routine cleaning, undamaged-property replacement, upgrades, health-related testing or treatment, and work unrelated to covered direct physical loss ([HO 04 81 coverage and boundaries](repo://forms/HO/MS/HO-04-81/2018-09.md#L45-L125)).
+Separate each claimed item into categories before valuing it:
 
-The HO 04 81 fungi, wet-or-dry-rot, or bacteria limit is a **$10,000 aggregate for all covered loss during the policy term**. It is not a separate amount per room, item, insured, location, or claim. Covered direct damage and qualifying related expenses share the aggregate, and payments reduce what remains; apply the policy deductible only after establishing the covered loss ([HO 04 81 limit](repo://forms/HO/MS/HO-04-81/2018-09.md#L139-L161), [HO 04 81 aggregate application](repo://forms/HO/MS/HO-04-81/2018-09.md#L163-L179)).
+- direct physical damage to covered property;
+- emergency extraction, drying, containment, temporary protection, and debris handling;
+- access, tear-out, repair, replacement, restoration, or reconstruction;
+- testing, sampling, monitoring, treatment, disposal, or remediation; and
+- preventive maintenance, routine cleaning, betterment, upgrades, code work, health or regulatory expenses, and unrelated renovation.
 
-### HO 04 27 (2016-05): do not treat the fungi amount as a grant
+Require itemized estimates and invoices identifying labor, materials, equipment, testing, disposal, and other material charges. Match every service to observed conditions, the documented moisture source, and the approved scope. Check for duplication between vendors. Question work that appears unrelated, improves the property beyond its pre-loss condition, replaces undamaged property solely because fungi are suspected, or cannot be tied to the claim.
 
-**HO 04 27 Limited Water Damage Coverage (2016-05)** covers specified accidental discharge or overflow and certain breakage, cracking, burning, bulging, or freezing events, subject to its own terms. Its W.1 W.15 expressly excludes loss caused by the presence, growth, proliferation, spread, or activity of fungi, wet rot, dry rot, or bacteria. Although W.2 W.11 states a **$5,000** amount for loss caused by fungi, wet or dry rot, or bacteria, that figure cannot override the express exclusion or operate as an independent fungi coverage grant ([HO 04 27 coverage and exclusions](repo://forms/HO/MS/HO-04-27/2016-05.md#L41-L87), [HO 04 27 limit wording](repo://forms/HO/MS/HO-04-27/2016-05.md#L93-L119)).
+Evaluate whether contents can be cleaned or restored before accepting replacement. Obtain an inventory and a clear description of damaged personal property before disposal when practical. Do not direct a specific contractor unless authorized practice permits it; the insured remains responsible for selecting providers and supporting charges.
 
-### North Carolina disclosure is not coverage
+The internal guideline requires the minimum Section I deductible to be applied to a covered payment and requires covered direct physical loss to be separated from maintenance, deterioration, wear, humidity control, and preexisting conditions. Keep covered repair costs separate from disputed fungi expenses so that the basis for each payment is traceable. An undisputed covered amount may be paid while a fungi issue remains under review when the payment is within authority.
 
-For an applicable North Carolina policy, **NCDOI-2018-03** requires a clear disclosure when the contract contains a fungi, wet-or-dry-rot, or bacteria limitation. The disclosure must identify the affected limitation, coverage, material conditions, and exclusions and must state: **“The most we will pay is $5,000 (five thousand dollars).”** The insurer must retain the delivered version and compliance records and keep communications consistent with the policy and any modifying endorsement ([NCDOI-2018-03 disclosure requirements](repo://bulletins/NC/ncdoi-2018-03-fungi-disclosure.md#L13-L29), [required amount](repo://bulletins/NC/ncdoi-2018-03-fungi-disclosure.md#L59-L89), [delivery and record controls](repo://bulletins/NC/ncdoi-2018-03-fungi-disclosure.md#L181-L229)).
+## 4. Apply policy terms without turning guidance into coverage
 
-The bulletin regulates disclosure and handling; it does not create coverage. When a limitation is applied, investigate the reported facts, identify whether a covered cause produced the condition, distinguish fungi damage from other covered damage, and give a clear written factual and policy explanation. Do not deny or limit solely because fungi are alleged or observed ([NCDOI-2018-03 claim standards](repo://bulletins/NC/ncdoi-2018-03-fungi-disclosure.md#L259-L313), [training boundary](repo://training/guidance-versus-contract.md#L73-L83)).
+Review the policy and endorsements in effect for the loss before stating a position. The 2018-09 [HO 04 81 Limited Fungi, Wet or Dry Rot, or Bacteria Coverage](../../../forms/HO/MS/HO-04-81/2018-09.md) defines fungi to include fungi, wet or dry rot, and bacteria. It provides limited coverage only where fungi results from a covered cause that first causes direct physical loss to covered property. It separately addresses reasonable and necessary removal, access tear-out, repair, remediation, and post-remediation testing when those expenses relate to covered fungi loss.
 
-## 6. Scope, limits, payment, and authority
+That endorsement also requires prompt notice, cooperation, inspection access, preservation of affected property and supporting records, and reasonable protection against further damage. It excludes or limits, among other things, constant or repeated seepage or leakage, flood, preexisting conditions, deterioration or inadequate maintenance, faulty construction or repair, personal health testing and treatment, fines and regulatory compliance, replacement of undamaged property, preventive maintenance, and costs not necessary because of covered direct physical loss. Emergency measures do not automatically make later remediation covered.
 
-Build the claim estimate in traceable categories: covered direct physical damage; reasonable emergency mitigation and necessary access; source-component repair; fungi removal or remediation; testing; contents; loss of use; preexisting, recurring, maintenance, deterioration, code, improvement, health, and unrelated work; then deductible, aggregate consumption, other insurance, salvage, and recovery. Apply a limit or deductible only after identifying the covered portion. A limit cannot create coverage that the contract excludes.
+The endorsement’s fungi, wet or dry rot, or bacteria limit is **$10,000 in the aggregate**, not an additional amount of insurance. It applies to the total covered loss and related covered expenses, including property damage, access, removal, repair, replacement, restoration, remediation, testing, and otherwise covered loss of use. Payments reduce the remaining aggregate; multiple claims, properties, locations, or contributing causes do not create additional limits. Apply the deductible and all other policy terms after determining what loss is covered; do not use coinsurance, jewelry theft limits, or a roof-age valuation schedule to answer the fungi coverage question.
 
-Within assigned authority, issue or negotiate supported undisputed covered damage while a fungi question remains under review when the contract and procedures permit. Keep covered repairs, disputed fungi expenses, testing, remediation, and excluded work separately traceable. Payment authority cannot substitute for a formal coverage determination, and a combined payment must not obscure the basis for each item ([internal authority guidance](repo://guidelines/claims/mold-claim-handling.md), [claims manual payment controls](repo://manuals/claims/manual.md#L165-L175), [manual dwelling payment](repo://manuals/claims/manual.md#L5251-L5267)).
+The 2024-03 [HO-3 form](../../../forms/HO/MS/HO-3/2024-03.md) separately excludes loss caused by fungi, wet rot, dry rot, or bacteria except as provided by a limited fungi endorsement, and states that the microbial remediation limit does not create coverage for otherwise excluded loss. Therefore, read the base form and endorsement together; do not present a remediation limit as an independent coverage grant. Form language can vary by edition, so use the edition applicable to the claim rather than importing the 2024-03 wording into another policy.
 
-Apply the **mold-guideline referral threshold**: refer a mold-related loss whose claimed amount exceeds **$10,000** to claim leadership before making a coverage determination. Separately, the general claims manual requires referral of an evaluated loss above **$25,000** before committing the carrier to settlement or payment; do not split claim activity to avoid that authority review ([mold-guideline referral controls](repo://guidelines/claims/mold-claim-handling.md), [claims manual authority threshold](repo://manuals/claims/manual.md#L141-L151)).
+Before a final denial, limitation, or approval, connect each claimed expense to the established cause, covered property, applicable grant or exclusion, conditions, deductible, valuation method, and remaining aggregate. A coverage communication must state the material facts and policy language without implying that all mold-related loss is covered or that a fungi limitation eliminates all coverage when the contract instead provides limited coverage.
 
-Escalate before a final position or material commitment when the source or duration is unresolved; evidence conflicts; concealed or widespread moisture is suspected; remediation begins before cause and scope are documented; the proposed work is extensive, unusual, duplicate, preventive, or unsupported; health, bodily injury, contamination, safety, habitability, or governmental issues are raised; another party may be responsible; records appear altered; fraud or inflated billing is suspected; access is refused; the claim exceeds an authority threshold; or the policy, endorsement, state form, or deadline is uncertain ([manual, Chapter 9 referral controls](repo://manuals/claims/manual.md#L3123-L3151), [mold guideline authority limits](repo://guidelines/claims/mold-claim-handling.md)).
+## 5. North Carolina communication overlay
 
-A referral does not stop appropriate claim progress. Record the issue, known facts, evidence, question presented, requested authority, direction received, and action taken. Preserve evidence and continue appropriate communication and investigation unless responsibility is expressly transferred. Do not accuse an insured or vendor of fraud in routine communications ([claims manual coordination and escalation](repo://manuals/claims/manual.md#L195-L229), [manual, Chapter 9 file controls](repo://manuals/claims/manual.md#L3333-L3373)).
+For a North Carolina claim, keep the internal workflow and contract analysis distinct from the disclosure overlay. The [North Carolina fungi disclosure bulletin](../../../bulletins/NC/ncdoi-2018-03-fungi-disclosure.md) requires a clear, understandable disclosure when a policy contains a limitation for fungi, wet or dry rot, or bacteria. Communications must identify the limitation, affected coverage, material conditions and exclusions, and distinguish the limitation from other restrictions. They must not imply broader coverage or characterize limited coverage as a complete exclusion.
 
-## 7. Decision, closure, and reopening
+For claim handling, the bulletin requires review of the reported facts before applying a limitation; a claim must not be denied or limited solely because fungi are alleged or observed. The investigation must be reasonable for the facts, distinguish fungi damage from damage caused by another covered cause, consider reliable inspection or expert information fairly, and document material communications and the policy provisions relied on. A partial denial requires a clear written explanation of the factual and policy basis for the unpaid portion. Consider new material information and correct the determination when it supports a different result.
 
-A final decision must identify the material facts, condition, source, path, duration, covered and excluded damage, mitigation review, applicable form and endorsement, limit, deductible, valuation, authority, payment, and reason for any denial or limitation. Explain the position in writing using the applicable policy language and supported facts. Keep the claim file complete enough for another claim professional to understand the handling and the basis for the result ([manual, Chapter 9](repo://manuals/claims/manual.md#L3363-L3379), [HO 04 81 loss settlement](repo://forms/HO/MS/HO-04-81/2018-09.md#L707-L719)).
+The broader [North Carolina claims-handling bulletin](../../../bulletins/NC/ncdoi-2021-06-claims-handling.md) adds baseline expectations: acknowledge communications promptly, conduct a reasonable investigation before refusing payment, request only reasonably necessary information, pay undisputed amounts when due, provide written explanations for denials, limitations, or reservations of rights, protect nonpublic information, preserve claim records, and escalate complex coverage questions or material consumer-impact matters when assigned personnel lack authority or expertise. These are state handling requirements, not amendments to the policy’s fungi coverage.
 
-Close only after documenting the coverage decision, payment basis, outstanding issues, communications, recovery handling, and disposition of retained samples or removed materials. Do not close merely because visible surfaces are dry, testing is complete, or a vendor invoice is paid. Reopen when credible new information may materially affect coverage, cause, scope, valuation, payment, or recovery ([manual, Chapter 9 closure and reopening](repo://manuals/claims/manual.md#L3369-L3385), [internal closure guidance](repo://guidelines/claims/mold-claim-handling.md)).
+## 6. Referral and authority controls
 
-## Related pages
+Refer before making a coverage determination when any material trigger applies. The guideline expressly requires leadership referral when the claimed amount **exceeds $10,000** and when the source remains unidentified after reasonable investigation. It also identifies these triggers:
 
-<!-- openwiki: broken internal link [/openwiki/claims/guidelines/water-loss-handling.md] link "/openwiki/claims/guidelines/water-loss-handling.md" is root-absolute, which no real consumer resolves against the repository root (not a coding agent reading the page, not GitHub's Markdown renderer, not a local viewer); use a path relative to this file instead. Fix the href or restore the target, then delete this comment. -->
-- [Water Loss Handling](/openwiki/claims/guidelines/water-loss-handling.md) — operational water-source, mitigation, evidence, scope, payment, and escalation workflow.
-<!-- openwiki: broken internal link [/openwiki/claims/manual/property-perils-and-loss-types.md] link "/openwiki/claims/manual/property-perils-and-loss-types.md" is root-absolute, which no real consumer resolves against the repository root (not a coding agent reading the page, not GitHub's Markdown renderer, not a local viewer); use a path relative to this file instead. Fix the href or restore the target, then delete this comment. -->
-- [Property Perils and Loss Types](/openwiki/claims/manual/property-perils-and-loss-types.md) — cross-peril investigation and mold routing aid.
-<!-- openwiki: broken internal link [/openwiki/coverage/perils/fungi-and-bacteria.md] link "/openwiki/coverage/perils/fungi-and-bacteria.md" is root-absolute, which no real consumer resolves against the repository root (not a coding agent reading the page, not GitHub's Markdown renderer, not a local viewer); use a path relative to this file instead. Fix the href or restore the target, then delete this comment. -->
-- [Fungi and Bacteria](/openwiki/coverage/perils/fungi-and-bacteria.md) — contract composition, limited write-back, aggregate, and disclosure analysis.
-<!-- openwiki: broken internal link [/openwiki/coverage/perils/water-damage.md] link "/openwiki/coverage/perils/water-damage.md" is root-absolute, which no real consumer resolves against the repository root (not a coding agent reading the page, not GitHub's Markdown renderer, not a local viewer); use a path relative to this file instead. Fix the href or restore the target, then delete this comment. -->
-- [Water Damage](/openwiki/coverage/perils/water-damage.md) — water grants, exclusions, source pathways, and endorsement boundaries.
-<!-- openwiki: broken internal link [/openwiki/state-overlays/north-carolina.md] link "/openwiki/state-overlays/north-carolina.md" is root-absolute, which no real consumer resolves against the repository root (not a coding agent reading the page, not GitHub's Markdown renderer, not a local viewer); use a path relative to this file instead. Fix the href or restore the target, then delete this comment. -->
-- [North Carolina State Overlay](/openwiki/state-overlays/north-carolina.md) — North Carolina contract, disclosure, and claim-administration layers.
+- widespread moisture migration, concealed conditions, substantial contamination, or materially changed remediation scope;
+- long-term leakage, seepage, humidity, condensation, repeated intrusion, repeated repairs without lasting correction, or evidence the condition predates policy applicability;
+- conflicting inspection and insured accounts, disputed expert or vendor causation, inconsistent discovery timing, or a prior denied or limited loss involving the same condition;
+- remediation started before source and scope were documented, inadequate records for completed remediation, extensive contents damage, extensive demolition or reconstruction, or a request for a decision before necessary investigation is complete;
+- commercial, rental, shared, or multi-party responsibility; a possible contractor, tenant, association, outside-location, construction, maintenance, or remediation cause; or potential recovery rights;
+- laboratory, environmental, public-health, regulatory, habitability, access, bodily injury, illness, contamination, or occupant-symptom allegations;
+- specialized testing, intrusive sampling, an expert assignment affecting a major coverage or settlement decision, a disputed assignee or vendor payment, or a nonstandard settlement term;
+- refusal of access or reasonable information, a threat of litigation, formal demand, appraisal, mediation, attorney representation, or any new fact materially changing cause, scope, or coverage basis; and
+- any condition or expense beyond the handler’s authority, including proposed remediation, testing, settlement, denial, partial denial, limitation, reservation of rights, release, indemnity, or other commitment requiring approval.
+
+The manual independently directs referral for disputed causation, substantial contamination, bodily injury allegations, habitability concerns, unusual remediation scope, and unresolved repeated-leakage or maintenance-related coverage interpretation. Where a trigger is present, do not divide the claim, payment, or estimate to avoid referral.
+
+For every referral, record the issue presented, material facts, evidence, requested decision, information still needed, authority requested, and direction received. Tell the insured that referral is part of review and does not itself decide coverage. Continue ordinary claim progress and evidence preservation unless responsibility is reassigned; do not deny, limit, or approve disputed expenses merely to avoid referral. Record the final referral outcome and follow-up handling direction.
+
+## 7. Communications, deadlines, and closure
+
+While investigation is open, use neutral status language: coverage remains subject to the investigation, policy terms, and applicable endorsements. Do not provide medical, environmental, or legal advice; do not state that a condition caused illness; and do not treat an odor, hygiene concern, occupant symptom, or vendor conclusion as proof of covered fungi damage.
+
+Request only material information and explain its relevance. Preserve material oral and written communications, coverage explanations, mitigation instructions, inspection findings, authority approvals, estimates, invoices, reports, and payment records. If a reservation of rights is appropriate, obtain required review before issuing it when the facts are unusual, involve competing causes, or leave the fungi limitation uncertain. The claims manual directs issuance of an appropriate reservation within **10 days** when that notice is warranted; tailor it to known facts and do not confuse it with an acceptance or denial. Explain a denial or limitation using the applicable policy language and the material facts supporting it.
+
+Track the following time controls explicitly:
+
+- acknowledgment within **15 days of claim receipt**, with contact and delivery documentation;
+- mitigation instruction and the applicable **3-day guideline** or **5-day manual** period after discovery;
+- any proof-of-loss period when a proof is requested or received, and the communicated sworn-proof deadline;
+- the accept-or-deny deadline, including the manual’s **30-day** disposition period after requested items are received;
+- the post-acceptance payment deadline and the applicable jurisdictional prompt-payment standard, with prompt escalation of obstacles;
+- the policy’s legal-action deadline when the claim remains unresolved or a coverage dispute develops; and
+- any state-specific notice, response, or payment requirement controlling the claim.
+
+Do not delay a coverage determination for information that is immaterial to the genuine issue, but do not issue a final position before necessary source, scope, documentation, and policy review is complete. Close the mold handling file only after recording the coverage decision, payment basis, allocation of covered and disputed items, outstanding issues, referral outcome, applicable aggregate usage, and disposition of retained evidence.
+
+## Source map
+
+- [Mold claim handling guideline](../../../guidelines/claims/mold-claim-handling.md) — internal identification, mitigation, investigation, valuation, referral, authority, deadline, and closure rules.
+- [Claims manual, Chapter 9](../../../manuals/claims/manual.md) — exposure opening, five-day mitigation instruction, evidence, cause, allocation, vendor control, referral, and documentation workflow.
+- [HO 04 81, 2018-09](../../../forms/HO/MS/HO-04-81/2018-09.md) — limited fungi, wet or dry rot, or bacteria coverage, conditions, exclusions, and $10,000 aggregate.
+- [HO-3, 2024-03](../../../forms/HO/MS/HO-3/2024-03.md) — base-form fungi exclusion and limited-endorsement relationship.
+- [North Carolina fungi disclosure bulletin](../../../bulletins/NC/ncdoi-2018-03-fungi-disclosure.md) — disclosure and claim-communication overlay.
+- [North Carolina claims-handling bulletin](../../../bulletins/NC/ncdoi-2021-06-claims-handling.md) — general state claim-handling standards used where the workflow depends on North Carolina requirements.

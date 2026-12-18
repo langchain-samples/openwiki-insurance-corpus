@@ -1,207 +1,164 @@
 ---
 type: claims-guidance
-title: "Claims Manual: Conditions, Authority, and State Operations"
-description: "Operational reference for routing property claims through policy conditions, proof of loss, appraisal, suit, prompt payment, catastrophe, ordinance-or-law, and specialist referral controls. It separates internal handling direction from the policy, endorsement, bulletin, and state-law provisions that control each claim."
-tags: [claims, authority, proof-of-loss, appraisal, prompt-payment, catastrophe, ordinance-or-law, state-routing]
+title: Claims Conditions, Authority, and State Operations
+description: A claims-handling guide connecting adjuster authority, policy duties after loss, proof of loss, appraisal, suit, prompt payment, catastrophe operations, and selected state constraints. It distinguishes internal manual controls from contract conditions and regulatory requirements.
+tags: [claims handling, adjuster authority, proof of loss, appraisal, prompt payment, catastrophe operations, state requirements]
 verified:
-  - by: openwiki/0.5.2
-    at: 2026-09-19T07:29:25.602Z
+  - by: openwiki/0.10.0
+    at: 2026-12-18T19:33:56.229Z
 sources:
-  - id: openwiki-source-cf3bdf4919dc01656b85cad5
-    resource: repo://bulletins/FL/oir-2022-01-hurricane-deductible.md
   - id: openwiki-source-3bd145be9dd2d256294b3e9a
     resource: repo://bulletins/NC/ncdoi-2021-06-claims-handling.md
+  - id: openwiki-source-68a2db0cd9edccc70901d481
+    resource: repo://bulletins/NY/dfs-2016-02-nonrenewal.md
   - id: openwiki-source-d2d0e0eee59ab93741467060
     resource: repo://bulletins/TX/b-2019-02-prompt-payment.md
   - id: openwiki-source-d7e85cf3e721d2c3c6ee885c
     resource: repo://forms/DP/MS/DP-3/2026-01.md
-  - id: openwiki-source-a8c95d71a2a2351aaf8e360c
-    resource: repo://forms/HO/FL/HO-01-09/2023-07.md
-  - id: openwiki-source-f4ebd2ece3eaf490178dfc41
-    resource: repo://forms/HO/MS/HO-3/2018-09.md
   - id: openwiki-source-7176aead92778c93cb0441d2
     resource: repo://forms/HO/MS/HO-3/2024-03.md
-  - id: openwiki-source-a18ccaad3bb970c7f28bf589
-    resource: repo://forms/HO/NC/HO-01-32/2018-05.md
-  - id: openwiki-source-ff7de1315ac46ce4dd65d251
-    resource: repo://forms/HO/TX/HO-01-45/2022-01.md
-  - id: openwiki-source-fe5cf28f9b15285dd496cba1
-    resource: repo://guidelines/claims/water-loss-handling.md
   - id: openwiki-source-77e27410bda4d59c2b779d5e
     resource: repo://manuals/claims/manual.md
-generated: { by: "openwiki/0.5.2", at: "2026-09-19T07:29:25.602Z" }
+generated: { by: "openwiki/0.10.0", at: "2026-12-18T19:33:56.229Z" }
 ---
-# Claims Manual: Conditions, Authority, and State Operations
+# Claims Conditions, Authority, and State Operations
 
-## Scope and governing rule
+## How to use this page
 
-This page is internal claims guidance. It organizes work; it does not create, expand, restrict, waive, or reinterpret coverage. The applicable policy edition, declarations, attached endorsements, state-specific forms, applicable law, and verified loss facts control the claim. The claims manual's escalation amounts, diary targets, and handling instructions are internal controls, not customer-facing policy deadlines or coverage terms.
+<!-- openwiki: broken internal link [../../manuals/claims/manual.md] file "../../manuals/claims/manual.md" does not exist. Fix the href or restore the target, then delete this comment. -->
+This page is a synthesis, not a replacement for the governing policy, state rule, or claim-specific authority direction. The [Property Claims Handling Manual](../../manuals/claims/manual.md) is internal handling guidance: it controls internal escalation, documentation, and workflow but does not change coverage or create obligations to an insured. The Mississippi DP-3 and HO-3 form provisions are contract conditions. The North Carolina and Texas bulletins are regulatory requirements for the jurisdictions and effective dates stated in those sources. Confirm the applicable edition, state attachment, and policy before sending a notice or taking a position; see [Editions and state attachments](../../policy-assembly/editions-and-state-attachments.md).
 
-The operative contract must be assembled before a material coverage or payment position is communicated:
+The central operating rule is to keep three questions separate:
 
-1. Identify the policy and edition in force on the date of loss.
-2. Confirm the declarations, insured location, limits, deductibles, and attached endorsements.
-3. Apply a state form or endorsement when it changes the base policy. For example, the Florida HO 01 09 endorsement says it forms part of the policy and controls over conflicting policy language, while unchanged policy terms remain in effect (**T.1–T.10**).
-4. Read the applicable condition, coverage grant, exclusion, limitation, and valuation provision together with the verified facts.
-5. Apply regulatory requirements to the handling and communication layer without substituting them for contract language.
-
-A superseded edition can remain operative for policies written under it. The Mississippi HO-3 2018-09 form identifies the 2024-03 form as superseding it only for policies effective on or after 2024-03-01; therefore, edition selection cannot be inferred from the most recent file in the repository.
-
-### Three layers that must remain separate
-
-| Layer | What it controls | What it cannot do |
-| --- | --- | --- |
-| **Contract** | Coverage, exclusions, conditions, proof, appraisal, suit, deductibles, valuation, and payment triggers for the operative policy | It is not replaced by a manual shortcut or a generic practice |
-| **Regulatory or state** | Required notices, administration, disclosure, timing, and conduct in the applicable jurisdiction | It does not automatically amend a policy unless the controlling law or form does so |
-| **Internal operations** | Assignment, authority, escalation, documentation, vendor controls, diaries, and referrals | It cannot create coverage, shorten a contractual period, or turn an internal threshold into a policy term |
-
-The North Carolina claims bulletin illustrates the boundary: it requires policy terms, deductibles, limits, conditions, exclusions, and endorsements to be applied according to the contract and law, and says the bulletin does not alter coverage (**B.1.9–B.1.16**). Florida's hurricane-deductible bulletin similarly governs disclosure and consistency of consumer materials, while expressly stating that it does not alter policy coverage (**B.1.1–B.1.18**). Texas prompt-payment guidance requires fair, timely administration and contract-based evaluation, but does not replace the policy's operative conditions (**B.1.1–B.1.18**).
-
-## Authority and state-routing flow
-
-Use this flow at intake and again whenever a material fact, policy provision, state requirement, or dispute changes. The assigned handler owns the file and deadline controls; inspectors, contractors, vendors, and appraisers supply evidence or specialized work but do not make an unauthorized coverage commitment.
+1. **What may the handler do?** Apply the assigned authority and escalate when a threshold, issue, or communication exceeds it.
+2. **What must the insured do under the contract?** Apply the form’s duties, proof, appraisal, payment, and suit provisions exactly as written.
+3. **What must the carrier do under regulation?** Apply the controlling state deadline, communication, investigation, payment, and recordkeeping rule even when an internal process is more general.
 
 ```mermaid
 flowchart TD
-    notice["Loss notice or claim communication"] --> intake["Open file and record receipt"]
-    intake --> contract["Identify policy edition, declarations, endorsements, and state"]
-    contract --> urgent{"Safety, mitigation, catastrophe, or access issue?"}
-    urgent -->|"Yes"| protect["Protect property and route urgent work"]
-    urgent -->|"No"| investigate["Investigate cause, scope, ownership, and evidence"]
-    protect --> investigate
-    investigate --> specialist{"Material uncertainty or referral trigger?"}
-    specialist -->|"Yes"| escalate["Escalate with factual record and preserve activity"]
-    specialist -->|"No"| coverage["Separate coverage, causation, and valuation"]
-    escalate --> coverage
-    coverage --> dispute{"Proof, appraisal, suit, or state timing issue?"}
-    dispute -->|"Yes"| control["Apply the operative provision and deadline"]
-    dispute -->|"No"| payment["Apply authority and issue supported payment or position"]
-    control --> payment
-    payment --> close{"Material issue remains open?"}
-    close -->|"Yes"| monitor["Diary, communicate, and reassess"]
-    close -->|"No"| closeout["Complete file and close or transfer"]
-    monitor --> investigate
+    A["Receive claim"] --> B["Record policy, state, parties, and receipt time"]
+    B --> C["Check contract duties and applicable state standard"]
+    C --> D["Investigate, mitigate, and document"]
+    D --> E{"Decision or dispute?"}
+    E -->|"Undisputed amount"| F["Authorize and issue payment"]
+    E -->|"Proof or appraisal"| G["Separate amount from coverage"]
+    E -->|"Suit or legal threat"| H["Preserve file and refer to counsel"]
+    E -->|"Catastrophe"| I["Apply event routing and safety controls"]
+    G --> D
+    H --> D
+    I --> D
+    F --> J["Close only after obligations are complete"]
 ```
-*Caption: Authority and state-routing sequence from notice through investigation, dispute controls, payment, and file closure.*
 
-### Intake and file ownership
+*This flow shows the controlled path from intake through investigation, dispute handling, payment, catastrophe routing, and closure.*
 
-Open a claim record when loss information is received, including an informal communication asserting property damage or requesting benefits. Record the source, reported facts, location, date and circumstances, reporting party, contact route, assigned handler, and any immediate safety or mitigation condition. Verify representative authority before disclosing material claim information. Acknowledgment should confirm receipt and next steps without promising coverage, payment, or repair approval.
+## Authority and role boundaries
 
-Preserve a chronological activity record. Keep material verbal and electronic communications, requests, inspection records, photographs, estimates, invoices, proof-of-loss material, referrals, approvals, and payment evidence retrievable in the file. Correct material errors transparently rather than overwriting the original record. These are operational controls in manual Chapters 2 and 12, and they also implement the record, communication, and delegation responsibilities described by the North Carolina and Texas bulletins.
+Under manual **1.A**, **1.G**, and **1.V–1.W**, the adjuster acts only within the assigned claim role and delegated authority. Investigation, evaluation, negotiation, and payment are not authority to modify a policy, waive a condition, or create coverage. Document the assigned role, authority status, restrictions, evaluated exposure, referral date, approval request, and response.
 
-At intake, route rather than decide when the file presents a material trigger: unsafe conditions, fire or structural concerns, water or contamination, suspected fraud or misrepresentation, catastrophe, governmental involvement, disputed cause or scope, unusual valuation, other insurance, ownership or mortgagee conflict, attorney or public-adjuster representation, appraisal or mediation demand, complaint, regulatory inquiry, threatened suit, or a material authority issue. Document the observed facts and referral recipient; do not label unproven conduct as fraud or promise the referral outcome.
+The manual’s material internal thresholds are:
 
-## Separate the claim questions
+- Refer an evaluated loss **above $25,000** before committing the carrier to settlement or payment (**1.V**). Do not split activity to evade the threshold (**1.W**).
+- In catastrophe operations, refer **incurred exposure above $50,000** to catastrophe leadership before committing carrier funds beyond delegated authority; suspend settlement authority pending direction (**13.D**).
+- Obtain required approval before a settlement offer or payment exceeds assigned authority. These are internal authority controls, not policy limits and not regulatory safe harbors.
 
-Use four distinct work products in the file:
+The handler must verify the policy, named claimant and representatives, interested parties, and policy terms before extending coverage guidance or authorizing payment (**1.B**, **1.E–1.F**, **1.Q**). Estimates measure claimed damage; they do not decide whether the policy responds (**1.J**). Keep coverage, causation, scope, valuation, deductible, and payment analyses distinguishable. Do not promise repair results or contractor performance (**1.P**), and do not direct work beyond reasonable emergency mitigation without authority (**1.O**).
 
-- **Coverage:** Does the operative contract cover this property and this loss, after grants, exclusions, limitations, conditions, endorsements, and law are applied?
-- **Causation:** What event or condition caused the claimed damage, and what evidence supports that conclusion?
-- **Scope and valuation:** What property was physically damaged, what repair or replacement restores the covered loss, and how do the policy valuation terms apply?
-- **Payment and authority:** What amount is supported and who may approve, communicate, compromise, or issue it?
+Authority does not transfer with a vendor, independent adjuster, or field resource. North Carolina and Texas expressly retain carrier responsibility for delegated functions (NC **B.1.2**, **B.2.39–B.2.40**; TX **B.1.2–B.1.3**, **B.2.29–B.2.30**). The manual likewise requires control of independent-adjuster recommendations (**1.AQ**) and vendor scope and payment review. A representative’s assertion is not enough: verify authority before discussing claim information, and route sensitive communications through the authorized channel.
 
-An inspection, estimate, vendor report, payment, reservation of rights, proof of loss, or appraisal award does not automatically answer all four questions. A request for information, inspection, estimate, or proof of loss is not itself a denial, and payment or investigation is not an admission of coverage under the Florida endorsement (**T.49**). For water losses, first identify the source and path, distinguish sudden discharge from seepage or maintenance conditions, separate mitigation from permanent repairs, and preserve failed components and visual evidence. The water-loss guidance is operational only; it directs the handler back to the applicable grant, exclusions, conditions, endorsements, and valuation terms (**H.0.1–H.0.18**, **H.1.1–H.1.46**).
+## Duties after loss and investigation
 
-### Authority boundaries and escalation
+The contract and the manual operate together but do different work. The applicable form supplies the insured’s contractual duties; the manual supplies the carrier’s internal handling method. At intake, establish the file, record the source, date, location, reported cause, parties, and unverified information (**1.C**). Make prompt contact consistent with the claim-contact deadline (**1.D**), request only material information (**1.M**), inspect when needed (**1.K**), preserve evidence (**1.L**), and address reasonable emergency mitigation without making a coverage commitment.
 
-A handler may gather facts, arrange safe inspection, request material information, coordinate authorized mitigation, evaluate supported scope, and issue payment or correspondence only within delegated authority. Do not allow an inspector or vendor to decide coverage, a contractor to dictate the claim scope, or an internal approval threshold to become a condition imposed on the insured. Payment, denial, settlement, release, nonstandard reservation language, or a material adverse position requires the authority specified by the carrier's procedures and the applicable state and contract controls.
+The forms’ recurring duties include prompt notice, protection from further damage, repair-expense records, preservation and inspection of damaged property, production of relevant records, cooperation, and preservation of recovery rights. HO-3 2024-03 states these duties in **S.4–S.12** and DP-3 2026-01 in the corresponding conditions around **S.11–S.20**. These are contract duties, not a license to over-request information: the manual requires each request to be material and purpose-linked. The manual’s cross-reference says to report a loss within **60 days after discovery when the applicable provision requires that timing** (**20.AC**); do not treat 60 days as a universal deadline when the controlling form instead says prompt notice. An applicable form may also require an examination under oath or similar inquiry; coordinate it through approved procedures (**20.AE**).
 
-Escalate with a concise factual record when the matter exceeds delegated authority or involves material complexity, disputed coverage or causation, high severity, legal or regulatory contact, catastrophe operations, fraud or recovery potential, structural or environmental risk, or an unresolved state or endorsement question. The manual's examples include referral above $25,000, disputed coverage, reservation of rights, governmental or code enforcement, appraisal or other dispute demands, and many specialized exposures (**19.A–19.BE**). Catastrophe operations use a separate event and resource-control path and refer incurred exposure above $50,000 to catastrophe leadership before commitments beyond delegated authority (**13.A–13.D**). Those amounts are internal routing controls; they do not change policy limits, proof periods, suit limitations, or payment deadlines.
+For the Mississippi forms verified here:
 
-## Proof of loss and cooperation
+<!-- openwiki: broken internal link [../../forms/DP/MS/DP-3/2026-01.md] file "../../forms/DP/MS/DP-3/2026-01.md" does not exist. Fix the href or restore the target, then delete this comment. -->
+- **DP-3 2026-01:** the insured must provide a signed, sworn proof of loss within **60 days after the carrier’s request**. The proof must state the information reasonably required and identify the time and cause of loss (**S.15–S.16**; [DP-3 form](../../forms/DP/MS/DP-3/2026-01.md)).
+<!-- openwiki: broken internal link [../../forms/HO/MS/HO-3/2024-03.md] file "../../forms/HO/MS/HO-3/2024-03.md" does not exist. Fix the href or restore the target, then delete this comment. -->
+- **HO-3 2024-03:** the insured must provide a signed, sworn proof of loss within **90 days after the carrier’s request**. It must identify the time and cause, all persons with an interest, actual cash value and amount of loss for each claimed item, and encumbrances and liens (**S.13–S.15**; [HO-3 form](../../forms/HO/MS/HO-3/2024-03.md)).
 
-Start with the policy or endorsement that actually applies. Request only information material to the reported loss, claimed amount, ownership, valuation, or coverage issue. State what is needed, why it matters, where it must be sent, and the controlling deadline. Acknowledge receipt without treating the submission as acceptance of coverage or the claimed amount; identify specific deficiencies and allow a meaningful correction path when the material information is missing.
+Those are form-specific contract periods, not universal claims deadlines. The controlling form may be a different edition or state attachment. The manual therefore directs the handler to apply the proof period in the applicable coverage terms and not extend or shorten it without documented authority (**11.B**). Request only information material to loss, amount, ownership, valuation, or coverage (**11.D**); review a submission promptly; identify deficiencies specifically; and do not reject it merely because it is not in a preferred carrier format (**11.E**, **11.G–11.H**). Receipt is not acceptance of coverage (**11.F**, **11.M**).
 
-A proof of loss records the insured's asserted facts and amount. Compare it with the notice, inspection findings, photographs, invoices, estimates, ownership information, and other evidence. Keep the insured's presentation separate from the carrier's independent coverage, causation, and valuation analysis. Issue an authorized undisputed covered amount when supported rather than holding it solely because another portion remains disputed. Refer material misstatements, altered records, or unexplained valuation changes for special review without accusing the insured without supporting facts.
+The manual also requires payment of an authorized, undisputed covered amount even when a broader proof remains disputed (**11.N**). Preserve the signed proof, drafts, attachments, delivery evidence, correspondence, and any withdrawal or reduction statement (**11.P**, **11.Q**). Material misstatements or altered records go to special investigation review; do not accuse the insured without supporting facts and authority (**11.O**).
 
-The deadline is contract- and jurisdiction-specific. The Mississippi HO-3 2024-03 conditions require a signed, sworn proof within 90 days after the insurer's request and specify the information to state (**S.13–S.19**). The Mississippi DP-3 2026-01 form instead requires the signed, sworn proof within 60 days after the request and requires supporting records when reasonably requested (**S.15–S.17**). The Florida HO 01 09 2023-07 endorsement identifies a sworn-proof deadline but directs the handler to the endorsement and policy for the actual duty (**T.13**, **T.39–T.49**); do not import either Mississippi period into Florida. The North Carolina HO-01-32 form permits the carrier to request a signed proof containing reasonably requested information and requires facts about ownership, cause, extent, and damaged or undamaged property, but the cited claims-handling provisions do not state a numeric proof period (**T.13–T.17**). The Texas HO-01-45 form likewise permits a signed and sworn proof and reasonably related records without stating a numeric proof period in its claims-handling provisions (**T.4–T.6**). Record any authorized accommodation, extension, withdrawal, revised proof, and delivery evidence in the chronology.
+## Appraisal: amount of loss, not coverage
 
-## Appraisal, suit, and payment
+The manual requires the handler to evaluate an appraisal demand promptly and determine whether it concerns the **amount of loss**. Demands involving unresolved coverage, causation, or condition issues go to claim authority (**11.R–11.S**). A written response to a valid demand must come from the assigned representative or authorized counsel, while preserving unresolved coverage issues (**11.T**).
 
-### Appraisal is a valuation process
+<!-- openwiki: broken internal link [../../forms/DP/MS/DP-3/2026-01.md] file "../../forms/DP/MS/DP-3/2026-01.md" does not exist. Fix the href or restore the target, then delete this comment. -->
+<!-- openwiki: broken internal link [../../forms/HO/MS/HO-3/2024-03.md] file "../../forms/HO/MS/HO-3/2024-03.md" does not exist. Fix the href or restore the target, then delete this comment. -->
+Both Mississippi forms reinforce the boundary. DP-3 **S.47** and HO-3 **S.47** state that appraisal determines only the amount of loss and does not determine coverage, policy interpretation, or compliance with policy conditions; the carrier retains rights and defenses not decided by the award ([DP-3](../../forms/DP/MS/DP-3/2026-01.md), [HO-3](../../forms/HO/MS/HO-3/2024-03.md)). Do not ask the appraisers to decide coverage or causation. Select a competent, impartial appraiser and check conflicts. The form deadlines differ: DP-3 **S.42** requires each party to select an appraiser within **20 days after receiving the written demand**; HO-3 **S.43** requires selection within **30 days after the demand**. Separately, the internal manual requires the appraisers to agree on an umpire within **15 days** and immediate referral if they cannot (**11.U–11.Y**); that internal diary/control rule does not replace either form’s appraisal provision.
 
-First classify the dispute. Appraisal is for the amount of a covered loss, not for coverage, policy interpretation, causation, exclusions, or compliance with policy conditions. The Mississippi HO-3 2024-03 form permits a written demand when the parties disagree about amount, requires each appraiser to be selected within 30 days, separates amount of loss and actual cash value, and states that appraisal does not determine coverage or policy interpretation (**S.42–S.47**). The Mississippi DP-3 2026-01 form uses a different condition set: each appraiser must be selected within 20 days, and appraisal determines only the amount of loss (**S.41–S.47**). The North Carolina HO-01-32 form permits appraisal when the policy allows it and expressly excludes coverage, causation, and deductible applicability from the appraisal decision (**T.30**). The Texas HO-01-45 form permits a request when the parties disagree about amount of loss and requires participation when properly requested (**T.64**). The manual correspondingly requires prompt issue analysis, impartial appraiser selection, umpire handling, award review, and separate coverage referral (**11.R–11.AF**).
+Before payment, review the award for completeness, signatures, stated items, and scope. Pay a valid award when coverage and conditions support payment; do not withhold solely because the carrier dislikes the valuation (**11.AB–11.AD**). The payment trigger and period are also form-specific: DP-3 **S.48** requires payment of a covered loss within **30 days after agreement or after an appraisal award becomes final**; HO-3 **S.35** requires payment within **60 days after agreement, entry of final judgment, or filing of an appraisal award**. Treat the award as resolving only what was submitted to appraisal. Keep a chronology of proof, appraisal, payment, and suit activity (**11.AR**).
 
-Record the demand date, issues submitted, carrier appraiser and conflict review, umpire activity, materials provided, award scope, and unresolved defenses. Do not ask an appraiser to decide coverage. Apply an award only after confirming that it is facially usable and that coverage and conditions support payment. The Mississippi HO-3 form makes loss payable after agreement, final judgment, or filing of an appraisal award and requires payment of the covered amount within 60 days after the applicable event (**S.35**, **S.46–S.48**). The Mississippi DP-3 2026-01 form instead requires payment within 30 days after agreement or a final appraisal award (**S.48**). Do not generalize either trigger or period to another form edition or state.
+## Suit, legal threats, and preservation
 
-### Suit and legal escalation
+A demand, complaint, summons, threatened action, or similar notice goes promptly to designated claim authority (**11.AJ**). The manual applies the years within which an action may be brought **as stated in the applicable coverage terms**, not as a single universal period (**11.AK**). For the Mississippi forms verified here, DP-3 **S.72** and HO-3 **S.48** require an action against the carrier within **2 years after the date of loss**, subject to applicable law and the form’s other conditions. Do not communicate a time-bar position without authority review.
 
-Forward a demand, complaint, summons, legal paper, or material threatened action to the designated claim authority or counsel. Preserve the complete claim file and suspend routine destruction or alteration of potentially relevant records. After suit, coordinate examinations, statements, inspections, document requests, settlement, and communications with authorized counsel while continuing appropriate claim evaluation unless counsel or claim authority directs otherwise.
+When suit is anticipated or filed, preserve all potentially relevant claim materials and suspend routine destruction or alteration (**11.AL**). Coordinate with authorized counsel, provide the factual file, and identify unresolved issues (**11.AM**). Do not negotiate directly with a represented insured on matters assigned to counsel without authorization (**11.AN**), but continue appropriate investigation unless counsel or claim authority directs otherwise (**11.AO**). Post-suit requests for examination, recorded statements, inspection, or production go to counsel (**11.AP**). Settlement still depends on supported value, coverage position, litigation posture, and authority limits (**11.AQ**).
 
-The Mississippi HO-3 2024-03 form requires an insured to commence an action within two years after the date of loss and requires policy conditions to be met (**S.48–S.50**). The Mississippi DP-3 2026-01 form also states a two-year period, but qualifies it by applicable law and separately requires conditions material to the action (**S.72–S.73**). The North Carolina HO-01-32 form requires an action within three years after the date of loss (**T.7**, **T.1–T.3**). The Texas HO-01-45 form requires compliance with policy terms and commencement within two years after the cause of action accrues (**T.7**, **T.1–T.3**). Other forms may use different language or defer to applicable law; the handler must quote and analyze the operative provision rather than apply a generic “two-year” rule. Do not communicate a time-bar position without authority or legal review.
+North Carolina adds a regulatory overlay: the insurer must continue to evaluate a claim reasonably after litigation begins and remains responsible for material claim information provided to counsel (NC **B.2.32–B.2.33**). Litigation therefore changes coordination and preservation, not the need for accurate claim evaluation.
 
-### Prompt payment and undisputed amounts
+## Prompt payment and state overlays
 
-Create a prompt-payment diary from the documented receipt event, identify the governing jurisdiction and form, record material information requests, and monitor decision and payment triggers. A claim is ready for decision when requested material information is available; immaterial missing items must not become a reason for delay. Communicate acceptance, partial acceptance, denial, limitation, payment basis, deductions, and remaining disputed issues in clear claim-specific language. Verify payees, mortgagees, liens, authority, payment purpose, and delivery; investigate returned or rejected payments.
+### Baseline workflow
 
-The following examples show why the diary must identify both the jurisdictional rule and the operative contract:
+The manual’s Chapter 12 requires a prompt-payment diary at receipt (**12.1**), jurisdiction identification (**12.2**), an acknowledgment within **15 days** (**12.4**), active monitoring of the accept/deny deadline (**12.17**), and acceptance or rejection within **30 days after receiving requested items** (**12.18**). It also requires prompt payment of undisputed amounts, separate from disputed portions (**12.36–12.37**), payment-delivery monitoring, prompt correction of returned or undelivered payments (**12.41**), and prompt review of supplemental requests (**12.42–12.43**). These are internal manual standards unless the applicable state or policy imposes a different controlling obligation; record the jurisdiction and controlling source.
 
-| Source layer | Acknowledgment | Decision | Payment trigger | Handler treatment |
-| --- | --- | --- | --- | --- |
-| North Carolina claims bulletin | 30 days after receipt | 30 business days after all requested items necessary to evaluate the claim | No universal period in the cited bulletin provisions | Regulatory standards; apply the policy and applicable law for payment timing (**B.4.2–B.4.5**, **B.4.15**) |
-| North Carolina HO-01-32 form | 30 days after receipt | 30 business days after requested items needed for determination | 30 business days after payment becomes due | Contractual form terms; confirm the issued form and any controlling law (**T.3**, **T.28–T.32**) |
-| Texas prompt-payment bulletin | Not later than 15 days after receipt | 15 business days after all reasonably requested items | 5 business days after acceptance | Regulatory standards; do not replace conflicting or more specific policy provisions without legal analysis (**B.4.3**, **B.4.8**, **B.4.12–B.4.15**) |
-| Texas HO-01-45 form | 15 days after notice | 10 business days after all requested items | 5 business days after acceptance notice | Contractual form terms; distinguish them from the bulletin's regulatory periods (**T.5–T.8**) |
+Do not manufacture delay with repetitive or irrelevant requests. Review submitted information promptly, treat the claim as ready when material information is available, and do not hold an undisputed amount for an unrelated issue (**12.13–12.16**, **12.36**). Keep the file authoritative and time-stamped, preserve material communications, and retain ownership when vendors assist (**12.57**, **12.65**, **12.77–12.78**).
 
-The North Carolina bulletin also requires reasonable investigation, clear explanations, records sufficient to support material decisions, and payment of undisputed amounts when due (**B.1.1–B.1.17**, **B.2.1–B.2.17**). The Texas bulletin likewise requires contract-based evaluation and forbids conditioning an undisputed amount on resolution of a disputed amount (**B.4.11–B.4.13**). The manual's 15-day acknowledgment and 30-day accept-or-reject controls are internal operating instructions (**12.4**, **12.18**); they do not supersede the applicable state standard or issued policy. These contract, regulatory, and internal deadlines are not interchangeable.
+### North Carolina: regulatory claims standards
+
+North Carolina Bulletin NCDOI-2021-06 is regulatory, not merely internal guidance. It applies to admitted insurers and delegated claim handlers, and the carrier remains responsible for delegated activity (NC **B.1.1–B.1.5**, **B.2.39–B.2.40**). The requirements include good-faith, reasonable-care handling; clear and responsive communications; a reasonable investigation before refusing payment; relevant information requests; written explanations for denials, limits, and reservations; prompt payment of undisputed amounts; privacy controls; effective communication accommodations; widespread-loss procedures; and correction of material errors (NC **B.1.7–B.1.16**, **B.2.5–B.2.18**, **B.2.34–B.2.48**).
+
+The bulletin’s specific claims standards require:
+
+- acknowledgment within **30 days after receipt** (NC **B.4.2**);
+- acceptance or denial within **30 business days after receiving all requested items necessary to evaluate the claim** (NC **B.4.5**); and
+- a clear written decision identifying the relevant policy basis and material facts, with records sufficient to demonstrate compliance (NC **B.4.5–B.4.7**, **B.4.17**).
+
+These deadlines differ from the manual’s 15-day acknowledgment and 30-day post-request disposition rule. For a North Carolina claim, apply the regulatory standard as the controlling minimum and retain the source and date calculation in the file; do not assume the internal diary rule displaces the state rule. The bulletin also prohibits using a status notice to delay a decision when the necessary information is available and requires continued activity on undisputed matters (NC **B.3.29–B.3.30**).
+
+### Texas: prompt-payment requirements
+
+Texas Bulletin B-2019-02 assigns responsibility to the insurer even when a managing general agent, administrator, adjuster, vendor, or other representative handles the function (TX **B.1.2–B.1.3**, **B.2.29–B.2.30**). It requires claim receipt records, reasonable investigation, relevant requests, clear status communication, and payment without conditioning an undisputed amount on a disputed matter (TX **B.2.2–B.2.10**, **B.2.21–B.2.25**).
+
+The Texas prompt-payment deadlines are:
+
+- acknowledge receipt no later than **15 days after receipt** (TX **B.4.3**);
+- accept or reject within **15 business days after receiving all items reasonably requested for the claim** (TX **B.4.8**); and
+- pay an accepted claim within **5 business days after acceptance** to the person entitled under the policy (TX **B.4.13**).
+
+The source text contains duplicated words in those rules (for example, “15 days days” and “15 business days business days”); the substantive time periods are stated above exactly once for operational use. Texas also requires written rejection reasons, clear separation of accepted and rejected portions, prompt action on returned or rejected payments, and records showing communications, requests, decisions, and payments (TX **B.4.9–B.4.16**). Use the Texas deadlines rather than the manual’s generic 30-day disposition rule when Texas governs.
+
+### New York: claims information used in cancellation or nonrenewal
+
+New York Bulletin DFS-2016-02 is principally an underwriting and policy-administration rule, not a prompt-payment rule. It is included here only because claims staff may supply the claims information that supports a cancellation or nonrenewal. The claims file must distinguish an actual claim from an inquiry, verify the information, correct inaccurate records, and avoid treating a mere report as adverse without evaluating its nature (NY **B.4.3–B.4.9**). A claims-based notice must state the specific claims circumstance without unnecessary personal information (NY **B.4.4–B.4.5**).
+
+The notice periods are regulatory notice constraints, not claim settlement deadlines: nonrenewal requires at least **60 days before policy expiration**; cancellation for a reason other than nonpayment requires at least **20 days before effectiveness**; and cancellation for nonpayment requires at least **15 days before effectiveness** (NY **B.3.2–B.3.4**). Claims personnel should not select or promise the notice action; route the verified claim history and any correction to the authorized underwriting or policy-administration function. The insurer remains responsible for the notice even when a producer or service provider delivers it (NY **B.2.1**, **B.3.23–B.3.24**).
 
 ## Catastrophe operations
 
-A concentrated event requires an event designation and common identifier, but catastrophe routing does not change the underlying coverage analysis. Confirm the reported cause before coding the event, verify the insured and location, prioritize safety and habitability, and use remote inspection when access is unsafe or restricted. Separate emergency mitigation from permanent repair, preserve cause and origin evidence before demolition or disposal, and communicate status without promising coverage or payment.
+The manual activates catastrophe handling when an event creates a concentrated volume of property claims and requires designation before routing (**13.A**). Use one approved event identifier on every related activity (**13.B–13.C**); refer incurred exposure above **$50,000** to catastrophe leadership before a commitment beyond delegated authority (**13.D**). Catastrophe designation does not relax ordinary coverage, payment, privacy, documentation, or authority controls.
 
-Catastrophe leadership controls event-level resources and elevated authority. Monitor unassigned, inactive, delayed, transferred, and reopened files; reconcile duplicate payments and payees; preserve secure records during field deployment; and transition remaining claims to ordinary handling without treating event closure as the end of claim obligations. Internal catastrophe controls require referral for incurred exposure above $50,000 before commitments beyond delegated authority, but this is not a policy deductible, limit, or customer deadline (**13.A–13.D**, **13.G–13.R**, **13.BG–13.BN**).
+Operational priorities are safe and active handling: establish contact as conditions permit (**13.E**); direct reasonable emergency measures without waiting for a full inspection (**13.G**); distinguish emergency mitigation from permanent repair (**13.H**); do not deploy or enter where conditions are unsafe (**13.I**, **13.J**, **13.R**); use remote inspection where access is restricted (**13.K**); preserve cause and extent evidence before demolition or disposal (**13.M**); and coordinate qualified evaluation of structural, electrical, contamination, and other hazards (**13.S**).
 
-### Closure is a controlled state transition
+Continue to separate catastrophe damage from preexisting deterioration (**13.T**), investigate causation before a coverage decision (**13.U**), verify deductibles and storm-period information (**13.V–13.W**), and document reserves and material changes (**13.Y–13.Z**). Vendors may assist only within approved scope; they may not make coverage representations, and their invoices and work require carrier review (**13.AB–13.AD**). Prioritize unsafe conditions, severe damage, or vulnerable occupants without changing coverage standards (**13.AS**).
 
-Close a file only after material coverage, payment, recovery, complaint, proof, appraisal, and legal tasks are resolved or appropriately transferred. Confirm that approved payments were issued and delivered, the final disposition matches the current file determination, required communications were sent, and the file summary identifies unresolved reservations or transferred work. Reopen when credible new information requires further carrier action; distinguish a reopened claim from a duplicate report and retain the original receipt history. Catastrophe-event closure does not close remaining claims, and a catastrophe claim must not close while material mitigation, inspection, or coverage issues remain unresolved (**1.AT–1.AU**, **12.70–12.72**, **13.AU–13.AV**, **13.BN**). North Carolina's bulletin likewise permits closure only when the claim is resolved, withdrawn, or otherwise appropriately concluded and requires reopening when information requires further handling (**B.2.38–B.2.39**).
+During high volume, monitor unassigned, inactive, or delayed files (**13.BG**), maintain status communications when access or operations delay progress (**13.AR**), and transfer files with pending decisions, vendor activity, and customer commitments identified (**13.BH**). Do not close while material mitigation, inspection, or coverage issues remain unresolved (**13.AU**). Event closure is not authority to discontinue service; each remaining claim needs an assigned ordinary-handling path (**13.BN**).
 
-State administration still applies during a catastrophe. For Florida hurricane deductibles, the OIR bulletin requires clear, conspicuous, policy-consistent disclosure, including the trigger, calculation basis, and relationship to other deductibles; it also requires records and correction of material inconsistencies (**B.2.1–B.2.25**, **B.2.35–B.2.52**). That disclosure regime does not authorize applying a deductible unsupported by the policy. Verify the actual policy, endorsement, declarations, notice, event facts, and applicable law before communicating deductible application.
+## File controls and escalation checklist
 
-## Ordinance or law
+For every material event, the file should permit a reviewer to determine what happened, why the action was taken, when the deadline ran, who had authority, and what remains open. Before a material decision or closure:
 
-Treat ordinance-or-law handling as a separate coverage and scope analysis, not as an automatic upgrade allowance. Confirm all of the following before including an amount:
+- identify the governing form edition, state, and effective standard;
+- verify insured, claimant, representative, mortgagee, lienholder, and payee authority;
+- record receipt time, request dates, response dates, deadlines, and delivery evidence;
+- separate coverage, causation, scope, valuation, deductible, appraisal, payment, and litigation issues;
+- preserve proofs, estimates, photographs, reports, awards, correspondence, and original material communications;
+- refer amounts above the applicable internal threshold, unusual coverage or condition questions, legal threats, conflicts, suspected fraud, unsafe conditions, and catastrophe severity as required; and
+- confirm that payments, pending tasks, undisputed amounts, complaints, and transferred responsibilities are complete or assigned before closure.
 
-1. A covered direct physical loss occurred to covered property.
-2. The claimed building component and the undamaged component, if any, are identified separately.
-3. The authority having jurisdiction—not only a contractor—has supplied an applicable, enforceable requirement for the insured location, occupancy, and repair scope.
-4. The estimate identifies the baseline repair absent the requirement and the incremental compliant work, including any required demolition, permits, professional services, testing, or inspections.
-5. Elective improvements, betterments, capacity increases, aesthetics, unrelated maintenance, land-use costs, and duplicated direct-repair amounts are removed or separately allocated.
-6. The policy's ordinance-or-law grant, limit, exclusions, timing, and documentation duties support the resulting amount.
-
-The Mississippi HO-3 2024-03 form provides ordinance-or-law coverage for increased cost necessary to comply with an ordinance or law regulating construction, repair, or demolition of a covered building damaged by a covered cause of loss. It caps that coverage at 15 percent of the amount of insurance applying to the dwelling and requires the ordinance or law to be in effect when the covered loss occurs; it does not cover a pre-loss requirement that was not enforced because of that loss (**E.18**). The form separately covers required demolition and reconstruction when the damaged portion is subject to the ordinance or law, requires notice and supporting documents, and excludes demolition or reconstruction undertaken solely because the insured elects to change the building (**E.19**). The base peril section also contains an ordinance-or-law enforcement exclusion, so the grant, exclusion, and any attached endorsement must be read together (**P.7**, **E.18–E.19**). The manual requires authority confirmation, separate baseline and compliant estimates, documentation of permits and completed work, and referral of condemnation, unsafe-structure, or disputed enforcement issues (**16.A–16.BN**). Do not use an estimate label to create coverage; resolve unclear coverage through the applicable form and authority process.
-
-The Mississippi DP-3 2026-01 form must be analyzed separately. Its Section I exclusion bars loss caused by enforcement of an ordinance or law regulating construction, repair, replacement, use, or demolition (**X.2**); do not import the HO-3 15 percent allowance into a DP-3 claim without an actually attached coverage provision or endorsement. The form's condition terms also differ: proof of loss is due within 60 days after request, appraiser selection is due within 20 days, appraisal decides only amount of loss, payment follows agreement or a final appraisal award within 30 days, and suit is subject to the form's two-year condition as qualified by applicable law (**S.15–S.17**, **S.41–S.48**, **S.72–S.73**).
-
-## Focused operational checks
-
-Before issuing a material position, the handler or reviewer should be able to answer “yes” to these checks:
-
-- Is the policy edition, state form, endorsement precedence, declarations, deductible, and loss date documented?
-- Are reported facts, observed facts, expert opinions, authority statements, and coverage conclusions distinguishable in the file?
-- Are coverage, causation, scope, valuation, and payment authority separately analyzed?
-- Are proof-of-loss, appraisal, suit, decision, and payment periods taken from the operative contract or controlling law rather than an internal diary target?
-- Are undisputed covered amounts being handled without waiting for an unrelated dispute?
-- Has every material referral preserved evidence, identified an owner, and stated what direction is needed?
-- Are catastrophe codes, ordinance authority records, payment reconciliation, representative authority, and legal preservation complete where applicable?
-- Does the final communication state what was decided, what remains open, the controlling basis, and the next action without unsupported promises?
-
-The final file summary should identify the operative provisions, material facts, referrals and approvals, chronology, accepted or disputed components, payments and payees, unresolved reservations, and the basis for closure or transfer.
-
-## Evidence map
-
-- [Claims manual, intake, authority, and documentation (Chapters 2 and 19)](repo://manuals/claims/manual.md#L389-L707) [Chapters 19](repo://manuals/claims/manual.md#L6287-L6627)
-- [Claims manual, proof of loss, appraisal, suit, and payment](repo://manuals/claims/manual.md#L3603-L3949) [Prompt payment](repo://manuals/claims/manual.md#L3953-L4319)
-- [Claims manual, catastrophe operations](repo://manuals/claims/manual.md#L4323-L4717)
-- [Claims manual, ordinance or law](repo://manuals/claims/manual.md#L5313-L5779)
-- [Mississippi HO-3 2024-03, conditions and payment](repo://forms/HO/MS/HO-3/2024-03.md#L721-L815)
-- [Mississippi HO-3 2024-03, ordinance or law](repo://forms/HO/MS/HO-3/2024-03.md#L441-L443) [Ordinance exclusion](repo://forms/HO/MS/HO-3/2024-03.md#L481-L491)
-- [Mississippi DP-3 2026-01, conditions and ordinance exclusion](repo://forms/DP/MS/DP-3/2026-01.md#L1767-L1903) [Suit condition](repo://forms/DP/MS/DP-3/2026-01.md#L1996-L2002) [Ordinance exclusion](repo://forms/DP/MS/DP-3/2026-01.md#L1436-L1445)
-- [Florida HO 01 09 2023-07, precedence and claim handling](repo://forms/HO/FL/HO-01-09/2023-07.md#L13-L55) [Claims handling](repo://forms/HO/FL/HO-01-09/2023-07.md#L403-L503)
-- [Florida hurricane deductible disclosure bulletin](repo://bulletins/FL/oir-2022-01-hurricane-deductible.md#L13-L49) [Requirements](repo://bulletins/FL/oir-2022-01-hurricane-deductible.md#L59-L89)
-- [North Carolina claims handling bulletin](repo://bulletins/NC/ncdoi-2021-06-claims-handling.md#L13-L47) [General requirements](repo://bulletins/NC/ncdoi-2021-06-claims-handling.md#L49-L165) [Numeric standards](repo://bulletins/NC/ncdoi-2021-06-claims-handling.md#L245-L285)
-- [North Carolina HO-01-32, claims handling](repo://forms/HO/NC/HO-01-32/2018-05.md#L455-L519) [Appraisal and suit](repo://forms/HO/NC/HO-01-32/2018-05.md#L617-L631)
-- [Texas prompt-payment bulletin](repo://bulletins/TX/b-2019-02-prompt-payment.md#L13-L49) [Requirements](repo://bulletins/TX/b-2019-02-prompt-payment.md#L51-L135) [Numeric standards](repo://bulletins/TX/b-2019-02-prompt-payment.md#L215-L249)
-- [Texas HO-01-45, claims handling](repo://forms/HO/TX/HO-01-45/2022-01.md#L391-L407) [Appraisal and suit](repo://forms/HO/TX/HO-01-45/2022-01.md#L601-L617) [Appraisal authority](repo://forms/HO/TX/HO-01-45/2022-01.md#L779-L787)
-- [Water-loss handling guidance](repo://guidelines/claims/water-loss-handling.md#L13-L57) [Handling controls](repo://guidelines/claims/water-loss-handling.md#L59-L151)
-- [Superseded Mississippi HO-3 2018-09 edition notice](repo://forms/HO/MS/HO-3/2018-09.md#L1-L9)
+Where sources conflict, do not resolve the conflict through an unsupported claim note. Identify the controlling policy or state requirement, preserve the issue chronology, and obtain the required authority or legal direction.

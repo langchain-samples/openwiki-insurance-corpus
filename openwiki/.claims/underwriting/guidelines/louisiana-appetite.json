@@ -1,322 +1,174 @@
 {
   "schemaVersion": 1,
-  "pageVersion": "sha256:16cdc14845cd2e7c9979e884c81b4ed5d4a30f14eee7c454604338069357e815",
+  "pageVersion": "sha256:bdd685d4e0e5b87d820b7e592d6907e96161d107d9befd172caba767e5237eb8",
   "claims": [
     {
-      "id": "claim_bf4c4cd3560442a0bdbb04573088bc51",
-      "statement": "The Louisiana Homeowners Appetite Guide is internal underwriting guidance: it supports selection, referral, and declination but is not a policy, endorsement, binder, or coverage grant, and the insuring agreement and declarations establish the insurance offered.",
+      "id": "claim_4b2adbcd9c7e46cfad8ab174a5d45ce1",
+      "statement": "The Louisiana Homeowners Appetite Guide is internal underwriting guidance for selection, referral, and declination; it is not a policy, endorsement, binder, or coverage grant, and issued policy terms and declarations control coverage.",
       "evidence": [
         {
-          "resource": "repo://guidelines/appetite/la-homeowners.md#L13-L30",
-          "version": "repo-lines-v1:sha256:f2ea69005c8a07ee645e0ca8d1f76c993889ecd1b0295aca068ebc7cbeb7d71a:eyJzZWxlY3RlZExpbmVDb3VudCI6MTgsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImIxMjlmNDYzNDNkMDg2ZTk3NDIzOTA1ZTViMDUzNTUwMWFiZDhkZTU4Yjg2ZWE5OGEzZjc1YTQ2MGUxZGI5NGMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImQ5OWI5NjcxMmVkMzJlZjhjMjZhMjAzY2YxNmRhZDkzMDYwNGEwNDdmNmU5Y2M2ZjZkMjRhNWFmY2FkMDczZTgiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjZhM2NmNTE5MjM1NGY3MTYxNWFjNTEwMzRiM2U5N2MyMGVkYTk5NjQzZmNhZjViYmU2ZDQxYWQ1OWJkMTIxNjciLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImMxNTlkYWY2NzI4MjEyZWEzNmQwNzdkOGRlMTYyMmJlZWJlYzBhNGUyYjQ1ZWZhNTI5MmEwYzk2ZDVkZTM5MzUifQ"
+          "resource": "repo://guidelines/appetite/la-homeowners.md#L14-L28",
+          "version": "repo-lines-v1:sha256:f72b4a6e33d03b473fd1293b9374aff47232cc5676078e48437399566461be3d:eyJzZWxlY3RlZExpbmVDb3VudCI6MTUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjI1ZDc4ZDdhZTNmOTExMjQ4ZjEyZTNhYTBkOWM2NDI0Yjg1YzRhY2RhM2ZjOWQxNDEzNTcxODdiODZiMzFiNmQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjdkNWZhZjAyYTY3YjQxZTllNTBjYThjOWY2Yjg5NDU0NDRlNGE0ZDA5NTFlZWVlNDkwYTNiZGQzNzk5ZDRkYzgiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjVjMjBjMmNhZDZhMDA2Yjk1Y2UzNzhlYmI3NTk2YWQ3NzU1MjlmZGZhNWE4YWJmZGE0NjZiNDkxNzlkNjgzNzEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjRlYjBkOGU4ZmEzMWE5MjhmZWI4OTk3ODA2NWZkYzYyYjUwZDkyYWUzMWNjMmE0ODA4NTJmODgyYmMwYTFmYTMifQ"
+        },
+        {
+          "resource": "repo://manuals/underwriting/manual.md#L7-L48",
+          "version": "repo-lines-v1:sha256:24da10530a84a1d9629fabc0085fdafe77eb171a149ef8f88806ff67a48564bc:eyJzZWxlY3RlZExpbmVDb3VudCI6NDIsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImVlNTQ5MDdjNzkwYzgwZjQzNzcyNTEzZGZlNmU3NjM0ZDNkYTYwNDkxYzBjNTcxNDAzZTJhOWM4MGI1NTcxNWEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjdjOTE0MDg0OWY2MjdiZmM1ZjAzNDliOWVhODY0MTgzMWUwZTdmNmYzNmM0ODI3N2E1ODUwMjM3ZDUwZDNkNjkifQ"
         }
       ]
     },
     {
-      "id": "claim_2aa7e96db8ab4ab28b8d0878ab167637",
-      "statement": "Louisiana appetite uses a Coverage A range of $125,000 through $750,000, while the Louisiana state exception rule limits line-underwriter binding authority to $500,000 and requires review above that authority; the requested limit must not be reduced merely to avoid referral.",
+      "id": "claim_499a551b9081438ca33c96b99b6b5de3",
+      "statement": "Louisiana routine homeowners appetite requires Coverage A between $125,000 and $750,000 inclusive, subject to delegated authority and the separate state ceiling above which the risk is outside appetite.",
       "evidence": [
         {
           "resource": "repo://guidelines/appetite/la-homeowners.md#L111-L119",
           "version": "repo-lines-v1:sha256:e8a19c9954ac27191af7380f2d1c2dbc0cd0e283a5874015098cf7fbb6416656:eyJzZWxlY3RlZExpbmVDb3VudCI6OSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiODQyNjNjYzExMDMyMmEzOTA2NDRlZmE5ZGM3OTk2NmUyY2IxNGRmYWY0OTVlMDllZjRkM2M2Y2JhNTE3MWUyMiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZWY4ZWNmMjk2MzhiNjFlYmEzY2Q2YzAzZmFjMGZmODZjZGNkZThhOWIyMWM0ZmJmNGI1NDM0ODc2YzgyNWQ2NyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNjgzN2U0NzFmNDFhMzFkY2JjZmM0ZTMyYTNiMGU3NWJjMThiMmNhMmYyMjI0MjQ3YWM4ZjE0OThjNDBlN2IxNiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNDQzM2E0ZTdiZDYyNmQ5ODNjNzVjMDExOGVhNjJmN2E2ODVlMDhmZjY3MTk3MmEzNWZkZjFkM2Y2NzZiMGVlZSJ9"
         },
         {
-          "resource": "repo://guidelines/appetite/la-homeowners.md#L1375-L1393",
-          "version": "repo-lines-v1:sha256:f77e665881a120b7095cd56b38626bf69fdd36c66019f6fc882d2d4e1dde23e1:eyJzZWxlY3RlZExpbmVDb3VudCI6MTksImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjhkMTJmNGQ5ZTI5ZWMzNWQwY2FhMzRkODA0YzdkN2Q3OWRkNzZhNDc3OWZkOWU2YWY2N2EyYjI3MTIyNjNhODUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImY4OWRhZTVkZDQzZDIwZTJiOTBjM2NiOGJkNjdhNTY2MjU5ZDg0ZjZlYTliM2RjNTc1ZDUxYmRhM2M3NWYyNzYiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjM0ODAzMjdkNDIyMmMyMzkzNGI3MTRhYThhNzI4Y2NjYmJhMmZkZjZhZTcwYTEyZmY1Zjk5NDliZTQ2ZWExZmMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImJmMGRmMWE0NjM0MzM5NDQxZTYwMjdmN2Q3MTVmZmE4OWU3MjIyYmY2MmI4NmVlMmE1NmIzMjY1MTBlZGFhMzAifQ"
-        },
-        {
-          "resource": "repo://manuals/underwriting/manual.md#L7187-L7205",
-          "version": "repo-lines-v1:sha256:4ff25e8acb2b92086a6012a4245c81474786b38472c0425b83f5ecacc53dcc74:eyJzZWxlY3RlZExpbmVDb3VudCI6MTksImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImFjMDVmZTdiODMzNWY1MGU2YWYwNzAyNzE3MTM3Y2ZmNDg4MTIwYjI2ZDJmNGZiN2UzMDRlYTg4NWY5ZmRlZmQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjNlMjA4NWZlNGNjMWFlMGI2Y2MxODVkOTk4YjI3OWMyYjdkMGFkNzZlMjhmZjY1YTNjNzZhYTE0N2ZmNTA4YTAiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjBlY2M0OTczYjA0OTdhMGVlOWIwNWNmZDdkYThhYjFlOTFhNDI3OGNhOWRlN2VmMTc4NjdmMjgxNWE2ZjM2ZTUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjMwZTliNjg3ZDRlZWI4MGJmMGJmYTM5MDZlMTliNzc1NmU1NTJiYzA3OGMyYWRmNTA5M2E0YWFkYzI4N2MzMTIifQ"
+          "resource": "repo://manuals/underwriting/manual.md#L7187-L7207",
+          "version": "repo-lines-v1:sha256:3c2155bd3b441299e3eb70b5755590b9adb3aa828aa3fb71e6ca7039993138aa:eyJzZWxlY3RlZExpbmVDb3VudCI6MjEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImFjMDVmZTdiODMzNWY1MGU2YWYwNzAyNzE3MTM3Y2ZmNDg4MTIwYjI2ZDJmNGZiN2UzMDRlYTg4NWY5ZmRlZmQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQzYjI3ZmU1MzI5MGQ0N2FkMDUxMzE3MzQ3NjU3YmQxM2YwZmM4YWQwMjZhMzZmZTA1MDQwNTAzYTcyODJjYmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjBlY2M0OTczYjA0OTdhMGVlOWIwNWNmZDdkYThhYjFlOTFhNDI3OGNhOWRlN2VmMTc4NjdmMjgxNWE2ZjM2ZTUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImY1YmQyM2JjZWU1YjQ4YTY3MDk2YjJhOWM3ZGNlY2M1MWIyOTYyNGZhMTEwNjgwYjc4NzNhMDhlZmYxZGNlNTEifQ"
         }
       ]
     },
     {
-      "id": "claim_1926730e06c4422690907434372d46b5",
-      "statement": "Louisiana Rule 540 declines risks with roof age at or above 20 years and requires referral or evidence review for missing or conflicting roof age, unrepaired or deteriorated roofing, active leakage, incomplete repairs, and other material roof-condition defects.",
+      "id": "claim_6068b2785b154672bff6ecfa55c4c8f4",
+      "statement": "Louisiana treats a roof at or above 20 years as outside appetite and requires referral or decline for unresolved, deteriorated, actively leaking, structurally compromised, unassessed, or inadequately documented roof conditions, including incomplete or repeated patch repairs.",
       "evidence": [
         {
-          "resource": "repo://guidelines/appetite/la-homeowners.md#L400-L517",
-          "version": "repo-lines-v1:sha256:fb46be034571c056f7a4d27fbf2ff6fec8219047c8aafe30274a3b8abadd6099:eyJzZWxlY3RlZExpbmVDb3VudCI6MTE4LCJmaXJzdFNlbGVjdGVkTGluZUhhc2giOiJhZjMwZGY5OTIzOWQ0ZDRjOWYwMWYyMGMxYTE3ZDk2ZWI3NWIxNzJjYjNmMmZhMzAwNmM0MWIyZTY1OTVjMmM1IiwibGFzdFNlbGVjdGVkTGluZUhhc2giOiJhM2M1MDMwOWFjMjAxMTU1OWJiOTM2ZDJlNTEwYzAzMWUzNzlhYjIyZWE5YTBmNDdjMmQxM2ZjNzdlZjZjOTQxIiwicHJlY2VkaW5nQ29udGV4dExpbmVDb3VudCI6MywicHJlY2VkaW5nQ29udGV4dEhhc2giOiIwZmM2MmZlMDczMzQyNTBjMzBkODkwNzc4M2M5NTVmYmM4NmJkYWU1MzE4NDkxMzYyZWQ0ZTM2MTMwNjk0YTk3IiwiZm9sbG93aW5nQ29udGV4dExpbmVDb3VudCI6MywiZm9sbG93aW5nQ29udGV4dEhhc2giOiIxMTNhMjdmYWEwZmYzMGU0MjFiMTRhYTY5NDIzMWRmYTg5Y2Q4NzUwNzkzNjRkOTRlYmQ1OTIwZDI2MjhlNzY2In0"
+          "resource": "repo://guidelines/appetite/la-homeowners.md#L401-L443",
+          "version": "repo-lines-v1:sha256:7514c4a4a590f60a135c246343c3c3dcd6fd187172ad63daaa137f72d9f6433c:eyJzZWxlY3RlZExpbmVDb3VudCI6NDMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQ3Yjc0ZGUwNjgwM2U2YTFjZTI5YmZiZDFmYWFkMGZmYmFjMzRiMDFmYzNmYmM4ODA3NzI3MjMzOTE4YWQ0OWMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjVmNTM0MjkyMjgyZGZlZjgxZTljMjMzYjE5YTY3MGUwMTk2ZWNkZmI5Y2Y2Yzk4M2E1ZjhjYjE2NzY0MjhjOTEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImI2MGQ4ODgyOTg5NjJhZGY2NmEzYTIwYjM5Y2MzNmU1MWUwZTU0OGNjZTM2NjYwN2U0NDNjNmNkZmEwMDZmZmQifQ"
         },
         {
-          "resource": "repo://manuals/underwriting/manual.md#L7187-L7193",
-          "version": "repo-lines-v1:sha256:bf8760ac9c37106780168843f8310581e404b381087786fb69ea4556001d7481:eyJzZWxlY3RlZExpbmVDb3VudCI6NywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYWMwNWZlN2I4MzM1ZjUwZTZhZjA3MDI3MTcxMzdjZmY0ODgxMjBiMjZkMmY0ZmI3ZTMwNGVhODg1ZjlmZGVmZCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiOWUxZTE5ZjA1YWZlMGViMjQ2NTU2YjFlMWNhZjkyMWFjZjJjYzMxM2MyMjEyN2QzMWFlNzc5MzcwYmFlNTExYSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMGVjYzQ5NzNiMDQ5N2EwZWU5YjA1Y2ZkN2RhOGFiMWU5MWE0Mjc4Y2E5ZGU3ZWYxNzg2N2YyODE1YTZmMzZlNSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMzY1ZWEzNWZjNTllNGEyMTczZDFjY2I1MDFjODZjNTM1M2MwOGFiNGU5YWZiZjUyYzFjYTg0YjEyOGYyMDM1MSJ9"
+          "resource": "repo://guidelines/appetite/la-homeowners.md#L444-L506",
+          "version": "repo-lines-v1:sha256:b51ec94c0833b07a6dffed6b6b87aafbdc3d247d49013a12fb7706bdbad82da0:eyJzZWxlY3RlZExpbmVDb3VudCI6NjMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImVhYzFiOWY0NjE3NjgwOGYzNTVkOTFlNTc0MDA4ZjdjNGI5MzY4Zjk4OTM2NmM3NDEyNWEzYTZiMDQwZjQ1YzIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImEzZmRkNjQ3YjM5N2IzZTQzMGM0NGNmZmZmNjFiMjNjZGZmMGQwOGVjMmY5NjI4Zjc4NzAzYzkzYjM1ZTVkOTYiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjhlNWZiMzA0NDZkYmY5NWZlZDAzZDcxYmNmYmMxZGM4YjQ4MDYzMTg4NGM3M2IxZTcyODc4MDRhNjIwZmQzMWIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImU1NGJiZDlhYzlhNzUwZGE4NWJmMjg0NDM4N2IxZThmMTBiNjIwNGQxMmY4ZWE3OTBiZWQxZGM4MDg3MTAzZGUifQ"
         },
         {
-          "resource": "repo://manuals/underwriting/manual.md#L7207-L7223",
-          "version": "repo-lines-v1:sha256:c866d5e7bf03c02824ec5554283f3c50b29f3b89938686f2b8eca3bc777ec098:eyJzZWxlY3RlZExpbmVDb3VudCI6MTcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQzYjI3ZmU1MzI5MGQ0N2FkMDUxMzE3MzQ3NjU3YmQxM2YwZmM4YWQwMjZhMzZmZTA1MDQwNTAzYTcyODJjYmIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijk4NWUxYTMzODRiMThmNzhlMDliZDEzYzJlODIxYmIyYTdmMTdlMTdhOGE2NDk0NzFiYjZmZDMwYWU2NDllMDUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjA5MTQ5YTNmNDMwNjVlYjg0MjBkMTNjZWQ2OTAwN2QzNTU2YWE4NDRkOWRiNThjM2E3NTc4OTk0MjJhMzZkMzciLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjQ0NzMyMTQ4YmJmN2RlOGUyYWQyNjM1OGIyZWE2ZTU0Zjk0MmUxMjIyOTgwNjZhN2QzY2ZmZGE3NDU0OGNmODgifQ"
+          "resource": "repo://manuals/underwriting/manual.md#L7187-L7255",
+          "version": "repo-lines-v1:sha256:aa17fd2f23648ae5348e4d9b716e54fc648c57e63b90da9fdc6c79056f84859a:eyJzZWxlY3RlZExpbmVDb3VudCI6NjksImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImFjMDVmZTdiODMzNWY1MGU2YWYwNzAyNzE3MTM3Y2ZmNDg4MTIwYjI2ZDJmNGZiN2UzMDRlYTg4NWY5ZmRlZmQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjE2NDRhZGU1NmEyMzI0NDhkYzEzNjRmNGU5MTYwMzMxZDI3NjIxMmQxOGVkZDE4YWVmNjNjZjUzYjBlYjY5NTAiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjBlY2M0OTczYjA0OTdhMGVlOWIwNWNmZDdkYThhYjFlOTFhNDI3OGNhOWRlN2VmMTc4NjdmMjgxNWE2ZjM2ZTUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjZlMThjOTk0ZWE5ODMzMTRjMjEyMjg0ZTg0YjZkZGI2NDk4ZDJmZDA2YmFkNGI3YWQzN2RmMzUxNmMxMzNkMjIifQ"
         }
       ]
     },
     {
-      "id": "claim_eb70fcfdbe7c47cfa893c1df12e550bd",
-      "statement": "Louisiana homeowners underwriting requires a wind-mitigation inspection before binding when Coverage A exceeds $500,000 and does not treat an unavailable inspection as satisfactory mitigation evidence.",
+      "id": "claim_a8f0458b93ea4ed0b39cf07e792669de",
+      "statement": "A Louisiana homeowners risk with Coverage A above $500,000 requires a wind-mitigation inspection before terms are offered; unavailable inspection evidence cannot substantiate mitigation features.",
       "evidence": [
         {
-          "resource": "repo://guidelines/appetite/la-homeowners.md#L612-L643",
-          "version": "repo-lines-v1:sha256:4dde941811f9d4c8646dad59cbbe0576185324ee698105f20f1232d1f09ed7fc:eyJzZWxlY3RlZExpbmVDb3VudCI6MzIsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImM1MjYwNGVlMDEyMThjNGUwZTMwNDBlNjFjYzM0NGVhNzdiYTJiYjc4Njk5MTM0NjRjN2ViYTcxODcwMjcyYWYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijc3ZDE2N2NlNmM0ZTZiNzJjOTlmZDhjM2MxM2FkYzA3ODdkODNkNTFmNzc2ZDkxMzJmMDBkMzkzMDI5MDI3NjkiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImFiOWFjNzNhMDc4MDExNjVlZDQ2YzA1NGE0ZTE4YzYxZTY4MDNkOGEwYzAzYjRlODQzODQyZjQwNGI3OTZmNjQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImYxN2Y3OTMzYzkxOWUwNGVmZGI0YmRlZDAxMTE1NGVhNWRmYmZiNjAxNWE3ODkzMTNjYWFmYjllZWIwMTViNTAifQ"
+          "resource": "repo://guidelines/appetite/la-homeowners.md#L613-L649",
+          "version": "repo-lines-v1:sha256:8573faccc7ef56ca8046a51dc811148b9100f0c5b437604924093cba9fb8da2a:eyJzZWxlY3RlZExpbmVDb3VudCI6MzcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjdhNjg5MGNlODE4YmZlODI1ZDc2MzFkYWQ0ZGVkZjc3NWRmYWI0MWQ1M2EwMjMxNDQyYzNkYTkzYTMzNDJmMWUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjM1NDdhMmFkZDZkOGNmOGFiMDk2Njc0ZjNjOWIwOGI5NjM5ODAzNWM2MWU2ODc3MGY0NjljNGE4ZGE0ZjExYzgiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjUzMGRkMWQ2ODk2OTA4MDU2NzY1ZjM0NWQ3YzE5ZTJiNjViMTliNTk2ZWViNzNiNzkxODhiYThhN2U4Y2IzNzIifQ"
         }
       ]
     },
     {
-      "id": "claim_8c016b20b2a34a61817c7b159e6352dd",
-      "statement": "When HO 01 17 is attached and applicable, its contractual windstorm-and-hail deductible applies to covered direct physical loss caused by windstorm or hail, has a 2% to 5% range, applies before payment, and uses its own mixed-cause and occurrence rules; those contract mechanics are distinct from internal appetite controls.",
+      "id": "claim_f9b3510ed9d443d28b4c64a61f00fb40",
+      "statement": "The Louisiana HO 01 17 endorsement applies a 2% to 5% windstorm-and-hail deductible to covered direct physical loss when windstorm or hail contributes directly, including qualifying wind-driven rain, without creating coverage otherwise excluded by the policy.",
       "evidence": [
         {
-          "resource": "repo://forms/HO/LA/HO-01-17/2020-09.md#L59-L99",
-          "version": "repo-lines-v1:sha256:430d2b95ca15322532ce2e752be8937626d2fd03d6a8e4dc801145b4a6233500:eyJzZWxlY3RlZExpbmVDb3VudCI6NDEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjExYWVhYTc5ZmE2OTFlNWJlYTA0YjYzNWQ3MDI5MTBhNzllYTY4NGQxOWNhNWQxMmI4ODQzMzVjYzRmZmI0ZDciLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjljNmZjODllMjZjMTQ4NjQ3Mjk4NGIyOWIwY2I3MjljMWRhMmRkNjI4NTVmODM2MDZhMGJjODk4M2FhMzgzNTYiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImFhZDg3MmU4MGE2NmI4Nzk4MTFlNTFhNDFmYTQ5ZTJiZDQ2ZTdhYmM4OWVkYzExNTVmOGYwYTA2ZjZlMzg1YTUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjVhOTQ5ODRiODZlNDIyNGNjMzc4Yjc2M2I1ZjliMDRkNTNiMTA1ZGUyN2E5MjYxZDQ4NmIxMGMzODVkYzkzNTQifQ"
-        },
-        {
-          "resource": "repo://guidelines/appetite/la-homeowners.md#L645-L671",
-          "version": "repo-lines-v1:sha256:35cbe583f66e4a3dea7315ad34312e8b5bef3c3045ae0a23858f918c2c4c3796:eyJzZWxlY3RlZExpbmVDb3VudCI6MjcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAwZDQyMDkyODA1MDlmNzE3OTU2YTliZjhiNDM1MjU3ZjQ1OWFhNWEyOWMyNTY3MmNiZDNiMWYzOTExZDI1Y2EiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImViYjFkY2Y5ZWQ5YzVhZDUxMjg4NWNjNjkxNjIzOWVjNjg0YWQ4MjE4Y2ZlMzEyMWVhMDZmZmJmODdlYjU5NzciLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjI1ZDFjN2MzM2YyZWVmOWM2ZGVkZDU3ZGYzOTBkNTJiMzA3YTcwZjE1N2EwMzZjZWZjMDQ1OTU3YjQ2Y2Q0YTEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImI2YWE2MjA5OTY5MGE5NDQ2ZjNmNDE4NTNhMDEwOTQ4NzhkOTZhYmFmZDA4ZTY1YzYxMmJjYmEwYzVlNDE5MjUifQ"
-        },
-        {
-          "resource": "repo://guidelines/appetite/la-homeowners.md#L699-L759",
-          "version": "repo-lines-v1:sha256:09d86648189d05af3d82e2a00ede69247fdea5b9a12810195330d7ced8f49fe7:eyJzZWxlY3RlZExpbmVDb3VudCI6NjEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImI5OGU3ZjJhMmNkOWQ0NGMxZmE4ZDQyZDI0ZmI3MGY1NjM2N2ViNzI3YjRjYzY1MDVlM2VhOGNhZWNjYmE5MjYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImJhNDFlNmNjYmViNWM4OWJiNTQ2ZTJiMDU3Mjg5ZWExZTFiNjQ0YzEyMzI1N2RmNDZiMDY0MGZhMWU4YjQ3OGUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjkzMjFlMDJhZjkzMTE4MjUxNTMwMTY5ODhkZGRlMmY4NDg0YmEwNzQyZWY1N2RlNzM2ZDNhMDQ5ZTczMjllNTQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjY0ZmQ4MjliNjE0Zjg1ODlhMjk4YWY3NDFjZTJiNDU0N2QzMWQ5ZWJiMDhhNmNlMmI0NjVlZDExODk4ZDlkZDEifQ"
+          "resource": "repo://forms/HO/LA/HO-01-17/2020-09.md#L23-L79",
+          "version": "repo-lines-v1:sha256:ad9fea3489c51dd12b735c8cf56151b353355752435ac3baaa6ed0f4643238d3:eyJzZWxlY3RlZExpbmVDb3VudCI6NTcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImRmMDgxZThjMjM3MDRjMTQwODY2NWRlZGFkNGZhOTMxODM3Yjc1MGUxY2JkNDU5MGM0Mjg5ZTA5YmEwNTVlNjUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImU1NzRlYWJkNzQzYTYxYjFhNTA4MzA3NTY5OWU1MzY4ZTM2MTc5NzhjMGQzOTI3YWU1ZTc0MWE1ODk4NzZmNjkiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjJhZDhmMGZhM2I2ZWU3N2NlNWIyZTc4MTRhZjM0MDg1ZWUxOWQzMDIyMWVmZTg4NTI0ODA1ZDkxZGEzMGI2NzMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjRjYzY0OTcxYjVjZjQ3NTA5NDgwZTY4NDlhNzZkMzk0ZmJjY2Q3ZTRhMDkzYTljMjRmMDdkNDRmN2ZkNTI5OTUifQ"
         }
       ]
     },
     {
-      "id": "claim_8038879b88c44170bd9855b430ff40f8",
-      "statement": "LDI-2020-07 governs affected Louisiana personal-residential business issued, delivered, renewed, or modified on or after July 15, 2020 for hurricane-deductible and named-storm disclosure and administration, while LDI-2012-05 remains relevant to policies written under its earlier edition and did not prescribe the later fixed 72-hour named-storm period.",
+      "id": "claim_4e582f5b56784b1d84c64d056bab1428",
+      "statement": "Louisiana hurricane or windstorm deductible administration requires disclosure before binding when applicable, renewal disclosure when the deductible continues or changes, and at least 30 days' advance written notice before an increased windstorm deductible takes effect.",
       "evidence": [
         {
-          "resource": "repo://bulletins/LA/ldi-2012-05-hurricane-deductible.md#L1-L9",
-          "version": "repo-lines-v1:sha256:2716db2be795befbccd6efeda925e273fa5d4be9190913939c6d6b06318f8392:eyJzZWxlY3RlZExpbmVDb3VudCI6OSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZjUyZDcxMTEwM2Q1MGE0Mzc4MzBjNmZiY2QwNGZiNGJhYjQ5YTBmODJmNmQyNmQxYzc5MWM2ZTg0ODhkZDA5MCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZDU1NDNjYWU2OTY3YTFiNDE3ZGJjMTlhNTliNjA0MmJmNWQzYTdkYWJiNjlmM2QwZDkzMTdlZDZkMDQyMmQ3YyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjAsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNmEzY2Y1MTkyMzU0ZjcxNjE1YWM1MTAzNGIzZTk3YzIwZWRhOTk2NDNmY2FmNWJiZTZkNDFhZDU5YmQxMjE2NyJ9"
+          "resource": "repo://bulletins/LA/ldi-2020-07-hurricane-deductible.md#L232-L247",
+          "version": "repo-lines-v1:sha256:1b8d0fcdcedf8492cbde88c36eb64849fdfcb2fae3042db37e7cf14c7d4b0085:eyJzZWxlY3RlZExpbmVDb3VudCI6MTYsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjYwYWUwODBjZGE2ZThiMTc0ZDY1Y2NlZTc3NTdjOGE1NTExNGIzNjRkNzExNDFkMjQwNDFlOWYzMWJlMWY1Y2IiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImIyNzBiYTllYjczNzQwMGQ5NGE0YzQ3NDQwNmRlNTk0Mzk0MmIyNTQwZjMwM2RhNDA2ZDFhYzA1YzRhNTlmMDciLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImFkMGUxNzI2ZDM3NWU5ZWRhOGExYjBkY2MyNmUzZjhhNjQ3MDdjNDE0YzU0Zjg4NDJiMDdjNmIzMDA3MDM2ZmYifQ"
         },
         {
-          "resource": "repo://bulletins/LA/ldi-2012-05-hurricane-deductible.md#L55-L65",
-          "version": "repo-lines-v1:sha256:5b3fcc3ebc36685db349d49befdedb7b7355f095d40e30956347b5fffdb7af2b:eyJzZWxlY3RlZExpbmVDb3VudCI6MTEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijg4YTU2NGYyZWRmMTQ0ZWNkZTE5MDgyMGE5NTQ3NDRmNjU3OTM0ZjkzMzM1YzA4ZjUzNTVlM2I0NGVjOTc3MGUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImZkODJjYzYyMmQwMGFkYWI5Y2FhNmNlYTlkMDE3NTdmMmZmMTU4MDNkYzBmZDAzY2UxNTgwYWMyMDQyYzdmNzEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjNhYjQ3MjNhNzA3NGM3ZDQ5MTFiM2IyNTZkZTYzNzUzMzBkZmE3NmRiNGY4NDc3ZmQ0NWE5MWZiYTc5NWI3MmIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImIxY2FmNTQ4OTY4OWI5MGJmMTY0OTZlNmIxM2Y5YjZlZGE1MmVmYzcwNmIyNWU4ZjJiNzQ2MGNhY2Q5YzBiMGMifQ"
-        },
-        {
-          "resource": "repo://bulletins/LA/ldi-2020-07-hurricane-deductible.md#L51-L63",
-          "version": "repo-lines-v1:sha256:1cb58c866c40236d9cf086cd1117b7d4f8f3c5e551388f1fdf903bda4d3afd69:eyJzZWxlY3RlZExpbmVDb3VudCI6MTMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImQyYzllYjIyNWFjY2JlZmVkMGU4MDMwN2E5NThlMjA0YzliZDAyNDQ1NWI4N2VkNzIxZTFmMjc4ZDFlMjNjZTEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImU4NGVmNTU4YTY5YzQ1OTBlOTU3YTcyNDNlNjE3YmQ5NmI2YTJhOGQzMTZkOWUzMmU3NjA3ZjM4ZjU4NTI3M2QiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjIyYmQ3MGM0ZTEwZjdiNzgyZjY5MzJjMzZmZTE5YjkyMTQzMmIzNThjOTRjNTU2MmY2NmY4NWU0YTA0M2Q2ZDQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6Ijg2YmQ1NWY3NzNjZTBmMDMyMTZlMmY2MTZlMzNmYjVkMzdjZDIxYjIyNzcxNGJkMjM4MmM3YjM3ZWY1OWZkMTQifQ"
+          "resource": "repo://bulletins/LA/ldi-2020-07-hurricane-deductible.md#L75-L91",
+          "version": "repo-lines-v1:sha256:34c77b12d8ca2249c28ca48a4261aeb145d459526007f413d34e2581f8ffac1f:eyJzZWxlY3RlZExpbmVDb3VudCI6MTcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjczZjk3OGI1MWY2MTM3ODY3YTNlYjJmZGYwZjI0MzQ1M2M2MmMxZjI2ZWQzMzdlYWUzZjg1OTZiMGJjYjY2NTYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjdkZDdmOGM4ZDA4NDA5Yjc3ZDNiNjViMTA1NGVlM2VlZTY1MTBhYjhhZmRmYWM5MjFhNzQxZmM0YjE4MmJkOTMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjVhNjVkZTNjNTg5YmIwMjI0NDU5NDg5MDFlYmVhYzNlNDBmNjFjY2Q4MjFjNmY0YWZjMDRjMDMyODJlOTk2YmUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUxYjQzODMzNWM5ODY0MmFlZjM1YTU3MDEwYmViNzlhNWE1YjQ0YzQzNWFhZDRkZGQ5ZGNlODE3ZGY3OWFkMDYifQ"
         }
       ]
     },
     {
-      "id": "claim_ec9811533c66483fae85b2788d9f12a2",
-      "statement": "Under HO 01 17, the contractual Named Storm Period begins when the named-storm designation takes effect and continues for 72 hours after it ends; loss timing is determined from the facts and is not established solely by the discovery date or the storm name.",
+      "id": "claim_82c02833e1f24892bf974971c6cbaef7",
+      "statement": "Louisiana water-backup handling requires reporting a claimed water-backup loss within 60 days, distinguishing sewer or drain backup from exterior water entry and unrelated causes, and referring repeated or mixed-source conditions for additional review.",
       "evidence": [
         {
-          "resource": "repo://forms/HO/LA/HO-01-17/2020-09.md#L261-L273",
-          "version": "repo-lines-v1:sha256:ace09fd5b355dc30865b53a021970b0746590f254d82dc759979b898feee6bfa:eyJzZWxlY3RlZExpbmVDb3VudCI6MTMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjM4OTczNDMxODQwMzczZmUyOWY1NWJlN2M2OWJmZGNkOTJkOWI2NjkwZTk3MjBiODg3MzNhY2MyMGI2YWI3OWYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImJhOTY3ZjNiYTFjODVmYjIyMWJjZWQyMzY2ZDcxMjU4ZDg1MGU3YTZkZDVlNWQyNTMxNzdjNGVhMGYzMGI3YzYiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjI1MzU2YWRiNDllYjU4Yjc1ZDU2NjAyOTk2ZWU1ZmUzM2Q4M2U4NGE0NmIyOWIyOWExYWZiNTZlYTM0Yjc2ZDciLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjJlYzgxNDE0ODc2NTY2NDA0MGNiYmRlOTQ1MmE5YmFhZmNhNjA2Yjc0ZGYyMTBiNjU3MjJmMTIzNDUxYzJjZWIifQ"
+          "resource": "repo://guidelines/appetite/la-homeowners.md#L762-L834",
+          "version": "repo-lines-v1:sha256:be256fe53855ef6cb1279f00aaa5071f1d5edf00d741f8ee308305d5d79086a7:eyJzZWxlY3RlZExpbmVDb3VudCI6NzMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjdkNGU1MjUzNTdlNTBlNWRlZGZiMTczMTA5MmRmODk3ZDVkY2QzNzdkMmZmNDQwNzY0ODhkYWM4ZmJkYzJkZGMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjM1OWFkODg3MDUxYjQ2ZTA2NjViMGE1NzA1YjhmNjY4MjA5MTIzZmU4OWNjYmE1ODc3ODcxYWI0NzE5MThjNTgiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjIzMTU2Mzc4MDAyY2FiYTU0M2M4NTgwZTc2MzIxZDM3MmM3NjliNDkzZTRmNDg5M2NiNmExMTFjYTgxOTlmYzUifQ"
+        },
+        {
+          "resource": "repo://guidelines/appetite/la-homeowners.md#L789-L902",
+          "version": "repo-lines-v1:sha256:80d067d379dcd0d38d2ea9988219cb3d2dbfa96e95c1783e7364a5f7d121dc9c:eyJzZWxlY3RlZExpbmVDb3VudCI6MTE0LCJmaXJzdFNlbGVjdGVkTGluZUhhc2giOiIyMTJhZjJjY2JiY2YzOTJlYWM3ZTE3Y2U3OWZmYzU5MzgzNmQyZmU2MGQyNTM4MzEyMTdiMzcxY2MxZmFjZjZiIiwibGFzdFNlbGVjdGVkTGluZUhhc2giOiJhNzQ4YTkzMjk4ZmI0MjhlNTdmNDYzMTk2ZGYwMzE4YzlmNjk3YjRiNGM0YjBkYmUzNzc1YjNhYTA5ODUyNDE0IiwicHJlY2VkaW5nQ29udGV4dExpbmVDb3VudCI6MywicHJlY2VkaW5nQ29udGV4dEhhc2giOiJiMzM5YWUzYWNkMTk1NmVmYjRhMjI3MTY3OTExYWRlYjE5NTdhMGZmZjFjNTc4NTA4MGE0YTY5ZDZiNjM0ZGNiIiwiZm9sbG93aW5nQ29udGV4dExpbmVDb3VudCI6MywiZm9sbG93aW5nQ29udGV4dEhhc2giOiJkNDRlY2FkYWQwOWNkZWQ5NDAxZGNmNDRjZWNmNmMxMDYyMjVmOWFkNmZmZTM4OTc3NGNlM2ExYWI3ZGYxNGNmIn0"
+        },
+        {
+          "resource": "repo://guidelines/appetite/la-homeowners.md#L903-L963",
+          "version": "repo-lines-v1:sha256:47fd7ed0954e201ef31509c3e562b8f0feaa10a78cc4b2b54df7500b4dd5bc88:eyJzZWxlY3RlZExpbmVDb3VudCI6NjEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjA5MGE1NGYwOTE2NzgxYTkzODJlMDU5ZjA2NTM0Nzk1MzgwY2VkZWQ0OTczMWQ5OWNjYTUwY2E2N2YyM2E2MzciLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijk5YzA0YTMwNzUxMmRlMzRkNzE4ZmI3MTExMDU1OTVkNWUwZmRhMjQ2NmQ1YTBkZGJiYjUzNTllYWRmY2UzMzIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjgyZWJlY2YxNTY1NTEwMWRkZmI1Njk0YTQzYzc2ODU3ODE2NWUxOWRiNjhhOGQwNzJjOTcyNDk1MGU5OTM3ZTQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjQxZWJjZTBkYjk0Y2NiNGNlZGI5NmEyODA2ZTVkZmI2NzFlMzhlMTNkMDdlNTA4NjFkOTdlYTZhZTAwNGE3NmMifQ"
         }
       ]
     },
     {
-      "id": "claim_da89fe26e8b844b8a3c3dde7140d8ff9",
-      "statement": "Louisiana storm-deductible increases require at least 30 days of advance written notice under both LDI-2020-07 and HO 01 17, and the endorsement applies a deductible change prospectively rather than to a loss that began before its effective date.",
+      "id": "claim_dd02b94e04df486894f6a95a4a0912fc",
+      "statement": "Before binding, Louisiana underwriting must obtain available prior-loss information and refer an account with two paid property claims within the prior five years; an open claim at the insured location also requires underwriting approval before binding.",
       "evidence": [
         {
-          "resource": "repo://bulletins/LA/ldi-2020-07-hurricane-deductible.md#L187-L197",
-          "version": "repo-lines-v1:sha256:7b4cdf43a4c7c8f7c65d49ed60dab2d701ea236e3153afa0ae790a306937d5be:eyJzZWxlY3RlZExpbmVDb3VudCI6MTEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImEzODc0YmI4YzRjMTM5ZGYxZDdiZTU5MjAzNzdkNjRjNjIxODE2NGNjNjAzNjMzMzRiOTFiOWZjYzkxN2M2ODciLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImU3OWU5ZWUwYzNiNzZjNDViYzc2MGExZDlhZWNhMGYwZDU2ZDllYzg3YjNjNjhiNTYwYmFlNzBiNTIzODI3YjAiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjI2YzE5Yjg4NTE0M2Y0ZDc3OTVkZWQzMjdmNmJjNDU5NDI3ODJmZDJmZGIyM2Y4NTlmYjhiYjQ5ODNmNTE0OTMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImNiODQ3NWRmMzUwOTE1NTRlMmZkYTg1OTc3NzY5YTc2NzAyNTZjM2M3ZDk3MjFlNDYwMzdjYTBhNThjMjM1OWEifQ"
+          "resource": "repo://guidelines/appetite/la-homeowners.md#L1053-L1088",
+          "version": "repo-lines-v1:sha256:609489242b3c9df9cef0f75dc14464ce1fc1a99ea9060eeb945d9f65ba5fe528:eyJzZWxlY3RlZExpbmVDb3VudCI6MzYsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImY2N2JmNjk1MmY4ZDA0MDU4NTNkODdiODA0OTMxNzcwM2NlN2Y4MGZhMzBhYmE1YmRhZjIwMGUwNjA5M2I4ZjMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6Ijk4OTc4OTFmOTM2OTJlOWU2MTFkNDE4NThmNmNlYzYwZjhmOTg5OWI2MGI3OTQ0NDEwYmIxNGMzOTFiNTU1MDEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjE5ZTk4YWE5OGJkZTVmNzEyMWZlMWM0NzNhYWUzMzEzZTZjMDQ4M2RlOTM1NThlMDVhNmM2NGVkYzJmNzFhNTYifQ"
         },
         {
-          "resource": "repo://forms/HO/LA/HO-01-17/2020-09.md#L211-L235",
-          "version": "repo-lines-v1:sha256:9c19d0400fa2419f7c666d08f60e28c61e656ec1dd2f8673249ba8869bcb6868:eyJzZWxlY3RlZExpbmVDb3VudCI6MjUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImNjMzU0MjM2NTljNTk5NGIyMDE2MDg3ZGQ3ZjE1NGY1YmJiODgzNjYzMmMwOTEyZGJiOWVkMWU3ZjIzYzcxYjQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjBjMDdiMmJhMDNlYzE5ZTQyYjg0ZmJmY2Q4Zjk5YzIwZmU4YTcwNDAzOTZhNTY0NDZkZjY1YWUwMjE3YWUyNmQiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjYwNzQ4NjNlYTY2ZWEwMWI5MmE1ZGQ1ZDdjN2Q2MjMzMDJhNWQ4MzFlNGI0YTUyOTU4ODA2NjFhM2JmNjBkMWUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImExZGRiZDQ5MGFkY2VlNjE5NTAyYmY3ODBjMjY4OWFiOGVkZjU0YTAyMTYyMWE4NTQzMzc5MjA4N2YwYWJkMTEifQ"
+          "resource": "repo://guidelines/appetite/la-homeowners.md#L966-L1016",
+          "version": "repo-lines-v1:sha256:831cd52eaab92db4bf7fdf56c6e8fb52f26027400208bc4563f52588ab060fa5:eyJzZWxlY3RlZExpbmVDb3VudCI6NTEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImUwNGQ4ZjgzZGY2OWJlOTIxYzMyZjNhYTEzMTcyYzZkNjcxNGY4YmY0ZmU3OGRhZTQ4ZTAwNWZjNjg0OTE0NjkiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImNmZWIwNTM0ZGNmY2VhOGMwZTJiMWMyNmFlNDU2ZWVmMzYzN2ZmMzM1MDQ5ZjFiZDY2NjQ3ZTRlYzhjNDc5ZjQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjllMmIxY2Y3NzZiNmRjOWI1NDE5Mzg2MGQ2ODgzNWI2YWE2YmRiOWViMzNhZDcyODRjNGJlMjdiZjlmOTY2OTAifQ"
         }
       ]
     },
     {
-      "id": "claim_438abbf09fb542a182a5a27d62b2c2a6",
-      "statement": "Louisiana internal water controls refer active intrusion, unresolved moisture, adverse drainage, deteriorated plumbing, unsupported repairs, recurring similar water losses, and backup or sump-overflow histories; Manual Rule 220 requires referral for requested water-backup limits above $25,000 and does not itself set the contractual coverage limit or deductible.",
+      "id": "claim_db66586a84ac46d6859beb0b46283754",
+      "statement": "The Louisiana line underwriter's Coverage A authority is $500,000; requests above that amount must be referred, may not be reduced solely to avoid referral, and may proceed only after documented approval addresses the requested terms and conditions.",
       "evidence": [
         {
-          "resource": "repo://manuals/underwriting/manual.md#L2603-L2729",
-          "version": "repo-lines-v1:sha256:a92e66204ed37b479f1b65a5c67daf2bd03fd71590da36734cc5d37b75ccfd61:eyJzZWxlY3RlZExpbmVDb3VudCI6MTI3LCJmaXJzdFNlbGVjdGVkTGluZUhhc2giOiI2NjdiYzUwMTg2OTI4YWFmNzcwM2NkNDVjZmIwNGQxOGNkOGFlZTUzMjQwOWM4ZmI3NzhiYmE3ZTE3YWY2NWM4IiwibGFzdFNlbGVjdGVkTGluZUhhc2giOiJhYWY0OGQ3NTg1NTExMzExZjZlOWFiY2NhMzNlMzhhNGZmMGZhZmQ2MWE1MTMzZjQ3OGQ0MjA4Y2JkMGY0NGQyIiwicHJlY2VkaW5nQ29udGV4dExpbmVDb3VudCI6MywicHJlY2VkaW5nQ29udGV4dEhhc2giOiJkOGM2N2IyYmIxNDU2MzA2N2I1ODQ1YWFkMDg1NTAzYWE4ZjhhZjEyMmM5YWMyMWIxYTU5YTNmNTZmY2Y2MWViIiwiZm9sbG93aW5nQ29udGV4dExpbmVDb3VudCI6MywiZm9sbG93aW5nQ29udGV4dEhhc2giOiJiYWFiMmZhZWQxN2VjY2M2MzQ2NDE3N2RjYTMyNzMwM2I5NTQ0NDAwNzBiOTg4OWRmMWRhZDM5ZGFhMjc4Yjg4In0"
+          "resource": "repo://guidelines/appetite/la-homeowners.md#L1376-L1421",
+          "version": "repo-lines-v1:sha256:18e15121b99bd3c69941ed707d713b6f98816914e7e85841e45afcd4a6e985f2:eyJzZWxlY3RlZExpbmVDb3VudCI6NDYsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImNlYmUwZGQwODVkODY4YTJlMDA0M2I1ZGVhMDMwMGQ0YjA5M2JmYzBjZDc4OGFlN2VhZjZkOWZkM2NhZDcwY2UiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImYxMTViNjRkM2Q1NmE2YzgzMjM1Y2Y5NzBjMTlhMmUzZTE1NjhhNDQ1YWQzYmNjZjQ1YmZkZTcwYjNmYTkwZTAiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjQ4YmFiMmM2NmQ0MTM1ZjZkOTMxZTQ3YzIwMmIyYjkxODFiYzE5ZTdmMDY4YTFjMDUwZTZiZmIxYmMxMjIxMmYifQ"
         },
         {
-          "resource": "repo://manuals/underwriting/manual.md#L2731-L2747",
-          "version": "repo-lines-v1:sha256:d7d4b8ec8fab03a102af79a2defc7d50dcce3dbdef66667d0f3091b3eb4f4ada:eyJzZWxlY3RlZExpbmVDb3VudCI6MTcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImYzMjMyODIwNjFhMGI1NGFhNTJmODc5ZWI3NWU4NWViMmFiMDg2NTlkOWM1MGZjNjRmNjNiYTViODNkNDEzY2UiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImQ1OGY3NGMzOTdhMzBiNDA3MWQwZjhkNzVkZWM4NzEzOTczYzkwMTZjNTRiYjMyY2M0YzQ1YjNlYTAxZjg4NWUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjYwNGY1ZThkOWQ4YzIzNzg2NmJmNzg4MzQyOGY4MTFhYTc0MzUwZDA2Njg4ZjZlYTM4ZDZjMWQ0MGU4MDRkNTMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImMzZjk4OTQ2OTEzMjc4NDAzYTEyZTYzYWYyYmYyMDlkY2E3YjE3NTgyMjQ3MmI3YThmY2FiNmZjNTk1Zjc1YzgifQ"
+          "resource": "repo://guidelines/appetite/la-homeowners.md#L1422-L1526",
+          "version": "repo-lines-v1:sha256:7650379ff691e4db370a7c834826c3969656629064957637cd8a271768744c28:eyJzZWxlY3RlZExpbmVDb3VudCI6MTA1LCJmaXJzdFNlbGVjdGVkTGluZUhhc2giOiI3Yzk2OWFlOWQ4MWEzOTliMWQwMzJjNWY5ODI2YzQ1MjJiZjBiNGNkNTEzZmEzOGZkZTM5Y2ZiYzY4Mjc3NjgxIiwibGFzdFNlbGVjdGVkTGluZUhhc2giOiIwZDYzODYyZGIwZjIwYjc5OTgzOWFmNTY4MjY5ODgyZWEyNGYzYmQyOGIyZGRjOTFhNDBkMDkzMzJhNzgxOTBhIiwicHJlY2VkaW5nQ29udGV4dExpbmVDb3VudCI6MywicHJlY2VkaW5nQ29udGV4dEhhc2giOiIxNTNhMWE0MzBhOWEwNzhlNTlhZTYxY2U5MzVhMzE2NzE4ZWM5ZTcxMjc2MGRmMjg4ZjczMjYwOWIxZmNiNjRjIiwiZm9sbG93aW5nQ29udGV4dExpbmVDb3VudCI6MCwiZm9sbG93aW5nQ29udGV4dEhhc2giOiJlM2IwYzQ0Mjk4ZmMxYzE0OWFmYmY0Yzg5OTZmYjkyNDI3YWU0MWU0NjQ5YjkzNGNhNDk1OTkxYjc4NTJiODU1In0"
         }
       ]
     },
     {
-      "id": "claim_b2ef4393f17e4142aa80c1ff2c34b9fc",
-      "statement": "The Louisiana guide's 60-day water-backup reporting instruction and 7-day mitigation instruction are internal handling directions, whereas HO 01 17 supplies contractual claim deadlines of 14 days for acknowledgment, 30 business days after requested items for acceptance or rejection, and 30 business days for payment of an accepted claim.",
+      "id": "claim_b10ee1772c3b42f6adf8a724b4b81140",
+      "statement": "Louisiana Rule 540 requires referral when the maximum windstorm-and-hail deductible percentage is unavailable for selection or when a storm-sensitive risk is submitted outside the named-storm window, and requires documentation for Louisiana exception decisions.",
       "evidence": [
         {
-          "resource": "repo://forms/HO/LA/HO-01-17/2020-09.md#L427-L439",
-          "version": "repo-lines-v1:sha256:e45f7fc1bf5e0016329ce3b0f86ce7d634cf587c48cb3e011554ed8d2d77abe2:eyJzZWxlY3RlZExpbmVDb3VudCI6MTMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijk3MGUxMjNhZWRlZDFmZjllNGY1N2ZjMDk0NTFkZGYxZmI1Zjg1NzVmZDJjYjhmMjY4Mjk5NWZiOTljNTVhOGEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImNmMzdiOTE2MzJiYzBmYzNiNjdjYjVkN2FjODVhMjk0MWM5MmU1NTgxMzBmYWVhNzcwYWFiNDc3NjQ3ODEwNmYiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjgxNTEyNjhiMTk1YmVmYjE2MjU5Mjk3NWVkNjc4YTcyNTY3MDkwN2JiNWU2Y2QyODI5ZTU5ZjliYTlkYzQyMWUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImE5MzgxMDc3ZTYyMDhmZDFiOTJkMWYyZmNiM2NmZjhkOThlNzFmZGU5MDUwMjcwZDdlOTZkZTk5MzhkM2I4NmEifQ"
+          "resource": "repo://manuals/underwriting/manual.md#L7501-L7510",
+          "version": "repo-lines-v1:sha256:64dc41ca69d3976423bf6505e694e8291522efbb0e6d593bbfb6633f5c207807:eyJzZWxlY3RlZExpbmVDb3VudCI6MTAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImFhMDU1MTdkNmE4Nzc1ZDdjOTE1MDMwNTZiNTI3OTIxODA4M2ZiNDBiOWMxODRmYTUxNmNiNWQ1Mjk2Mzc4OTMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjU1NzQ1YTAwYjFiZDc5MDkxYWNkNTkzZDViYTYyNWQ1OGRmZWNlNjdkYWMxOTU3MDcwOGVlZmRkYjdhNTYwNTUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjMzZGI5ODgzZDJlNzZjMTA1MmJmMjRkNzllOTAxNWNmNjE1NzE4ZWI1ZGViNDVjMWEyM2ExMjg5NjgyY2I2M2UifQ"
         },
         {
-          "resource": "repo://guidelines/appetite/la-homeowners.md#L1154-L1175",
-          "version": "repo-lines-v1:sha256:c19d8c1417f796e9857ea376a50f2e19a9fbd0c0d2483bff5600049976d834b4:eyJzZWxlY3RlZExpbmVDb3VudCI6MjIsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImI0ZjdlNjAyMjAxNTg2YjdlZjZjZWY1MjY5NzNmYTI4ODA2ZWVjNWUwN2Q5OThiZTI1NDE4ODNlNTgzMDg3ZTAiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjUyOTJiZTQ0NWQyOTBkN2RkNmNiYjg4YTlhZDMxN2IzY2ZlZWU0MzExODk5MjJkNzUwYmZlYmNiYTk0ZWQzMTkiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImI1Mjk0NjE5NWI2ZDI3NDI5M2M1OTEwMmE4NTFjN2JkNmI1ODllZGE0Y2M0MTgyMDEwZTYwZTk3NzJlYjE0NWEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjU4ZTJkMjE1ODE4NDlkY2IyODNkNmMzMmM1ZGZiZWM4MTM2MWI5YjhiZjAyZDkxMmU1Y2ZkYjRlYjg2MTllOWMifQ"
-        },
-        {
-          "resource": "repo://guidelines/appetite/la-homeowners.md#L761-L792",
-          "version": "repo-lines-v1:sha256:350ee4846e04c9d6dea299ab0ab82927de8e2f750257a100d215015c4e9a6503:eyJzZWxlY3RlZExpbmVDb3VudCI6MzIsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAzZGY5ZmZlMGU5MzkwNzA3Mzg2ODgwYjQ5OTI0YmFmM2E3YThlNmVjOWY1MGI3ZjE5YWJkZmE5NGRhNTdhNzkiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijc1YTIyMzgzYTFjODljZWFiMTAwMDA2NjU2YTBkOTk5MDhmYWJmOWU5OTViOGMyNzQ5OTc0ZWU1YzFiNzkyMTYiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImIwMmIyMzFjN2NiMGJhYjE2NTBhZmY4YjQyM2ZkNGYyZGZjMWNiYmEzODA5MDZiODg1ZDY1MDc0Y2MwNGM3YjUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjgwMjg4NDFmMDkzNzgyYWZlMTBiODM0ZWRlNjRjYjY4NzU1YzFlNDRiYTM1YjU5NTljNDA4Y2YwZDE2NjQ5MmYifQ"
+          "resource": "repo://manuals/underwriting/manual.md#L7519-L7525",
+          "version": "repo-lines-v1:sha256:6e3753843ce8200d54cdf5d941d17df1dae784009b851210ad6b206702968df1:eyJzZWxlY3RlZExpbmVDb3VudCI6NywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZGE5YjFmNDE5M2RhNzc4Njk4MDk1NmRiOTJlMTkxYzU1NzM4Mjc3OWUwMzhhZTdiODVlN2NjYzExYzU3NzIyYiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNTVjZDRjNzgzYjIwNWRhZWQxNTJiOGNjY2FjZTQ1ZWE1MTAxN2M0M2NiMjJkMmZkODk5YjUyODUxMzRmMWEzMSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMDY0NjcwOGZmN2I0MGEwNjU1MDJhM2EwMzBiNmVlNzZjZGEyMDc5NmY0ZmZmNjM4MWY4MTAzZmI4YmE2Zjk1NCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMTFkNGRjYzI2YzdjZDk5YzNhYjM5MmQ3ZGJmMjM5OTYzNjRjODJkNGEzYjBlYjE1MDJjZGMxMjkwYzE1YzAwNiJ9"
         }
       ]
     },
     {
-      "id": "claim_0212d874d4d3479fa761571fc5681628",
-      "statement": "Louisiana underwriting requires available prior-loss information before binding and refers an account with 2 paid property claims within the prior 5 years; recurring, unexplained, open, undisclosed, or repair-unverified loss information also requires review, and the threshold is internal rather than a policy limit or law.",
+      "id": "claim_de13bfeb2fbe4686931d9469d1724083",
+      "statement": "For Louisiana policy administration, the named storm period begins when the named-storm designation takes effect and continues for 72 hours after the designation ends; damage-discovery date alone does not determine when the loss occurred.",
       "evidence": [
         {
-          "resource": "repo://guidelines/appetite/la-homeowners.md#L1000-L1047",
-          "version": "repo-lines-v1:sha256:a34dc95de4c19f65458d89199be6c2cb5ce5c4688dfe5686236d7b109368da7d:eyJzZWxlY3RlZExpbmVDb3VudCI6NDgsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImYwYWNlMTMyZjk5NTIyODQzNzdkZThjM2E0MGM2NGI5MTBlODczN2E2ODEwMGQwNWUyYmJjMzFkYjE1NTBkM2EiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImYxODI5NDRiMDQ2NWQ4ZTk2NWU2MjUwM2Q1NTNlOWJiZDkwNjNiNmIzMTJmODRiZDlhNjk4OWRmMWExZDliMjIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjYwYmYxOGIyZWZjOTIzY2E4OWVkNTliZGExODZkNjU0MTBlZTZhN2JkNGI2YmQ1MWU1OTcyYTY2NzBmYmU5ZTIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjBiNDk3MzRlOGJjMDRkODM2MmJkNWEzMGU5ZDk3NDJiZmJkODE2MDk4MzFmMGE3YzZmMWMxNTgxYWM4YTFlNmEifQ"
+          "resource": "repo://bulletins/LA/ldi-2020-07-hurricane-deductible.md#L308-L317",
+          "version": "repo-lines-v1:sha256:7d2760ac82874b2e7a28a8b0e29bada729cdba053f29c83bd9e8c860bd3917f1:eyJzZWxlY3RlZExpbmVDb3VudCI6MTAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjJjNDE3ZjRlNWRkODllY2IzM2FlZWZlMjkyMjMyYWQyOTI4NDZmMWU3MDU1NTZmNWExOTcxNzc3MDZiM2Q0ZWIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjU3YTAzZGJlYzljYTVhYmMxOTU1ZTJkY2JmMDRjZWZhOWJmZjRmZmE5ZTQ5NDczZDYxNGU3Mjg0N2Q3ZGNkNWUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjE0ZmY5YmZkZDIyMTg1OTMwYjZlYTE4YTJmNWYwODkzNjM2ZTk0OTg4YjM2YzkxYTY3YjkxNTZkYmMyNzUxMTgifQ"
         },
         {
-          "resource": "repo://guidelines/appetite/la-homeowners.md#L1033-L1069",
-          "version": "repo-lines-v1:sha256:3f47a8751cd10efb79c73ecc323a67b518b637e9c8aa8c19c4f2b3fe1b43e9fe:eyJzZWxlY3RlZExpbmVDb3VudCI6MzcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjNjZDc0ODA0OWY0YWNkNmZjZWE4Nzg1NzhhYTNiOTNjZTBjMmY3ZDI1MzU0Y2M0ODI5YWU0YjBjYTNhYjBmYmQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImQ2YzM4MTRkNTUxOTNhNjI0ZjhhZDVlZmViMjgwZmYwMmUwZmQ3MTQwMDNhZDMwYjVmODY4NDM5NGNhNWZlNGEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImY5MjgwODQ5MTJkMzA1NzY5YTdkZDYyYzlmZTU2MDgwMDcwY2EyNzU3MTZkZDBhYzdiNGViNjg2MGNjNGZlZTciLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImE3MGRkYzdkMzIwY2Q3MzBiMDJlYTBmNzEwYzk2YWZjY2RhZjI3NjI5ZTU5YWRkZDJlNDRhNGQ0NzYyNDU5NGIifQ"
-        },
-        {
-          "resource": "repo://guidelines/appetite/la-homeowners.md#L965-L977",
-          "version": "repo-lines-v1:sha256:3900ed3846ffbaa9845b85b211b5debbe991086d2899d998be5207fbd0e95f94:eyJzZWxlY3RlZExpbmVDb3VudCI6MTMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImMzYTMwZTQzZjE4YmQ0NDQ4ZTkxZmRhMzcxMTVkYTJjNmIyODAxZmEyNjdkY2JkNmMxYjE1YjdhMTk1ZmZkOTgiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjU5Y2VhYWI0NmI5YjA4NWJjMGRmNmJiYjczYzk3YTcyOWMwOGM2ZTk1MzMyNjE2MzJjODdlN2VmYjM4NjY4M2YiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjYxNzg2OWQzODJiYTE0NDg0OTBiMTE3ZmQ0NDhlNGJiYmY0MTgwMWI4ZDE1YWU5OGZlMGM1NjhkYTY4OTRlN2EiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImI0NDY3MjdlZWM5NTlkOWE4ZDczZDJkOTBjZTcyZmI1YTY3Nzc4ZDFjMDQ2YTZiMDkwOWJiMzY0YTA3NWU4YTQifQ"
+          "resource": "repo://forms/HO/LA/HO-01-17/2020-09.md#L263-L269",
+          "version": "repo-lines-v1:sha256:b5ec300aa5c3d0a99a63f15b56727cbacc7c8187fd7fe4f8c0c204bae729ef04:eyJzZWxlY3RlZExpbmVDb3VudCI6NywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiN2Y3MTNkMzI3NTMwY2YwNDBjMDljZGI1MzVjZjZkYmU0ZDNiYjUxZDg3ZGFjYTdhOGFlYzAwMTJkZDZmN2ZhYiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZDUzYjg0NTY2ZjhmZjE2YTJjYzk3ZDMyMzVhMmNlMjEyOTcwMmZiNGYyYjI0MGZmNjliMGU5YmM1NDI4MGVmZiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYzZkMTZiNDJhYjcxNGUyYjFhZmVlMTE5YTAyN2EyZWQyN2Y5ZTBkNzg1MzYwMTI3ODBlNDBjNWUxZDQ0MzQ0ZSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNGYxOWE1MjM1ODBmYmU0NjkwZDcxYWVkNzY0ZDM4ODc1MmEwOTcyMjUyNzM1MTI1MWRjM2NhMmYzOTkwYjdmMCJ9"
         }
       ]
     },
     {
-      "id": "claim_9c89cc13cc2d434497ae39b962dcfe43",
-      "statement": "Rule 540 requires underwriting support for every Louisiana exception decision, including the requested exception, supporting facts, authority or approval outcome, and final eligibility, rating, and exception decisions.",
+      "id": "claim_2a611d9532f8426183d30309cbc07583",
+      "statement": "Louisiana internal claim-handling guidance calls for reasonable mitigation within 7 days after damage is discovered when safely possible and requires cause/source investigation before discussing payment expectations for suspected flood, surface water, storm surge, or sewer-backup claims.",
       "evidence": [
         {
-          "resource": "repo://guidelines/appetite/la-homeowners.md#L1125-L1152",
-          "version": "repo-lines-v1:sha256:06bc33c073faf00e75aaf37b8cb2d2d8e16b63aa68b0edff3ea459678ba92322:eyJzZWxlY3RlZExpbmVDb3VudCI6MjgsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjBjN2QwZGM5NzZiZDE4M2RhOTA4YWQwZGZiYjBiNzA0ZTQ3NmIwNWE3OGMzNDRlOTRiOTVjYzQ5N2FjMjI2NjEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjhjZWFiM2Q5YWMyZGMzMmJiNzczMjZjMWY2YTg1NmVlYWQzNjZjYzQzMTMwYmJjNzdmNDUzMDRkNTRhNjk2YTUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjY3YTFkYzU4YjZlZjMzOWQzZDY2YjZkNDMxZTJiNTc5NTY2NTQ1YWI5ZjNjMDgzOTU1ZTBhNTc1MDFmYWNlYmMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImEyZjRlMGZlZDVjNjljNDBhMGNiNGVjMGI4ZjY1Y2Q4ZTNiMmQwMTU1NzlhZWIyOWQ4MmQzOTZlZjhmZWFhZWQifQ"
-        },
-        {
-          "resource": "repo://manuals/underwriting/manual.md#L7519-L7529",
-          "version": "repo-lines-v1:sha256:a038056963da1402b9213b4b289ca162039811d10c9f125fcff5e9bf97e71989:eyJzZWxlY3RlZExpbmVDb3VudCI6MTEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImRhOWIxZjQxOTNkYTc3ODY5ODA5NTZkYjkyZTE5MWM1NTczODI3NzllMDM4YWU3Yjg1ZTdjY2MxMWM1NzcyMmIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQ2MzJmMjg2ZTQ0ODJhYzQ3YWE3NjZhZmYxOWIwYjcwOTFkNWMyNjc2YjQxMmYzNjZhNmM0ODliMGUxNWQzMTkiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjA2NDY3MDhmZjdiNDBhMDY1NTAyYTNhMDMwYjZlZTc2Y2RhMjA3OTZmNGZmZjYzODFmODEwM2ZiOGJhNmY5NTQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjcyN2MxZmFkNDRlZmZiMDJhN2MyNjE5MWJjMjRhMjAxNzExMjFkMjg2MDA4YzI4ZTU3MjI5Y2NhYzI3OWE5MzMifQ"
-        }
-      ]
-    },
-    {
-      "id": "claim_1b2dc01564f7404a9214af028ab6bf68",
-      "statement": "Louisiana internal claims direction requires a fact-based file that records the insured and location, reported condition, cause and resulting damage, material evidence, inspection where needed, communications, and payment or denial rationale; LDI-2020-07 separately requires reasonable investigation, named-storm-period documentation, plain-language explanation, and no delay to covered damage solely because deductible applicability is disputed.",
-      "evidence": [
-        {
-          "resource": "repo://bulletins/LA/ldi-2020-07-hurricane-deductible.md#L257-L297",
-          "version": "repo-lines-v1:sha256:6bd592ae0f1be893783b91d437bcb4ebd9acfc44466bbbd6dd95e37f79fb25df:eyJzZWxlY3RlZExpbmVDb3VudCI6NDEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjBhYzQ5NjVhNzU5ZWQ5MzIzNWY3M2UxYWJmZWFjNzcyZTkyOGZiNTRkNDFjNmEyNThmZGZlMGQ4OGUzNjcxYTkiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjUyYzAzN2FhYzNhNGI0YjU2ZTlmMjY2ZDM5YjRkZDc0NTZkMThjYmU0NTAyNWI4OWE2NGM5ZDM1OGViNGUxMWYiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjY4ODYwYjU1YmFhZGU1ZGUzZmQ4MTA2NDAwY2FjMTA0YWY4MzY3OTEzYjMyYWFmZGYzNDNhYzBmZTAzYzQ1OTUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjU3ZGZlNDFiMDBlOGJhYWFiNDI4YmM1NGExZjFkOGFiMzcwOWFkNTE1NTk2Zjc5NzYwMzBlY2QzZjI0NTFlMGEifQ"
-        },
-        {
-          "resource": "repo://guidelines/appetite/la-homeowners.md#L1154-L1227",
-          "version": "repo-lines-v1:sha256:05afd4d1b0045e77ac682220a854abe4cdc6a379793adf3ddb33581a480c8eb0:eyJzZWxlY3RlZExpbmVDb3VudCI6NzQsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImI0ZjdlNjAyMjAxNTg2YjdlZjZjZWY1MjY5NzNmYTI4ODA2ZWVjNWUwN2Q5OThiZTI1NDE4ODNlNTgzMDg3ZTAiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijc4MjAzZGNjN2IwZDU4ZTNkYjI5ZWVjZmJhZTc0MzI1NDZkMDkxMDYzN2U0MTMxNTc4YTU5ZmFjYjk5ZTg4ZmYiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImI1Mjk0NjE5NWI2ZDI3NDI5M2M1OTEwMmE4NTFjN2JkNmI1ODllZGE0Y2M0MTgyMDEwZTYwZTk3NzJlYjE0NWEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjU0ODllNzY3MDNhZjIxYjIxZDkzMmE0MGMxYjljMDlhYTJkYjViMTcxZDRkYTVlNmEyZWJmMTUyODE3NmY4YjQifQ"
-        }
-      ]
-    },
-    {
-      "id": "claim_b99bdcb578eb4d4187ecc703891df6eb",
-      "statement": "Louisiana renewal underwriting requires review of every renewal for changes in eligibility, exposure, valuation, occupancy, loss potential, unresolved conditions, repair completion, and conflicting information; a current-term renewal with 2 paid property claims is referred under the internal Rule 700 control.",
-      "evidence": [
-        {
-          "resource": "repo://manuals/underwriting/manual.md#L9129-L9165",
-          "version": "repo-lines-v1:sha256:00ae2d8d620522dcec5b99a84815b967bb42ecbc994c3dcd45060176428d30a6:eyJzZWxlY3RlZExpbmVDb3VudCI6MzcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAwNTQxY2EyMDk3ODI3MjM2YjA1Njg5OGI2MDVmM2FiODk3YWFhMzQ4ZTcxMTVhZjcwNWFjMmNjYTIyOGRkMjIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjM0ZWE1ZTdlMjY4ZjBkZTY5YTViYTkxMzk4OTBlMDA4MDQwODM4ZjI0YTgzYzYzODJiNDQ2ZDM2YzdkZjQ3NTciLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjNjNTQ3MmUwZGRkMTU0YTFlYjg2NGYwNjA2Y2RlNDUxMDRhMGM0Y2JhNTU1YzkyNWM5ZWJjMjA3YTk0OTRkMTEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjUyOGQ0NzE5NDJkNmI1YThkNzMzM2NmYTU1MGYzZGUwOWUwYzNkY2M2MzNkYTJmNDcwODA3N2E3YmY0MGM3YzIifQ"
-        },
-        {
-          "resource": "repo://manuals/underwriting/manual.md#L9203-L9243",
-          "version": "repo-lines-v1:sha256:be201f9acef3e8e82239adbd73d101e421faaa8d9923e8d38a54a0f5b1ad2c62:eyJzZWxlY3RlZExpbmVDb3VudCI6NDEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjhlNzgyNWY0MDBlZTgzMzZjYzRiNjQ2NWI1NTY3OTEzYTg4OGVlZGMyZmMzY2E4MzQ1ODM1MjZlOTMyMWE2ZTAiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImJiZGNlOWUwY2ZkNmY1ZTU4MDVjMzVkODkwNTI3NjUzM2E2MzE5MDNjZGFjMGE5ZmEzMjIwZTFiNmQ4NzM5OGQiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjY2OGZlZDFmOTgyYzJjZmI0MzA1MTQzZWU2ZGZjNmU1YTE3NzEzYTY1MmVjMzJlNDA2YmFmNDJkMTBiNjQ5NTEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjA1ZDNiMzdiZGI1Yzc1YzYzNzZkMzJiNWE5NTg5YWUyMTdmM2FjOTg2MzA3MjY0NDc2NjY0ZjUxNzM2NjEyNTUifQ"
-        }
-      ]
-    },
-    {
-      "id": "claim_1eaa971f39744684b685c16f07c04eb5",
-      "statement": "A Louisiana referral is not approval: binding must wait for recorded authority that matches the requested terms and conditions, and internal guidance prohibits treating silence, another account's approval, or an unresolved condition as authorization.",
-      "evidence": [
-        {
-          "resource": "repo://guidelines/appetite/la-homeowners.md#L1403-L1409",
-          "version": "repo-lines-v1:sha256:2c86f8f333c0c38801137e0e5429670d4f261873015aaf908e5537ad8682834a:eyJzZWxlY3RlZExpbmVDb3VudCI6NywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYmM3ZTQ0YTVkNDNlNWQ5MjhlMjViOGM2NzBkMWJjNGU0OGRjMGVmMzc5OThkMGI3MjYzMWY4YjhjOTE1NzhhZiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiODcxYTc3YWJmMGVjM2E1MWI5ZDgzNzUwNWQ0MDJiNzlmYzU5ODU0YTI1OTIyMjVlNGVmMTZhNDE4NzBjNjAwNyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMWE0OTdjOGYzYWFhNDgxZTVjZTkxM2YwOTcxMzBjODFlYmU0ZWFkZmU2NTIwYzUxNjkyMGM2MzQ2ODM5MTRmOCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiN2IyZTgzZjhmMjdjMTNkZTlkMGYzYjE2N2ZjYmI0ZTUwZDViMWUyMWQ3ZjI3M2IwMDcwYjJiN2VmNjQzZGJhMyJ9"
-        },
-        {
-          "resource": "repo://guidelines/appetite/la-homeowners.md#L1447-L1449",
-          "version": "repo-lines-v1:sha256:d70aa8470388def8b6e58707f5daa4d69d8153e8818eff2566b30639b32b60c1:eyJzZWxlY3RlZExpbmVDb3VudCI6MywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZjZhMzhlMThmMTY3MmQ0MGNmYTBkN2Q4MmYxOGU2ZWU5MWE3MDNhMDE5YWQxNWI4YmM1N2ZmNDU4NmQ0YmZlMyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiN2EwOWIzYTQ3ZjM2MjViOGI3YWM1YzYxZWMzMjRlODUyYTM3MjVlOTMxYmJhZjE0MmIzODQwOTljYzQxM2ZhMCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiOGFjMzNkNzI4OWJlN2JjZGU5MjFhYTc1MGU4YjYyMjc3NDRlMmU0NTBlOTMzMmY3MmU4NGM0MGE2MThhMmRlYiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiOGE1YjhmNWZkODM1YTI1YWUyM2Q0YWQwYjZhNmFjMTcwMTQxNDI1MTRmNWNhNjU5ODczYjk5YWI4NzE2MWI5OCJ9"
-        },
-        {
-          "resource": "repo://guidelines/appetite/la-homeowners.md#L1510-L1524",
-          "version": "repo-lines-v1:sha256:240fe9a091b9c198c28d9b7c009de95bfe99c093a50aa2d584bbd2b75ff37030:eyJzZWxlY3RlZExpbmVDb3VudCI6MTUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxMTM3MGFiMDVhZTA5YmQ4Y2JhMWVlYzk3ODI1Y2I3YzBjOWE5MThjODBlMTBlNGI1ZjEwMGVjYmUxMGRlMjYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImMxMmVlNmU2MWExODA5ZWY5NmYwMmZjZDA0NGViZGNjY2NhZDk1Y2Y4OTBlNzBmNWYxMzdiNjUxYTk4YzAwNzkiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjRlYjcyYzNhNWI4NTI5NGI2OWM2YzIyNmI1ODYzNmVhN2E4NTE2ODZkMzk0OTUwY2QyNWFiMzBjZjg4OWM5ZGQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjoyLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImE0ZjNiZGZkZmJhZjAyZmQ0NWYzNTkxYTA5YzBlMWVhNjIwOGM5MWFjMjc4ZTM3ZTg3ZDJkM2I0ZjkxZmY5YTgifQ"
-        }
-      ]
-    },
-    {
-      "id": "claim_97a812a5cd284c15b20607b5447f78d1",
-      "statement": "Louisiana Rule 540 adds two storm-selection controls before binding: refer when the maximum windstorm-and-hail deductible percentage is unavailable for selection and when a submission is outside the named-storm window; these internal referral and availability controls do not replace the attached policy's deductible terms or the applicable Louisiana bulletin's disclosure and administration requirements.",
-      "evidence": [
-        {
-          "resource": "repo://bulletins/LA/ldi-2020-07-hurricane-deductible.md#L85-L91",
-          "version": "repo-lines-v1:sha256:13d8fe1e6fc8c8e668822b48c834675816772361b2e1219a4402fe7b17f3c62a:eyJzZWxlY3RlZExpbmVDb3VudCI6NywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMzViYjVhZWIyMDI0YTI1MmEyNDZiZmQxM2Y1ODAyMjliNzkyMGI4NmZiYzlkYzQ2YzU1ODUxZGY4ZGFmYzkyZSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiN2RkN2Y4YzhkMDg0MDliNzdkM2I2NWIxMDU0ZWUzZWVlNjUxMGFiOGFmZGZhYzkyMWE3NDFmYzRiMTgyYmQ5MyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiODNiOTNlODA4N2YwNTI2YzBiNTlhMmJlOGIxZTQ1NWRkNmVhOTY4MWE1YzhhNjU3Mzg1MTViYmVmY2JkYTA1MSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZTFiNDM4MzM1Yzk4NjQyYWVmMzVhNTcwMTBiZWI3OWE1YTViNDRjNDM1YWFkNGRkZDlkY2U4MTdkZjc5YWQwNiJ9"
-        },
-        {
-          "resource": "repo://forms/HO/LA/HO-01-17/2020-09.md#L59-L67",
-          "version": "repo-lines-v1:sha256:e75bfa434f6e284eea58212eeb42f4a8e125ef50cbbd3e2a736f9ded95e89fa3:eyJzZWxlY3RlZExpbmVDb3VudCI6OSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMTFhZWFhNzlmYTY5MWU1YmVhMDRiNjM1ZDcwMjkxMGE3OWVhNjg0ZDE5Y2E1ZDEyYjg4NDMzNWNjNGZmYjRkNyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZWU2NWQwOWFjODA0YjdhYzNmM2E1MDgzODE1NjI4MmFhODhhN2QxZmYwNjk4MjVkMmExNzM4NGQ1NzM2MWZmZiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYWFkODcyZTgwYTY2Yjg3OTgxMWU1MWE0MWZhNDllMmJkNDZlN2FiYzg5ZWRjMTE1NWY4ZjBhMDZmNmUzODVhNSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZTE2NzAxOTU2YWNjZTgxMjI5OTg3ZmNiYzI1Nzc3YTMwYjgwYjBiNTIyZjQ4OWEyM2Y5MzlkNGMzOTJiYzc5MyJ9"
-        },
-        {
-          "resource": "repo://guidelines/appetite/la-homeowners.md#L645-L671",
-          "version": "repo-lines-v1:sha256:35cbe583f66e4a3dea7315ad34312e8b5bef3c3045ae0a23858f918c2c4c3796:eyJzZWxlY3RlZExpbmVDb3VudCI6MjcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAwZDQyMDkyODA1MDlmNzE3OTU2YTliZjhiNDM1MjU3ZjQ1OWFhNWEyOWMyNTY3MmNiZDNiMWYzOTExZDI1Y2EiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImViYjFkY2Y5ZWQ5YzVhZDUxMjg4NWNjNjkxNjIzOWVjNjg0YWQ4MjE4Y2ZlMzEyMWVhMDZmZmJmODdlYjU5NzciLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjI1ZDFjN2MzM2YyZWVmOWM2ZGVkZDU3ZGYzOTBkNTJiMzA3YTcwZjE1N2EwMzZjZWZjMDQ1OTU3YjQ2Y2Q0YTEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImI2YWE2MjA5OTY5MGE5NDQ2ZjNmNDE4NTNhMDEwOTQ4NzhkOTZhYmFmZDA4ZTY1YzYxMmJjYmEwYzVlNDE5MjUifQ"
-        },
-        {
-          "resource": "repo://manuals/underwriting/manual.md#L7501-L7511",
-          "version": "repo-lines-v1:sha256:a1733dcae1c8bff8615aa194762d5cae827d483e612065cf6488e10aecbe5c94:eyJzZWxlY3RlZExpbmVDb3VudCI6MTEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImFhMDU1MTdkNmE4Nzc1ZDdjOTE1MDMwNTZiNTI3OTIxODA4M2ZiNDBiOWMxODRmYTUxNmNiNWQ1Mjk2Mzc4OTMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjA3MGM2NTlkOWUzYjk1Njc2ZGRkZjJmYTgyMWY5MDdhMmFhZTNhYjAyNWVlZmVhMjYxY2QzMzUyMWEzOTUxOWMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjU1NzQ1YTAwYjFiZDc5MDkxYWNkNTkzZDViYTYyNWQ1OGRmZWNlNjdkYWMxOTU3MDcwOGVlZmRkYjdhNTYwNTUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImZhZWZjZmFmOGE0ZjNhYzZkNTBjZTI4NjA0NjI0ZDYxMjdiOTJlNTMwMWQ3OGJkZGJjYjQzNGYzNWYxYmUxMWUifQ"
-        }
-      ]
-    },
-    {
-      "id": "claim_eedc51db9d69459bba2d17419f74a314",
-      "statement": "The Louisiana source set contains a Coverage A threshold conflict: the Louisiana appetite guide sets a $125,000 minimum, while general HO-3 Rule 110 sets a $150,000 minimum; Louisiana Rule 540 separately supplies a $500,000 line-authority limit and $750,000 state ceiling, so the thresholds must be reconciled rather than silently merged.",
-      "evidence": [
-        {
-          "resource": "repo://guidelines/appetite/la-homeowners.md#L111-L119",
-          "version": "repo-lines-v1:sha256:e8a19c9954ac27191af7380f2d1c2dbc0cd0e283a5874015098cf7fbb6416656:eyJzZWxlY3RlZExpbmVDb3VudCI6OSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiODQyNjNjYzExMDMyMmEzOTA2NDRlZmE5ZGM3OTk2NmUyY2IxNGRmYWY0OTVlMDllZjRkM2M2Y2JhNTE3MWUyMiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZWY4ZWNmMjk2MzhiNjFlYmEzY2Q2YzAzZmFjMGZmODZjZGNkZThhOWIyMWM0ZmJmNGI1NDM0ODc2YzgyNWQ2NyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNjgzN2U0NzFmNDFhMzFkY2JjZmM0ZTMyYTNiMGU3NWJjMThiMmNhMmYyMjI0MjQ3YWM4ZjE0OThjNDBlN2IxNiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNDQzM2E0ZTdiZDYyNmQ5ODNjNzVjMDExOGVhNjJmN2E2ODVlMDhmZjY3MTk3MmEzNWZkZjFkM2Y2NzZiMGVlZSJ9"
-        },
-        {
-          "resource": "repo://manuals/underwriting/manual.md#L315-L327",
-          "version": "repo-lines-v1:sha256:38360fa18259c8f5699f59156883e1a8cc548039407db34190415296e8c8dacd:eyJzZWxlY3RlZExpbmVDb3VudCI6MTMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQxMGEwYTU4MTE5ZjY1ZDgwZDQwNDQxYjVjZDAxZThiODRhODlmMWQ1ZDIzMGFmYjA3NjU2ZDE4ZmEyMjI5OTUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijc1NDczOWU2YzliY2I2OWY0NTcyNmZhNzJkOGI4ODgzYmMzMTk0MzFhODg4YmIxOWYzNzZmZWY2NDg4MGQ5YmYiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjlhMWJkN2QyYmRjY2ZmNjkzODQ4MWM4NmQxY2JmZThjNjJlZmUxNDY0ZGY0NTkzOTUxZmM5ODExNDdkYmU2ODMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjhlZTg1ZTFiYWY5ZDU1MDNkMWM4N2U3ZDI4OTA0NjRlZmNlOGRiNDRiODdhZTczNGQwZTQ4OWM2MmU5MGE0YTkifQ"
-        },
-        {
-          "resource": "repo://manuals/underwriting/manual.md#L7195-L7205",
-          "version": "repo-lines-v1:sha256:b46d9602dac57ed7ce25fddfbeacf9a43a210d05811ae6a7e80f14dfd91e358f:eyJzZWxlY3RlZExpbmVDb3VudCI6MTEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijc3NGU3ZWVjYzBiOTAwZjgzOTdhMjA4NDZhMzcyZWQ0NWNmMjA5Mjc1ZTMwM2E1YmJiNzFhOGU4YTQ0NzhkNmEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjNlMjA4NWZlNGNjMWFlMGI2Y2MxODVkOTk4YjI3OWMyYjdkMGFkNzZlMjhmZjY1YTNjNzZhYTE0N2ZmNTA4YTAiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjlhZDZhMmZjODlkNTlmN2RhZmQ2ZGU1MDhmZmMyZTFjMzMzNjRhZDcyM2IzMThkMTg0OTllODJlMTI0NTQ0OTgiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjMwZTliNjg3ZDRlZWI4MGJmMGJmYTM5MDZlMTliNzc1NmU1NTJiYzA3OGMyYWRmNTA5M2E0YWFkYzI4N2MzMTIifQ"
-        }
-      ]
-    },
-    {
-      "id": "claim_fc8483eea9464adca7d550bd92c32225",
-      "statement": "The general roof rule and Louisiana state exception rule use different age controls: Rule 210 calls for inspection at 15 years and declines at 25 years, while Louisiana Rule 540 declines at or above 20 years; unclear or conflicting manual direction must be escalated before action.",
-      "evidence": [
-        {
-          "resource": "repo://manuals/underwriting/manual.md#L105-L109",
-          "version": "repo-lines-v1:sha256:555c4e448f4157207f8a88aa86fea038d4b385ee408852980e128e3682279d5a:eyJzZWxlY3RlZExpbmVDb3VudCI6NSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiY2NlOTNkMTJiNTY2MjAzYzBjOThmYmQwNDlhZDY4MmZkOTg5Y2E2ODgwYjdhNjJjZmYwZWE1NWUxY2I5MTI1MiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiN2Y2YmJkOTIwNTA2YjFlOTEzYzY0N2E0MTI5MjcwZDNlZDY0MTRjNzU0MDk1MDNjODUxZDliMmExMTFhMGFmYiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiODNmOWEyNjYzZTY5MjkzZDZmMGM5YTJlN2ZlYjJjN2I3ZDAxNGU3NmYwMWY4YTYyYmRhZWE3Y2FkYThkYTU2NyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNWJiM2JmMDM5NTk0YTgxMzdhZTBiOTc5YzgyMDcwMmFiZWE5NDc5YmI4NmFlZmZhZjA0MjExMzVlMzAxYzk1YyJ9"
-        },
-        {
-          "resource": "repo://manuals/underwriting/manual.md#L2213-L2229",
-          "version": "repo-lines-v1:sha256:9630ac0f4394c9c711a01adbef135ce104c6086bae68e70612b4eb92707f3118:eyJzZWxlY3RlZExpbmVDb3VudCI6MTcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjI0ZWQyZDg0YzEzM2QzMTNjOWNiODAyNjg0NGMzZmY0Mjc5OTk0MGU3YzczMjE2YjRiYmI3MjZjZmY0MDYxMGMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjVkYjNjYjQyMzQxYzI0MTZmODUwMTkxMjQxZWE3ZjQ5NGQwZjg0ZDAzZTExMWZjZDZhNjY5YzI2YmM2Y2IwYzgiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjMyMjUyNDhkYjYzNTc0YmVjODQxOGFhMWQyZGFmMTYzNWI0ZjEyYzFiOGJlNDMyN2YxZGE1Y2ZlYTY2ZTg2Y2YiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjJjNThiYjc5YjFlOWJhMzliZWY1OTliZWIzMGQ1ZGM3ZjAxZDQ2Mzk3ZWY4MmExMjQxNWVhMjhmZWI5Nzg5MzMifQ"
-        },
-        {
-          "resource": "repo://manuals/underwriting/manual.md#L7189-L7193",
-          "version": "repo-lines-v1:sha256:b116fa49b17ce84006a5efe9b050e9fe91c18871e176ec5ae7ece40060afebca:eyJzZWxlY3RlZExpbmVDb3VudCI6NSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiOTM0YzA5MjVmODc5M2UyNDVlZGE1M2QyZGM2MTVmNmM3YmU4MDc2NjA3YjMyZTJiMDczY2Q3NDhmZmU0OGQ3YyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiOWUxZTE5ZjA1YWZlMGViMjQ2NTU2YjFlMWNhZjkyMWFjZjJjYzMxM2MyMjEyN2QzMWFlNzc5MzcwYmFlNTExYSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZGFhYWFlZjI3ZjBlNzU1OGVjYzc3ZjJkMGQyZTczNWIzOTg3M2U0YTI2MTAzYzBlMWRlNjVmYjBmYjgyYjJmNSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMzY1ZWEzNWZjNTllNGEyMTczZDFjY2I1MDFjODZjNTM1M2MwOGFiNGU5YWZiZjUyYzFjYTg0YjEyOGYyMDM1MSJ9"
-        }
-      ]
-    },
-    {
-      "id": "claim_5399dde4f5b04622ae9f998ea3212b5e",
-      "statement": "The Louisiana appetite guide requires a wind-mitigation inspection before binding when Coverage A exceeds $500,000, while general Manual Rule 200.F uses a threshold above $750,000; the Louisiana workflow therefore preserves the lower state trigger and escalates an implementation that can enforce only the general threshold.",
-      "evidence": [
-        {
-          "resource": "repo://guidelines/appetite/la-homeowners.md#L620-L631",
-          "version": "repo-lines-v1:sha256:f349dcf3b6d0df54a05d46704d0bd90f745e8bd4637e47988f667a4b65712269:eyJzZWxlY3RlZExpbmVDb3VudCI6MTIsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImI5NTdkNjA4ODg1YTU2NTZhZjIxN2NkMTFhMjA1Zjk5NzIyMjhkZDUyODk2OGU2NDY3NWNiZDg1ZWQ1Zjg2OTkiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjI3MzUyMDNjYTJiNzZlYWM1MmFjMWY2YjNhMmZiODE3YWI0YjI5ZDU4YmZkNDQ3NzBmMTJmMmQ5YTkyN2E4M2YiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjNjOTc1NGNkMjg4NDE2NmVjODI3YzQ5YjgxZDM2NmJhZDY3ZTkwYTMyYjhlNDI3ZjAwZDQyMzUyMGRlYzkzZDAiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjZhYjQ3ZDI1NzBmYjY1ZDcwOTc3ZmM4ZDNkM2Y0NDZjMjRiZDJlOWYxOGMwZThmZTY3MWQ2MDQ4OGU3ZjUyMDMifQ"
-        },
-        {
-          "resource": "repo://manuals/underwriting/manual.md#L105-L109",
-          "version": "repo-lines-v1:sha256:555c4e448f4157207f8a88aa86fea038d4b385ee408852980e128e3682279d5a:eyJzZWxlY3RlZExpbmVDb3VudCI6NSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiY2NlOTNkMTJiNTY2MjAzYzBjOThmYmQwNDlhZDY4MmZkOTg5Y2E2ODgwYjdhNjJjZmYwZWE1NWUxY2I5MTI1MiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiN2Y2YmJkOTIwNTA2YjFlOTEzYzY0N2E0MTI5MjcwZDNlZDY0MTRjNzU0MDk1MDNjODUxZDliMmExMTFhMGFmYiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiODNmOWEyNjYzZTY5MjkzZDZmMGM5YTJlN2ZlYjJjN2I3ZDAxNGU3NmYwMWY4YTYyYmRhZWE3Y2FkYThkYTU2NyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNWJiM2JmMDM5NTk0YTgxMzdhZTBiOTc5YzgyMDcwMmFiZWE5NDc5YmI4NmFlZmZhZjA0MjExMzVlMzAxYzk1YyJ9"
-        },
-        {
-          "resource": "repo://manuals/underwriting/manual.md#L1995-L1999",
-          "version": "repo-lines-v1:sha256:418fb47de3e59d8072678a997075599adab090c5de5fe81a99d9f07a76e7cd37:eyJzZWxlY3RlZExpbmVDb3VudCI6NSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiOTk1N2YxNjg2YzM0NDZiNDA4OWQ2ZDEzYzQxNmRkNDg5MmM3MGUzMjg2MDllZjQyNGY4OWE0NzMyYWNiMDliYyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiODc0ODMzNWY5NTlkOTIxNzBmY2NiNjI5YzU5NzU2ZTQ0NzMwOTQ2YWYwZjI1NDc5NmE3YTI0Mjg0MTdjNGZiZSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYTk1ZmY2OGZlYzc0MzAxMWE3ODk3Yzk5NDYwOTgwN2Q1NzVhN2NmMjIyMmI0ZDgwZThkZmViNzljMzVkNTA3MyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMzA0YThiY2JiNWZjOWUzMDQ0MjliNDM1ZjI0Mjg1OGI5NjU2NjIyMzcxMWY1MTI0MzAzZjZlYTAyNGE2YzhlOCJ9"
-        }
-      ]
-    },
-    {
-      "id": "claim_136bef9f491f4e738e6fab75bfcffe82",
-      "statement": "Louisiana Rule 540 permits state-exception credits only when the required risk information supports them, requires referral of requests for exceptions to Louisiana eligibility criteria, and requires retention of support for the final eligibility, authority, rating, and exception decisions.",
-      "evidence": [
-        {
-          "resource": "repo://manuals/underwriting/manual.md#L7513-L7529",
-          "version": "repo-lines-v1:sha256:c8d34618d0341b83b3bc5886eb7d34c97b385102213997c3c95be8d06c3dfc79:eyJzZWxlY3RlZExpbmVDb3VudCI6MTcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjU4NjQ0ZjAyMGU3YTE4YmVlZGFmOWM0OWVmZTUwNDkwOTBhODNmZjdkNmU3NjNmYTliOGQwNmQwYTMwZDhmNmQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQ2MzJmMjg2ZTQ0ODJhYzQ3YWE3NjZhZmYxOWIwYjcwOTFkNWMyNjc2YjQxMmYzNjZhNmM0ODliMGUxNWQzMTkiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjZjNzBkZmU2NGY3OWU0MDc3YzQzYWVlYjVmNjdlMzJjYjQyYTNjYTUyYzZlZDhjNTE4MmI4ODAxMTI5Y2E4ZWMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjcyN2MxZmFkNDRlZmZiMDJhN2MyNjE5MWJjMjRhMjAxNzExMjFkMjg2MDA4YzI4ZTU3MjI5Y2NhYzI3OWE5MzMifQ"
+          "resource": "repo://guidelines/appetite/la-homeowners.md#L1155-L1308",
+          "version": "repo-lines-v1:sha256:b5886fa90b6b6601ac42b11427b7d70656309cf36bb7c3a61a5f223fa5d9f1c0:eyJzZWxlY3RlZExpbmVDb3VudCI6MTU0LCJmaXJzdFNlbGVjdGVkTGluZUhhc2giOiIwMWJhNDcxOWM4MGI2ZmU5MTFiMDkxYTdjMDUxMjRiNjRlZWVjZTk2NGUwOWMwNThlZjhmOTgwNWRhY2E1NDZiIiwibGFzdFNlbGVjdGVkTGluZUhhc2giOiJmNzU5Yzc0NjhiOGNiMGMxYWU2NDI5ZTRlOWRiZDZhYzIyMTIzMGI1ZDdlOWRhNzE5NDM2NDhiY2QwOWJjN2IwIiwicHJlY2VkaW5nQ29udGV4dExpbmVDb3VudCI6MywicHJlY2VkaW5nQ29udGV4dEhhc2giOiIyYjRmNTQyMmU1MTg0MjNhNzlhYjA3Njg5ZjQyNzJmZGE4MDBjYTQ0NzZkNmQ1ODgxNzkyOWRhM2JhNTQ4Njc1IiwiZm9sbG93aW5nQ29udGV4dExpbmVDb3VudCI6MywiZm9sbG93aW5nQ29udGV4dEhhc2giOiI1NzlkMmJiYmUyNzA2M2ViMDgwZDIxMjc4Y2ZhMzA3MGQ4ZTdiZjQxODI0Nzc0ODJmODBkMTZjZWQ4MWQ0N2U5In0"
         }
       ]
     }
   ],
   "verification": {
-    "by": "openwiki/0.5.2",
-    "at": "2026-09-19T07:29:25.602Z"
+    "by": "openwiki/0.10.0",
+    "at": "2026-12-18T19:33:56.229Z"
   }
 }

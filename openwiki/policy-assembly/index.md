@@ -1,3 +1,3 @@
 # Files
 
-- [Editions, Endorsements, and State Attachments](editions-and-state-attachments.md) - A policy-assembly workflow for routing by line, state, effective date, Declarations, and the complete issued package before interpreting coverage. It separates contract forms, regulatory bulletins, and internal guidance while resolving endorsement and state-form conflicts.
+- [Editions and State Attachments](editions-and-state-attachments.md) - How an issued base edition, endorsements, state amendatory forms, bulletins, memoranda, and effective dates combine to determine the policy package and the wording used for review.

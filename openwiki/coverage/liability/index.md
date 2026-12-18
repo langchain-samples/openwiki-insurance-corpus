@@ -1,3 +1,3 @@
 # Files
 
-- [Incidental Business and Personal Injury](incidental-business-and-personal-injury.md) - Explains how HO-3, HO-4, HO-5, and HO-6 liability wording treats business pursuits, incidental occupancies, farming, personal injury, exclusions, limits, and attached endorsement modifications, while separating contract coverage from claims handling and underwriting controls.
+- [Incidental Business and Personal Injury Liability](incidental-business-and-personal-injury.md) - Explains when personal-injury liability coverage applies to offenses arising from a residence or personal activities, how permitted incidental activities interact with business exclusions, and which exclusions and claim duties control. Coverage is endorsement- and policy-language dependent; the current DP-3 form is not itself a personal-injury liability grant.

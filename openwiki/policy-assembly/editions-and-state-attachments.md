@@ -1,32 +1,23 @@
 ---
-type: policy-assembly
-title: Editions, Endorsements, and State Attachments
-description: A policy-assembly workflow for routing by line, state, effective date, Declarations, and the complete issued package before interpreting coverage. It separates contract forms, regulatory bulletins, and internal guidance while resolving endorsement and state-form conflicts.
-tags: [policy assembly, insurance forms, endorsements, state attachments]
+type: "Reference"
+title: "Policy Assembly: Editions, Endorsements, and State Attachments"
+openwiki_generated: true
 verified:
-  - by: openwiki/0.5.2
-    at: 2026-09-19T07:29:25.602Z
+  - by: openwiki/0.10.0
+    at: 2026-12-18T21:12:23.571Z
 sources:
-  - id: openwiki-source-38049e374f54d1eb9a15f4ef
-    resource: repo://bulletins/TX/b-2021-08-windstorm-deductibles.md
-  - id: openwiki-source-cd26c30cc942869b52618f95
-    resource: repo://forms/HO/MS/HO-04-90/2010-10.md
-  - id: openwiki-source-6a71dbfe57881e21b8a0e5ea
-    resource: repo://forms/HO/MS/HO-04-90/2027-01.md
+  - id: openwiki-source-3e56fc05a722b22e22786e30
+    resource: repo://bulletins/FL/oir-2023-04-roof-age-nonrenewal.md
+  - id: openwiki-source-48dea96d38ab997673315d4e
+    resource: repo://forms/HO/FL/HO-01-09/2019-01.md
+  - id: openwiki-source-a8c95d71a2a2351aaf8e360c
+    resource: repo://forms/HO/FL/HO-01-09/2023-07.md
   - id: openwiki-source-f4ebd2ece3eaf490178dfc41
     resource: repo://forms/HO/MS/HO-3/2018-09.md
   - id: openwiki-source-7176aead92778c93cb0441d2
     resource: repo://forms/HO/MS/HO-3/2024-03.md
-  - id: openwiki-source-ff7de1315ac46ce4dd65d251
-    resource: repo://forms/HO/TX/HO-01-45/2022-01.md
-  - id: openwiki-source-da67a262bebb42780999bd2a
-    resource: repo://guidelines/appetite/tx-homeowners.md
   - id: openwiki-source-2b86de67275893a8b33d953b
     resource: repo://manuals/underwriting/manual.md
-  - id: openwiki-source-d3cc221b966da1c2185d5b2f
-    resource: repo://memoranda/HO-04-90-2027-01.md
-  - id: openwiki-source-7433017bf6321ec1bc9e4bb0
-    resource: repo://memoranda/HO-3-2018-09.md
   - id: openwiki-source-9a9291b2de270f91ca242ea5
     resource: repo://memoranda/HO-3-2024-03.md
   - id: openwiki-source-23775c3de52f3ab95a13cb8b
@@ -35,124 +26,127 @@ sources:
     resource: repo://training/attaching-endorsements.md
   - id: openwiki-source-8460fe3c58470ce6ec8d9b51
     resource: repo://training/choosing-the-governing-edition.md
-  - id: openwiki-source-a6e7a7f52df2ed58605a3898
-    resource: repo://training/guidance-versus-contract.md
-generated: { by: "openwiki/0.6.1", at: "2026-10-07T07:41:42.292Z" }
+generated: { by: "openwiki/0.10.0", at: "2026-12-18T21:12:23.571Z" }
 ---
 
 
-# Editions, Endorsements, and State Attachments
+# Policy Assembly: Editions, Endorsements, and State Attachments
 
-A policy position is assembled from documents with different jobs. Start with the issued policy package: the base form edition, Declarations, attached endorsements, and any applicable state amendatory form are contract authority. Bulletins are regulatory authority that constrains how the carrier files, issues, discloses, and administers the contract. Filing memoranda and training explain or teach; the underwriting manual and appetite guide constrain carrier action. None of those interpretive or internal documents changes the contract conclusion ([README, document families](repo://README.md#L15-L21), [README, authority model](repo://README.md#L35-L41), [Guidance Versus Contract Language](repo://training/guidance-versus-contract.md#L15-L23)).
+A policy is not assembled by choosing the newest document with a familiar title. Assemble it from the wording issued for the policy, the applicable declarations, and the forms attached with the correct effective dates. The governing line edition supplies the base contract; endorsements and state amendatory forms change that contract only as their operative language says. Regulatory bulletins, underwriting manuals, filing memoranda, and training modules inform administration or interpretation, but they do not silently become policy wording.
 
-## Authority layers and relationship vocabulary
+For a coverage question, first identify the policy, state, line, form edition, policy period, declarations, and attached forms. Then read the acting document first: the endorsement that changes the base form, the state form that applies its state-specific change, or the bulletin that imposes a regulatory requirement. Read the base form and declarations alongside it to supply the terms the acting document preserves or incorporates.
 
-| Document | Responsibility | Safe relationship to state |
-| --- | --- | --- |
-| Base form | Supplies the coverage grants, definitions, limits, exclusions, conditions, and settlement rules for its line and edition. | Read the edition that applies to the issued policy. |
-| Attached endorsement | Changes the base policy only within its stated terms and only when attached. | The endorsement modifies the base form; unchanged terms remain applicable. ([HO 04 90 2027-01](repo://forms/HO/MS/HO-04-90/2027-01.md#L16-L36), [HO-3 2024-03](repo://forms/HO/MS/HO-3/2024-03.md#L593-L597)) |
-| State amendatory form | Adds state-specific contract wording and a precedence rule for matters it addresses. | The state form implements the relevant bulletin; it is not the bulletin. ([HO 01 45 2022-01](repo://forms/HO/TX/HO-01-45/2022-01.md#L13-L23), [B-2021-08](repo://bulletins/TX/b-2021-08-windstorm-deductibles.md#L13-L27)) |
-| Regulator bulletin | Constrains issuance, disclosure, filing, underwriting, rating, or claim administration. | It constrains the carrier, but does not create a deductible or coverage term absent from the policy ([B-2021-08](repo://bulletins/TX/b-2021-08-windstorm-deductibles.md#L19-L27), [B-2021-08](repo://bulletins/TX/b-2021-08-windstorm-deductibles.md#L63-L69)). |
-| Filing memorandum and training | Explain an edition or teach a review method. | Interpretation only; they do not replace the filed form ([README](repo://README.md#L20-L21), [Choosing the Governing Edition](repo://training/choosing-the-governing-edition.md#L101-L107)). |
-| Appetite guide and underwriting manual | Set eligibility, authority, referral, documentation, and attachment controls. | Internal guidance constrains binding or attachment; it does not alter coverage ([manual Rules 100.B-100.E](repo://manuals/underwriting/manual.md#L21-L43), [Texas appetite guide](repo://guidelines/appetite/tx-homeowners.md#L13-L35)). |
-
-For a composed proposition, name the acting document first and use one of the repository’s directional verbs: `supersedes`, `writes back`, `preserves`, `modifies`, `implements`, or `constrains`. For example, **HO 04 90 2027-01 writes back HO-3 2024-03 X.8-X.9** only within its stated water-backup coverage, while **HO 04 90 2027-01 preserves HO-3 2024-03 terms** that it does not modify. Cite both documents whenever the proposition connects them ([HO 04 90 2027-01](repo://forms/HO/MS/HO-04-90/2027-01.md#L16-L36), [HO 04 90 2027-01 coverage](repo://forms/HO/MS/HO-04-90/2027-01.md#L256-L282), [HO-3 2024-03](repo://forms/HO/MS/HO-3/2024-03.md#L593-L597)).
-
-### Entry gate: route before interpreting coverage
-
-Before interpreting coverage, route the matter by **line, state, policy-effective date, Declarations, complete issued attachment package, and applicable state form**. The repository path carries line, state, form, and edition; the Declarations identify the insurance and applicable limits; and the issued package supplies the wording actually made part of the policy ([README, layout and load-bearing path](repo://README.md#L13-L31), [HO-3 2018-09 agreement](repo://forms/HO/MS/HO-3/2018-09.md#L13-L21)). Treat a schedule or system label as an index, not as the operative endorsement language: a listed-but-missing form needs the complete package or a reliable issued copy, while an attached-but-unlisted form must be reconciled to the policy record ([Attaching Endorsements Correctly](repo://training/attaching-endorsements.md#L65-L87), [Attaching Endorsements Correctly](repo://training/attaching-endorsements.md#L221-L227)).
-
-Do not begin a detailed coverage interpretation until the candidate base form, Declarations, all referenced pages and schedules, attached endorsements, and state amendatory form are identified. If the package is incomplete, labels conflict, or the relevant attachment cannot be tied to the insured, term, location, and property, record the uncertainty and obtain or escalate the missing evidence rather than choosing the wording that produces the preferred result ([Choosing the Governing Edition](repo://training/choosing-the-governing-edition.md#L109-L119), [Attaching Endorsements Correctly](repo://training/attaching-endorsements.md#L193-L215)).
-
-## Date-sensitive edition selection
-
-Use the policy-effective date to select the candidate base and endorsement editions, then verify that the selected wording and endorsements were actually issued and attached. A later frozen authority does not rewrite an older policy: prior editions remain in force for policies written under them ([README, frozen authority](repo://README.md#L35-L37), [Choosing the Governing Edition](repo://training/choosing-the-governing-edition.md#L69-L79)).
-
-For the representative HO-3 package:
-
-- **HO-3 2018-09** is effective 2018-09-01 and is marked superseded by **HO-3 2024-03** for policies effective on or after 2024-03-01. **HO-3 2024-03 supersedes HO-3 2018-09** only at that boundary; the 2018-09 form remains live for policies written under it ([HO-3 2018-09](repo://forms/HO/MS/HO-3/2018-09.md#L1-L9), [HO-3 2024-03](repo://forms/HO/MS/HO-3/2024-03.md#L1-L7)).
-- **HO 04 90 2010-10** is marked superseded by **HO 04 90 2027-01** for policies effective on or after 2027-01-01. **HO 04 90 2027-01 supersedes HO 04 90 2010-10** for that later interval; the 2010-10 wording remains the applicable edition for an earlier policy ([HO 04 90 2010-10](repo://forms/HO/MS/HO-04-90/2010-10.md#L1-L9), [HO 04 90 2027-01](repo://forms/HO/MS/HO-04-90/2027-01.md#L1-L7)).
-
-The effective date is a selection rule, not permission to assume attachment. The endorsement training requires review of the request, insured, location, policy term, schedules, and complete package; a listed-but-missing endorsement needs correction or a reliable issued copy ([Attaching Endorsements Correctly](repo://training/attaching-endorsements.md#L65-L87), [Attaching Endorsements Correctly](repo://training/attaching-endorsements.md#L201-L215)). The 2027 endorsement itself says it is effective only when attached and forms part of the policy, and separately says that attachment does not create a separate contract ([HO 04 90 2027-01 attachment](repo://forms/HO/MS/HO-04-90/2027-01.md#L16-L36), [HO 04 90 2027-01 contract relationship](repo://forms/HO/MS/HO-04-90/2027-01.md#L55-L60)).
+## The package at a glance
 
 ```mermaid
 flowchart TD
-    A["Line state effective date Declarations and issued package"] --> B["Route to candidate base and state form"]
-    B --> C{"Does the edition match the policy date"}
-    C -->|"no"| D["Preserve the applicable older frozen edition"]
-    C -->|"yes"| E["Verify the candidate edition"]
-    D --> E
-    E --> F{"Are attachments schedules and referenced pages complete"}
-    F -->|"no"| G["Hold interpretation obtain package or escalate"]
-    F -->|"yes"| H["Read base form with attached endorsements"]
-    H --> I["Apply the applicable state amendatory form"]
-    I --> J["Apply bulletin constraints to operations"]
-    J --> K["Run manual and appetite controls separately"]
-    K --> L["Interpret the assembled contract"]
+    A["Issued policy record"] --> B["Governing line edition"]
+    A --> C["Declarations"]
+    A --> D["Attached endorsements"]
+    D --> E["State amendatory form"]
+    B --> F["Contract terms in force"]
+    C --> F
+    D --> F
+    G["Regulatory bulletin"] --> H["Filed or operational requirements"]
+    H --> E
+    H --> I["Underwriting and notice process"]
+    J["Manual, memorandum, or training"] --> I
+    F --> K["Coverage and claim analysis"]
+    I --> K
 ```
 
-*This flow shows routing, date selection, package completeness, contract composition, state implementation, regulatory administration, and separate internal controls before coverage interpretation.*
+*This diagram shows how contract documents, state requirements, and non-contract guidance meet in policy administration.*
 
-### Selection procedure
+The 2018 HO-3 form describes the contract composition directly: the policy consists of the provisions, endorsements, and declarations that apply to the insured; the declarations identify the named insured, residence premises, insurance, limits, and deductible ([HO-3 2018-09](../../forms/HO/MS/HO-3/2018-09.md#L13-L18)). The 2024 edition likewise ties dwelling coverage to the residence premises described in the declarations ([HO-3 2024-03](../../forms/HO/MS/HO-3/2024-03.md#L99-L103)). A schedule, system label, quote, or training example can help locate the package, but it is not a substitute for the issued wording.
 
-1. **Identify the transaction.** Record the line, state, policy-effective date, Declarations, issued form labels, complete attachment package, schedules, and referenced pages. Match each endorsement to the named insured, policy term, location, and insured property. If labels conflict, a schedule is blank, or an attachment is missing, preserve the uncertainty and obtain the issued package rather than choosing the wording that produces the preferred result ([Choosing the Governing Edition](repo://training/choosing-the-governing-edition.md#L109-L119), [Attaching Endorsements Correctly](repo://training/attaching-endorsements.md#L65-L107), [Attaching Endorsements Correctly](repo://training/attaching-endorsements.md#L193-L227)).
-2. **Select the base edition.** Choose the edition whose effective interval contains the policy-effective date. Do not substitute the current repository file for a superseded edition that governed the policy when written ([HO-3 2018-09](repo://forms/HO/MS/HO-3/2018-09.md#L1-L9), [HO-3 2024-03](repo://forms/HO/MS/HO-3/2024-03.md#L1-L7)).
-3. **Select and verify each endorsement.** Match its edition and effective application to the transaction, confirm it is actually attached to the complete issued package, verify any completed schedule, and read the endorsement with the base form and other attachments. Attachment is required before the endorsement’s contract language can be used ([HO 04 90 2010-10](repo://forms/HO/MS/HO-04-90/2010-10.md#L13-L33), [HO 04 90 2027-01](repo://forms/HO/MS/HO-04-90/2027-01.md#L15-L39), [Attaching Endorsements Correctly](repo://training/attaching-endorsements.md#L173-L207)).
-4. **Add the state contract overlay.** Read the state form’s scope and precedence terms with the base form and endorsements. Texas HO 01 45 says a conflicting term in its section governs, a nonconflicting term remains applicable, and the amendatory terms do not provide coverage unless expressly provided ([HO 01 45 2022-01](repo://forms/HO/TX/HO-01-45/2022-01.md#L13-L23)).
-5. **Apply the regulatory overlay to operations.** For Texas separate windstorm and hail deductibles, B-2021-08 requires clear identification, a stated trigger and calculation basis, policy-consistent application, supporting records, and at least 30 days’ written notice before a windstorm-deductible increase ([B-2021-08](repo://bulletins/TX/b-2021-08-windstorm-deductibles.md#L19-L27), [B-2021-08](repo://bulletins/TX/b-2021-08-windstorm-deductibles.md#L47-L71), [B-2021-08](repo://bulletins/TX/b-2021-08-windstorm-deductibles.md#L153-L171)).
-6. **Run internal controls separately.** Before binding or renewing, apply delegated authority and referral rules, document the decision, and review every requested endorsement. Rule 400 requires supported, eligible, correctly matched attachments and referral for incomplete or conflicting information; it does not change the selected form’s coverage ([manual Rules 100.C-100.E](repo://manuals/underwriting/manual.md#L27-L43), [manual Rule 400](repo://manuals/underwriting/manual.md#L5089-L5129)).
+## What each document does
 
-## Conflict resolution and document precedence
+### The governing line edition — supplies the base contract
 
-When documents overlap, resolve the relationship from the acting document’s operative language, not from a title, memorandum, or preferred outcome. **HO 04 90 2027-01 modifies HO-3 2024-03** within its attached scope: W.4 makes the endorsement control a conflict, W.5 applies the policy terms that it does not change, and W.6 confirms that it supplies no coverage beyond the endorsement and policy. Read the endorsement and base provision together, then give effect only to the stated write-back ([HO 04 90 2027-01](repo://forms/HO/MS/HO-04-90/2027-01.md#L16-L36), [HO-3 2024-03 water exclusions](repo://forms/HO/MS/HO-3/2024-03.md#L591-L601)).
+The line edition is the base policy form for the policy at issue, such as HO-3. Its edition date is load-bearing. A later form is not retroactively substituted merely because it is current in the repository or easier to find. The 2018-09 HO-3 is marked superseded by the 2024-03 edition for policies effective on or after 2024-03-01, while expressly remaining in force for policies written under it ([HO-3 2018-09](../../forms/HO/MS/HO-3/2018-09.md#L1-L10)). The current 2024-03 form has an effective date of 2024-03-01 ([HO-3 2024-03](../../forms/HO/MS/HO-3/2024-03.md#L1-L8)).
 
-For Texas, **HO 01 45 2022-01 modifies the applicable HO-3 contract** only within the matters it addresses: T.2 gives its conflicting term precedence, T.3 reads compatible provisions together, and T.4 does not provide coverage unless expressly stated. It therefore preserves nonconflicting HO-3 and attached-endorsement terms rather than replacing the entire policy ([HO 01 45 2022-01](repo://forms/HO/TX/HO-01-45/2022-01.md#L13-L23), [HO-3 2024-03 agreement](repo://forms/HO/MS/HO-3/2024-03.md#L15-L39)). **HO 01 45 2022-01 implements Texas Bulletin B-2021-08** through its contractual windstorm-and-hail deductible, while the bulletin constrains disclosure and administration; neither document silently supplies a term missing from the other ([HO 01 45 deductible](repo://forms/HO/TX/HO-01-45/2022-01.md#L59-L91), [B-2021-08 requirements](repo://bulletins/TX/b-2021-08-windstorm-deductibles.md#L47-L73)).
+The same rule applies to a state form. The 2019-01 Florida HO 01 09 endorsement is superseded by the 2023-07 edition for policies effective on or after 2023-07-01, but remains in force for policies written under the earlier edition ([HO 01 09 2019-01](../../forms/HO/FL/HO-01-09/2019-01.md#L1-L10)). Do not replace an older issued form in the historical package with a newer file simply because the older file carries a superseded marker.
 
-For multiple endorsements, compare the complete package’s operative grants, exclusions, definitions, conditions, limits, deductibles, schedules, and effective dates. Do not stack or choose the broader wording merely because several forms address the same subject. Resolve duplicate or unsupported attachments through the approved correction process; if the operative language cannot be reasonably reconciled, escalate before making a final coverage conclusion ([Attaching Endorsements Correctly](repo://training/attaching-endorsements.md#L173-L215), [Attaching Endorsements Correctly](repo://training/attaching-endorsements.md#L501-L517), [Manual Rule 400.Z-400.AB](repo://manuals/underwriting/manual.md#L5241-L5257)). **Manual Rule 400 constrains** whether an endorsement may attach, but it does not resolve a contract conflict or alter the issued form ([Manual Rule 100.B-100.D](repo://manuals/underwriting/manual.md#L21-L37), [Manual Rule 400.A-400.G](repo://manuals/underwriting/manual.md#L5091-L5131)).
+### The declarations — identifies the selected risk and terms
 
-## How contract documents compose
+The declarations connect the base wording to the particular insured risk. They identify items such as the named insured, residence premises, selected limits, deductible, and scheduled or described property. The base form supplies the meaning and rules; the declarations supply the policy-specific selections. Read them together rather than treating a limit or location in the declarations as a self-contained grant of coverage.
 
-### Base form and water-backup endorsement
+### An endorsement — modifies and writes back into the policy
 
-The base form’s exclusion is the starting point. HO-3 2018-09 excludes water or waterborne material backing up through sewers, drains, or sumps and sump discharge or overflow in A.12 ([HO-3 2018-09 I.A A.12](repo://forms/HO/MS/HO-3/2018-09.md#L109-L111)). HO-3 2024-03 excludes flood and surface water and separately excludes sewer, drain, and sump water in X.7-X.9, while X.8 identifies an attached water-backup endorsement as the exception ([HO-3 2024-03 X.7-X.9](repo://forms/HO/MS/HO-3/2024-03.md#L593-L597)). **HO 04 90 2027-01 writes back HO-3 2024-03 X.8-X.9** for direct physical loss caused by Water Backup or Sump Discharge or Overflow, subject to its terms and $10,000 limit; it **preserves HO-3 2024-03 exclusions** outside that stated scope. The endorsement itself excludes flood and surface water and does not establish a separate contract ([HO 04 90 2027-01 W.0-W.5](repo://forms/HO/MS/HO-04-90/2027-01.md#L16-L36), [HO 04 90 2027-01 W.12-W.13](repo://forms/HO/MS/HO-04-90/2027-01.md#L55-L60), [HO 04 90 2027-01 coverage and exclusions](repo://forms/HO/MS/HO-04-90/2027-01.md#L256-L282), [HO-3 2024-03 X.7-X.9](repo://forms/HO/MS/HO-3/2024-03.md#L593-L597)).
+An endorsement is an acting contract document. It becomes part of the policy when made effective and applies while it remains part of the policy. The 2023-07 Florida HO 01 09 states that it changes the policy only where its terms differ, preserves unchanged policy terms, and controls over a conflicting policy provision ([HO 01 09 2023-07](../../forms/HO/FL/HO-01-09/2023-07.md#L9-L31)). This is what it means to say that an endorsement **writes back** into the base form: its operative wording is read as part of the policy and displaces or supplements the base wording on the subject it addresses; it does not rewrite unrelated provisions.
 
-The 2010-10 endorsement has the same assembly boundary: it is attached to and forms part of the policy, changes policy provisions only as expressly stated, and preserves other exclusions. Its water-backup limit is $5,000 and its endorsement deductible is $500 ([HO 04 90 2010-10 W.0-W.1](repo://forms/HO/MS/HO-04-90/2010-10.md#L15-L33), [HO 04 90 2010-10 limit](repo://forms/HO/MS/HO-04-90/2010-10.md#L107-L113), [HO 04 90 2010-10 deductible](repo://forms/HO/MS/HO-04-90/2010-10.md#L157-L167)). **HO 04 90 2027-01 modifies the endorsement’s limit and deductible relative to HO 04 90 2010-10** to $10,000 and $1,000, but that comparison does not backdate the 2027 amounts to a policy carrying 2010-10 ([HO 04 90 2027-01 metadata](repo://forms/HO/MS/HO-04-90/2027-01.md#L1-L7), [HO 04 90 2027-01 limit](repo://forms/HO/MS/HO-04-90/2027-01.md#L256-L265), [HO 04 90 2027-01 deductible](repo://forms/HO/MS/HO-04-90/2027-01.md#L391-L407), [HO 04 90 2010-10 metadata](repo://forms/HO/MS/HO-04-90/2010-10.md#L1-L9)).
+Apply the endorsement before relying on a general base-form rule. For example, the 2023-07 Florida form sets a two-percent minimum and fifteen-percent maximum windstorm and hail deductible ([HO 01 09 2023-07](../../forms/HO/FL/HO-01-09/2023-07.md#L33-L43)), whereas the 2019-01 edition set a ten-percent maximum ([HO 01 09 2019-01](../../forms/HO/FL/HO-01-09/2019-01.md#L36-L44)). The applicable result follows from the edition attached to the policy, not from the endorsement title alone.
 
-### Texas amendatory form and bulletin
+### A state amendatory form — preserves, modifies, or constrains the line form
 
-A state form and a regulator bulletin are complementary but different. **HO 01 45 Texas 2022-01 implements Texas Bulletin B-2021-08** through a separate Windstorm and Hail Deductible shown in the Declarations, a 1%–10% contractual range, an applicable-limit calculation, and mixed-cause provisions ([HO 01 45 T.1-T.16](repo://forms/HO/TX/HO-01-45/2022-01.md#L59-L91), [B-2021-08 B.2.1-B.2.10](repo://bulletins/TX/b-2021-08-windstorm-deductibles.md#L47-L71)). **B-2021-08 constrains HO 01 45 and related policy communications** by requiring clear disclosure at application, issuance, and renewal, consistent records, policy-based claim application, and at least 30 days’ notice before a windstorm-deductible increase ([B-2021-08 B.1.3-B.1.6](repo://bulletins/TX/b-2021-08-windstorm-deductibles.md#L19-L27), [B-2021-08 B.3.9-B.3.18](repo://bulletins/TX/b-2021-08-windstorm-deductibles.md#L153-L171), [HO 01 45 T.1-T.5](repo://forms/HO/TX/HO-01-45/2022-01.md#L59-L71)). The bulletin’s regulatory thresholds must not be silently substituted for the contractual terms in the attached form.
+A state amendatory form is itself contract wording when attached and effective. It may preserve most of the base form, modify a provision, or constrain administration to a state-specific rule. The acting state form comes first in the analysis: identify the subject it addresses, apply its specific language, then return to the line form for terms it did not change. The Florida endorsement says explicitly that unchanged limitations, conditions, exclusions, and duties remain applicable ([HO 01 09 2023-07](../../forms/HO/FL/HO-01-09/2023-07.md#L17-L25)).
 
-### Memoranda, training, and internal guidance
+“Preserves” therefore means that the acting form leaves the base term in force; “modifies” means that it supplies different operative wording; and “constrains” means that the attached wording narrows the available choices or administration without creating coverage beyond its express terms. An endorsement does not create coverage merely by being present: the Florida form says it does not broaden coverage beyond its express terms and does not provide coverage unless the form or policy provides it ([HO 01 09 2023-07](../../forms/HO/FL/HO-01-09/2023-07.md#L13-L21)).
 
-The filing memorandum for HO-3 2018-09 describes revision reasons such as clarifying coverage conditions, exclusions, exceptions, valuation, deductibles, and insured responsibilities. It is interpretation, not a second policy form; the 2018 filed wording supplies the operative result ([HO-3 2018-09 memorandum](repo://memoranda/HO-3-2018-09.md#L13-L99), [HO-3 2018-09 form](repo://forms/HO/MS/HO-3/2018-09.md#L13-L39)). The HO-3 2024-03 memorandum likewise explains deductible wording and multi-cause handling, but the filed 2024-03 form remains the authority ([HO-3 2024-03 memorandum](repo://memoranda/HO-3-2024-03.md#L23-L31), [HO-3 2024-03 form](repo://forms/HO/MS/HO-3/2024-03.md#L15-L39)). The HO 04 90 2027-01 memorandum similarly explains changes made for clarity, organization, terminology, and deductible wording; it does not replace the 2027 endorsement’s coverage, limit, deductible, or exclusions ([HO 04 90 memorandum](repo://memoranda/HO-04-90-2027-01.md#L13-L31), [HO 04 90 2027-01](repo://forms/HO/MS/HO-04-90/2027-01.md#L41-L81)).
+### A regulatory bulletin — implements a regulatory requirement, not the contract
 
-Training supports the review method: read the complete endorsement, compare it with the request and policy package, and escalate missing or conflicting material. It does not establish a live policy’s coverage ([Attaching Endorsements Correctly](repo://training/attaching-endorsements.md#L15-L23), [Choosing the Governing Edition](repo://training/choosing-the-governing-edition.md#L35-L49)). The appetite guide and manual operate before binding. **Manual Rule 400 constrains endorsement attachment** by requiring supported, eligible, correctly matched, complete, and intent-consistent requests; **the manual preserves the boundary that carrier-issued terms determine coverage** ([manual Rules 100.B-100.E](repo://manuals/underwriting/manual.md#L21-L43), [manual Rule 400.A-400.G](repo://manuals/underwriting/manual.md#L5091-L5129), [HO 04 90 2027-01](repo://forms/HO/MS/HO-04-90/2027-01.md#L15-L39)). For Texas, Rule 510 adds internal authority and risk controls: Coverage A up to $800,000 may be within line-underwriter authority, amounts through $1,200,000 require senior referral, water-backup limits over $25,000 require referral, a 15-year roof inspection is required, and the Texas address must be verified. These are not hidden policy limits ([manual Rule 510](repo://manuals/underwriting/manual.md#L6227-L6263)).
+A bulletin is an acting regulatory document. It **implements** the regulator’s expectations or requirements for insurer conduct, notices, filing, underwriting, or administration; it does not by itself become a policy provision. Florida Bulletin OIR-2023-04 says insurers must administer roof-age practices consistently with filed forms, underwriting rules, and communications, and expressly says that the bulletin does not itself amend an insurance policy ([Florida Bulletin OIR-2023-04](../../bulletins/FL/oir-2023-04-roof-age-nonrenewal.md#L9-L27)).
 
-## Worked assemblies
+The bulletin therefore constrains how an insurer may use or administer contract forms. It requires filed materials that implement a roof-age practice and says a filing must not be implemented until approved or otherwise effective ([Florida Bulletin OIR-2023-04](../../bulletins/FL/oir-2023-04-roof-age-nonrenewal.md#L296-L319)). A bulletin can require a notice, filing, record, or process without changing the coverage grant in the attached HO-3 or state endorsement. Do not cite the bulletin as if it supplied a policy exclusion, deductible, or settlement term.
 
-These examples assume the listed forms are actually issued and attached. They demonstrate the selection method, not a substitute for the policy record.
+The Florida roof-age bulletin is not evidence that every Florida amendatory form implements that bulletin. Establish an implementation relationship only when the form, filing, or other authoritative record says so. The form’s own operative language remains the source for the contract change.
 
-### Texas HO-3 policy effective 2023-06-01
+### The underwriting manual — constrains internal action
 
-- **Base:** HO-3 2018-09, because the policy date precedes the 2024-03 boundary. **HO-3 2024-03 supersedes HO-3 2018-09** only for its later interval ([HO-3 2018-09](repo://forms/HO/MS/HO-3/2018-09.md#L1-L9), [HO-3 2024-03](repo://forms/HO/MS/HO-3/2024-03.md#L1-L7)).
-- **Water backup:** HO 04 90 2010-10, because 2027-01 is not the applicable endorsement interval. **HO 04 90 2010-10 modifies the HO-3 2018-09 water exclusions** for its stated coverage and preserves policy exclusions not changed by the endorsement; use its $5,000 limit and $500 deductible ([HO-3 2018-09 A.12](repo://forms/HO/MS/HO-3/2018-09.md#L109-L111), [HO 04 90 2010-10](repo://forms/HO/MS/HO-04-90/2010-10.md#L15-L33), [HO 04 90 2010-10 limit](repo://forms/HO/MS/HO-04-90/2010-10.md#L107-L113), [HO 04 90 2010-10 deductible](repo://forms/HO/MS/HO-04-90/2010-10.md#L157-L167)).
-- **Texas overlay:** HO 01 45 2022-01, if attached, implements the Texas bulletin’s separate-deductible requirements. The bulletin constrains disclosure and administration but does not replace the form’s contractual wording ([HO 01 45](repo://forms/HO/TX/HO-01-45/2022-01.md#L59-L91), [B-2021-08](repo://bulletins/TX/b-2021-08-windstorm-deductibles.md#L19-L27)).
-- **Pre-bind boundary:** the appetite guide and Rules 400 and 510 constrain eligibility, authority, referral, and attachment; they do not modify the HO-3 or HO 04 90 coverage terms ([Texas appetite guide](repo://guidelines/appetite/tx-homeowners.md#L13-L35), [manual Rule 400](repo://manuals/underwriting/manual.md#L5089-L5129), [manual Rule 510](repo://manuals/underwriting/manual.md#L6227-L6263)).
+The underwriting manual is living internal guidance, not an insured-facing contract. It says to treat the manual as internal carrier direction and not provide its language to an applicant or insured; it also says not to use the manual to alter coverage or interpret it as a coverage grant ([Personal Lines Underwriting Manual](../../manuals/underwriting/manual.md#L8-L20)). Its rules can constrain whether a risk may be bound, referred, or endorsed. For example, the manual requires confirmation of the requested effective date before binding ([Personal Lines Underwriting Manual](../../manuals/underwriting/manual.md#L4005-L4014)) and prohibits using an endorsement retroactively to address a known loss circumstance ([Personal Lines Underwriting Manual](../../manuals/underwriting/manual.md#L5241-L5258)). Those controls govern carrier action; they do not replace the issued form.
 
-### Texas HO-3 policy effective 2027-02-01
+### A filing memorandum — explains an edition change
 
-- **Base:** HO-3 2024-03. **HO-3 2024-03 supersedes HO-3 2018-09** for this effective period; do not carry forward the older base wording ([HO-3 2024-03](repo://forms/HO/MS/HO-3/2024-03.md#L1-L7), [HO-3 2018-09 supersession](repo://forms/HO/MS/HO-3/2018-09.md#L8-L9)).
-- **Water backup:** HO 04 90 2027-01, if attached. **HO 04 90 2027-01 writes back HO-3 2024-03 X.8-X.9** for the stated water-backup and sump events, preserves unmodified policy terms, and supplies the $10,000 limit and $1,000 deductible ([HO-3 2024-03 X.7-X.9](repo://forms/HO/MS/HO-3/2024-03.md#L593-L597), [HO 04 90 2027-01 attachment and scope](repo://forms/HO/MS/HO-04-90/2027-01.md#L16-L36), [HO 04 90 2027-01 limit](repo://forms/HO/MS/HO-04-90/2027-01.md#L256-L265), [HO 04 90 2027-01 deductible](repo://forms/HO/MS/HO-04-90/2027-01.md#L391-L407)).
-- **Texas overlay and operations:** HO 01 45 2022-01 implements the state contract mechanism, B-2021-08 constrains disclosure and administration, and current internal guidance constrains binding and attachment. These layers remain distinct ([HO 01 45](repo://forms/HO/TX/HO-01-45/2022-01.md#L13-L23), [B-2021-08](repo://bulletins/TX/b-2021-08-windstorm-deductibles.md#L153-L171), [manual Rule 400](repo://manuals/underwriting/manual.md#L5091-L5129)).
+A filing memorandum is interpretation and filing context, not the policy form. It can explain why a form was revised and guide comparison between editions. The HO-3 2024-03 memorandum records changes to definitions, deductibles, coverage structure, settlement, exclusions, and duties ([HO-3 2024-03 Filing Memorandum](../../memoranda/HO-3-2024-03.md#L1-L31)). Use it to locate and understand a difference, but use the issued HO-3 edition and attached endorsements to decide what the contract says.
 
-## Failure checks
+### Training — teaches the workflow, not coverage
 
-- **Wrong edition:** a quote, renewal, or claim file uses HO-3 2024-03 for a policy effective before 2024-03-01, or HO 04 90 2027-01 before 2027-01-01. Re-select by the transaction and preserve the older frozen edition ([README](repo://README.md#L35-L37), [Choosing the Governing Edition](repo://training/choosing-the-governing-edition.md#L251-L265)).
-- **Unattached write-back:** someone applies HO 04 90 coverage because the title or schedule appears in a system, without confirming the endorsement is attached. Obtain the complete issued package; the endorsement’s attachment is part of its contract boundary ([Attaching Endorsements Correctly](repo://training/attaching-endorsements.md#L81-L87), [HO 04 90 2027-01](repo://forms/HO/MS/HO-04-90/2027-01.md#L15-L39)).
-- **Authority inversion:** an adjuster or underwriter uses a bulletin, memorandum, training page, appetite guide, or manual as though it changes the contract. Return to the applicable issued form and endorsement; use the other document for its regulatory, interpretive, or internal function ([Guidance Versus Contract Language](repo://training/guidance-versus-contract.md#L73-L83), [manual Rule 100.D](repo://manuals/underwriting/manual.md#L33-L37)).
-- **Regulatory-contract mismatch:** a Texas separate deductible appears in declarations or communications without a supporting policy provision, trigger, calculation basis, and record. B-2021-08 requires consistency and prohibits applying a deductible not permitted by the policy ([B-2021-08](repo://bulletins/TX/b-2021-08-windstorm-deductibles.md#L19-L27), [B-2021-08](repo://bulletins/TX/b-2021-08-windstorm-deductibles.md#L63-L89)).
+Training is interpretation and operational education. It teaches reviewers to inspect the complete package, verify the named insured, location, policy term, schedule, effective date, and actual wording. It also warns that underwriting notes document a decision while the endorsement changes the contract ([Attaching Endorsements Correctly](../../training/attaching-endorsements.md#L87-L119)). Training cannot establish the governing edition for a live policy; the issued policy record does that ([Choosing the Governing Edition](../../training/choosing-the-governing-edition.md#L1-L22)).
 
-<!-- openwiki: broken internal link [/openwiki/coverage/forms/ho-3.md] link "/openwiki/coverage/forms/ho-3.md" is root-absolute, which no real consumer resolves against the repository root (not a coding agent reading the page, not GitHub's Markdown renderer, not a local viewer); use a path relative to this file instead. Fix the href or restore the target, then delete this comment. -->
-<!-- openwiki: broken internal link [/openwiki/state-overlays/texas.md] link "/openwiki/state-overlays/texas.md" is root-absolute, which no real consumer resolves against the repository root (not a coding agent reading the page, not GitHub's Markdown renderer, not a local viewer); use a path relative to this file instead. Fix the href or restore the target, then delete this comment. -->
-<!-- openwiki: broken internal link [/openwiki/underwriting/manual/endorsements-and-deductibles.md] link "/openwiki/underwriting/manual/endorsements-and-deductibles.md" is root-absolute, which no real consumer resolves against the repository root (not a coding agent reading the page, not GitHub's Markdown renderer, not a local viewer); use a path relative to this file instead. Fix the href or restore the target, then delete this comment. -->
-For line-specific editions, continue to [HO-3 forms](/openwiki/coverage/forms/ho-3.md). For state requirements, see [Texas state overlays](/openwiki/state-overlays/texas.md). For internal attachment and referral decisions, see [endorsements and deductibles](/openwiki/underwriting/manual/endorsements-and-deductibles.md) and keep those decisions separate from the contract analysis.
+## Supersession and historical editions
+
+**Supersedes** is a lifecycle relationship, not a command to erase history. A newly issued edition supersedes an older edition for policies effective on or after the new edition’s effective date. The old frozen form remains available and continues to govern policies written under it. The repository convention is to append a supersession marker without altering the old operative text ([README](../../README.md#L25-L39)).
+
+Use this sequence:
+
+1. Identify the policy’s effective period and the edition actually issued with that policy.
+2. Check the form’s effective date and any explicit supersession marker.
+3. Retain the older edition when the policy was written under it, even if the form is now superseded.
+4. Apply attached endorsements and state forms using their own effective dates and edition markers.
+5. Resolve the resulting contract first; consult bulletins and internal material only for regulatory or operational questions.
+
+A policy effective before 2024-03-01 therefore does not become a 2024-03 HO-3 merely because a claim is adjusted later. Similarly, a Florida policy written with the 2019-01 HO 01 09 does not acquire the 2023-07 deductible wording unless the policy record contains an effective, applicable change.
+
+## A practical assembly and review method
+
+1. **Start with the issued record.** Confirm the named insured, policy number, state, line, policy period, effective dates, declarations, and complete list of attachments. If the record is incomplete or conflicting, record the uncertainty rather than choosing a likely edition.
+2. **Select the governing line edition.** Match the edition label and effective date to the wording issued for the policy. Do not use the latest edition by default.
+3. **Read the acting attachment first.** For each endorsement or state amendatory form, identify what it modifies, what it preserves, its precedence rule, its effective date, and any schedule or selection it requires.
+4. **Write the changes back into the base analysis.** Replace or supplement only the base provisions addressed by the attachment. Keep all preserved base terms, including exclusions, conditions, definitions, duties, and limits that the attachment does not change.
+5. **Check regulatory constraints.** Determine whether a bulletin requires a filing, notice, record, inspection, or implementation control. Do not convert that requirement into contract wording unless an applicable form actually does so.
+6. **Check internal controls.** Confirm underwriting authority, risk eligibility, effective-date alignment, duplicate attachments, pending claims, and referral requirements. Internal guidance can stop or refer an issuance but cannot grant coverage.
+7. **Separate interpretation from authority.** Use a filing memorandum to understand why an edition changed and training to follow the review workflow. Cite the form, endorsement, declarations, and applicable law or bulletin for the operative conclusion.
+8. **Preserve the assembled evidence.** Retain the issued edition, superseded historical wording, attachments, schedules, effective-date evidence, and any correction or withdrawal record so a later reviewer can reconstruct the package.
+
+### Final authority check
+
+When sources appear to disagree, ask what kind of document is speaking and what action it is taking:
+
+| Acting document | What it can do | What it cannot do by itself |
+| --- | --- | --- |
+| Governing line form | Supply the base contract | Select policy-specific limits or override an attached specific change |
+| Effective endorsement or state amendatory form | Modify, preserve, or constrain the base contract; control a conflict within its scope | Create coverage beyond its express terms or silently change unrelated provisions |
+| Declarations and schedules | Identify the insured risk, selected limits, deductibles, locations, and described property | Replace the operative wording that gives those selections meaning |
+| Regulatory bulletin | Impose regulatory expectations and implementation, filing, notice, or recordkeeping requirements | Amend the insurance policy by itself |
+| Underwriting manual | Constrain internal binding, referral, and attachment decisions | Grant, remove, or reinterpret policy coverage |
+| Filing memorandum | Explain the rationale and changes between editions | Substitute for the issued form |
+| Training material | Teach review and attachment workflow | Establish the governing edition or contractual coverage |
+
+The safest coverage answer names the governing line edition, the effective attachment that acts on the issue, the declarations or schedule that identify the risk, and any regulatory or internal constraint separately. That preserves the difference between what the contract says, what the regulator requires, what the carrier must do internally, and what a reviewer has merely been taught.
+
+## Related pages
+
+- [HO-3 form](../coverage/forms/ho-3.md) — base-line coverage context.
+- [Florida state overlay](../state-overlays/florida.md) — state-specific context.
+- [Endorsements and deductibles](../underwriting/manual/endorsements-and-deductibles.md) — underwriting controls.
+- [Quickstart](../quickstart.md) — general navigation and retrieval orientation.

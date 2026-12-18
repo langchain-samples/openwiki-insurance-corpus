@@ -1,10 +1,10 @@
 ---
-okf_version: "0.2"
+okf_version: "0.3"
 ---
 
 # Files
 
-- [Coverage Wiki Quickstart](quickstart.md) - Route a coverage or operational question by line, state, effective date, declarations, and attachments before opening the governing form or the relevant claims, underwriting, rating, or state page. Use this map to preserve contract, guidance, authority, and evidence boundaries.
+- [Coverage Wiki Quickstart](quickstart.md) - A task-routing map for finding the right coverage concept, form edition, state overlay, claim workflow, or underwriting guidance page. It explains how the init-generated wiki groups the source corpus and where contract authority ends and guidance begins.
 
 # Directories
 

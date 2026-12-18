@@ -1,3 +1,3 @@
 # Files
 
-- [Rating Inputs and Adjustments](inputs-and-adjustments.md) - A rating workflow for complete property submissions, form and occupancy matching, valuation, deductibles, and evidence-backed protective-device, roof, wind, endorsement, and state adjustments. It keeps rating procedure separate from underwriting authority and contractual policy terms.
+- [Rating Inputs and Adjustments](inputs-and-adjustments.md) - Explains the homeowners and dwelling rating workflow, the material property and coverage inputs that determine the rating basis, and the controls for deductibles, protection, roof, wind mitigation, endorsements, increased limits, and state exceptions. Use it as internal rating guidance, not as a statement of policy coverage.

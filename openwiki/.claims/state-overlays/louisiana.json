@@ -1,222 +1,232 @@
 {
   "schemaVersion": 1,
-  "pageVersion": "sha256:67405714755e618fc56f0651962b76d2342d8b67e86a685d45d97a5209f572a4",
+  "pageVersion": "sha256:29447abb1322ca2ff963324ceb9339942e34cf96b980f47e8cc32bbc7361b631",
   "claims": [
     {
-      "id": "claim_b6a435a1844a4c07a39305c1787bedf1",
-      "statement": "Louisiana Bulletin LDI-2012-05 is superseded by LDI-2020-07 for policies effective on or after July 15, 2020, while remaining relevant to policies written under the earlier edition; LDI-2020-07 applies to affected personal residential property business issued, delivered, renewed, or modified on or after that date.",
+      "id": "claim_6b0736889a5d4838a89a6bb94db4cd43",
+      "statement": "Louisiana's 2012 hurricane-deductible notice bulletin is superseded for policies effective on or after 2020-07-15 but remains applicable to policies written under that edition; LDI-2020-07 governs affected personal-residential business issued, delivered, renewed, or modified on or after its effective date, while HO 01 17 is the policy-form layer and controls over conflicting policy provisions without creating otherwise unavailable coverage.",
       "evidence": [
         {
           "resource": "repo://bulletins/LA/ldi-2012-05-hurricane-deductible.md#L1-L9",
           "version": "repo-lines-v1:sha256:2716db2be795befbccd6efeda925e273fa5d4be9190913939c6d6b06318f8392:eyJzZWxlY3RlZExpbmVDb3VudCI6OSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZjUyZDcxMTEwM2Q1MGE0Mzc4MzBjNmZiY2QwNGZiNGJhYjQ5YTBmODJmNmQyNmQxYzc5MWM2ZTg0ODhkZDA5MCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZDU1NDNjYWU2OTY3YTFiNDE3ZGJjMTlhNTliNjA0MmJmNWQzYTdkYWJiNjlmM2QwZDkzMTdlZDZkMDQyMmQ3YyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjAsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNmEzY2Y1MTkyMzU0ZjcxNjE1YWM1MTAzNGIzZTk3YzIwZWRhOTk2NDNmY2FmNWJiZTZkNDFhZDU5YmQxMjE2NyJ9"
         },
         {
-          "resource": "repo://bulletins/LA/ldi-2020-07-hurricane-deductible.md#L1-L7",
-          "version": "repo-lines-v1:sha256:8b4f18150f3b5a56ee4c8d011a4b3ad8f6d7c196bcd5b9df60028773271fd954:eyJzZWxlY3RlZExpbmVDb3VudCI6NywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZjUyZDcxMTEwM2Q1MGE0Mzc4MzBjNmZiY2QwNGZiNGJhYjQ5YTBmODJmNmQyNmQxYzc5MWM2ZTg0ODhkZDA5MCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZjUyZDcxMTEwM2Q1MGE0Mzc4MzBjNmZiY2QwNGZiNGJhYjQ5YTBmODJmNmQyNmQxYzc5MWM2ZTg0ODhkZDA5MCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjAsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNGU4OGRlMWI4Y2EwNzlkYjdmMDY2NmFkZjhiNzAwYTVmOTY1ODk2MTA5NWEyNDhlYWZjNDFmZjZlZmY1NmM3YyJ9"
+          "resource": "repo://bulletins/LA/ldi-2020-07-hurricane-deductible.md#L1-L15",
+          "version": "repo-lines-v1:sha256:d5f653f46e1e213b22be489195c05732adb73db3396c71f5e79c0136a470796e:eyJzZWxlY3RlZExpbmVDb3VudCI6MTUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImY1MmQ3MTExMDNkNTBhNDM3ODMwYzZmYmNkMDRmYjRiYWI0OWEwZjgyZjZkMjZkMWM3OTFjNmU4NDg4ZGQwOTAiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImNlMGU3MGE2MjY3NTk1MmFhYzU2MTk2OTU5NzNkN2FiNTY5OWI0OTBiOTQzNTJiYzRiNTZkMTNiNjIwZjk2MjIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjowLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjFkMGY5ZjEzYmNlNWE5OGYxNGU2N2Y3YzVlNmNkOTRhN2YzY2U4YzVjMWZkZDJlMzdlMjg4YTQ0YzkxOTI5MzQifQ"
         },
         {
-          "resource": "repo://bulletins/LA/ldi-2020-07-hurricane-deductible.md#L51-L61",
-          "version": "repo-lines-v1:sha256:5a6b83b48d403074c6e4ed89c30737647dedf4fbb572190f1a77068f96426f6a:eyJzZWxlY3RlZExpbmVDb3VudCI6MTEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImQyYzllYjIyNWFjY2JlZmVkMGU4MDMwN2E5NThlMjA0YzliZDAyNDQ1NWI4N2VkNzIxZTFmMjc4ZDFlMjNjZTEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImUzMjA4YTMxNGU5YjM1ZWM3MzA3NmMyY2FlM2NmOWU1Y2E2NzllMmNiOWVkNDljNGU2YTNmYjk0MjI3MzcyZjQiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjIyYmQ3MGM0ZTEwZjdiNzgyZjY5MzJjMzZmZTE5YjkyMTQzMmIzNThjOTRjNTU2MmY2NmY4NWU0YTA0M2Q2ZDQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjhkNDIzODY4OGFlODMzZDQwMzRkZTZkMWQ1YmFlNzI4MjVlMWMyYTRlYzRkMzFlMjdjNzE4MTg4YTg4YjRkZjgifQ"
+          "resource": "repo://forms/HO/LA/HO-01-17/2020-09.md#L11-L23",
+          "version": "repo-lines-v1:sha256:e52c50efa63b433e908f0e2676032443479554eb7c64aafb9a9617361008292c:eyJzZWxlY3RlZExpbmVDb3VudCI6MTMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImRmMDgxZThjMjM3MDRjMTQwODY2NWRlZGFkNGZhOTMxODM3Yjc1MGUxY2JkNDU5MGM0Mjg5ZTA5YmEwNTVlNjUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6Ijc2YTY2YmI3ZDI1ZjA3NWZlZmQyZGFiMDU3ZTI0NWUwMGUyMGMyZWQ3ZTExMmQ4ZTE1OTMyNzY5OGZjMWNmMzEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjlhMGI2YjZkZjVhZGExNjQ4OGRjYWQxYzRhM2UzYzFkMWJlYTgwMDNjMzA5ZDJjMzJkZThlODA0YzE5ZDVmMzAifQ"
         }
       ]
     },
     {
-      "id": "claim_306e7f55ebd24f96a5e0327186bca896",
-      "statement": "HO 01 17 Louisiana 2020-09 is the contractual amendatory layer: when attached, it controls conflicts with the policy, preserves nonconflicting policy terms, and does not create coverage the policy does not otherwise provide.",
+      "id": "claim_56882453fb1e443cb64c2cde714e6dce",
+      "statement": "A Louisiana insurer must file a hurricane-deductible notice before using it, use it only for the identified policy forms or endorsements, file material revisions before use, and retain records showing the approved notice version and delivery; both LDI-2012-05 and LDI-2020-07 impose this filing-and-recordkeeping structure.",
       "evidence": [
         {
-          "resource": "repo://forms/HO/LA/HO-01-17/2020-09.md#L1-L7",
-          "version": "repo-lines-v1:sha256:256fe64a6a4685c9fc06f06afa9205151348683e33b035a58e39c5b544c1c39f:eyJzZWxlY3RlZExpbmVDb3VudCI6NywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZjUyZDcxMTEwM2Q1MGE0Mzc4MzBjNmZiY2QwNGZiNGJhYjQ5YTBmODJmNmQyNmQxYzc5MWM2ZTg0ODhkZDA5MCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiOGQwZmNmZmQxNTRkZmUxOWYyOGIwZTIyZTI3NTIwNmE5YmFmZGU0OWNmYTQwZDVmODIyNmQxMTc0NmNjMTM2OCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjAsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNzZhNjZiYjdkMjVmMDc1ZmVmZDJkYWIwNTdlMjQ1ZTAwZTIwYzJlZDdlMTEyZDhlMTU5MzI3Njk4ZmMxY2YzMSJ9"
+          "resource": "repo://bulletins/LA/ldi-2012-05-hurricane-deductible.md#L259-L281",
+          "version": "repo-lines-v1:sha256:9c3d14fa9bc4b88fe67340fac9f2ba9d94dd19bde729e8751de2c2a475af4e8c:eyJzZWxlY3RlZExpbmVDb3VudCI6MjMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjM0NDIyNmIxYTE0NjcwYTYyZTk1N2VmZjRjMWM0Mjg3ZjNhZGVjZTBhNWE5NDc4NTBkMGQ3MDdiZDNhMjRlMjciLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQ2ZWQ4N2M0OWIwNjBhNmMxMmNmYTViYjI4ODBlMmZiYWU1ZmE5MjZiYWQwNDBiMGUwYjNlZDYxMjQ5MzUzZmYiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjU3ZGZlNDFiMDBlOGJhYWFiNDI4YmM1NGExZjFkOGFiMzcwOWFkNTE1NTk2Zjc5NzYwMzBlY2QzZjI0NTFlMGEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjowLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUifQ"
         },
         {
-          "resource": "repo://forms/HO/LA/HO-01-17/2020-09.md#L13-L31",
-          "version": "repo-lines-v1:sha256:b690f7780ef7de3c480e37e3afbb84ca00dd6bf8f21ace37adfc3ceedfbfc0da:eyJzZWxlY3RlZExpbmVDb3VudCI6MTksImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImU0Y2E3NjA1NzBhNDViMDllYzU0MGMzZWE2NzhhNWI2ODM2M2NiNzM1YTA4Y2Y4MmRiZGQxZGJjNjVjMjliODEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijk0MDI0ZDEwNzAzZjQ3ZTZlYzdlN2QwYWQ5NjczODNjYTNhNzU1Y2NkNWFiOGYzMWUwZTg4NzZkMGQ4MzBjMmQiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjZhM2NmNTE5MjM1NGY3MTYxNWFjNTEwMzRiM2U5N2MyMGVkYTk5NjQzZmNhZjViYmU2ZDQxYWQ1OWJkMTIxNjciLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImI3OTFmNmM5YWU1NzgyMDE2ODZlMDE0NmJlODQyOTQzMzg2ZjA2ZmFlODI5MGZiMjBmYTg2MzFmZjgxM2QwNmIifQ"
-        }
-      ]
-    },
-    {
-      "id": "claim_513c2d18c1e648c1b8d269e28bd3816d",
-      "statement": "Under LDI-2012-05, a hurricane deductible applicable to windstorm and hail losses could not exceed 5% of insured value, and the notice had to state the calculation basis and match the policy deductible.",
-      "evidence": [
-        {
-          "resource": "repo://bulletins/LA/ldi-2012-05-hurricane-deductible.md#L47-L71",
-          "version": "repo-lines-v1:sha256:f535d7f5052fb4c0745bf051b7f199ddbb2c75df2b15ea30f6bc1505579c9e64:eyJzZWxlY3RlZExpbmVDb3VudCI6MjUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjI2MmIwODMxZjc5NGExZTFlYWFhMTVmODNkOWYyYTRkMTNhYmQwMWQxYTNhMTY3MDYxY2Y1NDc0ZWMzNjczYmYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImQ2YWE0Y2U2Y2I1ZDAzNGFjMTZhMDQ5NzRhOWEzODMxMDAzMTNkOTdhOWQxMTViMWNjZDhlNjc3NWM3ZTQ5YWYiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjdiZTczNTg1MGJiNTE0NzE2OGVmNzJhZTc5YmQ4ZTZhNGVlNzQwN2I4MzRhMTU0YWZiYTQ2YTc5NjdkMjQwNzQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImNmNzRiZjU0YmJiMDhhNDRhMWUyZDdhNDZkNjhjMWI3NDFjNGEwMjE4YjZlOGVkMjAwYzA0MmNjMzMyYjg1ZTYifQ"
-        }
-      ]
-    },
-    {
-      "id": "claim_ef1f808fca904b30adaefa88ef2f8d38",
-      "statement": "LDI-2012-05 required the deductible disclosure before an applicant became obligated under the policy and before renewal when the renewed policy contained the deductible; it required clear separation from other deductibles and permitted delivery through application, declarations, endorsement, renewal offer, or separate communication.",
-      "evidence": [
-        {
-          "resource": "repo://bulletins/LA/ldi-2012-05-hurricane-deductible.md#L49-L59",
-          "version": "repo-lines-v1:sha256:1b4256dc97a3d4bfcdf271628bad9181d2765b48140bb5213002bcf8a489287a:eyJzZWxlY3RlZExpbmVDb3VudCI6MTEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImQzOTJjM2E0Mzc0Y2I2ZjE5NzdkODgxMDU4YzJkZTNmNDM5YTYwMjllZjRjNzhjN2FhYWQ3YTM0ODY3MDJhYjUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjUyNmNkMjY5ZDFiMzBkYTAxYmRjZDNlNzE1ZmMyYWYxYzRhMWU1NDRhY2ZlOTEzYTA1NmM0ZDcyZDY2MmYwNDMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjJlZDdhYTE2Y2U0ZDhkNzFhZjc5NzY0M2EyMDdkZjEwZGRiNjc2ZTRkMGUxYTQ3MjQ2N2E3YTkzYjkyODhiNjQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjZhMmJjM2RlNjJlMDkzYzk4MGVjOTc4YzNkMzY2NzRkMzQ3ZTA5NTgxNjNlMjVjN2UzZThkNjRhZTBkNzM5N2YifQ"
+          "resource": "repo://bulletins/LA/ldi-2020-07-hurricane-deductible.md#L301-L331",
+          "version": "repo-lines-v1:sha256:c3dfaf380841acc762b7e7e959d9740c2792c3517eb99acd50594a04b21b6bb3:eyJzZWxlY3RlZExpbmVDb3VudCI6MzEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjZmMTI0ODhiMGQyYzhjMzRiNjU0NzhjMjFiYTAyMjAwY2ExNWY2NWY4YTgxY2ExZDVlNTUxM2E4MTM4OTEyM2MiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjlhNGNjZjk0MjFlYTY4OGZkYjAyNDViMTE3NzliMmUxMjBmOTM0NWFmNTlhYzUwMDRmNmM3ZTkyMmIyODI1Y2MiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjU3ZGZlNDFiMDBlOGJhYWFiNDI4YmM1NGExZjFkOGFiMzcwOWFkNTE1NTk2Zjc5NzYwMzBlY2QzZjI0NTFlMGEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjowLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUifQ"
         },
         {
-          "resource": "repo://bulletins/LA/ldi-2012-05-hurricane-deductible.md#L71-L79",
-          "version": "repo-lines-v1:sha256:c7713b7afd8afa8e33b5c7ee379d0ad4311373c2fbb157d38a81239ddc6c54d4:eyJzZWxlY3RlZExpbmVDb3VudCI6OSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZDZhYTRjZTZjYjVkMDM0YWMxNmEwNDk3NGE5YTM4MzEwMDMxM2Q5N2E5ZDExNWIxY2NkOGU2Nzc1YzdlNDlhZiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZWFiMWFmYzllM2RkODUyZWJmNmZmMTczNDJmMWUwZmJlMzc3NmQ5ODcxMjI2OWQ0MmIyNjQyYjg3NmZlM2U1YyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMmJlMGY5NzE4MjRlNGVmZTQyOTU2MTM5NWYzMDBlNTJlNzYzNjU2YmFjZGU5MjAyNjVlY2UzODk0NjE0NTAwNyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiYjY0ZmQ3YzgxY2NiMjY0MWQ0YWY4MGU0ZWFmOTg4YTJjZWZiOWFmYWJjZDQ0OGFjYTUzMjU4ZmRlODNmNmZmOSJ9"
+          "resource": "repo://forms/HO/LA/HO-01-17/2020-09.md#L193-L203",
+          "version": "repo-lines-v1:sha256:f238e20825b5abfe157f62d545db2c849a262adb15ddddd2bacb32b43de8095d:eyJzZWxlY3RlZExpbmVDb3VudCI6MTEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjY5ODlkNTMwNTJiMmUyY2ZhYTkyNzgyM2M0Mzg4OGU3Y2EzMWNiYjAwOGYzMGJmMWFkYTVhMWU2MWZlNjRkOTgiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImIwOTVmMzMxOTg5NjU5ZmM5Nzc1NTA5ZTE1ZTVmNmI2YTkxYTFkODUzMDZjZjYyMzgzZmVlMjlmYTA3NTRkMDIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjA5Nzg1NTZlYjVkNzgzYzlkMmMzY2I5NWRhY2MxZjUxNDQ3YTk0NzIwOTgwMTViYzgzYmQxMzNhZTQyYTFkNWEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImE3M2ZiNWQ5ZWQzYjY3MDg1OGVlOGMxZjc0OGFiOTg0NDllMjMzNTQ3ZTYyNmYyMzU5NDg5YzQ3MmE5NzIwNjkifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_cf2a0fc21ac04daeb80702905a9eb024",
+      "statement": "For HO 01 17, the windstorm-and-hail deductible applies to covered direct physical loss caused by windstorm or hail, is applied before payment, is separate from a deductible for another covered cause, and is bounded by a two-percent minimum and five-percent maximum; the bulletins require the applicable storm deductible not to exceed five percent and require its calculation basis and operation to be disclosed.",
+      "evidence": [
+        {
+          "resource": "repo://bulletins/LA/ldi-2012-05-hurricane-deductible.md#L53-L71",
+          "version": "repo-lines-v1:sha256:3475081bbf91f342611285c5aa8aed66a375cca2ac7183f59201cf28e1f311c8:eyJzZWxlY3RlZExpbmVDb3VudCI6MTksImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjBkZTY0NTMyZTlkMDJiODljMzBiMzdjZTFhNDFmOTFmZTY0ZTAxYjE2NTYwNTBmZGRjN2VkMzliYzA5NTM3OWEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImQ2YWE0Y2U2Y2I1ZDAzNGFjMTZhMDQ5NzRhOWEzODMxMDAzMTNkOTdhOWQxMTViMWNjZDhlNjc3NWM3ZTQ5YWYiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjZmNDMwOWRiOGUzNmUyM2YzYThmMjVjYjRhNWFhNmZkYzhkODU0ZmRkOTdmYTczNWU2M2Q1ZDA4MDBkYmE2MjUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImNmNzRiZjU0YmJiMDhhNDRhMWUyZDdhNDZkNjhjMWI3NDFjNGEwMjE4YjZlOGVkMjAwYzA0MmNjMzMyYjg1ZTYifQ"
         },
         {
-          "resource": "repo://bulletins/LA/ldi-2012-05-hurricane-deductible.md#L89-L95",
-          "version": "repo-lines-v1:sha256:eb51ca1bfb0ff12928cd62f7b888c9236ffa365070c9db8c0b3a3700bf92f200:eyJzZWxlY3RlZExpbmVDb3VudCI6NywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMWY2ZjYyZTBlNTc5MjhiZWU1OWFkNTUwZDE5MTU1OWNjMGUwM2M1Yzc2ODY2OTQ5YmE3YjQ5NDBlYTM2ZTYzMCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNDIyNjE1NzRjY2RlMmJjMmMwNTAwMTE3NjgxNmZiYzgzZTdkNjA1NTExMDIzZjA1NmE5MjYyM2FmZGJjYzM5MCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMGZjNjY0MjViNjY5YmZhNGNjNWJiYzFlNTM1MWU0MDc5OGM3NDk4OTUyYmJhOWFkZWVjZDYyMGIzYWFiMmFjZSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMWJkZTMwMzY5NmE1ODg3NDllYThiNjkwMTliZTVhMjBkNjlhZWU5OWZkODAwYmY4MzI5NWZiYjljNzk4ZTViOCJ9"
-        }
-      ]
-    },
-    {
-      "id": "claim_003a072e2a09446ea18273a7f94522b0",
-      "statement": "LDI-2012-05 did not prescribe a fixed named-storm duration or 72-hour continuation; instead, it required the notice to explain whether the hurricane deductible depended on a hurricane declaration or designation by an authorized governmental authority and to identify the applicable event or condition.",
-      "evidence": [
-        {
-          "resource": "repo://bulletins/LA/ldi-2012-05-hurricane-deductible.md#L55-L65",
-          "version": "repo-lines-v1:sha256:5b3fcc3ebc36685db349d49befdedb7b7355f095d40e30956347b5fffdb7af2b:eyJzZWxlY3RlZExpbmVDb3VudCI6MTEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijg4YTU2NGYyZWRmMTQ0ZWNkZTE5MDgyMGE5NTQ3NDRmNjU3OTM0ZjkzMzM1YzA4ZjUzNTVlM2I0NGVjOTc3MGUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImZkODJjYzYyMmQwMGFkYWI5Y2FhNmNlYTlkMDE3NTdmMmZmMTU4MDNkYzBmZDAzY2UxNTgwYWMyMDQyYzdmNzEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjNhYjQ3MjNhNzA3NGM3ZDQ5MTFiM2IyNTZkZTYzNzUzMzBkZmE3NmRiNGY4NDc3ZmQ0NWE5MWZiYTc5NWI3MmIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImIxY2FmNTQ4OTY4OWI5MGJmMTY0OTZlNmIxM2Y5YjZlZGE1MmVmYzcwNmIyNWU4ZjJiNzQ2MGNhY2Q5YzBiMGMifQ"
-        }
-      ]
-    },
-    {
-      "id": "claim_b2caf697f4c046a98188fb0a21022202",
-      "statement": "LDI-2012-05 required at least 30 days' written notice before an increase in a windstorm deductible, prohibited making the increase effective without notice, and required Department filing and approval of the notice before use, with material revisions filed before use.",
-      "evidence": [
-        {
-          "resource": "repo://bulletins/LA/ldi-2012-05-hurricane-deductible.md#L153-L167",
-          "version": "repo-lines-v1:sha256:9819b96c5e6c17ae669b22a3215885449414ca63586ca59409ea55304c091ad7:eyJzZWxlY3RlZExpbmVDb3VudCI6MTUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjI4Y2Y5YWFkNGMwNjQ2OGJiNjQ1ZGU4MTgwMTIzY2RlNTFiMjBlNGE5NzUzMzg3NzYyOTgzYzVkYTg2MjA5YjEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijg0YjI1YzY3ZGMyZWZhZWMxMGIzODE1NzM4ZWEyMmUxZjM3ZjZhMThlODQ1NGNhYTk4Y2IyZDE4NTI0Y2IzOWYiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImU0YjdiOWE2NmI0MzhmMzQ5NDVmMzU1NmFmNDQ1YmRmZDY4MTIyYTJjZWFlODJhYmY0ZjRmNmIyYWUyZWZmNGYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjY1NDQ1YTE3YzRiZGUyYTVmOTNjOWRiM2EyOTZkYTY1NDhiODJjODc0ZmFiODM5ZmI0NTgyNzBmNjRiZjU5ZjEifQ"
+          "resource": "repo://bulletins/LA/ldi-2020-07-hurricane-deductible.md#L69-L99",
+          "version": "repo-lines-v1:sha256:b030bec2a08230904dafcb3892bc4d9eb3c1b021cdff82922dbb5f7e58aba7a1:eyJzZWxlY3RlZExpbmVDb3VudCI6MzEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImM5YTZiMDE1NjRiNmJjYmI1ZTgwOWRhZWVlZTYxMmFmNTM1ZmM5ZGFkM2QzODg3NDc2MWNlMGU0MDNmODdjNTIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijc4MjM2ZDcxMDczMDg1ZmI3YTNhNjZhMWY2NTEyZDIzYjRiN2NlNTdiYjg3YTU4M2Q3MDBjZGY0MTRmNGViMjMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImJmOTViM2NjNWNiZGZlM2M4N2ZhYWE0NDJmOTAwMWYxYWYxYjlkYWQyODA1YWY5NDA5YjUyNTIwMTg5YzVmYjgiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImQxYTJlYTI1OWU3N2EzODYxNTMwN2E1Y2Y2M2EwYjY5YTQzN2Y4NzAzNzY1N2MyMzUzOTVkMWU5YzgyM2NiMjAifQ"
         },
         {
-          "resource": "repo://bulletins/LA/ldi-2012-05-hurricane-deductible.md#L257-L273",
-          "version": "repo-lines-v1:sha256:b067493db990b27ba8793849a779471c5cad3f6d234de661e432f1da7066a655:eyJzZWxlY3RlZExpbmVDb3VudCI6MTcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjExNDEyM2QxZDI5NzJhNmUzODM3OWM5NGNmMDI4NDIwODQ4YThjY2M0MWEwNmYwYzFmMTdlMDMwNDA5NTMwODkiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImJmZmI5MzNjNTA1NjIwZTdmM2ZhMzA1YTc5NGM0MzAyZTU1ZGJhZmE2MjYyZTMwYTBhODZiM2E1MDQ2MGQ2OWUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImY4NzgyZjM5OWQwZjY5YWQ5ODcwM2Q0M2VmNWU2NTU4MmYxMjBkZjQ2NmUxZmM4NjQyOWEzZDY1NDY5OTUzMTAiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImFjZDdlYWJkYmU3OWM2OGNhMThkZjA5NDcwNjJkMmQxOWY0MmU0ZDhmYTE3NGI4MmJhNTI1ZmYwNTgxY2M2YzMifQ"
+          "resource": "repo://forms/HO/LA/HO-01-17/2020-09.md#L23-L61",
+          "version": "repo-lines-v1:sha256:095239d840099ef5eae5b1ea9ecceeb6bad34fdb732e67dee8dc8fa32b02fcf4:eyJzZWxlY3RlZExpbmVDb3VudCI6MzksImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImRmMDgxZThjMjM3MDRjMTQwODY2NWRlZGFkNGZhOTMxODM3Yjc1MGUxY2JkNDU5MGM0Mjg5ZTA5YmEwNTVlNjUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQ2NzA3NTE0YjNjNmRhMzNlNThmZWE1OWQ5YWIwOTBkNTFmMTc1MWE1YWVlYWE5MmJmZDllYmYyNDM0Y2U4MjMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjJhZDhmMGZhM2I2ZWU3N2NlNWIyZTc4MTRhZjM0MDg1ZWUxOWQzMDIyMWVmZTg4NTI0ODA1ZDkxZGEzMGI2NzMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjEwMzMzNGE1ZDFhMThjOGNiYjFlOWRlMmI2MzJiZDk1OTM1YmU1NTRjOTBmNDAzNTdhY2M1YTJiMTQ5YzcwNGUifQ"
         }
       ]
     },
     {
-      "id": "claim_02eec971ce9741bbb0f5f94e36a37bae",
-      "statement": "LDI-2012-05 required prompt claim investigation and a policy-based deductible determination, documentation distinguishing hurricane-deductible damage from other damage, written explanations of payments or denials reflecting the deductible, no delay to undisputed portions, preservation of material claim records, and correction of erroneous deductible determinations.",
+      "id": "claim_94d5ee71526c4e41be9d914bc21ea2a6",
+      "statement": "Louisiana storm-deductible disclosures must identify the deductible, affected coverage, trigger or loss conditions, calculation basis, relationship to other deductibles, and controlling policy terms in clear, conspicuous, consistent, retainable written materials; HO 01 17 implements this through its required-bulletin notice provision without allowing the notice to alter endorsement terms.",
       "evidence": [
         {
-          "resource": "repo://bulletins/LA/ldi-2012-05-hurricane-deductible.md#L215-L251",
-          "version": "repo-lines-v1:sha256:1c7f8176aeef804b2830576aa574f431fb8416388c732df62ebba904db3c0e78:eyJzZWxlY3RlZExpbmVDb3VudCI6MzcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjBhYzQ5NjVhNzU5ZWQ5MzIzNWY3M2UxYWJmZWFjNzcyZTkyOGZiNTRkNDFjNmEyNThmZGZlMGQ4OGUzNjcxYTkiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImI2NjMxOWE4MDkxNGFiZjZkNzFlY2Y5YjMxZjk4YzhlZDg3OWYxM2E0M2ViYzNkNWQ0NmNhZmU1ZDQwM2I4MWEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjA1OTUzOWIzY2UxZDYyZWU4YmE3YjU0ZGUwMmFjMzAzODMzMDFmMzcwYTk0ODRlMDdhZmI5Mzg4YzIzMWRhNzQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImZkM2YyNzdhY2UwN2MxODUzZDk5MGEzMmQ2NDIyNjRhODM2OTFkOGI0NmZmMmEyZjEzOWE4OWRhODg1YWJkODUifQ"
-        }
-      ]
-    },
-    {
-      "id": "claim_ba35740481c74a418fa312c29d5b57ce",
-      "statement": "LDI-2020-07 requires hurricane deductibles and named-storm periods to be administered consistently with the policy contract, states a 5% maximum of applicable covered loss, and requires disclosure of the percentage calculation basis.",
-      "evidence": [
-        {
-          "resource": "repo://bulletins/LA/ldi-2020-07-hurricane-deductible.md#L59-L91",
-          "version": "repo-lines-v1:sha256:ef1af59eba66e3c8a0583c79c6c99a29e0037fca739a0f4dd9fffcb6f3d66950:eyJzZWxlY3RlZExpbmVDb3VudCI6MzMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjI2MmIwODMxZjc5NGExZTFlYWFhMTVmODNkOWYyYTRkMTNhYmQwMWQxYTNhMTY3MDYxY2Y1NDc0ZWMzNjczYmYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjdkZDdmOGM4ZDA4NDA5Yjc3ZDNiNjViMTA1NGVlM2VlZTY1MTBhYjhhZmRmYWM5MjFhNzQxZmM0YjE4MmJkOTMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjFhNzExNGMzODQyYzg2ODExNmRmZWJiYmViMGI1ZTE3OGQwODlkNGVlZDg1OWU3NmQzOTE1ZTY4MzgyZjg2M2QiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUxYjQzODMzNWM5ODY0MmFlZjM1YTU3MDEwYmViNzlhNWE1YjQ0YzQzNWFhZDRkZGQ5ZGNlODE3ZGY3OWFkMDYifQ"
-        }
-      ]
-    },
-    {
-      "id": "claim_aa959dddbd6a44b182fa4f71d6ac653a",
-      "statement": "Under the 2020 Louisiana regime implemented by HO 01 17, the Named Storm Period begins when the named-storm designation takes effect and continues for 72 hours after it ends; the insurer determines designation and loss timing from reliable information and the facts, not from the discovery date alone.",
-      "evidence": [
-        {
-          "resource": "repo://bulletins/LA/ldi-2020-07-hurricane-deductible.md#L199-L223",
-          "version": "repo-lines-v1:sha256:973ab782e02a84e63b3b67c2370e2b2bc1e3cca679a8358f5481c93fc6ef2dda:eyJzZWxlY3RlZExpbmVDb3VudCI6MjUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjkyYWM2ODVlYjc5YzU1YWI4ZmQ0Y2Q4MTg4OGJiZDRjYmRmNWEwZTEwZGU4NWYxNWI4MjllMzAxNWJjODc5MTgiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijg3ZjA3M2Q1N2E5ZTBlMTYyNWY2NTBiMGU3MGJiOWZkMmZjZTEzMDYxOTFiZjFjM2QzYmI2NTc1NGUwZjU5NjAiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjU3YTZmMmMxZjM3YWJmYzM3N2UxYmVmMmYzM2Y1OTk0MDY3NGZkYjI3ZTY4ZGFhODA3OTUwOTdkYzRmMmE5OWIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjM3YzYxNjUxYTEwOWFlODZlZTI3YjBiOGI2NmJmMTQzYzk5N2RlODNjYmUxMGU1ZmU5YTdkNjBlYmRhNTVjNWMifQ"
+          "resource": "repo://bulletins/LA/ldi-2012-05-hurricane-deductible.md#L49-L79",
+          "version": "repo-lines-v1:sha256:d2249b953cfa65a1941fbb7243998933c217d4fe10e27b0b30734aa6e225513a:eyJzZWxlY3RlZExpbmVDb3VudCI6MzEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImQzOTJjM2E0Mzc0Y2I2ZjE5NzdkODgxMDU4YzJkZTNmNDM5YTYwMjllZjRjNzhjN2FhYWQ3YTM0ODY3MDJhYjUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImVhYjFhZmM5ZTNkZDg1MmViZjZmZjE3MzQyZjFlMGZiZTM3NzZkOTg3MTIyNjlkNDJiMjY0MmI4NzZmZTNlNWMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjJlZDdhYTE2Y2U0ZDhkNzFhZjc5NzY0M2EyMDdkZjEwZGRiNjc2ZTRkMGUxYTQ3MjQ2N2E3YTkzYjkyODhiNjQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImI2NGZkN2M4MWNjYjI2NDFkNGFmODBlNGVhZjk4OGEyY2VmYjlhZmFiY2Q0NDhhY2E1MzI1OGZkZTgzZjZmZjkifQ"
         },
         {
-          "resource": "repo://forms/HO/LA/HO-01-17/2020-09.md#L261-L273",
-          "version": "repo-lines-v1:sha256:ace09fd5b355dc30865b53a021970b0746590f254d82dc759979b898feee6bfa:eyJzZWxlY3RlZExpbmVDb3VudCI6MTMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjM4OTczNDMxODQwMzczZmUyOWY1NWJlN2M2OWJmZGNkOTJkOWI2NjkwZTk3MjBiODg3MzNhY2MyMGI2YWI3OWYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImJhOTY3ZjNiYTFjODVmYjIyMWJjZWQyMzY2ZDcxMjU4ZDg1MGU3YTZkZDVlNWQyNTMxNzdjNGVhMGYzMGI3YzYiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjI1MzU2YWRiNDllYjU4Yjc1ZDU2NjAyOTk2ZWU1ZmUzM2Q4M2U4NGE0NmIyOWIyOWExYWZiNTZlYTM0Yjc2ZDciLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjJlYzgxNDE0ODc2NTY2NDA0MGNiYmRlOTQ1MmE5YmFhZmNhNjA2Yjc0ZGYyMTBiNjU3MjJmMTIzNDUxYzJjZWIifQ"
+          "resource": "repo://bulletins/LA/ldi-2020-07-hurricane-deductible.md#L63-L99",
+          "version": "repo-lines-v1:sha256:2fe491ea94f037d496d5fe6c0e97b957dbbf8a396009d574416371636f2de2b6:eyJzZWxlY3RlZExpbmVDb3VudCI6MzcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImU4NGVmNTU4YTY5YzQ1OTBlOTU3YTcyNDNlNjE3YmQ5NmI2YTJhOGQzMTZkOWUzMmU3NjA3ZjM4ZjU4NTI3M2QiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijc4MjM2ZDcxMDczMDg1ZmI3YTNhNjZhMWY2NTEyZDIzYjRiN2NlNTdiYjg3YTU4M2Q3MDBjZGY0MTRmNGViMjMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImNlNmM3NWY1OTA4ODgyNzRmODcyM2Y2Y2JlYzNhZWYwNTJkNmI2YzJjMDBjNGRiOGJjZTg0NzcyOGU5YTFmYTQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImQxYTJlYTI1OWU3N2EzODYxNTMwN2E1Y2Y2M2EwYjY5YTQzN2Y4NzAzNzY1N2MyMzUzOTVkMWU5YzgyM2NiMjAifQ"
+        },
+        {
+          "resource": "repo://forms/HO/LA/HO-01-17/2020-09.md#L193-L203",
+          "version": "repo-lines-v1:sha256:f238e20825b5abfe157f62d545db2c849a262adb15ddddd2bacb32b43de8095d:eyJzZWxlY3RlZExpbmVDb3VudCI6MTEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjY5ODlkNTMwNTJiMmUyY2ZhYTkyNzgyM2M0Mzg4OGU3Y2EzMWNiYjAwOGYzMGJmMWFkYTVhMWU2MWZlNjRkOTgiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImIwOTVmMzMxOTg5NjU5ZmM5Nzc1NTA5ZTE1ZTVmNmI2YTkxYTFkODUzMDZjZjYyMzgzZmVlMjlmYTA3NTRkMDIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjA5Nzg1NTZlYjVkNzgzYzlkMmMzY2I5NWRhY2MxZjUxNDQ3YTk0NzIwOTgwMTViYzgzYmQxMzNhZTQyYTFkNWEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImE3M2ZiNWQ5ZWQzYjY3MDg1OGVlOGMxZjc0OGFiOTg0NDllMjMzNTQ3ZTYyNmYyMzU5NDg5YzQ3MmE5NzIwNjkifQ"
         }
       ]
     },
     {
-      "id": "claim_f2a507b6f2fb4f4fbea8ce30ac2c0f8c",
-      "statement": "LDI-2020-07 requires clear deductible disclosure before binding and at renewal, retention of disclosure and delivery records, at least 30 days' advance written notice before a windstorm-deductible increase, and filing of hurricane-deductible and relevant named-storm language before use.",
+      "id": "claim_18299fbcf73c4742a8cd9bb988d7ee7f",
+      "statement": "An increase in a Louisiana windstorm deductible requires advance written notice at least 30 days before the increase takes effect, with the affected deductible, change, and effective date identified; the increased deductible may not be applied before the notice period expires or retroactively to a loss beginning before the effective date. LDI-2012-05 and LDI-2020-07 establish the notice standard, and HO 01 17 implements it in T.2.",
       "evidence": [
         {
-          "resource": "repo://bulletins/LA/ldi-2020-07-hurricane-deductible.md#L179-L197",
-          "version": "repo-lines-v1:sha256:55f16876c4ce4a9cbd96d2588ee6681f0079a15ba6b903d06529166c38a08b9c:eyJzZWxlY3RlZExpbmVDb3VudCI6MTksImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImU5ZjE1OGI2Y2MxNmYzOTVmNGZjN2Q3ODhmNjJmMTM1ODBkNWMwNjhmMDA5Y2ZjYjVmMTRkYTk4MTllMjhkMDYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImU3OWU5ZWUwYzNiNzZjNDViYzc2MGExZDlhZWNhMGYwZDU2ZDllYzg3YjNjNjhiNTYwYmFlNzBiNTIzODI3YjAiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjIxMGU1Y2JiNzFkMWZkYjg3NGFhODI0N2E4ZDU4NDdiZmY2NTViNWM5Y2Y5N2RkNGViODk4OWU4NmQ2NTM1NTMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImNiODQ3NWRmMzUwOTE1NTRlMmZkYTg1OTc3NzY5YTc2NzAyNTZjM2M3ZDk3MjFlNDYwMzdjYTBhNThjMjM1OWEifQ"
+          "resource": "repo://bulletins/LA/ldi-2012-05-hurricane-deductible.md#L157-L179",
+          "version": "repo-lines-v1:sha256:b784cd24c4b79b219f537f559dfb4506d7ef1a7460cb14d5ebbca2690a11810c:eyJzZWxlY3RlZExpbmVDb3VudCI6MjMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjJkYWI4ODFhMjUxNzM0MjI3NjQ2ZTI0MWJhMDMxYWRlYTU3NTRiZDdjYjdhOThmNmY5NjI2ZmNjM2RmNjQ0NjgiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImM1MjA3YWUyZDVmOTljMzExMjI5NjczZGU2YjI5YzcwNzI0MzRhOWI1ZTdlYmI0NmUwYmQ2ZjIxNjY3YzMzMzEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImE3YzVlOWQ5NDYwN2U2YjMwNGE0ZDliNTg1MzRlMjU4YTg1ODAxZDgwY2IwNTUzZDU0ZjAwZWM5OTQ0YTcwZTAiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjcwNTMyZGJjY2QyYTQ3NzA3MDRjNDVhMmZkZDVjZDU0NmFiMzViNGVmYjQxNzU2ZGYxN2ZkMDQ2MDNmZjc0NWQifQ"
         },
         {
-          "resource": "repo://bulletins/LA/ldi-2020-07-hurricane-deductible.md#L299-L331",
-          "version": "repo-lines-v1:sha256:ce391e8d856b33516412de00ce3c72b8da4e4c1a23f905201576352ac809e44c:eyJzZWxlY3RlZExpbmVDb3VudCI6MzMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjExNDEyM2QxZDI5NzJhNmUzODM3OWM5NGNmMDI4NDIwODQ4YThjY2M0MWEwNmYwYzFmMTdlMDMwNDA5NTMwODkiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjlhNGNjZjk0MjFlYTY4OGZkYjAyNDViMTE3NzliMmUxMjBmOTM0NWFmNTlhYzUwMDRmNmM3ZTkyMmIyODI1Y2MiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjRlNDM3MGY4MjIzY2NkOTVjNjllNzIwODgzMmJkZTEwZTIzZjRjMTY3YWFmYzY1ZDZlMDU0NTdmNGFiYmNiZjYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjowLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUifQ"
+          "resource": "repo://bulletins/LA/ldi-2020-07-hurricane-deductible.md#L187-L193",
+          "version": "repo-lines-v1:sha256:c5f460f40abc210d5b50ef64ca0591e8a6a51fb63b08ab1b672bd4cf12a35bbe:eyJzZWxlY3RlZExpbmVDb3VudCI6NywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYTM4NzRiYjhjNGMxMzlkZjFkN2JlNTkyMDM3N2Q2NGM2MjE4MTY0Y2M2MDM2MzMzNGI5MWI5ZmNjOTE3YzY4NyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNTQyYTc4ZjViNzA0OWJjNTk2ZmNmMDE5ZjAxMWJjNjg0NjdkYWM0NTY5NDdhNTgzNzM2YWNjYzUzNmJhYTMzOCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMjZjMTliODg1MTQzZjRkNzc5NWRlZDMyN2Y2YmM0NTk0Mjc4MmZkMmZkYjIzZjg1OWZiOGJiNDk4M2Y1MTQ5MyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiYzY4YjJjZWU3Yjc1MzFmNjc2MGY0NGQ1OTljZGFjZjc3MGQzOWU4ZWU4Y2MyZTAyNWFiMjAwNzQ5MWNmMDMyZSJ9"
         },
         {
-          "resource": "repo://bulletins/LA/ldi-2020-07-hurricane-deductible.md#L65-L99",
-          "version": "repo-lines-v1:sha256:c215c3222a2fd817cdec3031804de6cece31538ca6adce2788c21c2e1134e2bf:eyJzZWxlY3RlZExpbmVDb3VudCI6MzUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImI2ZTVmOTIyNmZiZDBkYTc2NWI4Y2YwMzljYjg3ZmFjYzE5YzYwM2ZkMzM4OTA3NTVkNWE5ZWQ5OTU5ZTY0YzQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijc4MjM2ZDcxMDczMDg1ZmI3YTNhNjZhMWY2NTEyZDIzYjRiN2NlNTdiYjg3YTU4M2Q3MDBjZGY0MTRmNGViMjMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjhkNDIzODY4OGFlODMzZDQwMzRkZTZkMWQ1YmFlNzI4MjVlMWMyYTRlYzRkMzFlMjdjNzE4MTg4YTg4YjRkZjgiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImQxYTJlYTI1OWU3N2EzODYxNTMwN2E1Y2Y2M2EwYjY5YTQzN2Y4NzAzNzY1N2MyMzUzOTVkMWU5YzgyM2NiMjAifQ"
+          "resource": "repo://forms/HO/LA/HO-01-17/2020-09.md#L209-L249",
+          "version": "repo-lines-v1:sha256:28e35337293a9d5068137846587c11101e48782ae581772ccefd6cf6334ff665:eyJzZWxlY3RlZExpbmVDb3VudCI6NDEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjczYzMyMWI2OWFhYjUxNDBlZjVlM2I2NzFjZmFiNjA1MGMzZDk1MDM0YWI3Y2JmMDFmMzFlYmQ5MjcyODNkOTIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQ1ZDgyZDM5MDUwNmZmNTdmMWQxZWNiYThhNjk1NzNkOThmMjk1Y2VkNzhlZWIyMDAzNDc5MDQ0NWFhOTY1NWMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjIzZDg0OWVmNjliNGNiZGVmNmE4MmRmNjVjMmI2YjQyYmM4MzcxOGE0OWE2OGQ2ZjEzODU5MjhkZmQ5ZGNiOTAiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImIzMWIwOWYwMzM3NjE4MmMyYTBmYWU3YTU5ZDJjMTE2NDliNWNhM2MzYjFiZGU2MTVmMmZmYjNhNDc1MGRlZTkifQ"
         }
       ]
     },
     {
-      "id": "claim_1d8f2646c373470ba8a9ebff5c725db7",
-      "statement": "LDI-2020-07 requires a reasonable claim investigation, a documented determination that a period-dependent deductible applies only when policy terms and loss facts support it, separate evaluation of cause and deductible applicability, clear explanation of the deductible basis, sufficient claim-file records, and no storm-based reduction, delay, or denial of otherwise available coverage.",
+      "id": "claim_85cded72ddde4ec8a9016c901033ef37",
+      "statement": "Under LDI-2020-07, a named-storm-period disclosure must identify when the period begins and ends and state that it continues for 72 hours after the named-storm designation ends; HO 01 17 implements this rule and adds that reliable weather information may establish the designation, discovery date alone does not establish loss timing, and unrelated damage is evaluated separately. LDI-2012-05 predates and does not prescribe this named-storm-period rule.",
       "evidence": [
+        {
+          "resource": "repo://bulletins/LA/ldi-2012-05-hurricane-deductible.md#L15-L43",
+          "version": "repo-lines-v1:sha256:4f5e9f80433614e9cc1b00ceb04da7eadccf5991fe51c08f06f1c8f8163b6d3a:eyJzZWxlY3RlZExpbmVDb3VudCI6MjksImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImEzYmU1M2ZmNzQ4YjEzZjI1MTRlMGJjMmFlYjE1NzQ3Njk4N2M4ZTg1N2JkNjg2NmI1MjJkOGY3ZTEyNzRiM2MiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjA0ZjA2ZjdjNDZkNTViNTAwNDIyNDVlMjhmMjU5ZjFlOTIxN2I3MmQ1ODk3ZmU2Njg2OGE0MzlmYzFkMTM1OWIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImQxYjA2MjU0YmVlM2Y0MDhlZDUwNjBmMDYwNDMyNzkxZGI4Y2MwMGViMjNjNTM1ZGE2NTM0Njg1NTAzOTY2NWUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjdiZTczNTg1MGJiNTE0NzE2OGVmNzJhZTc5YmQ4ZTZhNGVlNzQwN2I4MzRhMTU0YWZiYTQ2YTc5NjdkMjQwNzQifQ"
+        },
+        {
+          "resource": "repo://bulletins/LA/ldi-2020-07-hurricane-deductible.md#L215-L225",
+          "version": "repo-lines-v1:sha256:fa4bef12c41e6cb42e785b7a5ab8a0ecd77e4ba17fd59af9ccf59f2ce5f0a049:eyJzZWxlY3RlZExpbmVDb3VudCI6MTEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjY4ODA5Njg0ZTlhZGFhODA5M2I3NTk5YTJjNDJhZjI5YmFjMmNjOTNhMTYxMDI4ZDAxY2I2NWRhZDdjNWQ0YWUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjJlNGI3MzQwMTI5YmQ0M2JkZWI1OTRhNTUwNDliODc4NTg0ZmFiOTk5MGNlZjQxN2I5MWUzNWY1MTA1YWEyNzgiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImE3YWYyNmFkODBlOTViM2M2ZGM4ZmNkMWQ5MGEzZTgwMDA5YWNlOWUxOTNjOWIwMzIxOWYyMTRkNGNmNTQ1OTQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjRhMmRmNjhjYTNkZGY5ZDhiZjU3MTU3YzExYTYwZGJlZDQxMzVlMTUwYmVhMTEyMTBjYmFlN2Y4ZmU3YjJmYmEifQ"
+        },
+        {
+          "resource": "repo://bulletins/LA/ldi-2020-07-hurricane-deductible.md#L23-L29",
+          "version": "repo-lines-v1:sha256:595320d1d6077e3eb4ab99665025b73b1aa232052d5dad293cfc980edeb7c22e:eyJzZWxlY3RlZExpbmVDb3VudCI6NywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZjNiYjFiNDI1OGQ5ZGYxNzc2NTJhZjdkM2FlNTYyOThlY2NkMzZjODY1NTM5NTA2N2VlMzAwYTUxNGVlMWU3ZCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiOWUyNDA5YmYyZTIyMGRlZWYxZmFiNTRhMjdhZTBiOTM4ODQ5YzMzYjU0ZDk3OGQzOGNiZTEwNmNkN2UzNjcxOCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNTE5NjkwNTZmMjMxNzk5YzE5ODU0N2ZkNmRjMWJiMDk2YzQyZGU1NDA2MTE3ZjM0YjEzMGE0MWVjYjg4ZDRhNiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiM2I1NWIxNmQ0YjFlYzE2NDJiY2NlZTg2ZGQyZGYwZDEyNDFjYWExY2Y1MDU3MTBjMTNkZmQ3ZTg4Njg0ZjhkOSJ9"
+        },
+        {
+          "resource": "repo://forms/HO/LA/HO-01-17/2020-09.md#L257-L301",
+          "version": "repo-lines-v1:sha256:b5162f632ee563c400b22d06aab4d3b0a8e1fdad9512d69f03b0ae40aa1354df:eyJzZWxlY3RlZExpbmVDb3VudCI6NDUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjYwMGFmNTg4YTk1MWI4ZmJkNjYyZGU3ODFiMzI3YjQ2NTk3OWViNDcwMjAwZTgxNzQyM2YwY2JhMDQ2M2E4ZDgiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImE3NmIzMThlNjRhMjk3M2FiMzE3M2ZkZTU1ZWQwYzZmMGU4ODVkOWZkMWU5NmE2ZmMxMGFiOTdmNjY2NjI3ZjgiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjllZGYwZDA3ZWJhYzM1YmNjMGU1YzQ5ZTQzZDQ2YzZlNGIzMDMzNGM1NTE2YzZhZDQ2YTk3NzUyMDZkNzVkZDIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjM0MTY2YjM5NmRlMjE1ZTM4NWVhNjM3NGQzYjIwZjYyNjJiNGFjOGFlM2MyZDMxYjI5YWE2OGY4MGFlY2E3M2IifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_7c029d66d2dd4a8cb62d5ae923b7a665",
+      "statement": "HO 01 17 sets contractual Louisiana notice periods of at least 10 days before cancellation for nonpayment, at least 30 days before other cancellation, and at least 30 days before nonrenewal; cancellation ends coverage on the stated effective date, nonrenewal does not end coverage before expiration, and pre-termination claim duties and adjustment obligations continue. The hurricane-deductible bulletins address deductible notices and claims rather than setting these cancellation periods, and applicable law controls if it requires a different procedure.",
+      "evidence": [
+        {
+          "resource": "repo://bulletins/LA/ldi-2012-05-hurricane-deductible.md#L15-L19",
+          "version": "repo-lines-v1:sha256:317af22aa7fe6d50e05d5afab1d874f3d20d8c92e67d476edf18c27f1b20f77c:eyJzZWxlY3RlZExpbmVDb3VudCI6NSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYTNiZTUzZmY3NDhiMTNmMjUxNGUwYmMyYWViMTU3NDc2OTg3YzhlODU3YmQ2ODY2YjUyMmQ4ZjdlMTI3NGIzYyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMzE4OGYxMDVjZTlmOWYyNGNmYmJlY2M4MzkwMDU3MzU4MTJjYTU0ZjI5MDk0ZDYzMTFkNjA5NWQxNGQwNWY4NSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZDFiMDYyNTRiZWUzZjQwOGVkNTA2MGYwNjA0MzI3OTFkYjhjYzAwZWIyM2M1MzVkYTY1MzQ2ODU1MDM5NjY1ZSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMjI1MDZiNGI3NTM5NWEwNTI4ZjNmMzM3YzlkOWI4OTU2ZjY5NGFiMTQ4NmZmODk3NzhhZDRjZTgyNGIyNmY2ZiJ9"
+        },
+        {
+          "resource": "repo://bulletins/LA/ldi-2020-07-hurricane-deductible.md#L15-L21",
+          "version": "repo-lines-v1:sha256:74128d223b767efc5ec2803221185b651e4569404876119c6d923081299c450c:eyJzZWxlY3RlZExpbmVDb3VudCI6NywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiY2UwZTcwYTYyNjc1OTUyYWFjNTYxOTY5NTk3M2Q3YWI1Njk5YjQ5MGI5NDM1MmJjNGI1NmQxM2I2MjBmOTYyMiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMmI0MGE1ZWE3YTBhMTJmYzZlM2M1NmM1NzA5NmNkMjAyNjQyOTM0ZjQ2MjZjMzYyYWU5ZjFiMTk4OTg5OGE5ZSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZDFiMDYyNTRiZWUzZjQwOGVkNTA2MGYwNjA0MzI3OTFkYjhjYzAwZWIyM2M1MzVkYTY1MzQ2ODU1MDM5NjY1ZSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNjAxMzVkYzBlYWQ0NTcyM2ZmZThhYWU0NGMxZTQzOWFiYTJlODQ0MTI1YTU0M2FlYjg2NmVhNjgzNDFlZDVjYSJ9"
+        },
+        {
+          "resource": "repo://forms/HO/LA/HO-01-17/2020-09.md#L311-L419",
+          "version": "repo-lines-v1:sha256:5eb3db8a4d8fdb350864e0ffa53d296e26707bfefd17c8aea6c5b3f2f85eec4f:eyJzZWxlY3RlZExpbmVDb3VudCI6MTA5LCJmaXJzdFNlbGVjdGVkTGluZUhhc2giOiI3OTcyY2Q0ZDViMTM5YTk2MGFjMmQ0Y2QyZjNmODMwN2MwMmMzZDEwOTFkZWI0Y2JmMTA2MTJkYmY3NmUwZDRmIiwibGFzdFNlbGVjdGVkTGluZUhhc2giOiJkY2RjMGYyN2FkZGJhMzg0YWJkYzRjYTJlNzJhOTQ2MGEyYmY5MWNiNWMzNjg5NjkxZTVlMmUxMDZhYjE2NjMwIiwicHJlY2VkaW5nQ29udGV4dExpbmVDb3VudCI6MywicHJlY2VkaW5nQ29udGV4dEhhc2giOiJhY2M5OTZhMjA2N2ExNDFlNGY1NjExN2VlZGViZmVhOGM0MTdmYWExNGZkY2JkMDAxYTQzMjlmYWY3NmRlM2Q0IiwiZm9sbG93aW5nQ29udGV4dExpbmVDb3VudCI6MywiZm9sbG93aW5nQ29udGV4dEhhc2giOiJhYjNmZjAyNGRlMzY0OWViYWU1N2YyNzAzZDk2ZDFkZTAxM2Y5ZWQ2MzMzYzliZjg0MTk3YzljMTdhNGMyZDQ0In0"
+        }
+      ]
+    },
+    {
+      "id": "claim_9a339698151448809d0ac7d138c35f6e",
+      "statement": "For a storm-related claim, Louisiana bulletins require application of the deductible only when the policy terms and loss facts support it, investigation and documentation of cause and timing, a clear explanation of the deductible and payment effect, distinction from other deductibles, adjustment of undisputed portions without delay, and correction of improper applications; HO 01 17 implements these duties through its deductible, named-storm, and claims provisions.",
+      "evidence": [
+        {
+          "resource": "repo://bulletins/LA/ldi-2012-05-hurricane-deductible.md#L217-L257",
+          "version": "repo-lines-v1:sha256:d89810d324bcb934c0c60da47323e947d359125a3df6d37a9d393dca29ba2a99:eyJzZWxlY3RlZExpbmVDb3VudCI6NDEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImE0NTkxZTcwYjBmYzNkZmVjNDMzMDMzMjI4MzNlOTI2NDQ5OGMwYTg1NzI4ZDM4YWQ0ZDM2ZTYyMjU3ZmQzMDEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjExNDEyM2QxZDI5NzJhNmUzODM3OWM5NGNmMDI4NDIwODQ4YThjY2M0MWEwNmYwYzFmMTdlMDMwNDA5NTMwODkiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImQ5YjU5ZWJjNGE0ZThkZjBhYzAzOGJkZGQ4NmJkOTFiZjcxOWVmNzYwZDBmNGJmYWYwNGQ0MjhlYmY0OTdkZTUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjhlYjA5YmZlZmUzYzY5NGFkN2U5NzdjMDllYzRkNzBjYzg2NTM2NDZiYTI0OTI2MjNlNDU5ZGQ3ZTgyMzM2NDUifQ"
+        },
         {
           "resource": "repo://bulletins/LA/ldi-2020-07-hurricane-deductible.md#L257-L297",
           "version": "repo-lines-v1:sha256:6bd592ae0f1be893783b91d437bcb4ebd9acfc44466bbbd6dd95e37f79fb25df:eyJzZWxlY3RlZExpbmVDb3VudCI6NDEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjBhYzQ5NjVhNzU5ZWQ5MzIzNWY3M2UxYWJmZWFjNzcyZTkyOGZiNTRkNDFjNmEyNThmZGZlMGQ4OGUzNjcxYTkiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjUyYzAzN2FhYzNhNGI0YjU2ZTlmMjY2ZDM5YjRkZDc0NTZkMThjYmU0NTAyNWI4OWE2NGM5ZDM1OGViNGUxMWYiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjY4ODYwYjU1YmFhZGU1ZGUzZmQ4MTA2NDAwY2FjMTA0YWY4MzY3OTEzYjMyYWFmZGYzNDNhYzBmZTAzYzQ1OTUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjU3ZGZlNDFiMDBlOGJhYWFiNDI4YmM1NGExZjFkOGFiMzcwOWFkNTE1NTk2Zjc5NzYwMzBlY2QzZjI0NTFlMGEifQ"
-        }
-      ]
-    },
-    {
-      "id": "claim_cae57bbc65004fb8b33009e33bfb7425",
-      "statement": "HO 01 17 sets the contractual windstorm-and-hail deductible at a 2% minimum and 5% maximum, applies it to covered direct physical loss caused or contributed to by windstorm or hail including covered wind-driven rain through a storm-created opening, allocates mixed causes by applicable portion, and treats related damage from one event as one occurrence while allowing separate weather events to be separate occurrences.",
-      "evidence": [
-        {
-          "resource": "repo://forms/HO/LA/HO-01-17/2020-09.md#L59-L99",
-          "version": "repo-lines-v1:sha256:430d2b95ca15322532ce2e752be8937626d2fd03d6a8e4dc801145b4a6233500:eyJzZWxlY3RlZExpbmVDb3VudCI6NDEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjExYWVhYTc5ZmE2OTFlNWJlYTA0YjYzNWQ3MDI5MTBhNzllYTY4NGQxOWNhNWQxMmI4ODQzMzVjYzRmZmI0ZDciLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjljNmZjODllMjZjMTQ4NjQ3Mjk4NGIyOWIwY2I3MjljMWRhMmRkNjI4NTVmODM2MDZhMGJjODk4M2FhMzgzNTYiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImFhZDg3MmU4MGE2NmI4Nzk4MTFlNTFhNDFmYTQ5ZTJiZDQ2ZTdhYmM4OWVkYzExNTVmOGYwYTA2ZjZlMzg1YTUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjVhOTQ5ODRiODZlNDIyNGNjMzc4Yjc2M2I1ZjliMDRkNTNiMTA1ZGUyN2E5MjYxZDQ4NmIxMGMzODVkYzkzNTQifQ"
-        }
-      ]
-    },
-    {
-      "id": "claim_492e39d9e41c40ac95a331c08a30d556",
-      "statement": "HO 01 17 requires at least 30 days' notice before an increase in the windstorm deductible, requires the notice to identify the change and effective date, and applies a deductible change prospectively rather than to a loss that began before its effective date.",
-      "evidence": [
-        {
-          "resource": "repo://forms/HO/LA/HO-01-17/2020-09.md#L211-L235",
-          "version": "repo-lines-v1:sha256:9c19d0400fa2419f7c666d08f60e28c61e656ec1dd2f8673249ba8869bcb6868:eyJzZWxlY3RlZExpbmVDb3VudCI6MjUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImNjMzU0MjM2NTljNTk5NGIyMDE2MDg3ZGQ3ZjE1NGY1YmJiODgzNjYzMmMwOTEyZGJiOWVkMWU3ZjIzYzcxYjQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjBjMDdiMmJhMDNlYzE5ZTQyYjg0ZmJmY2Q4Zjk5YzIwZmU4YTcwNDAzOTZhNTY0NDZkZjY1YWUwMjE3YWUyNmQiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjYwNzQ4NjNlYTY2ZWEwMWI5MmE1ZGQ1ZDdjN2Q2MjMzMDJhNWQ4MzFlNGI0YTUyOTU4ODA2NjFhM2JmNjBkMWUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImExZGRiZDQ5MGFkY2VlNjE5NTAyYmY3ODBjMjY4OWFiOGVkZjU0YTAyMTYyMWE4NTQzMzc5MjA4N2YwYWJkMTEifQ"
-        }
-      ]
-    },
-    {
-      "id": "claim_5adc6f367e62443d8e7f412c56f2bbbc",
-      "statement": "HO 01 17 requires prompt notice of a possible named-storm loss, protection of property from further damage, preservation and inspection access for damaged property, cooperation, and supporting weather, photograph, receipt, repair, location, and condition information; a named-storm designation alone does not establish that all damage was caused by the storm.",
-      "evidence": [
-        {
-          "resource": "repo://forms/HO/LA/HO-01-17/2020-09.md#L261-L309",
-          "version": "repo-lines-v1:sha256:92b111d797c73010004667c6c466ec6d075b27f93c747bc54c6f8178c2dd4be8:eyJzZWxlY3RlZExpbmVDb3VudCI6NDksImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjM4OTczNDMxODQwMzczZmUyOWY1NWJlN2M2OWJmZGNkOTJkOWI2NjkwZTk3MjBiODg3MzNhY2MyMGI2YWI3OWYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjE0YjcxMDY0Nzc0ZjgzMTcyYjE4YWQxYzk3NWJkZTIwNDMzMTE1MmQxNzM2NDgyZmVjMzdkZmVmZmM3OTcxNzYiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjI1MzU2YWRiNDllYjU4Yjc1ZDU2NjAyOTk2ZWU1ZmUzM2Q4M2U4NGE0NmIyOWIyOWExYWZiNTZlYTM0Yjc2ZDciLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjNmMDkzNTk0YTRlZjkzZTUwNzlmNTMyMzM0ZWQ5MWU3MGU5ODEyNzI5YjgzZGQyZWRhMTFlNTE3NzI3NGZhZmMifQ"
-        }
-      ]
-    },
-    {
-      "id": "claim_2bcbaf9b41764b28ba9ac96ef1802149",
-      "statement": "HO 01 17 requires claim acknowledgment within 14 days, acceptance or rejection within 30 business days after all requested items are received, payment of an accepted claim within 30 business days, and commencement of legal action within two years after the date of loss, while imposing information, proof-of-loss, inspection, cooperation, and preservation duties.",
-      "evidence": [
-        {
-          "resource": "repo://forms/HO/LA/HO-01-17/2020-09.md#L427-L461",
-          "version": "repo-lines-v1:sha256:9b39ad1f37de89d44f9dbf0f434e947d441e25071f9747a563e37255964160ee:eyJzZWxlY3RlZExpbmVDb3VudCI6MzUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijk3MGUxMjNhZWRlZDFmZjllNGY1N2ZjMDk0NTFkZGYxZmI1Zjg1NzVmZDJjYjhmMjY4Mjk5NWZiOTljNTVhOGEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImM0NmU3NDdlZWExZjJiZTJiZTQ0NjU4MmEzNjQzMTZkZjQyYzVhZWRkZDgxODIzMjQ5NWJmYzYzMDJkYmVjMjUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjgxNTEyNjhiMTk1YmVmYjE2MjU5Mjk3NWVkNjc4YTcyNTY3MDkwN2JiNWU2Y2QyODI5ZTU5ZjliYTlkYzQyMWUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjE1ZmM2ZTY0Yzg5NTdlMTAxYjg5YTQ0YmM0NGRjZWY3OGM4NzU4N2IwYTg0ODNhMTQzYWJmMGI3YjU1YjVkZDEifQ"
         },
         {
-          "resource": "repo://forms/HO/LA/HO-01-17/2020-09.md#L481-L527",
-          "version": "repo-lines-v1:sha256:559fe64d61bf4ddb01d1316fea85d7b9f9a7f4f6e54b61fe16bdbaba33f72243:eyJzZWxlY3RlZExpbmVDb3VudCI6NDcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImJhNzQ4ZTlkNjBhZmUwOGNmMTg3NGU0NjI2ZTEwZDY2ZDZmMWU1MDMzYWEwOGRlZmE0NWMwZjQwMTlkYzE3OGEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImI1YjAyN2ZlZTE0M2FhMjUyMjJlZTYzYmQ1OTVmY2I0YzA3NDc0NDA3MWE2ODUxNDE4OTM5NTA5ZjhiZDUxYzEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImRhN2RkMmJlNGVlNTAxOGFkNWNjOTFiMGYzNmFiNDQwZGE2Zjk0Y2MwYzQxNjU0ZGViM2Q3ZjEzMjlhYmYzYjUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6Ijk4ZTJhZTM4MDNhZjhmZTE2Zjc0ZjIwMGY0NTJiMzdjZTczODQ2MWI4ODJkNjBkYTAwMDZhZTNjNzI3OTEzODUifQ"
+          "resource": "repo://forms/HO/LA/HO-01-17/2020-09.md#L23-L45",
+          "version": "repo-lines-v1:sha256:02d5d9d2c2674593141222fd1f73d7c84125ccc4b965b71b8a05f3102042856e:eyJzZWxlY3RlZExpbmVDb3VudCI6MjMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImRmMDgxZThjMjM3MDRjMTQwODY2NWRlZGFkNGZhOTMxODM3Yjc1MGUxY2JkNDU5MGM0Mjg5ZTA5YmEwNTVlNjUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjlkNzc5NWRmZjY4YTg0ZDNjNTM0NDViOWM5MzM1OGM4MmE3ZTBkNzMyMjc1NWM2YTMwYmQ5YTljYmNiNzliNzciLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjJhZDhmMGZhM2I2ZWU3N2NlNWIyZTc4MTRhZjM0MDg1ZWUxOWQzMDIyMWVmZTg4NTI0ODA1ZDkxZGEzMGI2NzMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImEyOGU5ZGE3Njc0YTc2OGJhYTBjMzdjZDA2N2QzYjZjNmQ4M2EyZTc1YjIyZjAwODA3OTExYzJmNGJlMTExNTQifQ"
         },
         {
-          "resource": "repo://forms/HO/LA/HO-01-17/2020-09.md#L597-L613",
-          "version": "repo-lines-v1:sha256:762197693699ac700c277a9abb0db6e9c7e252a70ffe26d0435152f71923fc9a:eyJzZWxlY3RlZExpbmVDb3VudCI6MTcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImJkZjFiNTBjNTNlMWFmYWQxNTgzNDk3Yzk4N2IxYjNiYTBiNzNjMmQ4N2U0MWM2NjI0MmRkNzBjZGMyZDdlOWIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjJhNmU3MjBmMjhhOTJjYjQzZWJmZjBkZThkZTc1ZmViMDYwMTMxNmI3ZTAxNzNiMTJkZjRlYmE2NDBlYzExNTAiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjczNTBhYTQ1MmY3Zjc4YmUwY2I4NTk0YzRhMTAzOGEzMzU4ODE1MTU0MTZjY2Q5NjdiNmMwYjQwN2RkMzAyYzkiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImE1YTRmNWU4NjZlMDg1NDQyNGEzNTMzYjQyNWUwYTVlOWIxODI5NjZiNmZjZWNhY2FjNmJlMDM1ZWQ1YzAwZTEifQ"
+          "resource": "repo://forms/HO/LA/HO-01-17/2020-09.md#L263-L301",
+          "version": "repo-lines-v1:sha256:b9c8c6740f54c40eb9b122935ca764eca3adc14bb709a688718d6eb7585648fc:eyJzZWxlY3RlZExpbmVDb3VudCI6MzksImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjdmNzEzZDMyNzUzMGNmMDQwYzA5Y2RiNTM1Y2Y2ZGJlNGQzYmI1MWQ4N2RhY2E3YThhZWMwMDEyZGQ2ZjdmYWIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImE3NmIzMThlNjRhMjk3M2FiMzE3M2ZkZTU1ZWQwYzZmMGU4ODVkOWZkMWU5NmE2ZmMxMGFiOTdmNjY2NjI3ZjgiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImM2ZDE2YjQyYWI3MTRlMmIxYWZlZTExOWEwMjdhMmVkMjdmOWUwZDc4NTM2MDEyNzgwZTQwYzVlMWQ0NDM0NGUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjM0MTY2YjM5NmRlMjE1ZTM4NWVhNjM3NGQzYjIwZjYyNjJiNGFjOGFlM2MyZDMxYjI5YWE2OGY4MGFlY2E3M2IifQ"
         }
       ]
     },
     {
-      "id": "claim_75adc2db0b9d4007a0f3bbe0f4065227",
-      "statement": "Personal Lines Underwriting Manual Rule 540 is an internal pre-bind control rather than a coverage or regulatory term; its Louisiana-specific controls refer risks when the maximum windstorm-and-hail deductible percentage is unavailable or the submission is outside the internal named-storm window, limit unsupported credits, require referral of eligibility exceptions, and require retention of support for exception decisions.",
+      "id": "claim_fef5e25c52ac4d4cbca249becdae9fd9",
+      "statement": "HO 01 17 requires acknowledgment of a claim within 14 days, acceptance or rejection within 30 business days after all requested items are received, and payment of an accepted claim within 30 business days; these contractual deadlines make the bulletins' prompt-acknowledgment, reasonable-investigation, clear-determination, and no-unreasonable-delay standards more specific without replacing them.",
       "evidence": [
         {
-          "resource": "repo://manuals/underwriting/manual.md#L13-L55",
-          "version": "repo-lines-v1:sha256:037c7a3d59542bef4332d9bf6280da4582c8d14acc75969ead56d10c144e1d69:eyJzZWxlY3RlZExpbmVDb3VudCI6NDMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjlkZDRmYzYwY2UzZGNhNjE2Mzk4MDdhNzYyMzY4NzQzMTgwZmJjZDI0ZTA2N2Y3ODEwZTYzYmI4N2Y2MzkzYzUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjgzNTNjYTMzN2Q2YjQxY2RiZDc4ZjBmZjg3NTc0ZjBiMTg1YWQ3MmY3ZmVlNTNmMmM0MDhiOTI2YjNmNmQxODUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjZhM2NmNTE5MjM1NGY3MTYxNWFjNTEwMzRiM2U5N2MyMGVkYTk5NjQzZmNhZjViYmU2ZDQxYWQ1OWJkMTIxNjciLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjQ1M2Q5OTMzZjNjNTY3MmU2ZWY5NmZmMmYyZjNkMTgzYTM5NWQ3MjE5Yjk5NGM4NzAzYjUzNDFjMTk3MjQyOGYifQ"
+          "resource": "repo://bulletins/LA/ldi-2012-05-hurricane-deductible.md#L219-L237",
+          "version": "repo-lines-v1:sha256:95064dff9cc9532c03d7deaf60c9a5f9a7de5a8aff7f6d37d323acff48de511c:eyJzZWxlY3RlZExpbmVDb3VudCI6MTksImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjYzNzJmZjczNDhiYTZkMTFmYWE0ZDk5NWVjODY2YTg5Mjk2ZDBlYjM0MmI3MjUxOTI5ZTlmMTlhZDBjMWNhMmIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjcxNmUyZmFjMWQ4MGU4MmU0ODY4ZmE3NTNlZThjYmI1ZWEzNjdiMzc5Yjk4ODY0ZmM1OGU5NGM3MDZmNjNkYzAiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImFmN2QyODQ1YTdlOGVkNjAxYjUzYjA2NDFmZWU2M2I1NjljY2I2MDIyMWM2ZDdmMWE4NDRmODA3NWY2ZjljZjkiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjM5MjBmNWVkZjc4YjdiYWU4ZTg5ZjRmZWQ5ODdkNDM0M2E5ZTVhYzViNjM5MTVmNGUwOTc0ODRkYmUyZmU0YTgifQ"
         },
         {
-          "resource": "repo://manuals/underwriting/manual.md#L7187-L7199",
-          "version": "repo-lines-v1:sha256:a4f0a5cc73fc2f5332d2d3df798c9aaa4e88e27c10c11f4a03fd30eae27354dc:eyJzZWxlY3RlZExpbmVDb3VudCI6MTMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImFjMDVmZTdiODMzNWY1MGU2YWYwNzAyNzE3MTM3Y2ZmNDg4MTIwYjI2ZDJmNGZiN2UzMDRlYTg4NWY5ZmRlZmQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImFhODM4ZjRiOGQ5YmQyYTEyOWZlYTdmN2M4MzIzYWQwMzA4ZDhlODNmOTcyYzVlYjFhOTMyZWIxOThhNzVhNTkiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjBlY2M0OTczYjA0OTdhMGVlOWIwNWNmZDdkYThhYjFlOTFhNDI3OGNhOWRlN2VmMTc4NjdmMjgxNWE2ZjM2ZTUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjgxMTc1ZTQyMDE3NTkzMWRkNzMzOTQ4ZDVmNjEwZmJiNjY2NGY2ZmUxNGVlNzkxOGMwZGE3OTk2ZTRkNjA4OWEifQ"
+          "resource": "repo://bulletins/LA/ldi-2020-07-hurricane-deductible.md#L265-L293",
+          "version": "repo-lines-v1:sha256:6fa99f8680ec1cdaa8074a499c2f563507409f9478e08f0543b7741a5b1402f3:eyJzZWxlY3RlZExpbmVDb3VudCI6MjksImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImU4ZTg4YWQ2NWQ2MTk2OTgxMTE1YjkwMjFlMWFmMmI1OTAyNDA3MTU2NzRlMTE0NGUxMTA3NTBjMGU0Y2NiMWIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImRhYTcxNmE0YzRjMTc2ZTMwMjNkODc2ZTQ0NTBiZGVkNTA3NGEyNzg1YzU1MDVlYzcxZDI5YmU5ZjM2ODM4MzAiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjVjOTFjNjNmMTc2NmM5ZGMwMDYyZDU0M2JiYzY2OGZiYzljODcwZmZhYTg2OTllMDljOTdiZmQxMGMxNGZjM2UiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjRhMGJhZDM4NzVkZDFkZTgxMTliZTEzMzM4NzBjZmJiZTVhMWJkMjhjMmFmZTVhN2ZmZWYyZGJlYWYzYzVhNGYifQ"
         },
         {
-          "resource": "repo://manuals/underwriting/manual.md#L7501-L7529",
-          "version": "repo-lines-v1:sha256:99cd2725ec946c5d6026ed8a5cbaf05d9d9173db24b5bd38de9cff448f9c506d:eyJzZWxlY3RlZExpbmVDb3VudCI6MjksImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImFhMDU1MTdkNmE4Nzc1ZDdjOTE1MDMwNTZiNTI3OTIxODA4M2ZiNDBiOWMxODRmYTUxNmNiNWQ1Mjk2Mzc4OTMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQ2MzJmMjg2ZTQ0ODJhYzQ3YWE3NjZhZmYxOWIwYjcwOTFkNWMyNjc2YjQxMmYzNjZhNmM0ODliMGUxNWQzMTkiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjU1NzQ1YTAwYjFiZDc5MDkxYWNkNTkzZDViYTYyNWQ1OGRmZWNlNjdkYWMxOTU3MDcwOGVlZmRkYjdhNTYwNTUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjcyN2MxZmFkNDRlZmZiMDJhN2MyNjE5MWJjMjRhMjAxNzExMjFkMjg2MDA4YzI4ZTU3MjI5Y2NhYzI3OWE5MzMifQ"
+          "resource": "repo://forms/HO/LA/HO-01-17/2020-09.md#L426-L441",
+          "version": "repo-lines-v1:sha256:4a3a12130acd80d1a0acb73127d452b6a88ec6724b209db82e48adccf79f947b:eyJzZWxlY3RlZExpbmVDb3VudCI6MTYsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjVhNDhkM2NhNDhhMWYwYmFkODJhMDE1OWMyOTUwYjZlMDM4ZTQzZjBiYjRhMTg1NTM5MzYyMjNhNjNhOGIzYjciLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjY1ZTYzMDgxNTY0NWE2YmQ5YzExNmM2ODc1NmUzNjljZmY1M2I0YTc0N2ExZDdmYmUzM2E3ZDVlNTQ0ZWUwNzUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjkyOTRhOGJiNGNkODdkM2QxMTdmYTJhZDRmOWJlYjkyMTEzMTAxZjNmMDNhYzQ1MjZhMTg0OGM3ZTQ3YjVhZDEifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_d4bfc4f66d5a4f3782b25d15bc207874",
+      "statement": "HO 01 17 contains no fixed submission deadline for proof of loss in the cited claims provisions: the insurer may request a signed proof of loss when reasonably necessary, must identify requested materials with reasonable clarity, and may request additional material when an earlier submission is incomplete or insufficient; storm-loss evidence duties include prompt notice, reasonable protection and preservation of property, cooperation, and production of available photographs, weather information, receipts, invoices, estimates, repair information, and ownership or value records.",
+      "evidence": [
+        {
+          "resource": "repo://bulletins/LA/ldi-2012-05-hurricane-deductible.md#L225-L251",
+          "version": "repo-lines-v1:sha256:c7d8fef5cd32f3176b62f83a8ad25cb9471e9e7036c0737a48bc8c9007966ca3:eyJzZWxlY3RlZExpbmVDb3VudCI6MjcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImFiNDM3ZDdiM2E3ZDcxNTRjNmViZDRhOTBmNDllMDMzYjBkZmQ3OWFhZjU4Y2Q0M2RiOWI0ZDE3NGNkNTE3ZjciLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImI2NjMxOWE4MDkxNGFiZjZkNzFlY2Y5YjMxZjk4YzhlZDg3OWYxM2E0M2ViYzNkNWQ0NmNhZmU1ZDQwM2I4MWEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImQ3OGU4ZTJjNzk1ZjczYTQ0Y2RhMzYwNDQ1YThhNzQ0ODNkNmFkNTVlOWM4ODY4ZmZjMmY0NTI3ZWQ2MjFiZTAiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImZkM2YyNzdhY2UwN2MxODUzZDk5MGEzMmQ2NDIyNjRhODM2OTFkOGI0NmZmMmEyZjEzOWE4OWRhODg1YWJkODUifQ"
+        },
+        {
+          "resource": "repo://bulletins/LA/ldi-2020-07-hurricane-deductible.md#L269-L289",
+          "version": "repo-lines-v1:sha256:6bd256198e73ffca22b3007d4c7b73beb23f1b5ddb169bd2ee63c4b8a2d0ca40:eyJzZWxlY3RlZExpbmVDb3VudCI6MjEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxMDJhOTUyMjQ3MDcxYzA0MWE1YzhmZWIyNTI4ZjlkMTc4YjMwYTVhNjMxZGNlNDJmNDE1NWUzMDdmODM1MzkiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjRiY2VmYzgzY2M1NzU2MWRmNjAxMDViYTViNDFlMGVkN2NjN2UwMTBmNjYzNDVmZTUwMjE2ZjAzMDQzODY3YWUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjYxZWY0M2JjODY5ZDZjYjkwMDNjMDZjNTE4YTQ3MGNkOWFjYzc5Mzk1YjBjNjQ0MDY2ZGQzNTgyM2RlZmY5Y2MiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjJkNTA3MWYwMDMyNmIwNmVjMmI3ZDY0OGZiMzJjMzgxYmFhNGI1ZDQ4YWY0MmM5MTAyZGUzNDczMzQ5N2M4MTAifQ"
+        },
+        {
+          "resource": "repo://forms/HO/LA/HO-01-17/2020-09.md#L273-L295",
+          "version": "repo-lines-v1:sha256:e044d9d4cd6bde6e7db5d0c26bf09f0fe5046b289b702a15fd907bc63e2ee5cf:eyJzZWxlY3RlZExpbmVDb3VudCI6MjMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImJhOTY3ZjNiYTFjODVmYjIyMWJjZWQyMzY2ZDcxMjU4ZDg1MGU3YTZkZDVlNWQyNTMxNzdjNGVhMGYzMGI3YzYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImQxYTZkODk4MDc5MTg0OWQ2YjU0MjMyZmM1MmU5MTU1ZGFkMWZlYTEwM2VhY2YwYjQ0MTc3MmM2MzgyMGJkNjkiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjRmMTlhNTIzNTgwZmJlNDY5MGQ3MWFlZDc2NGQzODg3NTJhMDk3MjI1MjczNTEyNTFkYzNjYTJmMzk5MGI3ZjAiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImFkMTEyZjIyMTU0ZTg4YTMxMWEyYzUzYmY0ODViOTEzZjMwZGJmMTdiMmM1YTc5NDI0MWExMTU2NDVmYjQwOGUifQ"
+        },
+        {
+          "resource": "repo://forms/HO/LA/HO-01-17/2020-09.md#L426-L451",
+          "version": "repo-lines-v1:sha256:67fa1211172a9da372a12f58f983e5764ee807d7f04ee8df6b405cfcaef687f1:eyJzZWxlY3RlZExpbmVDb3VudCI6MjYsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImRlNDM4MTBhYzQ0YzJhMTI0NGM1OWQ3Y2Y3YTYyNTZmMjJkOTU4MGU5OWEwYTk4NWFiMDVmYzBjOTA3NzRkN2EiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjY1ZTYzMDgxNTY0NWE2YmQ5YzExNmM2ODc1NmUzNjljZmY1M2I0YTc0N2ExZDdmYmUzM2E3ZDVlNTQ0ZWUwNzUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6Ijg1NmUxMjI3Y2ViNWU0OGZkYmNlYzE4ZWE5NjQwODk2OTc4YWJkMWM3ZWE3YjgzNTUzOGIyZGI4NTExOWJiZDEifQ"
+        },
+        {
+          "resource": "repo://forms/HO/LA/HO-01-17/2020-09.md#L73-L121",
+          "version": "repo-lines-v1:sha256:81cef16ccdc274923baaa1a9ae935eee5eb8e391da0fe1b013e06a7f2f2b1c4a:eyJzZWxlY3RlZExpbmVDb3VudCI6NDksImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjY2NGJkZTdmNzA3ODgzYTNkMzlhNTQ2ODIxZGY3NjkwMGMxYWY5NzJhZGJlYWZkZDljNjM3N2Q2MTI4OTJhZDEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjIyYjIwNzE1MDgxN2JjNThmYzBiODAxMThmNWEwNzliZGM1YjlkOGUxMTM1ODMyNGU1NjRlODJiZWJiMTgwZjgiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjRlNTEyNGJmYjRiOGMxNDJjNGYwOWJiNzQxMWI0ZWU1YjNmZmRhZmFiY2Y2ZmNiNzVkYmI2MTM0YWExMTk2YjYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImJmZjVkZGIzMWQ3NzI0MGQ4ZWEzYjgwNmNjYTUyZmE5Nzg2MzllMjdjMjMzYTQ0NWM2Y2U3MTUyYjMzM2I3ZjkifQ"
+        },
+        {
+          "resource": "repo://forms/HO/LA/HO-01-17/2020-09.md#L741-L785",
+          "version": "repo-lines-v1:sha256:69b413def7ffbfbc4deecd142998f81806af760cddca5d960a5506b9faed3112:eyJzZWxlY3RlZExpbmVDb3VudCI6NDUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjczZWFiNWU1NjY3MGU5NzM1OWQ4NGY1Yjk3MTM2NzdkZTQ1YmZhNmYzYjU3YjcwNTViMWYyYWY3NGUwZGI4MmUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImQyMzBiZGFiYWZiMTk1Y2ZkNjJiNzg3ZGE5MTgwMTE4MGFhMWQxYjM4ODFkNDMzODcyZGQ4Y2RlMzA1YzJiMjkiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImE4OWM2ZTMyYzJkM2RiMTE1NDYwMzhiN2Q1N2MwNjgyYzAyYTNiYmI3OGZjNTJjMGU0NTg0MDc0ZmQ3NTU3YTQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjM0ZDk5NjMwZmVkODVjMjMzNmE5N2FlNjJjNTUyZTY3M2U0YTIzMzc0Y2I5NDJhMTk1YzkxYTdjZGIxZmQ1YWEifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_899b8b97144e4475869bc7aa57f6324d",
+      "statement": "The Louisiana homeowners appetite guide operationalizes the overlay by requiring application of the policy windstorm deductible, keeping offered terms within the approved floor and maximum named-storm deductible, giving notice before an increase, distinguishing wind or hail deductibles from other deductibles, and applying the policy-defined named-storm window; these controls supplement rather than replace the filed notice and issued form.",
+      "evidence": [
+        {
+          "resource": "repo://bulletins/LA/ldi-2012-05-hurricane-deductible.md#L53-L71",
+          "version": "repo-lines-v1:sha256:3475081bbf91f342611285c5aa8aed66a375cca2ac7183f59201cf28e1f311c8:eyJzZWxlY3RlZExpbmVDb3VudCI6MTksImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjBkZTY0NTMyZTlkMDJiODljMzBiMzdjZTFhNDFmOTFmZTY0ZTAxYjE2NTYwNTBmZGRjN2VkMzliYzA5NTM3OWEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImQ2YWE0Y2U2Y2I1ZDAzNGFjMTZhMDQ5NzRhOWEzODMxMDAzMTNkOTdhOWQxMTViMWNjZDhlNjc3NWM3ZTQ5YWYiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjZmNDMwOWRiOGUzNmUyM2YzYThmMjVjYjRhNWFhNmZkYzhkODU0ZmRkOTdmYTczNWU2M2Q1ZDA4MDBkYmE2MjUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImNmNzRiZjU0YmJiMDhhNDRhMWUyZDdhNDZkNjhjMWI3NDFjNGEwMjE4YjZlOGVkMjAwYzA0MmNjMzMyYjg1ZTYifQ"
+        },
+        {
+          "resource": "repo://bulletins/LA/ldi-2020-07-hurricane-deductible.md#L69-L99",
+          "version": "repo-lines-v1:sha256:b030bec2a08230904dafcb3892bc4d9eb3c1b021cdff82922dbb5f7e58aba7a1:eyJzZWxlY3RlZExpbmVDb3VudCI6MzEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImM5YTZiMDE1NjRiNmJjYmI1ZTgwOWRhZWVlZTYxMmFmNTM1ZmM5ZGFkM2QzODg3NDc2MWNlMGU0MDNmODdjNTIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijc4MjM2ZDcxMDczMDg1ZmI3YTNhNjZhMWY2NTEyZDIzYjRiN2NlNTdiYjg3YTU4M2Q3MDBjZGY0MTRmNGViMjMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImJmOTViM2NjNWNiZGZlM2M4N2ZhYWE0NDJmOTAwMWYxYWYxYjlkYWQyODA1YWY5NDA5YjUyNTIwMTg5YzVmYjgiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImQxYTJlYTI1OWU3N2EzODYxNTMwN2E1Y2Y2M2EwYjY5YTQzN2Y4NzAzNzY1N2MyMzUzOTVkMWU5YzgyM2NiMjAifQ"
+        },
+        {
+          "resource": "repo://forms/HO/LA/HO-01-17/2020-09.md#L23-L45",
+          "version": "repo-lines-v1:sha256:02d5d9d2c2674593141222fd1f73d7c84125ccc4b965b71b8a05f3102042856e:eyJzZWxlY3RlZExpbmVDb3VudCI6MjMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImRmMDgxZThjMjM3MDRjMTQwODY2NWRlZGFkNGZhOTMxODM3Yjc1MGUxY2JkNDU5MGM0Mjg5ZTA5YmEwNTVlNjUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjlkNzc5NWRmZjY4YTg0ZDNjNTM0NDViOWM5MzM1OGM4MmE3ZTBkNzMyMjc1NWM2YTMwYmQ5YTljYmNiNzliNzciLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjJhZDhmMGZhM2I2ZWU3N2NlNWIyZTc4MTRhZjM0MDg1ZWUxOWQzMDIyMWVmZTg4NTI0ODA1ZDkxZGEzMGI2NzMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImEyOGU5ZGE3Njc0YTc2OGJhYTBjMzdjZDA2N2QzYjZjNmQ4M2EyZTc1YjIyZjAwODA3OTExYzJmNGJlMTExNTQifQ"
+        },
+        {
+          "resource": "repo://guidelines/appetite/la-homeowners.md#L638-L670",
+          "version": "repo-lines-v1:sha256:9fc0ebd3145da828b9cd817d516be839534a813481f20e714f0d3844cdb5032e:eyJzZWxlY3RlZExpbmVDb3VudCI6MzMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjY5YmY2ZGM2MjMyMzQyYTM2NTUwZTFmNWU4ODA3ZDVhNDE3NjNjZTVkOGFjNzkzYWE3MTlmNjIzZDg2ODA5MDciLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjFmNGU0ZWNlZmI2Yjk5OGYzNGY2N2ExZDI1ZDE5YzAxZDZiMGI3NDVlNDlhOGM5MjAyM2YzMmYyZDIyODExZWIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImQxYTU4YTkwNTk5MjU3M2I4N2E1ZGI4OWM1YWJiZDEyNGJlZjIyMWE2N2U5Y2Q1Yzk5ZjQzNDBiMjliYzc1MzkiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImRiOGI2ZTk3ODIyZmI4YWIxYTExNjVlNDRlODMxYzRlYTQ4N2IyZDdjYTI3OGY2ODNkOGEzOWIxNmJiYTMwZTAifQ"
         }
       ]
     }
   ],
   "verification": {
-    "by": "openwiki/0.5.2",
-    "at": "2026-09-18T05:47:51.376Z"
+    "by": "openwiki/0.10.0",
+    "at": "2026-12-18T21:12:23.571Z"
   }
 }

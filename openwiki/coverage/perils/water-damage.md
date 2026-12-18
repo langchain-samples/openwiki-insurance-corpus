@@ -1,20 +1,15 @@
 ---
-type: coverage
-title: Water Damage
-description: Cross-line coverage boundary for accidental plumbing and appliance discharge, repeated seepage, freezing, flood, groundwater, roof entry, water backup, and fungi-related exclusions and write-backs. Applies the Mississippi editions and endorsements in the source set without treating a limit or endorsement as a blanket water-damage grant.
-tags: [property-coverage, water-damage, plumbing-discharge, seepage, freezing, flood, fungi]
+type: "Reference"
+title: "Water Damage and Resulting Loss"
+openwiki_generated: true
 verified:
-  - by: openwiki/0.5.2
-    at: 2026-09-19T07:29:25.602Z
+  - by: openwiki/0.10.0
+    at: 2026-12-18T21:12:23.571Z
 sources:
-  - id: openwiki-source-0ac4f0d1fc1220eee9804cfe
-    resource: repo://forms/DP/MS/DP-04-95/2021-05.md
   - id: openwiki-source-d7e85cf3e721d2c3c6ee885c
     resource: repo://forms/DP/MS/DP-3/2026-01.md
   - id: openwiki-source-af35759075f03e69c4b0c838
     resource: repo://forms/HO/MS/HO-04-27/2016-05.md
-  - id: openwiki-source-0de2907066d0f023c5c2e68b
-    resource: repo://forms/HO/MS/HO-04-81/2018-09.md
   - id: openwiki-source-7176aead92778c93cb0441d2
     resource: repo://forms/HO/MS/HO-3/2024-03.md
   - id: openwiki-source-ea6397bf6ad5bac1c652ab3a
@@ -23,128 +18,134 @@ sources:
     resource: repo://forms/HO/MS/HO-5/2022-06.md
   - id: openwiki-source-9a3362ddf208da1fe1570617
     resource: repo://forms/HO/MS/HO-6/2023-02.md
-generated: { by: "openwiki/0.5.2", at: "2026-09-19T07:29:25.602Z" }
+  - id: openwiki-source-77e27410bda4d59c2b779d5e
+    resource: repo://manuals/claims/manual.md
+  - id: openwiki-source-98a0b702206aa7ec38174d58
+    resource: repo://training/water-losses-101.md
+generated: { by: "openwiki/0.10.0", at: "2026-12-18T21:12:23.571Z" }
 ---
 
-# Water Damage
 
-## Read the policy assembly first
+# Water Damage and Resulting Loss
 
-Water is not one peril. Identify the **coverage part**, the **line and edition**, the source and route of the water, whether the damage is direct or resulting, and every attached endorsement. The base form in force for the policy remains controlling for that policy; an endorsement changes it only to the extent the endorsement says so.
+Water coverage is a cause-and-path question, not a label for every loss involving moisture. Start with **where the water came from**, **how it moved**, **when it escaped or entered**, and **what property it damaged**. Then apply the governing form, any attached endorsement, and the exclusions that remain in force. A visible stain or the word “flood” in an estimate does not establish the policy cause by itself.
 
-```mermaid
-flowchart TD
-  loss["Reported water-related physical loss"] --> part["Identify coverage part and covered property"]
-  part --> source["Trace source and entry path"]
-  source --> grant["Apply line and edition grant or named peril"]
-  grant --> exclusion["Apply seepage external water freezing maintenance and fungi exclusions"]
-  exclusion --> endorsement["Check attached acting endorsement"]
-  endorsement --> resulting["Separate source component from resulting damage"]
-  resulting --> limit["Apply applicable limit deductible and settlement terms"]
-```
+This page is coverage guidance, not a promise of payment. The policy and attached endorsements control.
 
-*This diagram shows the coverage-ordering method reflected in the cited forms; it is not a substitute for the policy assembly.*
+## Governing forms
 
-The supplied Mississippi editions organize the insured property differently:
+Use the edition that governs the loss. The editions summarized here are:
 
-- **DP-3 2026-01:** Coverage A insures the dwelling for direct physical loss, while Coverage C insures personal property only for direct physical loss caused by a covered peril. The edition states a **zero-percent Coverage C limit**, so a contents analysis must check the declarations and limit as well as the water peril ([DP-3 Coverage A](repo://forms/DP/MS/DP-3/2026-01.md#L154-L159), [Coverage C.1](repo://forms/DP/MS/DP-3/2026-01.md#L410-L415)). Coverage D and E require a covered loss before fair rental value or additional living expense responds ([DP-3 Coverage D/E](repo://forms/DP/MS/DP-3/2026-01.md#L696-L752)).
-- **HO-3 2024-03:** Coverage A covers the dwelling and permanently installed plumbing and equipment, B covers qualifying other structures, and D covers loss of use only when a covered loss makes the premises uninhabitable ([HO-3 A](repo://forms/HO/MS/HO-3/2024-03.md#L97-L127), [HO-3 B](repo://forms/HO/MS/HO-3/2024-03.md#L155-L175), [HO-3 D](repo://forms/HO/MS/HO-3/2024-03.md#L361-L397)).
-- **HO-4 2021-10:** Coverage A is expressly not provided, so damage to the dwelling, its plumbing, and its fixtures is not a Coverage A payment. The form does provide Coverage B and Coverage C; the water analysis must still be applied to the property part actually insured ([HO-4 A not provided](repo://forms/HO/MS/HO-4/2021-10.md#L71-L101), [HO-4 B](repo://forms/HO/MS/HO-4/2021-10.md#L149-L155), [HO-4 D](repo://forms/HO/MS/HO-4/2021-10.md#L381-L419)).
-- **HO-5 2022-06:** Coverage A covers the dwelling and permanently installed plumbing and equipment, B covers other structures, and D covers loss of use only when direct physical loss by a peril insured against makes covered property unfit ([HO-5 A](repo://forms/HO/MS/HO-5/2022-06.md#L71-L99), [HO-5 B](repo://forms/HO/MS/HO-5/2022-06.md#L149-L163), [HO-5 D](repo://forms/HO/MS/HO-5/2022-06.md#L413-L447)).
-- **HO-6 2023-02:** Coverage A covers unit property for which the insured is responsible, B covers qualifying other structures, and D is derivative of a covered loss to property at the residence premises ([HO-6 A](repo://forms/HO/MS/HO-6/2023-02.md#L71-L117), [HO-6 B](repo://forms/HO/MS/HO-6/2023-02.md#L149-L185), [HO-6 D](repo://forms/HO/MS/HO-6/2023-02.md#L300-L334)).
+| Line | Governing edition used here | Base-form water treatment |
+| --- | --- | --- |
+| DP-3 Dwelling Property 3 | [DP-3, Edition 2026-01](../../../forms/DP/MS/DP-3/2026-01.md) | Special-form treatment: sudden and accidental system or appliance discharge is covered, while outside water, backup, seepage, and source-repair limits remain important. |
+| HO-3 | [HO-3, Edition 2024-03](../../../forms/HO/MS/HO-3/2024-03.md) | The form covers accidental discharge from listed systems and appliances, but excludes flood, surface water, groundwater, backup, repeated seepage, and many entry conditions. |
+| HO-4 | [HO-4, Edition 2021-10](../../../forms/HO/MS/HO-4/2021-10.md) | Named-peril wording covers accidental discharge or overflow and sudden, accidental system damage, with resulting damage separated from the failed system. |
+| HO-5 | [HO-5, Edition 2022-06](../../../forms/HO/MS/HO-5/2022-06.md) | The form covers accidental discharge or overflow and resulting damage, but retains exclusions for outside water, backup, groundwater, and continuous or repeated leakage. |
+| HO-6 | [HO-6, Edition 2023-02](../../../forms/HO/MS/HO-6/2023-02.md) | The form covers accidental discharge or overflow, sudden and accidental system damage, and resulting water damage, subject to its backup, outside-water, and seepage exclusions. |
 
-## Coverage A and B: building property and the source component
+The **HO 04 27 Limited Water Damage Coverage (Edition 2016-05)** endorsement is a separate, attached [limited-water endorsement](../../../forms/HO/MS/HO-04-27/2016-05.md). It is an HO-4-line sample and does not automatically describe every water-backup or limited-water endorsement used with another line.
 
-### Sudden or accidental discharge
+## The coverage question: source, path, event, and property
 
-For the current line editions, an accidental system discharge is a covered water pathway only under the applicable grant and subject to the exclusions below; it is not coverage for every leak or for the failed component itself.
+A useful water-loss analysis separates four things:
 
-- **DP-3 2026-01:** The water grants are in the Perils Insured Against section, not in the water-specific Additional Coverages previously used by older DP wording. P.29 covers sudden and accidental discharge or overflow from plumbing, heating, air-conditioning, sprinkler, or household-appliance systems, while P.30 separately addresses household-appliance discharge; the source system or appliance is excluded ([DP-3 P.29–P.30](repo://forms/DP/MS/DP-3/2026-01.md#L1342-L1353)). P.38 also covers plumbing-system discharge but excludes water entering through openings not created by a covered peril ([DP-3 P.38](repo://forms/DP/MS/DP-3/2026-01.md#L1379-L1381)). Additional Coverages E.16 and E.17 cover reasonable water removal and drying **after a covered loss**, and E.32 covers necessary emergency system work; those provisions do not create an independent discharge grant ([DP-3 E.16–E.17](repo://forms/DP/MS/DP-3/2026-01.md#L919-L926), [E.32](repo://forms/DP/MS/DP-3/2026-01.md#L996-L999)).
-- **HO-3 2024-03:** the base form covers direct physical loss from accidental discharge or overflow from the listed systems or a household appliance, but not the system or appliance from which the water escaped. It also covers an off-premises plumbing discharge that damages covered property at an insured location, not repair of the off-premises system ([HO-3 P.28–P.33](repo://forms/HO/MS/HO-3/2024-03.md#L523-L533)).
-- **HO-4 2021-10:** the named-peril section covers accidental discharge or overflow from plumbing, heating, air-conditioning, sprinkler, or household-appliance systems; the form also covers resulting damage but excludes the source system ([HO-4 P.31–P.38](repo://forms/HO/MS/HO-4/2021-10.md#L565-L579)). This does not insure a dwelling because HO-4 2021-10 has no Coverage A ([HO-4 A.1–A.2](repo://forms/HO/MS/HO-4/2021-10.md#L71-L75)).
-- **HO-5 2022-06:** Coverage C states that accidental discharge or overflow of water or steam must be sudden and accidental and excludes continuous or repeated seepage or leakage. Building and personal-property claims remain subject to the form's open-peril and exclusion provisions ([HO-5 C.49–C.54](repo://forms/HO/MS/HO-5/2022-06.md#L355-L365), [HO-5 P.1–P.10](repo://forms/HO/MS/HO-5/2022-06.md#L573-L593)).
-- **HO-6 2023-02:** the form covers accidental discharge or overflow and the direct physical loss it causes, excludes constant or repeated seepage, and excludes the system or appliance from which water escaped while covering damage to other covered property ([HO-6 P.28–P.34](repo://forms/HO/MS/HO-6/2023-02.md#L582-L594)).
+1. **Source and event.** Identify the pipe, fitting, appliance, heating or air-conditioning system, sprinkler, drain, sewer, sump, roof opening, exterior water, or other source. Determine whether the release was abrupt and unintended or developed gradually. The HO-4 definition describes “sudden and accidental” as “abrupt, unintended, and unexpected,” and excludes gradual seepage, leakage, wear, deterioration, or neglect ([HO-4 2021-10](../../../forms/HO/MS/HO-4/2021-10.md), lines 63–65).
+2. **Path of water.** Trace whether water escaped from inside a covered system, entered through a covered opening, rose through a drain or sewer, moved across the ground, or came from below the surface. Water appearing in a basement or at a floor drain does not, by itself, prove backup or groundwater.
+3. **Property damaged.** Separate covered building components and personal property from the pipe, hose, appliance, fixture, sump, or other part that failed. The failed part and the property damaged by escaping water can receive different treatment.
+4. **Duration and sequence.** Separate the discovery date from the start of the condition. Repeated staining, corrosion, decay, softened materials, or other progressive deterioration may indicate that the loss is not a single sudden event. Also identify whether a covered event independently caused later damage after an excluded condition.
 
-“Resulting damage” is therefore a separate question from the failed pipe, hose, valve, appliance, pump, or system. A source-component exclusion does not by itself exclude direct physical damage to otherwise covered property; conversely, a covered-looking source does not pay for repairs that the applicable edition excludes. The line-specific grants and exclusions above control that split.
+The claims manual applies the same fact-first approach: identify the water source before taking a coverage position, distinguish water from inside versus outside the location, decide whether the event was “sudden and accidental,” and separate water damage from damage to the failed part ([claims manual, Chapter 3](../../../manuals/claims/manual.md), lines 711–719, 729–759). See also [water-loss handling](../../claims/guidelines/water-loss-handling.md).
 
-### Repeated seepage, leakage, wear, and maintenance
+## What the base forms generally cover
 
-A present-day stain does not turn a long-running condition into a sudden event. **HO-3 2024-03** excludes continuous or repeated seepage or leakage from the listed systems and separately excludes discharge or leakage from systems and building openings ([HO-3 P.28–P.30](repo://forms/HO/MS/HO-3/2024-03.md#L523-L529), [HO-3 X.33–X.35](repo://forms/HO/MS/HO-3/2024-03.md#L643-L649)). **HO-4 2021-10** excludes continuous or repeated system discharge and repeated seepage or leakage, plus freezing and other water exclusions ([HO-4 P.31–P.40](repo://forms/HO/MS/HO-4/2021-10.md#L565-L583), [HO-4 X.11–X.17](repo://forms/HO/MS/HO-4/2021-10.md#L667-L679)). **HO-5 2022-06** excludes continuous or repeated seepage, leakage, overflow, or discharge and separately excludes fixture seepage ([HO-5 P.3 and P.10](repo://forms/HO/MS/HO-5/2022-06.md#L577-L593), [HO-5 X.37–X.38](repo://forms/HO/MS/HO-5/2022-06.md#L787-L789)). **HO-6 2023-02** excludes constant or repeated seepage or leakage and repeated discharge, while its grant covers accidental discharge and resulting damage ([HO-6 P.28–P.30](repo://forms/HO/MS/HO-6/2023-02.md#L582-L588), [HO-6 X.11–X.13](repo://forms/HO/MS/HO-6/2023-02.md#L667-L671)).
+### Sudden and accidental plumbing and system discharge
 
-**DP-3 2026-01** excludes repeated seepage or leakage, continuous or repeated discharge, source-system repair, and discharge or leakage through building openings ([DP-3 P.28–P.30](repo://forms/DP/MS/DP-3/2026-01.md#L1342-L1353), [DP-3 P.38](repo://forms/DP/MS/DP-3/2026-01.md#L1379-L1381), [DP-3 X.30–X.35](repo://forms/DP/MS/DP-3/2026-01.md#L1557-L1582)). **HO 04 27 (2016-05)** is narrower than its title might suggest: it covers specified accidental discharge or overflow and source-system breakage, cracking, bulging, or freezing, but excludes constant or repeated seepage or leakage, backup, below-ground water, flood and surface water, and faulty maintenance-related sources ([HO 04 27 W.1](repo://forms/HO/MS/HO-04-27/2016-05.md#L41-L87), [HO 04 27 W.4](repo://forms/HO/MS/HO-04-27/2016-05.md#L207-L247)).
+The common grant is direct physical loss caused by an accidental discharge or overflow of water or steam from a plumbing, heating, air-conditioning, or automatic fire-protective sprinkler system. The 2026 DP-3 also separately covers accidental discharge, leakage, or overflow from a household appliance, while excluding discharge or leakage that is continuous, repeated, or occurs over time ([DP-3 2026-01](../../../forms/DP/MS/DP-3/2026-01.md), lines 1328–1355 and 1551–1568).
 
-Maintenance is not a substitute for causation. A policy may exclude deterioration, defective installation, or failure to maintain the source while still covering ensuing direct physical loss when the applicable line and edition expressly preserves it. The attached endorsement must be read with the base exclusion; do not use a maintenance duty or a repair invoice as an independent coverage grant.
+The current HO-3 covers accidental discharge or overflow from listed systems, covers sudden and accidental tearing apart, cracking, burning, or bulging, and also covers accidental discharge from a plumbing system located off the residence premises when it damages covered property at an insured location. The off-premises provision does not pay to repair the off-premises system ([HO-3 2024-03](../../../forms/HO/MS/HO-3/2024-03.md), lines 498–533).
 
-### Freezing
+The HO-4, HO-5, and HO-6 provisions likewise distinguish the water event from the source component. The HO-4 covers accidental discharge or overflow, sudden and accidental system damage, and resulting damage, but does not cover the system from which the water escaped ([HO-4 2021-10](../../../forms/HO/MS/HO-4/2021-10.md), lines 565–583). The HO-5 covers accidental discharge or overflow and sudden and accidental tearing apart, cracking, burning, or bulging, while excluding the cost to repair the system or appliance itself ([HO-5 2022-06](../../../forms/HO/MS/HO-5/2022-06.md), lines 600–629). The HO-6 covers accidental discharge or overflow, resulting damage, and sudden and accidental system damage, but excludes the system or appliance from which the water escaped ([HO-6 2023-02](../../../forms/HO/MS/HO-6/2023-02.md), lines 582–596).
 
-Freezing has its own protective-condition analysis. **DP-3 2026-01** places freezing in an exclusion: it excludes freezing of listed systems, requires maintaining heat or shutting off the water and draining the systems, and separately applies that protective condition when the dwelling is vacant ([DP-3 P.19](repo://forms/DP/MS/DP-3/2026-01.md#L1301-L1304), [X.29](repo://forms/DP/MS/DP-3/2026-01.md#L1550-L1555)). **HO-3 2024-03** covers freezing but applies the unoccupied-building condition; **HO-4 2021-10** conditions freezing on reasonable heat or shutoff-and-drain precautions; **HO-5 2022-06** states freezing coverage in Coverage C and separately protects against freezing in a vacant or unoccupied building; and **HO-6 2023-02** covers freezing subject to the vacant-premises and reasonable-care wording ([HO-3 P.28 and P.32](repo://forms/HO/MS/HO-3/2024-03.md#L523-L531), [HO-4 P.39–P.40](repo://forms/HO/MS/HO-4/2021-10.md#L581-L583), [HO-5 C.50 and P.27](repo://forms/HO/MS/HO-5/2022-06.md#L355-L357), [HO-5 P.27](repo://forms/HO/MS/HO-5/2022-06.md#L623-L627), [HO-6 P.35–P.36](repo://forms/HO/MS/HO-6/2023-02.md#L596-L598)).
+### Appliances, supply lines, and plumbing parts
 
-## Coverage C: personal property and resulting loss
+An appliance hose, valve, tank, supply line, or connection may be the source of a covered sudden release, but the label “appliance loss” is not enough. Confirm the actual failure point and whether water escaped abruptly or over time. The base forms generally pay for covered property damaged by the discharge, not routine maintenance or replacement of a failed part. For example, the HO-3 excludes the cost to repair or replace the plumbing system or appliance that caused the loss; the HO-4, HO-5, and HO-6 state the same source-versus-resulting-damage distinction.
 
-Coverage C does not inherit the building result automatically. Under **DP-3 2026-01**, Coverage C.1 requires direct physical loss caused by a covered peril and states a zero-percent Coverage C limit; C.49 covers personal property damage that results directly from a covered loss. The water pathway therefore comes from the DP-3 Perils and Exclusions sections, not from an unsupported assumption that every building water grant applies to contents ([DP-3 C.1](repo://forms/DP/MS/DP-3/2026-01.md#L410-L415), [C.49](repo://forms/DP/MS/DP-3/2026-01.md#L645-L648), [P.29–P.30](repo://forms/DP/MS/DP-3/2026-01.md#L1346-L1353)). The current HO forms likewise state water pathways in their coverage or peril sections: **HO-3 2024-03** C.57, **HO-4 2021-10** P.31–P.37, **HO-5 2022-06** C.49–C.54, and **HO-6 2023-02** P.28–P.35 ([HO-3](repo://forms/HO/MS/HO-3/2024-03.md#L331-L333), [HO-4](repo://forms/HO/MS/HO-4/2021-10.md#L565-L579), [HO-5](repo://forms/HO/MS/HO-5/2022-06.md#L355-L365), [HO-6](repo://forms/HO/MS/HO-6/2023-02.md#L582-L598)).
+A sudden rupture can therefore produce two separate questions:
 
-For a contents claim, establish that the water peril directly damaged covered personal property. Do not pay undamaged property merely because matching is inconvenient, and do not treat the appliance or system that released the water as damaged contents when the applicable line excludes that source. The DP-3 direct-physical-loss and resulting-loss boundary is explicit ([DP-3 C.1 and C.49](repo://forms/DP/MS/DP-3/2026-01.md#L410-L415), [repo://forms/DP/MS/DP-3/2026-01.md#L645-L648)).
+- **Failed source:** Is the pipe, hose, appliance, fixture, or system itself covered for the particular break, freezing event, or other peril? Wear, deterioration, corrosion, mechanical breakdown, defective maintenance, or the source-repair exclusion may bar that part of the claim.
+- **Resulting damage:** Did the released water cause direct physical loss to otherwise covered flooring, drywall, ceilings, cabinetry, contents, or other property? If so, the resulting damage may be covered even when the failed source is not, provided no water exclusion or other limitation applies.
 
-## Coverage D and E: loss of use is derivative
+The [water-loss training guide](../../../training/water-losses-101.md) describes resulting damage as damage caused after water escapes and recommends identifying damaged property separately from the part that failed. It also emphasizes that a wettest area may be away from the source because water follows gravity, openings, materials, and concealed paths ([training guide](../../../training/water-losses-101.md), lines 177–187 and 221–233).
 
-Loss of use does not create coverage for an excluded water event. **HO-3 2024-03 D.2–D.4** requires a covered loss to make the premises uninhabitable; **HO-4 2021-10 D.1 and D.5–D.7** requires direct physical loss caused by a covered peril; **HO-5 2022-06 D.1–D.7** requires direct physical loss by a peril insured against; and **HO-6 2023-02 D.1–D.7** requires a covered loss to property at the residence premises ([HO-3 D](repo://forms/HO/MS/HO-3/2024-03.md#L361-L397), [HO-4 D](repo://forms/HO/MS/HO-4/2021-10.md#L381-L399), [HO-5 D](repo://forms/HO/MS/HO-5/2022-06.md#L413-L429), [HO-6 D](repo://forms/HO/MS/HO-6/2023-02.md#L300-L318)). DP-3 2026-01 similarly requires a covered loss to make the rented part or residence unfit before Coverage D or E responds ([DP-3 D.1–D.12](repo://forms/DP/MS/DP-3/2026-01.md#L696-L752)).
+### Freezing and emergency measures
 
-## External water, roof entry, and water backup
+Freezing provisions vary by form and by the insured’s precautions. The current DP-3 excludes freezing loss when the dwelling is vacant unless heat is maintained or the water is shut off and the system and appliances are drained ([DP-3 2026-01](../../../forms/DP/MS/DP-3/2026-01.md), lines 1289–1308 and 1551–1560). Other forms similarly condition freezing treatment on maintaining heat or shutting off and draining systems; check the governing edition rather than importing a rule from another line.
 
-### Flood, surface water, and groundwater
+Reasonable emergency work can be distinct from permanent source repair. Depending on the form and facts, covered services may include stopping an active release, extracting or removing water, drying affected property, temporary protection, necessary access, or temporary storage. The work must relate to a covered loss and be reasonably necessary to prevent further covered damage. Keep emergency-service invoices separate from replacement, improvement, maintenance, and unrelated renovation charges.
 
-The current base exclusions are consistent on the major external-water boundary. **DP-3 2026-01** excludes flood, surface water, waves, tidal water, body-of-water overflow, spray, and below-ground water; its X.5 exclusion applies **“whether the water is driven by wind or otherwise”** ([DP-3 P.13–P.14](repo://forms/DP/MS/DP-3/2026-01.md#L1274-L1282), [X.4–X.5](repo://forms/DP/MS/DP-3/2026-01.md#L1451-L1457)). **HO-3 2024-03** excludes flood and surface water whether driven by wind or another force, plus below-ground water ([HO-3 P.10](repo://forms/HO/MS/HO-3/2024-03.md#L487-L489), [HO-3 X.7 and X.10–X.11](repo://forms/HO/MS/HO-3/2024-03.md#L593-L601)). **HO-4 2021-10, HO-5 2022-06, and HO-6 2023-02** contain the corresponding flood, surface-water, and below-ground-water exclusions ([HO-4 X.16–X.17](repo://forms/HO/MS/HO-4/2021-10.md#L677-L679), [HO-5 P.7–P.9](repo://forms/HO/MS/HO-5/2022-06.md#L583-L593), [HO-6 P.40](repo://forms/HO/MS/HO-6/2023-02.md#L606-L610)).
+## Base exclusions and preserved exclusions
 
-The exclusions also reach excluded-water consequences. For example, HO-3 2024-03 excludes waterborne material moved by excluded water and water entering through an opening created by excluded water; its general exclusion applies **“directly or indirectly”** and regardless of another contributing cause ([HO-3 X.1 and X.7–X.11](repo://forms/HO/MS/HO-3/2024-03.md#L581-L601)). A covered plumbing discharge does not become flood coverage because wind, rain, or surface water is also present.
+These are the recurring exclusion groups. They are not converted into coverage merely because the water caused extensive damage:
 
-### Roof and other openings
+- **Flood and surface water.** Flood, surface water, waves, tidal water, overflow of a body of water, spray, runoff, and waterborne material are excluded in the current forms. The DP-3 excludes flood and surface water and separately excludes water that backs up through sewers or drains ([DP-3 2026-01](../../../forms/DP/MS/DP-3/2026-01.md), lines 1271–1285). The HO-3 similarly excludes flood and surface water ([HO-3 2024-03](../../../forms/HO/MS/HO-3/2024-03.md), lines 485–501).
+- **Groundwater and subsurface water.** Water below the surface, including water exerting pressure or seeping, leaking, or flowing through a foundation, wall, floor, pavement, or other structure, remains excluded. A below-grade location does not turn an indoor plumbing release into groundwater; the physical path must be established.
+- **Sewer, drain, and sump movement.** Backup, overflow, or discharge from a sewer, drain, sump, sump pump, or related equipment is ordinarily excluded by the base form. A stated backup or sump limit is a limit on qualifying covered loss, not a grant of coverage for flood, surface water, groundwater, maintenance failure, or another excluded source.
+- **Continuous or repeated seepage or leakage.** The forms distinguish “sudden and accidental” discharge from seepage or leakage that occurs continuously, repeatedly, or over time. Hidden leakage is not necessarily sudden merely because it was discovered on one date.
+- **Entry through an uncreated or defective opening.** Rain or other water entering through a roof, wall, window, door, foundation, or other opening generally requires a covered peril to have created the opening. Wind or hail damage to an exterior surface does not automatically establish a covered interior water path; inspect both conditions.
+- **Maintenance, deterioration, and source failure.** Wear, corrosion, deterioration, defective installation or repair, inadequate maintenance, mechanical breakdown, and the cost to repair the failed part are commonly excluded or separately limited. A covered peril may still cause independently covered resulting damage where the form preserves that distinction.
+- **Microbial, contaminated, and consequential conditions.** Fungi, wet rot, dry rot, bacteria, pollutants, waterborne material, mold-related work, and damage from delayed mitigation require separate analysis under the governing form and any applicable limit. See [fungi and bacteria](fungi-and-bacteria.md).
 
-Rain, snow, sleet, sand, or dust entering through a roof or wall is not an all-purpose water grant. **DP-3 2026-01 P.18** covers interior entry only when wind, hail, or another covered peril first damages the building and creates an opening. **HO-3 2024-03 P.38**, **HO-5 2022-06 P.48**, and **HO-6 2023-02 P.10** preserve the same opening boundary ([DP-3](repo://forms/DP/MS/DP-3/2026-01.md#L1296-L1299), [HO-3](repo://forms/HO/MS/HO-3/2024-03.md#L541-L545), [HO-5](repo://forms/HO/MS/HO-5/2022-06.md#L667-L669), [HO-6](repo://forms/HO/MS/HO-6/2023-02.md#L544-L548)). HO 04 27 preserves this boundary by excluding water entering through a roof, wall, window, door, or foundation unless a covered cause created the opening ([HO 04 27 W.14](repo://forms/HO/MS/HO-04-27/2016-05.md#L67-L73)).
+Causation language matters when causes combine. The HO-3 says an excluded peril is excluded when it causes loss “directly or indirectly,” regardless of another cause contributing concurrently or in sequence ([HO-3 2024-03](../../../forms/HO/MS/HO-3/2024-03.md), lines 581–601). The HO-5 instead states that an excluded peril contributing “directly or indirectly” does not result in coverage unless a covered peril independently causes direct physical loss ([HO-5 2022-06](../../../forms/HO/MS/HO-5/2022-06.md), lines 699–711). Apply the exact causation and ensuing-loss wording of the governing form; do not generalize one line’s wording to another.
 
-### Sewer, drain, and sump backup
+## Resulting damage is not the same as excluded source damage
 
-Absent an acting endorsement, the base form exclusions apply: DP-3 2026-01 excludes sewer, drain, sump, and related-system backup; HO-3, HO-4, HO-5, and HO-6 exclude the same pathways in their current editions ([DP-3 X.6](repo://forms/DP/MS/DP-3/2026-01.md#L1459-L1463), [HO-3 X.8–X.9](repo://forms/HO/MS/HO-3/2024-03.md#L595-L601), [HO-4 X.14](repo://forms/HO/MS/HO-4/2021-10.md#L673-L675), [HO-5 P.40](repo://forms/HO/MS/HO-5/2022-06.md#L649-L653), [HO-6 X.3](repo://forms/HO/MS/HO-6/2023-02.md#L672-L679)).
+“Resulting damage” means the physical damage that follows the water event: for example, wet drywall after a sudden pipe discharge, damaged flooring after a washing-machine hose releases water, or damaged contents after a covered system overflow. It does not automatically include:
 
-**DP 04 95 Water Backup — Dwelling Property (2021-05)** is the acting endorsement for a DP policy when attached. It writes back the DP base sewer/drain/sump boundary only for direct physical loss caused by water or waterborne material backing up through a sewer or drain or overflowing or discharging from a sump, sump pump, or related equipment. It preserves the direct-cause requirement and excludes openings, flood, surface water, below-ground water, maintenance failure, repeated seepage, fungi, and repair of the failed equipment ([DP 04 95 W.1](repo://forms/DP/MS/DP-04-95/2021-05.md#L41-L81)). Its Water Backup limit is **$5,000** and its endorsement deductible is **$1,000**, subject to the attached policy and the endorsement's one-loss application ([DP 04 95 W.2](repo://forms/DP/MS/DP-04-95/2021-05.md#L115-L121), [W.3](repo://forms/DP/MS/DP-04-95/2021-05.md#L183-L187)).
+- the defective pipe, hose, appliance, fixture, pump, or system;
+- old staining, corrosion, decay, or damage that began before the reported event;
+- the cost of correcting a maintenance or installation condition;
+- flood, surface-water, groundwater, backup, or seepage damage excluded by the form; or
+- upgrades, betterments, unrelated remodeling, or work unsupported by the observed water path.
 
-Do not apply DP 04 95 to an HO policy. Do not treat an HO-3 or other HO base-form reference to a water-backup limit as coverage unless the applicable water-backup endorsement is actually attached; a limit cannot create coverage that the base exclusion removes ([HO-3 2024-03 X.8–X.9](repo://forms/HO/MS/HO-3/2024-03.md#L595-L601)).
+A covered peril may independently cause later damage after an excluded condition, but the exception must be found in the governing wording. For example, HO-3 Coverage B states that otherwise covered ensuing loss may remain covered when a covered cause independently causes it, while the water exclusions still exclude the original flood, surface water, groundwater, or backup damage ([HO-3 2024-03](../../../forms/HO/MS/HO-3/2024-03.md), lines 203–209). The distinction is causal, not merely temporal: damage discovered later is not automatically “ensuing loss.”
 
-### Attachment and endorsement interaction control
+## Limited-water endorsement interaction
 
-Before stating an outcome, record the base form and edition, coverage part and covered property, declarations, loss date, and **every endorsement attached and effective for that loss**. The three endorsement paths in this source set are different modifications:
+The sampled [HO 04 27 Limited Water Damage Coverage (Edition 2016-05)](../../../forms/HO/MS/HO-04-27/2016-05.md) changes the policy only when attached and only where its terms conflict with the base policy. It provides limited direct physical loss coverage for defined “Water Damage,” including accidental discharge or overflow from listed plumbing, heating, air-conditioning, sprinkler, and household-appliance systems. It also covers certain breaking, cracking, burning, bulging, or freezing of those systems and, unusually for the base treatment, the cost to repair the portion from which water escaped ([HO 04 27](../../../forms/HO/MS/HO-04-27/2016-05.md), lines 1–17 and 43–57).
 
-- **DP-3 2026-01 + DP 04 95 (2021-05):** DP-3 X.6 excludes backup and sump overflow **“unless a water backup endorsement is attached.”** DP 04 95 W.1 then says, **“We cover direct physical loss to covered property caused by water or waterborne material that backs up through a sewer or drain,”** and separately covers sump overflow or discharge. That write-back remains subject to the endorsement's exclusions and the base policy; W.17 says, **“We do not cover the cost to repair, replace, or improve”** the failed sewer, drain, sump, pump, or related equipment, while resulting direct physical loss may be covered ([DP-3 X.6–X.7](repo://forms/DP/MS/DP-3/2026-01.md#L1459-L1466), [DP 04 95 W.1 and W.17](repo://forms/DP/MS/DP-04-95/2021-05.md#L41-L81)).
-- **HO-4 2021-10 + HO 04 27 (2016-05):** HO-4 X.14 points to a water-backup endorsement for sewer, drain, and sump backup, but HO 04 27 is a limited Water Damage endorsement, not a backup write-back: its W.11 says, **“We do not cover loss caused by water that backs up through sewers, drains, sump systems, or related equipment.”** Its W.1–W.8 instead cover specified accidental discharge and, unusually, state, **“We also cover the cost to repair the portion of the system”** or appliance from which water escaped. Apply that source-repair exception only to the HO 04 27 grant and only after the base form's exclusions and covered-property terms are satisfied ([HO-4 X.11–X.17](repo://forms/HO/MS/HO-4/2021-10.md#L667-L679), [HO 04 27 W.1–W.11](repo://forms/HO/MS/HO-04-27/2016-05.md#L41-L65)).
-- **HO-3 2024-03 + HO 04 81 (2018-09):** HO-3 X.29 excludes fungi **“except as provided by a limited fungi endorsement.”** HO 04 81 W.3–W.5 supplies that narrow exception only where a covered cause first causes direct physical loss to covered property and the fungi results from that loss. The endorsement's W.7–W.9 then keeps out fungi arising from repeated seepage, repeated discharge or overflow, and flood ([HO-3 X.28–X.29](repo://forms/HO/MS/HO-3/2024-03.md#L633-L637), [HO 04 81 W.3–W.9](repo://forms/HO/MS/HO-04-81/2018-09.md#L49-L63)).
+The endorsement does **not** turn all unwanted water into covered water. It expressly preserves or imposes exclusions for:
 
-The attachment check is substantive, not clerical: HO 04 27 cannot be substituted for a water-backup endorsement, DP 04 95 cannot be transferred to an HO line, and HO 04 81 does not make an excluded water event covered merely because fungi is later present. Read the cited base provision and the attached endorsement together; neither a limit nor an endorsement title is a blanket water-damage grant.
+- constant or repeated seepage or leakage;
+- water backup, except to the extent the endorsement expressly grants it;
+- groundwater, subsurface water, flood, surface water, runoff, and waterborne material;
+- water entering through an opening not created by a covered cause;
+- sump discharge caused by mechanical breakdown, power interruption, or improper operation;
+- deterioration, corrosion, wear, mechanical breakdown, defective work, maintenance, and source conditions; and
+- microbial matter, pollutants, contamination, and other exclusions that remain unchanged.
 
-## Fungi, wet rot, dry rot, and bacteria
+The endorsement’s **$2,500 water-backup and sump-overflow limit** applies only to covered loss caused by water backup or sump overflow. It does not apply to other covered water damage and does not create coverage for an excluded source ([HO 04 27](../../../forms/HO/MS/HO-04-27/2016-05.md), lines 96–115). Its “What Remains Excluded” provisions likewise state that flood and surface water remain excluded and that the endorsement does not broaden coverage for another cause of loss ([HO 04 27](../../../forms/HO/MS/HO-04-27/2016-05.md), lines 207–227).
 
-The base fungi exclusion comes before any write-back. **DP-3 2026-01** excludes fungi, wet rot, dry rot, bacteria, and microbes in P.27, while preserving resulting direct physical loss caused by a covered peril; X.9 separately excludes the fungal condition regardless of the source of moisture ([DP-3 P.27](repo://forms/DP/MS/DP-3/2026-01.md#L1338-L1340), [X.9–X.10](repo://forms/DP/MS/DP-3/2026-01.md#L1472-L1477)). **HO-3 2024-03** excludes fungi, wet rot, dry rot, and bacteria except as provided by the limited fungi endorsement; HO-4 2021-10, HO-5 2022-06, and HO-6 2023-02 contain their own edition-specific fungi exclusions ([HO-3 X.28–X.29](repo://forms/HO/MS/HO-3/2024-03.md#L633-L637), [HO-4 X.32](repo://forms/HO/MS/HO-4/2021-10.md#L707-L715), [HO-5 X.29–X.31](repo://forms/HO/MS/HO-5/2022-06.md#L769-L777), [HO-6 X.22](repo://forms/HO/MS/HO-6/2023-02.md#L712-L715)).
+Handle the endorsement in this order:
 
-**HO 04 81 Limited Fungi, Wet or Dry Rot, or Bacteria Coverage (2018-09)** is the acting endorsement for an HO policy when attached. It writes back the base fungi exclusion only when a covered cause first causes direct physical loss to covered property and the fungi loss results from that loss. It does not write back constant or repeated seepage, constant or repeated discharge or overflow, flood, preexisting conditions, neglect, inadequate maintenance, or defective work ([HO 04 81 W.0 and W.1](repo://forms/HO/MS/HO-04-81/2018-09.md#L13-L67)).
+1. Confirm that it is attached and identify its edition and applicable limit.
+2. Match the physical source and path to the endorsement’s affirmative coverage grant.
+3. Apply the endorsement’s preserved exclusions and the base policy’s unchanged terms.
+4. Separate the covered resulting damage, any covered source-repair provision, excluded source or condition, and the $2,500 backup sublimit when applicable.
+5. Apply the deductible and other limits only after determining that the loss is otherwise covered.
 
-When those conditions are met, HO 04 81 can cover direct fungi damage, necessary removal, access tear-out, repair-related tear-out, necessary remediation, and limited post-remediation testing. It does not cover preventive monitoring, routine cleaning, undamaged-property replacement, upgrades, or otherwise excluded water damage ([HO 04 81 W.1](repo://forms/HO/MS/HO-04-81/2018-09.md#L65-L91), [W.1 W.33–W.40](repo://forms/HO/MS/HO-04-81/2018-09.md#L111-L137), [W.4](repo://forms/HO/MS/HO-04-81/2018-09.md#L346-L419)). The aggregate is **$10,000 for all covered fungi, wet-or-dry-rot, or bacteria loss during the policy term**, and covered payments reduce the remaining amount ([HO 04 81 W.2](repo://forms/HO/MS/HO-04-81/2018-09.md#L157-L179), [W.1 W.47–W.52](repo://forms/HO/MS/HO-04-81/2018-09.md#L139-L149)).
+Do not confuse this limited-water endorsement with a separate water-backup endorsement. Current base forms reference line-specific backup endorsements, and their limits and write-backs may differ. See [water backup](water-backup.md) for the separate backup analysis.
 
-HO 04 27 is not interchangeable with HO 04 81. HO 04 27's water section excludes fungi, wet rot, dry rot, and bacteria, even though it states a separate **$5,000** fungi-related limit; that number does not override the express exclusion ([HO 04 27 W.1 W.15](repo://forms/HO/MS/HO-04-27/2016-05.md#L69-L77), [HO 04 27 W.2](repo://forms/HO/MS/HO-04-27/2016-05.md#L109-L115)).
+## Investigation and mitigation checklist
 
-## Coverage boundary checklist
+The handling sequence should follow the facts, not the claimant’s shorthand:
 
-1. Identify the line, edition, coverage part, declarations, loss date, and every endorsement attached and effective for that loss.
-2. Trace the water to its source and route: system or appliance discharge, repeated seepage, roof or wall opening, sewer/drain/sump backup, flood or surface water, or below-ground water.
-3. Apply the applicable base grant or named peril, then the base exclusion. Quote the controlling wording—**“sudden and accidental,” “directly or indirectly,”** and **“whether the water is driven by wind or otherwise”** where it determines the result.
-4. Read the acting endorsement against the base provision. DP 04 95 is DP water-backup coverage; HO 04 27 is limited water-damage coverage; HO 04 81 is limited fungi coverage. None is a blanket water endorsement.
-5. Separate source-component repair, direct resulting damage, mitigation or access, fungi-related work, loss of use, and excluded maintenance or betterment.
-6. Apply the exact edition's limit, deductible, and settlement provisions only after the covered portion is established. A limit is not a coverage grant.
+- Record the reported source, first appearance, discovery date, weather, occupancy, and actions taken after discovery.
+- Inspect the source, connected lines, appliances, fixtures, drains, sump equipment, exterior grade, roof or wall openings, and adjacent or lower areas when safe.
+- Trace the route of water beyond the wettest or first-observed area. Check concealed spaces where staining, swelling, odor, moisture readings, or material changes support migration.
+- Preserve photographs, failed parts, plumber or mitigation findings, water-level or weather information, estimates, invoices, and prior-repair information before demolition when reasonably practicable.
+- Decide whether the event was sudden and accidental, continuous or repeated, or of uncertain duration. Refer uncertain duration, contaminated water, unsafe conditions, or disputed source issues for qualified review.
+- Separate source repair, resulting damage, emergency services, drying, extraction, cleaning, storage, temporary protection, maintenance, improvement, and unrelated work.
+- Take reasonable steps to stop or reduce the escape and protect property when safe. The claims manual directs prompt mitigation, source identification, path analysis, and separation of direct water damage from excluded water movement ([claims manual](../../../manuals/claims/manual.md), lines 711–759 and 849–909).
 
-## Source set
-
-- [DP-3 2026-01](repo://forms/DP/MS/DP-3/2026-01.md)
-- [DP 04 95 Water Backup — Dwelling Property (2021-05)](repo://forms/DP/MS/DP-04-95/2021-05.md)
-- [HO-3 2024-03](repo://forms/HO/MS/HO-3/2024-03.md)
-- [HO-4 2021-10](repo://forms/HO/MS/HO-4/2021-10.md)
-- [HO-5 2022-06](repo://forms/HO/MS/HO-5/2022-06.md)
-- [HO-6 2023-02](repo://forms/HO/MS/HO-6/2023-02.md)
-- [HO 04 27 Limited Water Damage Coverage (2016-05)](repo://forms/HO/MS/HO-04-27/2016-05.md)
-- [HO 04 81 Limited Fungi, Wet or Dry Rot, or Bacteria Coverage (2018-09)](repo://forms/HO/MS/HO-04-81/2018-09.md)
+The best claim summary states: **reported source; observed path; timing and duration evidence; property damaged; mitigation performed; source-repair treatment; exclusions or endorsement terms considered; and unresolved questions.**

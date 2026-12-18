@@ -1,200 +1,149 @@
 ---
 type: coverage
-title: Liability and Medical Payments Coverages E–F
-description: Explains Section II Coverage E—Personal Liability and Coverage F—Medical Payments to Others across the HO-3, HO-4, HO-5, and HO-6 forms, and records why DP-3 is not an E/F form. Summarizes grants, exclusions, duties, limits, additional coverages, edition changes, and liability-focused endorsements that change claim handling or form selection.
-tags: [personal liability, medical payments, coverage E, coverage F, homeowners, dwelling property, endorsements]
+title: Coverage Parts E and F — Liability and Medical Payments
+description: Cross-line map of Coverage E personal liability and Coverage F medical payments to others for the supplied DP-3 and homeowners forms. Identifies the insuring agreements, defense and payment limits, recurring exclusions, additional coverages, conditions, and material line and edition differences.
+tags: [coverage, personal liability, medical payments, homeowners, dwelling property]
+verified:
+  - by: openwiki/0.10.0
+    at: 2026-12-18T21:12:23.571Z
 sources:
-  - id: openwiki-source-2df49a4c1f1ae37b72a78afd
-    resource: repo://forms/DP/MS/DP-3/2012-11.md
-  - id: openwiki-source-c531dafe936bf2c73c0f7189
-    resource: repo://forms/DP/MS/DP-3/2020-08.md
   - id: openwiki-source-d7e85cf3e721d2c3c6ee885c
     resource: repo://forms/DP/MS/DP-3/2026-01.md
-  - id: openwiki-source-9c2b05516073c90ea8ebe398
-    resource: repo://forms/HO/MS/HO-04-48/2026-06.md
-  - id: openwiki-source-6a71dbfe57881e21b8a0e5ea
-    resource: repo://forms/HO/MS/HO-04-90/2027-01.md
-  - id: openwiki-source-57869e6df01fc9fc3871c8c7
-    resource: repo://forms/HO/MS/HO-04-91/2019-03.md
-  - id: openwiki-source-0d3aa2bf4068eeb7ad43e12e
-    resource: repo://forms/HO/MS/HO-04-92/2019-03.md
-  - id: openwiki-source-19eae0a75ead05045c824d4b
-    resource: repo://forms/HO/MS/HO-04-96/2011-05.md
   - id: openwiki-source-48b56021dc3e482bccea702e
     resource: repo://forms/HO/MS/HO-24-71/2011-05.md
-  - id: openwiki-source-914d8ff237a5543166c6b70c
-    resource: repo://forms/HO/MS/HO-24-73/2011-05.md
   - id: openwiki-source-f4fc59de1cb7591d8be379e1
     resource: repo://forms/HO/MS/HO-24-82/2011-05.md
   - id: openwiki-source-e727058d16eee86c951e380a
     resource: repo://forms/HO/MS/HO-3/2011-05.md
-  - id: openwiki-source-f4ebd2ece3eaf490178dfc41
-    resource: repo://forms/HO/MS/HO-3/2018-09.md
   - id: openwiki-source-7176aead92778c93cb0441d2
     resource: repo://forms/HO/MS/HO-3/2024-03.md
-  - id: openwiki-source-5fa60aca9c9099c490cc764a
-    resource: repo://forms/HO/MS/HO-4/2013-07.md
   - id: openwiki-source-ea6397bf6ad5bac1c652ab3a
     resource: repo://forms/HO/MS/HO-4/2021-10.md
-  - id: openwiki-source-4f94313ce4b8747616211a66
-    resource: repo://forms/HO/MS/HO-5/2015-01.md
   - id: openwiki-source-25d651d4a45fc0fd8ab047e2
     resource: repo://forms/HO/MS/HO-5/2022-06.md
-  - id: openwiki-source-f3cb52e7b5948c2336ee1642
-    resource: repo://forms/HO/MS/HO-6/2014-04.md
   - id: openwiki-source-9a3362ddf208da1fe1570617
     resource: repo://forms/HO/MS/HO-6/2023-02.md
-generated: { by: "openwiki/0.6.1", at: "2026-10-07T07:41:42.292Z" }
-verified:
-  - by: openwiki/0.5.2
-    at: 2026-09-19T07:29:25.602Z
+generated: { by: "openwiki/0.10.0", at: "2026-12-18T21:12:23.571Z" }
 ---
 
-# Liability and Medical Payments Coverages E–F
+# Coverage Parts E and F — Liability and Medical Payments
 
-## Scope and authority
+## Scope and reading rule
 
-This is a **coverage** reference to the contract wording in the supplied editions. The declarations, the base form in force on the occurrence date, attached endorsements, applicable state forms, facts, and law control. Claims guidance and bulletins can organize handling or administration; they do not grant Coverage E or F, remove an exclusion, change a limit, or replace the issued policy.
+This page maps the **base-form** wording in the supplied editions. A declaration, schedule, or endorsement can change the result; the form provision and the policy's applicable limit must be read together. The citations below identify the exact section and provision, and the edition is stated for each line so that older and newer wording are not silently combined.
 
-“Coverage E” is not a reliable line identifier by itself. Section I can use the same letter for a property coverage, while Section II Coverage E is Personal Liability. Always identify the line, section, edition, declarations, and attached forms before applying a limit or exclusion.
+The core distinction is:
 
-## First gate: is there a Section II E/F grant?
+- **Coverage E — Personal Liability** is liability coverage. It responds to covered damages for which an insured is legally liable because of bodily injury or property damage caused by an occurrence, and it normally carries a defense obligation.
+- **Coverage F — Medical Payments to Others** is limited, no-fault medical-expense coverage. It pays specified necessary medical expenses without requiring a finding that an insured was legally liable, but only for the persons, locations, accidents, and exclusions stated in the form.
 
-| Base line and supplied edition | Section II result |
-|---|---|
-| DP-3 2012-11 and 2020-08 | No Section II Coverage E or F. The opening agreement and definitions describe direct physical loss to covered property. |
-| DP-3 2026-01 | No Section II Coverage E or F. Its Section I Coverage E is Additional Living Expense, not Personal Liability; Coverage A is the dwelling-property entrypoint. |
-| HO-3 2024-03, HO-4 2021-10, HO-5 2022-06, and HO-6 2023-02 | Each has `II.E — Coverage E — Personal Liability` and `II.F — Coverage F — Medical Payments to Others`. |
+The [liability claim-handling page](../../claims/guidelines/liability-claim-handling.md) is operational guidance only. The liability grant and its boundaries come from the applicable form provisions cited here.
 
-The DP-3 result is structural, not an inference from an underwriting label: the supplied DP-3 files do not contain the Section II E/F headings and instead describe property insurance. A DP-3 property-liability or medical-payment question therefore requires a separate liability form or attached endorsement; do not import homeowners Section II language into DP-3. ([DP-3 2012-11](repo://forms/DP/MS/DP-3/2012-11.md#L13-L39); [DP-3 2020-08](repo://forms/DP/MS/DP-3/2020-08.md#L13-L33); [DP-3 2026-01](repo://forms/DP/MS/DP-3/2026-01.md#L13-L39); [DP-3 2026-01 Coverage E](repo://forms/DP/MS/DP-3/2026-01.md#L696-L740); [DP-3 2026-01 coverage list](repo://forms/DP/MS/DP-3/2026-01.md#L834-L841))
+## Cross-line map
 
-```mermaid
-flowchart TD
-    reported["Reported event or demand"] --> package["Identify line edition declarations and attached forms"]
-    package --> branch{"Section II E or F present?"}
-    branch -->|"No DP-3 or property-only form"| separate["Locate separate liability wording"]
-    branch -->|"Yes HO form"| harm{"What is claimed?"}
-    harm -->|"Damages and legal liability"| echeck["Apply Coverage E occurrence insured and damages tests"]
-    harm -->|"Necessary medical expenses"| fcheck["Apply Coverage F accident person and expense tests"]
-    echeck --> exclusions["Apply exact exclusions exceptions and conditions"]
-    fcheck --> exclusions
-    exclusions --> limits["Apply applicable limit and Section II additional coverages"]
-    limits --> duties["Handle notice cooperation evidence consent and recovery duties"]
-```
+| Line and edition | Coverage E | Coverage F | Line-specific point |
+|---|---|---|---|
+| **DP-3, 2026-01** | **Not provided in the base form.** The form contains Section I property coverages and Section I exclusions/conditions, but no Section II Coverage E provision. | **Not provided in the base form.** There is no Section II Coverage F provision. | Do not infer liability or medical-payments coverage from a DP-3 property policy; verify an attached liability form or endorsement. |
+| **HO-3, 2011-05** | Legal liability for BI/PD caused by a covered occurrence, with defense, claim expenses, immediate medical/surgical relief, and the stated Section II exclusions. | Necessary medical expenses for accidental BI to qualifying persons, without regard to fault; the form expressly applies the applicable limit to all medical expenses from an accident. | The 2011 form places immediate medical and surgical relief in Coverage E's provisions and states a three-year F expense window. |
+| **HO-3, 2024-03** | Legal liability for BI/PD caused by an occurrence, limited to insured locations or personal activities and the policy period, with defense and requested defense expenses. | Necessary medical expenses for accidental BI, without regard to legal liability, for permitted persons on or away from an insured location and for specified residence-employee/animal events. | The 2024 wording separates the E/F grants from a long Section II exclusions section and states the three-year F window. |
+| **HO-4, 2021-10** | Legal liability for BI/PD caused by an occurrence, with defense, defense costs, bond premiums, judgment interest, and a separate-insured provision. | Necessary, reasonable medical expenses for accidental BI, generally within three years; the applicable limit is the maximum for one person's BI regardless of the number of claimants or insureds. | Contents-form status does not remove Section II liability or medical-payments coverage. |
+| **HO-5, 2022-06** | Legal liability for BI/PD caused by an occurrence, with defense by counsel selected by the insurer, defense costs, bond premiums, and judgment interest. | Necessary, reasonable medical expenses for accidental BI without regard to fault; the form identifies covered on-premises and off-premises causes and a per-person applicable limit. | The 2022 form has broader and more numerous Section II exclusions than the short E/F exclusion lists in the base grant provisions. |
+| **HO-6, 2023-02** | Legal liability for BI/PD caused by an occurrence, with defense, requested expenses, judgment interest, bond premiums, and a separate-insured provision. | Necessary, reasonable medical expenses for accidental BI without regard to fault; off-premises coverage includes an insured-location condition, insured activity, residence employee, or animal. | Unit-owner form wording still provides Section II E/F, while its exclusions address premises, business, property, and vehicle risks in the condominium context. |
 
-*Caption: This flow separates form selection from the distinct Coverage E and Coverage F tests; it is a contract-analysis sequence, not claims authority or a promise to pay.*
+The DP-3 distinction is structural, not an exclusion from an otherwise stated grant: the **DP-3 2026-01** contents run through Section I property coverage, perils, exclusions, and conditions; they do not introduce Section II E or F. See the [DP-3 2026-01 form](../../../forms/DP/MS/DP-3/2026-01.md), including its Section I headings and conditions. The homeowners provisions are in [HO-3 2011-05](../../../forms/HO/MS/HO-3/2011-05.md#L947-L1014), [HO-3 2024-03](../../../forms/HO/MS/HO-3/2024-03.md#L931-L1010), [HO-4 2021-10](../../../forms/HO/MS/HO-4/2021-10.md#L1007-L1073), [HO-5 2022-06](../../../forms/HO/MS/HO-5/2022-06.md#L1129-L1195), and [HO-6 2023-02](../../../forms/HO/MS/HO-6/2023-02.md#L1016-L1062).
 
 ## Coverage E — Personal Liability
 
-### Shared function, different wording
+### Insuring agreement, territory, and defense
 
-The common function is occurrence-based liability: the insurer pays covered damages for which an insured is legally liable because of bodily injury or property damage caused by an occurrence, and the form supplies a defense subject to its own wording. This does not mean the four forms have the same trigger, insured status, exclusions, defense-cost treatment, or exhaustion rule.
+Across the homeowners forms, E starts with the same functional test: an insured must be legally liable for damages because of **bodily injury or property damage caused by an occurrence**. The exact grant differs by edition:
 
-| Form | Grant, defense, and limit behavior |
-|---|---|
-| **HO-3 2024-03** | Pays “on behalf of” an insured for legally owed damages caused by an occurrence and provides an insurer-paid defense against a claim or suit seeking covered damages. The defense ends when paid damages exhaust the applicable limit; the form separately places coverage at an insured location or in an insured’s personal activities and applies insurance separately to each insured without increasing the limit. ([E.1–E.6](repo://forms/HO/MS/HO-3/2024-03.md#L933-L945)) |
-| **HO-4 2021-10** | Pays damages for which an insured is legally liable and provides a defense by counsel of the insurer’s choice against a covered claim or suit. It expressly addresses expenses incurred at the insurer’s request, taxed costs, bond premiums, and judgment interest; the defense ends when judgments or settlements exhaust the applicable limit. ([E.1–E.5](repo://forms/HO/MS/HO-4/2021-10.md#L1007-L1017)) |
-| **HO-5 2022-06** | Uses the same legal-liability and occurrence grant, counsel-of-choice defense, exhaustion rule, and defense-cost provisions as its own form. Coverage applies only to injury or damage during the policy period and within the stated territory. ([E.1–E.7](repo://forms/HO/MS/HO-5/2022-06.md#L1129-L1143)) |
-| **HO-6 2023-02** | Pays damages for which an insured is legally liable because of bodily injury or property damage caused by a covered occurrence and provides a defense against a covered suit. Its defense ends when the applicable limit is exhausted by judgments or settlements; it also separately states occurrence notice, legal-paper forwarding, cooperation, consent, and recovery duties. ([E.1–E.7](repo://forms/HO/MS/HO-6/2023-02.md#L1016-L1030); [E.4–E.7](repo://forms/HO/MS/HO-6/2023-02.md#L1024-L1030)) |
+- **HO-3 2011-05, II.E E.1–E.4:** pays covered damages, provides a defense at the insurer's expense, ends the defense when payments exhaust the applicable limit, and pays requested claim-defense expenses and taxed costs. The grant is tied to an occurrence during the policy period ([exact provisions](../../../forms/HO/MS/HO-3/2011-05.md#L947-L955)).
+- **HO-3 2024-03, II.E E.1–E.6:** adds that the damages arise from conduct by an insured or conduct for which an insured is legally responsible; applies at an insured location or to personal activities; applies only to damages caused during the policy period; and applies separately to each insured without increasing the limit ([exact provisions](../../../forms/HO/MS/HO-3/2024-03.md#L933-L943)).
+- **HO-4 2021-10, II.E E.1–E.7:** provides the grant and defense, ends the defense when judgments or settlements exhaust the applicable limit, and addresses requested defense expenses, taxed costs, bond premiums, and judgment interest. Coverage is limited to the policy period and coverage territory ([exact provisions](../../../forms/HO/MS/HO-4/2021-10.md#L1007-L1027)).
+- **HO-5 2022-06, II.E E.1–E.7:** provides the grant, defense by counsel of the insurer's choice, exhaustion of the applicable limit, defense expenses, taxed costs, bond premiums, and judgment interest ([exact provisions](../../../forms/HO/MS/HO-5/2022-06.md#L1129-L1153)).
+- **HO-6 2023-02, II.E E.1–E.7 and E.23:** provides the grant and defense, requires prompt notice and cooperation, pays requested defense expenses and judgment interest, and applies separately to each insured without increasing the limit ([exact provisions](../../../forms/HO/MS/HO-6/2023-02.md#L1016-L1043)).
 
-The declarations supply the applicable Coverage E limit. “Each insured” wording is not a second limit: HO-3, HO-4, HO-5, and HO-6 each state separate application to an insured without increasing the occurrence limit. Defense expenses, taxed costs, bond premiums, interest, and claim expenses must be taken from the edition’s exact provision rather than assumed to be unlimited or automatically inside the damages limit. ([HO-3 separate insurance and applicable limit](repo://forms/HO/MS/HO-3/2024-03.md#L931-L945); [HO-4 separate insurance](repo://forms/HO/MS/HO-4/2021-10.md#L1071-L1073); [HO-5 separate insurance](repo://forms/HO/MS/HO-5/2022-06.md#L1191-L1195); [HO-6 separate insurance](repo://forms/HO/MS/HO-6/2023-02.md#L1057-L1062))
+**Limit effect.** E is not an unlimited promise to pay every judgment. The applicable limit is the most the form pays for the covered occurrence or damages, and the defense duty ends at the exhaustion point specified by the edition. The forms supplied here do not state a single numeric E limit; the declarations or policy records supply it. For example, HO-3 2024-03 E.3, HO-4 2021-10 E.3, HO-5 2022-06 E.3, and HO-6 2023-02 E.3 each make exhaustion the defense endpoint ([HO-3](../../../forms/HO/MS/HO-3/2024-03.md#L935-L937), [HO-4](../../../forms/HO/MS/HO-4/2021-10.md#L1011-L1015), [HO-5](../../../forms/HO/MS/HO-5/2022-06.md#L1133-L1137), [HO-6](../../../forms/HO/MS/HO-6/2023-02.md#L1018-L1022)).
 
-### Insured status is form-specific
+### Recurring E exclusions and important differences
 
-The person whose liability is asserted must qualify as an insured under the applicable form or an attached endorsement. The definitions are similar but not interchangeable:
+The exact exclusion list is edition-specific. The recurring screening issues are:
 
-- **HO-3 2024-03** includes the named insured and household residents who are relatives or in the insured’s care, and includes a person using covered property with permission when coverage applies to that use; a visitor who is not a household resident and a person outside the permission are not included by that definition. ([DEF.5](repo://forms/HO/MS/HO-3/2024-03.md#L51-L63))
-- **HO-4 2021-10** includes you and qualifying household residents, but expressly does not include a tenant, boarder, or unrelated roommate who is not in your care. ([DEF.4–DEF.6](repo://forms/HO/MS/HO-4/2021-10.md#L49-L55))
-- **HO-5 2022-06** includes you and qualifying household residents and excludes a tenant, boarder, or guest who is not a household resident or in your care. ([DEF.4–DEF.6](repo://forms/HO/MS/HO-5/2022-06.md#L52-L65))
-- **HO-6 2023-02** includes you and qualifying household residents and separately includes a person having custody of covered property after your death, but only for that property; a temporary occupant does not become an insured merely by staying at the residence. ([DEF.4–DEF.6](repo://forms/HO/MS/HO-6/2023-02.md#L46-L55))
+1. **Expected or intended injury/damage.** All five homeowners editions exclude expected or intended BI/PD, with a reasonable-force exception for protective conduct. See HO-3 2011-05 E.9, HO-3 2024-03 E.7, HO-4 2021-10 E.8, HO-5 2022-06 E.8, and HO-6 2023-02 E.8 ([HO-3 2011](../../../forms/HO/MS/HO-3/2011-05.md#L963-L965), [HO-3 2024](../../../forms/HO/MS/HO-3/2024-03.md#L943-L945), [HO-4](../../../forms/HO/MS/HO-4/2021-10.md#L1029-L1031), [HO-5](../../../forms/HO/MS/HO-5/2022-06.md#L1155-L1157), [HO-6](../../../forms/HO/MS/HO-6/2023-02.md#L1045-L1047)).
+2. **Business and professional services.** The base grants exclude BI/PD arising from a business or professional services, although exceptions and permitted activities differ. HO-3 2011-05 E.10–E.11, HO-3 2024-03 E.8 and E.11, HO-4 2021-10 E.9–E.10, HO-5 2022-06 E.9–E.11, and HO-6 2023-02 E.10–E.11 are the controlling provisions for those editions ([HO-3 2011](../../../forms/HO/MS/HO-3/2011-05.md#L965-L969), [HO-3 2024](../../../forms/HO/MS/HO-3/2024-03.md#L945-L951), [HO-4](../../../forms/HO/MS/HO-4/2021-10.md#L1031-L1037), [HO-5](../../../forms/HO/MS/HO-5/2022-06.md#L1157-L1163), [HO-6](../../../forms/HO/MS/HO-6/2023-02.md#L1047-L1053)).
+3. **Auto, aircraft, and watercraft liability.** Each line excludes some or all vehicle/craft liability, but exceptions and thresholds differ. HO-3 2024-03 E.9–E.10 contains limited motor-vehicle and craft wording; HO-4 2021-10 E.11–E.20 contains stored, service, handicapped-use, recreational-vehicle, and watercraft exceptions; HO-5 2022-06 E.11–E.17 states broad craft and vehicle exclusions; and HO-6 2023-02 E.12–E.16 separately addresses motor vehicles, aircraft, watercraft, and entrustment ([HO-3 2024](../../../forms/HO/MS/HO-3/2024-03.md#L947-L955), [HO-4](../../../forms/HO/MS/HO-4/2021-10.md#L1037-L1055), [HO-5](../../../forms/HO/MS/HO-5/2022-06.md#L1161-L1177), [HO-6](../../../forms/HO/MS/HO-6/2023-02.md#L1051-L1059)). Do not import one line's horsepower, length, storage, or service exception into another line.
+4. **Contract, employment, and property exclusions.** Contractually assumed liability, workers-compensation-type obligations, injury to insureds or employees, and damage to an insured's own or controlled property are separately stated and vary in scope. Compare HO-3 2011-05 E.16–E.21, HO-3 2024-03 E.12–E.15, HO-4 2021-10 E.25–E.32, HO-5 2022-06 E.20–E.32, and HO-6 2023-02 E.18–E.24 ([HO-3 2011](../../../forms/HO/MS/HO-3/2011-05.md#L977-L991), [HO-3 2024](../../../forms/HO/MS/HO-3/2024-03.md#L953-L965), [HO-4](../../../forms/HO/MS/HO-4/2021-10.md#L1061-L1073), [HO-5](../../../forms/HO/MS/HO-5/2022-06.md#L1181-L1195), [HO-6](../../../forms/HO/MS/HO-6/2023-02.md#L1061-L1073)).
+5. **Conduct and systemic exclusions.** Controlled substances, communicable disease, abuse/molestation/corporal punishment, war, and nuclear hazards recur in the supplied editions, but the wording and whether the exclusion is in E or the separate Section II exclusion list change by edition. For HO-3 2024-03, the base E provisions are E.16–E.20 and the broader list is in II.X; for HO-4, HO-5, and HO-6, read the full II.X section rather than treating the E subsections as exhaustive ([HO-3 2024](../../../forms/HO/MS/HO-3/2024-03.md#L965-L977), [HO-4 II.X](../../../forms/HO/MS/HO-4/2021-10.md#L1365-L1433), [HO-5 II.X](../../../forms/HO/MS/HO-5/2022-06.md#L1495-L1560), [HO-6 II.X](../../../forms/HO/MS/HO-6/2023-02.md#L1320-L1420)).
 
-An endorsement can change the covered activity or injury, but it does not automatically make a non-insured person an insured. For example, the business-pursuit and personal-injury endorsements below use the policy’s insured status rather than creating a new insured class. Verify the endorsement’s own definitions and scope.
+### E additional coverages
 
-### Exclusions and exceptions that change the answer
+Section II's additional-coverages section supplements, but does not replace, the E grant. The common pattern is payment of reasonable defense or investigation expenses, bond premiums and judgment interest where stated, immediate first aid or emergency medical expenses to others, limited damage to property of others, and loss-assessment coverage where the line provides it. The provisions are not interchangeable:
 
-The following are issue-spotting categories, not a substitute for the complete Section II text:
+- **HO-3 2024-03, II.E2:** provides claim expenses, emergency aid, limited property damage to property of others with a stated $2,000 maximum, loss assessment, civil-authority expense, debris/tree removal, reasonable repairs, emergency measures, fire-department charges, security, and requested claim expenses. Each item has its own conditions and exclusions ([II.E2](../../../forms/HO/MS/HO-3/2024-03.md#L1137-L1210)).
+- **HO-4 2021-10, II.E2:** is an additional-to-E expense section and includes requested defense expenses, bond premiums, post-judgment interest, emergency medical assistance, $1,500 property damage to property of others, loss assessment, and related duties and exclusions ([II.E2](../../../forms/HO/MS/HO-4/2021-10.md#L1259-L1333)).
+- **HO-5 2022-06, II.E2:** includes defense expenses and first aid, $2,500 property damage to property of others, loss assessment, and detailed notice, cooperation, payment, and recovery provisions ([II.E2](../../../forms/HO/MS/HO-5/2022-06.md#L1355-L1431)).
+- **HO-6 2023-02, II.E2:** includes defense expenses and first aid, $1,000 damage to property of others, loss assessment, and separate conditions/exclusions for those benefits ([II.E2](../../../forms/HO/MS/HO-6/2023-02.md#L1222-L1294)).
+- **HO-3 2011-05, II.E2:** contains claim expenses, emergency aid, damage to property of others, loss assessment, civil-authority expense, debris removal, tree removal, reasonable repairs, emergency measures, fire-department charges, security, and requested expenses; use that edition's wording rather than the 2024 amounts or labels ([II.E2](../../../forms/HO/MS/HO-3/2011-05.md#L1177-L1253)).
 
-- **Expected or intended injury or damage:** each supplied base form excludes it; HO-3, HO-4, HO-5, and HO-6 state a reasonable-force exception for bodily injury in their Coverage E wording. ([HO-3 E.7](repo://forms/HO/MS/HO-3/2024-03.md#L947-L947); [HO-4 E.8](repo://forms/HO/MS/HO-4/2021-10.md#L1023-L1023); [HO-5 E.8](repo://forms/HO/MS/HO-5/2022-06.md#L1145-L1145); [HO-6 E.8](repo://forms/HO/MS/HO-6/2023-02.md#L1032-L1032))
-- **Business and professional services:** HO-3 preserves activities ordinarily incident to nonbusiness pursuits in its business exclusion; HO-4 and HO-5 separately exclude business and professional services; HO-6 excludes business unless coverage is expressly provided by the policy. ([HO-3 E.8–E.11](repo://forms/HO/MS/HO-3/2024-03.md#L949-L955); [HO-4 E.9–E.11](repo://forms/HO/MS/HO-4/2021-10.md#L1025-L1031); [HO-5 E.9–E.11](repo://forms/HO/MS/HO-5/2022-06.md#L1147-L1151); [HO-6 E.10–E.11](repo://forms/HO/MS/HO-6/2023-02.md#L1034-L1038))
-- **Vehicles and watercraft:** the exceptions and thresholds are not portable. For example, the reviewed HO-3 Section II exclusions address outboard watercraft above 50 horsepower and sailing vessels above 30 feet, while HO-4, HO-5, and HO-6 contain their own vehicle, watercraft, registration, charge, business-use, and “otherwise provided” wording. ([HO-3 watercraft exclusions](repo://forms/HO/MS/HO-3/2024-03.md#L1031-L1053); [HO-4 E.11–E.20](repo://forms/HO/MS/HO-4/2021-10.md#L1029-L1047); [HO-5 E.12–E.20](repo://forms/HO/MS/HO-5/2022-06.md#L1153-L1169); [HO-6 E.12–E.14](repo://forms/HO/MS/HO-6/2023-02.md#L1040-L1046))
-- **Property and premises:** all four forms restrict damage to property owned, rented, occupied, used, borrowed, or in an insured’s care, custody, or control, but exceptions differ. HO-4 and HO-5 expressly preserve fire, smoke, or explosion exceptions for some property; HO-3 and HO-6 use different property and premises wording. ([HO-3 E.14–E.15](repo://forms/HO/MS/HO-3/2024-03.md#L961-L963); [HO-4 E.20–E.31](repo://forms/HO/MS/HO-4/2021-10.md#L1057-L1069); [HO-5 E.20–E.26](repo://forms/HO/MS/HO-5/2022-06.md#L1169-L1181); [HO-6 E.18–E.20](repo://forms/HO/MS/HO-6/2023-02.md#L1052-L1056))
-- **Expanded Section II catalogs:** the later forms add or reorganize exclusions for communicable disease, abuse, pollutants, electronic data or privacy, criminal conduct, punitive or uninsurable damages, animals, rental, and business-entity exposures. A definition or exclusion reference to personal injury is not itself a personal-injury grant; review an attached personal-injury endorsement if that offense-based harm is alleged. ([HO-3 Section II exclusions](repo://forms/HO/MS/HO-3/2024-03.md#L1025-L1089); [HO-5 Section II exclusions](repo://forms/HO/MS/HO-5/2022-06.md#L1253-L1353); [HO-6 Section II exclusions](repo://forms/HO/MS/HO-6/2023-02.md#L1120-L1220); [HO 24 82 grant](repo://forms/HO/MS/HO-24-82/2011-05.md#L47-L63))
+These additional coverages are a frequent source of line confusion: the maximum for property damage to property of others, the treatment of first aid/emergency aid, and the loss-assessment wording are not uniform across HO-3, HO-4, HO-5, and HO-6.
 
 ## Coverage F — Medical Payments to Others
 
-Coverage F is separate from Coverage E. It generally pays necessary and reasonable medical expenses for qualifying third-party bodily injury caused by an accident, without regard to the insured’s legal liability, and payment is not an admission of Coverage E liability. The injured person, location or activity connection, time period, exclusions, and cap are form-specific.
+### Insuring agreement and eligible situations
 
-| Form | Trigger and handling distinction |
-|---|---|
-| **HO-3 2024-03** | Pays necessary expenses for accidental bodily injury without regard to an insured’s legal liability; expenses must be incurred or medically ascertained within three years. It covers persons on an insured location with permission and specified off-location condition, activity, residence-employee, and animal injuries, with direct-payment and medical-record provisions. ([F.1–F.13](repo://forms/HO/MS/HO-3/2024-03.md#L983-L1009)) |
-| **HO-4 2021-10** | Pays reasonable and necessary expenses incurred within three years, without regard to fault. Its on-location trigger requires permission and injury arising from the location’s condition or an insured’s activities; its off-location provisions separately address a residence-premises condition, insured activity, residence employee, and animal. ([F.1–F.8](repo://forms/HO/MS/HO-4/2021-10.md#L1075-L1085)) |
-| **HO-5 2022-06** | Uses the same three-year, no-fault structure and adds its own listed medical services, location, activity, residence-employee, and animal wording. Payment reduces the amount available for the bodily injury and can be made to the injured person or provider. ([F.1–F.13](repo://forms/HO/MS/HO-5/2022-06.md#L1197-L1223)) |
-| **HO-6 2023-02** | Pays necessary expenses incurred within three years without regard to legal liability. A person on an insured location must not be an insured; for off-location injury from an insured-location condition, the condition must be caused by an insured’s negligence. ([F.1–F.7](repo://forms/HO/MS/HO-6/2023-02.md#L1064-L1078)) |
+F pays necessary medical expenses for accidental bodily injury **without regard to an insured's legal liability**. It is not a substitute for E: payment under F is generally not an admission of liability, and F's person, location, time, and exclusion requirements still apply.
 
-The common Coverage F exclusions include injury to you or a regular household resident, workers compensation or similar benefits, business and professional services, motor vehicles, watercraft, aircraft, expected or intended injury, controlled substances, communicable disease, abuse, war, and nuclear hazards. Exceptions matter: residence-employee treatment, dead-storage or location exceptions, and business or nonbusiness-pursuit exceptions differ across forms. ([HO-3 F.14–F.20](repo://forms/HO/MS/HO-3/2024-03.md#L1011-L1023); [HO-4 F.8–F.18](repo://forms/HO/MS/HO-4/2021-10.md#L1091-L1111); [HO-5 F.14–F.27](repo://forms/HO/MS/HO-5/2022-06.md#L1225-L1251); [HO-6 F.8–F.22](repo://forms/HO/MS/HO-6/2023-02.md#L1080-L1108))
+- **HO-3 2011-05, II.F F.1–F.7:** covers reasonable and necessary medical expenses incurred or medically ascertained within three years; covers a permitted person on an insured location and specified away-from-location injuries arising from an insured-location condition, insured activity, residence employee, or animal; and expressly says payment is without regard to legal liability ([exact provisions](../../../forms/HO/MS/HO-3/2011-05.md#L997-L1011)).
+- **HO-3 2024-03, II.F F.1–F.10:** covers necessary expenses from accidental BI, expenses incurred or medically ascertained within three years, the listed medical-service charges, permitted persons on an insured location, specified away-from-location causes, direct payment to providers, and no admission of liability ([exact provisions](../../../forms/HO/MS/HO-3/2024-03.md#L983-L1003)).
+- **HO-4 2021-10, II.F F.1–F.8:** covers necessary, reasonable expenses within three years; includes listed medical, diagnostic, and funeral services; applies regardless of fault; and covers permitted persons on an insured location plus specified off-location condition/activity/residence-employee events. F.6 states that the applicable limit is the most payable for one person's BI, regardless of the number of insureds, claimants, claims, or injured persons ([exact provisions](../../../forms/HO/MS/HO-4/2021-10.md#L1075-L1091)).
+- **HO-5 2022-06, II.F F.1–F.8:** covers necessary expenses within three years, reasonable and necessary treatment, the listed services, and an applicable per-person limit; its location/activity wording includes an insured location, the residence premises condition, insured activities, a residence employee, and an animal ([exact provisions](../../../forms/HO/MS/HO-5/2022-06.md#L1197-L1215)).
+- **HO-6 2023-02, II.F F.1–F.7:** covers necessary expenses within three years and specified services, without regard to legal liability; covers permitted people on an insured location and qualifying away-from-location injuries caused by an insured-location condition, insured activities, a residence employee, or an animal ([exact provisions](../../../forms/HO/MS/HO-6/2023-02.md#L1064-L1080)).
 
-Do not assume that “medical payments” means every medical bill or that the Coverage F limit is a per-accident limit. The declarations provide the applicable limit, while the form determines whether it applies to all expenses from an accident, injury to one person, or the amount remaining after payment. The claimant may have to provide bills, records, authorizations, a medical examination, or an examination under oath. ([HO-3 medical duties](repo://forms/HO/MS/HO-3/2024-03.md#L1005-L1009); [HO-4 medical duties](repo://forms/HO/MS/HO-4/2021-10.md#L1113-L1115); [HO-5 payment and duties](repo://forms/HO/MS/HO-5/2022-06.md#L1215-L1223); [HO-6 medical duties](repo://forms/HO/MS/HO-6/2023-02.md#L1110-L1118))
+### F exclusions and claim duties
 
-## Section II additional coverages and sublimits
+The recurring F exclusions are injury to the insured or regular household residents, workers-compensation or similar benefits, business and professional services, vehicle/craft liability, intentional injury, and conduct such as war, nuclear hazard, controlled substances, communicable disease, or abuse. The exact set is edition-specific:
 
-Section II additional coverages do not silently increase the Coverage E or F limit. Depending on the edition, they pay defense or investigation expenses, taxed costs, bonds, judgment interest, emergency aid or first aid, damage to property of others, and loss assessments. Each provision has its own trigger, exclusions, conditions, and sublimit:
+- **HO-3 2011-05, II.F F.8–F.18:** excludes household/insured injury subject to the residence-employee exception, benefits payable under law, nuclear hazard, controlled substances, business, expected/intended injury subject to reasonable force, and imposes prompt notice, cooperation, medical examination, and records authorization duties ([HO-3 2011](../../../forms/HO/MS/HO-3/2011-05.md#L1011-L1031)).
+- **HO-3 2024-03, II.F F.14–F.20:** excludes injury to you or a regular household resident subject to the residence-employee exception, workers compensation-type benefits, non-insured premises, motor vehicles, watercraft/aircraft/hovercraft, business, and expected/intended injury; it also requires prompt notice, cooperation, and examination/records authorization ([HO-3 2024](../../../forms/HO/MS/HO-3/2024-03.md#L1003-L1025)).
+- **HO-4 2021-10, II.F F.8–F.27:** adds exclusions for employment, workers-compensation-type benefits, business, professional services, vehicles/craft, expected/intended injury, communicable disease, abuse, war, nuclear hazard, controlled substances, and illegal acts, with prompt notice, cooperation, examination-under-oath, and records duties ([HO-4](../../../forms/HO/MS/HO-4/2021-10.md#L1091-L1129)).
+- **HO-5 2022-06, II.F F.8–F.20:** excludes household/insured injury, workers compensation, nuclear reaction/radiation, expected/intended injury, business, non-insured premises, controlled substances, abuse, vehicles/craft, and war; it requires prompt notice, cooperation, and bills/records from the person seeking payment ([HO-5](../../../forms/HO/MS/HO-5/2022-06.md#L1215-L1241)).
+- **HO-6 2023-02, II.F F.8–F.27:** excludes household injury, residence-employee employment injury as stated, workers-compensation-type benefits, business, professional services, nuclear hazard, war, expected/intended injury, criminal acts, controlled substances, communicable disease, motor vehicles, watercraft, aircraft, and abuse; it requires prompt notice, cooperation, examination-under-oath, and records authorization ([HO-6](../../../forms/HO/MS/HO-6/2023-02.md#L1080-L1112)).
 
-| Edition | Examples of operative additional coverage |
-|---|---|
-| HO-3 2024-03 | Emergency aid and damage to property of others in an insured’s care, with a stated $2,000 maximum for that property-damage provision. ([II.1–II.8](repo://forms/HO/MS/HO-3/2024-03.md#L1139-L1155)) |
-| HO-4 2021-10 | Defense expenses, bonds, post-judgment interest, emergency medical assistance, and $1,500 for property damage to property of others; the provision is available regardless of legal liability and retains its own property exclusions. ([II.1–II.18](repo://forms/HO/MS/HO-4/2021-10.md#L1261-L1295)) |
-| HO-5 2022-06 | Defense expenses, bonds, interest, attendance expenses, first aid, and property damage to property of others. The supplied 2022-06 text states a $2,500 maximum for that property-damage coverage. ([II.1–II.17](repo://forms/HO/MS/HO-5/2022-06.md#L1357-L1387)) |
-| HO-6 2023-02 | Investigation and defense assistance, first aid, $1,000 property damage to property of others, loss assessment, and other property-side additional coverages, each subject to the Section II conditions and exclusions. ([II.1–II.36](repo://forms/HO/MS/HO-6/2023-02.md#L1224-L1294)) |
+**Practical F boundary.** “Medical payments to others” does not mean every medical bill connected to the premises. First ask whether the injured person is an eligible “other,” whether the injury came from a covered accident and qualifying location/activity, whether the expense falls within the edition's time and reasonableness rules, and whether a specific F exclusion applies. Only then apply the applicable F limit.
 
-These payments are not a substitute for Coverage E indemnity, and the property-of-others provisions do not turn property owned by, rented to, occupied by, used by, or in an insured’s care into covered liability property. Payments also do not establish legal liability or waive defenses where the form says otherwise. ([HO-3 additional coverage](repo://forms/HO/MS/HO-3/2024-03.md#L1149-L1155); [HO-4 additional coverage](repo://forms/HO/MS/HO-4/2021-10.md#L1273-L1285); [HO-5 additional coverage](repo://forms/HO/MS/HO-5/2022-06.md#L1379-L1387); [HO-6 additional coverage](repo://forms/HO/MS/HO-6/2023-02.md#L1242-L1254))
+## Conditions common to E and F
 
-## Liability-focused endorsements and line variants
+Although numbering differs, the homeowners editions repeatedly require: prompt notice of the occurrence or accident; prompt forwarding of demands, summonses, and legal papers; cooperation in investigation, settlement, or defense; no voluntary payment, assumed obligation, or incurred expense without consent (subject to the edition's emergency-aid exception); and preservation or authorization of relevant records. E provisions also commonly require assistance with witnesses and evidence; F provisions commonly permit a medical examination and require medical-record authorization.
 
-An endorsement is part of the contract only when attached. Use the exact relationship stated by the endorsement: it may **modify**, **extend**, **write back**, or **preserve** a term, but it does not change unrelated Section II language by implication. The 2011-05 liability endorsements below remain relevant only to a policy to which they are actually attached.
+The controlling condition section must be read with the grant and exclusions:
 
-### Endorsements that change the liability subject matter
+- **HO-3 2011-05:** E.6–E.8 and F.16–F.18, plus Section II conditions ([conditions](../../../forms/HO/MS/HO-3/2011-05.md#L1003-L1031)).
+- **HO-3 2024-03:** E.21–E.24 and F.11–F.13, plus Section II conditions ([conditions](../../../forms/HO/MS/HO-3/2024-03.md#L971-L1021)).
+- **HO-4 2021-10:** E.27–E.33 and F.19–F.20, plus the Section II conditions ([conditions](../../../forms/HO/MS/HO-4/2021-10.md#L1161-L1205)).
+- **HO-5 2022-06:** E.4–E.7 and F.19–F.20, plus Section II conditions ([conditions](../../../forms/HO/MS/HO-5/2022-06.md#L1137-L1153), [F duties](../../../forms/HO/MS/HO-5/2022-06.md#L1235-L1241)).
+- **HO-6 2023-02:** E.4–E.7 and E.27–E.33, plus F.9–F.13 and Section II conditions ([conditions](../../../forms/HO/MS/HO-6/2023-02.md#L1020-L1043), [F duties](../../../forms/HO/MS/HO-6/2023-02.md#L1084-L1098)).
 
-- **HO 04 96 No Section II — Liability Coverages (2011-05)** is internally conflicting. Its title says “No Section II,” but W.1 expressly provides personal-liability and medical-payments coverage, including a defense and no-fault medical payments. The supplied text therefore requires reconciliation with the attached policy and declarations; the title alone is not enough to conclude that E/F was removed. ([HO 04 96 title and attachment](repo://forms/HO/MS/HO-04-96/2011-05.md#L1-L13); [HO 04 96 operative W.1](repo://forms/HO/MS/HO-04-96/2011-05.md#L57-L81); [HO-3 Section II E/F](repo://forms/HO/MS/HO-3/2024-03.md#L933-L985))
-- **HO 24 71 Business Pursuits (2011-05) extends** personal liability and medical-payments coverage to a described business pursuit. It states a $100,000 business-pursuit limit that is not increased by multiple insureds, claimants, claims, or suits, while professional services, products, completed work, employee, vehicle, watercraft, and other exclusions remain subject to the endorsement. ([HO 24 71 grant and exclusions](repo://forms/HO/MS/HO-24-71/2011-05.md#L57-L93); [HO 24 71 limit](repo://forms/HO/MS/HO-24-71/2011-05.md#L151-L169); [HO-3 business exclusion](repo://forms/HO/MS/HO-3/2024-03.md#L947-L951))
-- **HO 24 73 Farmers Personal Liability extends** personal liability and medical payments to covered farming and farm-premises risks and defines the relevant insureds, premises, and farming activity. It preserves the stated business, professional-service, employee, property-in-care, vehicle, pollutant, abuse, and electronic-data exclusions and applies collective limit rules. ([HO 24 73 grant and insured status](repo://forms/HO/MS/HO-24-73/2011-05.md#L41-L75); [HO 24 73 exclusions](repo://forms/HO/MS/HO-24-73/2011-05.md#L79-L125); [HO-3 base E/F](repo://forms/HO/MS/HO-3/2024-03.md#L933-L985))
-- **HO 24 82 Personal Injury Coverage adds** an offense-based personal-injury grant for false arrest, malicious prosecution, wrongful eviction or entry, invasion of private occupancy, defamation, and privacy violations. It provides a defense for covered claims or suits, does not expand insured status, and states that attachment does not increase the applicable limits. This is distinct from the base forms’ bodily-injury/property-damage Coverage E grants. ([HO 24 82 attachment and grant](repo://forms/HO/MS/HO-24-82/2011-05.md#L15-L29); [HO 24 82 personal-injury grant](repo://forms/HO/MS/HO-24-82/2011-05.md#L41-L63); [base Coverage E](repo://forms/HO/MS/HO-3/2024-03.md#L933-L945))
+## Endorsement overlays in the supplied sources
 
-### Property endorsements that do not create E/F
+### HO 24 71 Business Pursuits — 2011-05
 
-The supplied changed endorsements are line-specific property endorsements, not Section II liability endorsements:
+The **HO 24 71 Business Pursuits (2011-05)** endorsement is an overlay, not a reason to rewrite the base HO-3 grant. It expressly provides personal liability coverage for BI/PD legally owed because of an insured's business pursuit and medical-payments coverage for necessary medical expenses from BI arising out of that pursuit. It also covers qualifying premises and acts/omissions in the pursuit, provides a defense, and pays stated defense-related and medical-expense items subject to its terms ([W.1–W.22](../../../forms/HO/MS/HO-24-71/2011-05.md#L23-L101)).
 
-- **HO 04 48 Other Structures — Increased Limits (2026-06) modifies** HO-3 Coverage B by increasing the limit for covered other-structures loss. It expressly says the changed insurance applies only when attached, does not change the property to which coverage applies, and leaves other provisions unchanged. It therefore does not create or enlarge Section II E/F. ([HO 04 48 attachment and scope](repo://forms/HO/MS/HO-04-48/2026-06.md#L13-L27); [HO 04 48 Coverage B](repo://forms/HO/MS/HO-04-48/2026-06.md#L29-L47); [HO-3 Section II E/F](repo://forms/HO/MS/HO-3/2024-03.md#L933-L985))
-- **HO 04 90 Water Backup and Sump Discharge or Overflow (2027-01) modifies** HO-3 property coverage only when attached. It writes back stated water-backup and sump-discharge property coverage, sets a $10,000 maximum, and applies a $1,000 endorsement deductible; it also says the insured identity and all unmodified policy provisions remain unchanged. It does not modify HO-3 Coverage E or F. ([HO 04 90 attachment and preservation](repo://forms/HO/MS/HO-04-90/2027-01.md#L14-L60); [HO 04 90 coverage](repo://forms/HO/MS/HO-04-90/2027-01.md#L62-L117); [HO 04 90 limit and deductible](repo://forms/HO/MS/HO-04-90/2027-01.md#L254-L276); [HO 04 90 deductible](repo://forms/HO/MS/HO-04-90/2027-01.md#L391-L412); [HO-3 E/F](repo://forms/HO/MS/HO-3/2024-03.md#L933-L985))
-- **HO 04 91 Water Backup — Unit-Owners (2019-03) modifies** HO-6 property coverage for direct physical loss caused by water backup or sump overflow. Its stated limit is $7,500 and its deductible section states a $750 amount; it does not change who is an insured or create Section II liability or medical-payments coverage. Apply the endorsement with the applicable HO-6 property and Section II wording, and escalate any internal text conflict rather than borrowing a different line’s amount. ([HO 04 91 coverage and scope](repo://forms/HO/MS/HO-04-91/2019-03.md#L13-L59); [HO 04 91 limit](repo://forms/HO/MS/HO-04-91/2019-03.md#L113-L129); [HO 04 91 deductible wording](repo://forms/HO/MS/HO-04-91/2019-03.md#L161-L173); [HO-6 E/F](repo://forms/HO/MS/HO-6/2023-02.md#L1016-L1118))
-- **HO 04 92 Water Backup — Tenants (2019-03) modifies** HO-4 personal-property coverage for direct physical loss caused by water backup or sump overflow. Its limit is $2,500 and its deductible is $250; the endorsement preserves all policy exclusions, limitations, conditions, and duties unless it expressly changes them. It does not create or modify Section II Coverage E or F. ([HO 04 92 scope and preservation](repo://forms/HO/MS/HO-04-92/2019-03.md#L13-L39); [HO 04 92 coverage and limit](repo://forms/HO/MS/HO-04-92/2019-03.md#L41-L55); [HO 04 92 limit and deductible](repo://forms/HO/MS/HO-04-92/2019-03.md#L113-L127); [HO 04 92 deductible](repo://forms/HO/MS/HO-04-92/2019-03.md#L181-L199); [HO-4 E/F](repo://forms/HO/MS/HO-4/2021-10.md#L1007-L1079))
+The endorsement therefore changes the business-pursuit analysis for both E and F only to the extent its text grants that coverage. It does not make every business activity covered, does not make a person an insured, and remains subject to the policy and endorsement exclusions, limits, and conditions.
 
-The endorsement line metadata matters: HO 04 48 and HO 04 90 are HO-3 forms, HO 04 91 is an HO-6 form, and HO 04 92 is an HO-4 form. Do not attach a line-specific property endorsement to a different line by analogy. ([HO 04 48 metadata](repo://forms/HO/MS/HO-04-48/2026-06.md#L1-L6); [HO 04 90 metadata](repo://forms/HO/MS/HO-04-90/2027-01.md#L1-L6); [HO 04 91 metadata](repo://forms/HO/MS/HO-04-91/2019-03.md#L1-L6); [HO 04 92 metadata](repo://forms/HO/MS/HO-04-92/2019-03.md#L1-L6))
+### HO 24 82 Personal Injury Coverage — 2011-05
 
-## Claim-handling boundary
+The **HO 24 82 Personal Injury Coverage (2011-05)** endorsement adds a distinct personal-injury coverage for specified offenses—such as false arrest/detention/imprisonment, malicious prosecution, wrongful eviction or entry, and certain defamation or privacy offenses. It pays damages for which an insured is legally responsible and provides a defense, subject to the endorsement's offense, policy-period, business, criminal-act, publication, vehicle/craft, communicable-disease, abuse, controlled-substance, war, terrorism, and pollutant provisions ([W.1–W.27](../../../forms/HO/MS/HO-24-82/2011-05.md#L23-L101)).
 
-The forms impose contract duties. Across the reviewed editions, those duties include prompt notice of an occurrence or accident, forwarding demands and legal papers, cooperation, records or examinations, consent before voluntary payments or assumed obligations, and protection of evidence and recovery rights. The precise failure standard, legal-action condition, other-insurance provision, fraud language, and whether an examination or authorization is required depend on the edition. ([HO-3 E/F duties](repo://forms/HO/MS/HO-3/2024-03.md#L975-L1009); [HO-4 E/F duties](repo://forms/HO/MS/HO-4/2021-10.md#L1113-L1115); [HO-5 E/F duties](repo://forms/HO/MS/HO-5/2022-06.md#L1183-L1223); [HO-6 E/F duties](repo://forms/HO/MS/HO-6/2023-02.md#L1024-L1030))
+Personal-injury coverage is not a silent expansion of the base E BI/PD grant. When the alleged harm is reputational, privacy-based, detention-based, or otherwise “personal injury” rather than bodily injury or property damage, identify the endorsement and apply its own definition, grant, exclusions, and limit.
 
-<!-- openwiki: broken internal link [/openwiki/claims/guidelines/liability-claim-handling.md] link "/openwiki/claims/guidelines/liability-claim-handling.md" is root-absolute, which no real consumer resolves against the repository root (not a coding agent reading the page, not GitHub's Markdown renderer, not a local viewer); use a path relative to this file instead. Fix the href or restore the target, then delete this comment. -->
-The linked [Liability Claim Handling Guidance](/openwiki/claims/guidelines/liability-claim-handling.md) is internal workflow, not contract language. It directs policy retrieval, allegation and fact separation, coverage review, defense escalation, evidence preservation, authority, settlement, recovery, and closure; it expressly says the policy, declarations, endorsements, facts, and law determine coverage. ([Liability Claim Handling Guidance](repo://guidelines/claims/liability-claim-handling.md#L26-L44); [coverage-review sequence](repo://guidelines/claims/liability-claim-handling.md#L106-L135); [defense boundary](repo://guidelines/claims/liability-claim-handling.md#L163-L169))
+## Quick handling checklist
 
-For a reported matter, use this order:
-
-1. Select the line and edition in force on the occurrence date.
-2. Retrieve the declarations, all attached endorsements, and any line-appropriate state amendatory form.
-3. Identify each person seeking protection and apply the actual insured definition.
-4. For Coverage E, test occurrence, territory or location, bodily injury or property damage, legal liability, damages, and the defense wording.
-5. For Coverage F, test accident, qualifying person, location or activity connection, necessary medical expenses, timing, and the form’s no-admission rule.
-6. Apply every relevant exclusion and exception before applying the limit; then review Section II additional coverages separately.
-7. Preserve notice, legal papers, evidence, cooperation, consent, other-insurance, and recovery requirements. Use claims guidance for handling controls, not as a coverage grant.
-
-## Related references
-
-<!-- openwiki: broken internal link [/openwiki/claims/guidelines/liability-claim-handling.md] link "/openwiki/claims/guidelines/liability-claim-handling.md" is root-absolute, which no real consumer resolves against the repository root (not a coding agent reading the page, not GitHub's Markdown renderer, not a local viewer); use a path relative to this file instead. Fix the href or restore the target, then delete this comment. -->
-- [Liability Claim Handling Guidance](/openwiki/claims/guidelines/liability-claim-handling.md) — intake, coverage review, investigation, defense, authority, recovery, and closure.
-<!-- openwiki: broken internal link [/openwiki/claims/manual/liability-specialty-and-recovery.md] link "/openwiki/claims/manual/liability-specialty-and-recovery.md" is root-absolute, which no real consumer resolves against the repository root (not a coding agent reading the page, not GitHub's Markdown renderer, not a local viewer); use a path relative to this file instead. Fix the href or restore the target, then delete this comment. -->
-- [Liability Specialty and Recovery Manual](/openwiki/claims/manual/liability-specialty-and-recovery.md) — specialty liability investigation, recovery, and closure controls.
-<!-- openwiki: broken internal link [/openwiki/coverage/liability/incidental-business-and-personal-injury.md] link "/openwiki/coverage/liability/incidental-business-and-personal-injury.md" is root-absolute, which no real consumer resolves against the repository root (not a coding agent reading the page, not GitHub's Markdown renderer, not a local viewer); use a path relative to this file instead. Fix the href or restore the target, then delete this comment. -->
-- [Incidental Business and Personal Injury](/openwiki/coverage/liability/incidental-business-and-personal-injury.md) — business, farming, incidental occupancy, and personal-injury endorsement analysis.
-<!-- openwiki: broken internal link [/openwiki/coverage/forms/ho-3.md] link "/openwiki/coverage/forms/ho-3.md" is root-absolute, which no real consumer resolves against the repository root (not a coding agent reading the page, not GitHub's Markdown renderer, not a local viewer); use a path relative to this file instead. Fix the href or restore the target, then delete this comment. -->
-<!-- openwiki: broken internal link [/openwiki/coverage/forms/ho-4.md] link "/openwiki/coverage/forms/ho-4.md" is root-absolute, which no real consumer resolves against the repository root (not a coding agent reading the page, not GitHub's Markdown renderer, not a local viewer); use a path relative to this file instead. Fix the href or restore the target, then delete this comment. -->
-- [HO-3 Form Editions](/openwiki/coverage/forms/ho-3.md) and [HO-4 Contents Broad Form Editions](/openwiki/coverage/forms/ho-4.md) — edition and policy-assembly context.
+1. Identify the line and exact edition; a DP-3 2026-01 base form has no E/F section.
+2. Confirm that the policy actually carries Section II and record the declarations' applicable E and F limits.
+3. For E, test legal liability, BI/PD, occurrence, policy period/territory or location wording, and the applicable exclusions.
+4. For F, test accident, eligible “other,” qualifying location/activity, necessary and reasonable expense, the edition's three-year rule where stated, and the applicable exclusions. Do not require a liability finding for a properly covered F payment.
+5. Check Section II additional coverages for defense expenses, first aid/emergency aid, property damage to property of others, loss assessment, and their line-specific caps.
+6. Apply prompt notice, legal-paper forwarding, cooperation, no-voluntary-payment, examination, and records duties from the same edition.
+7. Check attached endorsements—especially HO 24 71 or HO 24 82—before concluding that a business pursuit or personal-injury allegation is outside the base form.

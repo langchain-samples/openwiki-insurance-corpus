@@ -1,170 +1,200 @@
 ---
 type: claims-guidance
-title: "Claims Intake, Investigation, and Mitigation"
-description: "A concise property-claims workflow for receiving notice, creating and controlling the claim file, developing cause and damage evidence, protecting property, and separating investigation from coverage and payment authority. Internal guidance is not a policy grant or amendment."
-tags: [claims-handling, claim-intake, investigation, mitigation, authority-controls]
+title: Claims Intake, Investigation, and Mitigation
+description: A workflow for receiving, acknowledging, investigating, evaluating, communicating, and closing property claims. It separates reported facts, observed evidence, internal guidance, and controlling policy language while identifying key deadlines, mitigation rules, and authority thresholds.
+tags: [claims, intake, investigation, mitigation, coverage, valuation, claim-closure]
 verified:
-  - by: openwiki/0.5.2
-    at: 2026-09-19T07:29:25.602Z
+  - by: openwiki/0.10.0
+    at: 2026-12-18T21:12:23.571Z
 sources:
-  - id: openwiki-source-6a71dbfe57881e21b8a0e5ea
-    resource: repo://forms/HO/MS/HO-04-90/2027-01.md
   - id: openwiki-source-7176aead92778c93cb0441d2
     resource: repo://forms/HO/MS/HO-3/2024-03.md
-  - id: openwiki-source-826017f9c17ff1c446a5e4f6
-    resource: repo://guidelines/claims/mold-claim-handling.md
   - id: openwiki-source-98996e9748507677077d5997
     resource: repo://guidelines/claims/roof-claim-handling.md
   - id: openwiki-source-fe5cf28f9b15285dd496cba1
     resource: repo://guidelines/claims/water-loss-handling.md
   - id: openwiki-source-77e27410bda4d59c2b779d5e
     resource: repo://manuals/claims/manual.md
-generated: { by: "openwiki/0.5.2", at: "2026-09-19T07:29:25.602Z" }
+  - id: openwiki-source-8460fe3c58470ce6ec8d9b51
+    resource: repo://training/choosing-the-governing-edition.md
+generated: { by: "openwiki/0.10.0", at: "2026-12-18T21:12:23.571Z" }
 ---
 
 # Claims Intake, Investigation, and Mitigation
 
-This page organizes Property Claims Handling Manual Chapters 1–3, with the manual’s mold chapter and related specialty guidance where applicable, as an operating workflow. It applies to property claims assigned to the carrier and keeps the adjuster within the assigned role and authority. The manual and training guidance are internal handling aids: they do not alter coverage, create an insured obligation, waive a condition, or create coverage through correspondence. Use guidance to organize facts and questions, then use the in-force policy and endorsements to determine coverage ([Manual 1.A](repo://manuals/claims/manual.md#L15-L19); [Manual 1.G](repo://manuals/claims/manual.md#L51-L55); [Guidance Versus Contract Language](repo://training/guidance-versus-contract.md#L13-L23); [Guidance Versus Contract Language](repo://training/guidance-versus-contract.md#L73-L83)). The applicable policy, endorsements, and law control the coverage result.
+This page describes the common property-claim lifecycle. It is organized by work sequence rather than by manual chapter. Use the [Property Claims Handling Manual](../../../manuals/claims/manual.md) for internal handling controls, the [HO-3 2024-03 form](../../../forms/HO/MS/HO-3/2024-03.md) for an example of controlling policy language, and the related [roof](../guidelines/roof-claim-handling.md) and [water-loss](../guidelines/water-loss-handling.md) guidance for peril-specific handling.
 
-## Workflow at a glance
+## How to read this page
+
+Four kinds of information are deliberately separated:
+
+- **Reported facts** are what the insured, claimant, representative, contractor, or other source says happened. Record the source and do not silently convert an allegation into a finding.
+- **Observed facts** are what the handler or qualified resource documents through inspection, photographs, records, measurements, or other evidence. Record what was inspected and what could not be inspected.
+- **Guidance** is an internal handling aid. The roof and water guides expressly say they do not create, expand, restrict, or replace coverage.
+- **Controlling policy language** is the issued policy, declarations, endorsements, and applicable law. The policy controls the coverage decision. For edition-selection practice, see [Choosing the Governing Edition](../../../training/choosing-the-governing-edition.md).
+
+A contractor estimate, inspection report, or claim note can be important evidence, but it is not by itself a coverage decision. Coverage, damage scope, valuation, and authority must remain distinct file questions.
+
+## Lifecycle at a glance
 
 ```mermaid
-flowchart TD
-    notice["Loss communication received"] --> intake["Open claim record and capture notice"]
-    intake --> acknowledge["Identify parties, location, facts and acknowledge"]
-    acknowledge --> triage["Check safety, access, mitigation and escalation"]
-    triage --> control["Verify policy, role and authority"]
-    control --> preserve["Protect property and preserve evidence"]
-    preserve --> inspect["Inspect source, path and affected property"]
-    inspect --> cause{"Cause and duration sufficiently supported?"}
-    cause -->|"No"| refer["Obtain qualified review or escalate"]
-    refer --> inspect
-    cause -->|"Yes"| separate["Separate cause, resulting damage and scope"]
-    separate --> coverage["Analyze coverage separately from valuation"]
-    coverage --> rights{"Coverage issue remains unresolved?"}
-    rights -->|"Yes"| reserve["Use approved reservation and continue investigation"]
-    reserve --> coverage
-    rights -->|"No"| authority["Apply authority, deductible and payment controls"]
-    authority --> reassess["Diary, reassess new facts and resolve recovery"]
-    reassess --> close{"Material issues resolved?"}
-    close -->|"No"| inspect
-    close -->|"Yes"| final["Document disposition and close"]
+stateDiagram-v2
+    [*] --> Reported
+    Reported --> IntakeComplete: open record and acknowledge
+    IntakeComplete --> Investigating: assign and preserve
+    Investigating --> CoverageReview: establish cause and scope
+    CoverageReview --> ReadyForDecision: policy and facts support position
+    ReadyForDecision --> Disposition: communicate and pay within authority
+    Disposition --> Closed: resolve material issues
+    Investigating --> Reopened: material new evidence
+    Disposition --> Reopened: supported supplemental issue
+    Closed --> Reopened: handling error or new material information
+    Reopened --> Investigating
 ```
 
-*Figure 1. Internal intake-to-investigation flow grounded in Property Claims Handling Manual Chapters 1–3 and the cited water-loss handling procedures.*
+*This lifecycle shows the ordinary progression from notice through investigation, disposition, closure, and evidence-based reopening.*
 
-The flow is not a coverage decision tree. “Coverage” is a controlled analysis step after facts are developed, while mitigation and evidence preservation proceed when safe and reasonably necessary. An inspection, estimate, mitigation authorization, reservation of rights, or partial payment does not by itself establish acceptance of the whole claim ([Manual 1.I–1.J](repo://manuals/claims/manual.md#L63-L73); [Manual 2.AB–2.AC](repo://manuals/claims/manual.md#L497-L503); [Water guidance H.7.3–H.7.8](repo://guidelines/claims/water-loss-handling.md#L595-L605)).
+## 1. Receive and triage the notice
 
-## 1. Intake: recognize, open, and orient the file
+### Open the record on the allegation, not on formal wording
 
-### Treat the first report as a claim notice
+Treat any communication that asserts property damage, loss, or a request for benefits as a claim notice. Open the claim record when the information is received; capture the source, substance, claim identifier, assigned handler, reported location, date of loss, and circumstances. Formal claim language is not required. This is an intake rule, not a finding that coverage exists.
 
-Open a claim record when loss information is received. A communication asserting property damage, loss, or a request for benefits is notice even if it does not use formal claim language. Capture the source and substance of the report, assigned claim identifier, handler, reported date and circumstances, loss location, and information still unverified ([Manual 2.A–2.E](repo://manuals/claims/manual.md#L389-L407)). The same control applies to a water loss that may involve covered property, mitigation, or a coverage question ([Water guidance H.6.1–H.6.3](repo://guidelines/claims/water-loss-handling.md#L481-L485)).
+At first contact, collect and preserve:
 
-At intake, record:
+- the reporting party, relationship to the property, contact method, communication preference, language or accommodation need, and any representative authority;
+- the location, reported date, discovery date, alleged cause, affected property, and immediate consequences;
+- whether emergency services, restoration vendors, contractors, public authorities, or another insurer or responsible party is involved;
+- whether the property is occupied, vacant, inaccessible, or unsafe;
+- whether cleanup, demolition, disposal, temporary repairs, or permanent repairs have started; and
+- immediate hazards, ongoing water entry, structural instability, fire-origin concerns, suspected criminal activity, contamination, or other facts requiring specialist escalation.
 
-- reporting party, named claimant or representative, relationship to the property, reliable contact information, and any authority that still needs verification;
-- the location exactly as reported, date of loss or discovery, reported source and circumstances, affected property, occupancy, access limits, and work already started;
-- emergency services, restoration vendors, contractors, public authorities, other insurance, warranties, service plans, and possible responsible parties;
-- preferred communication method, language or accommodation needs, and any immediate safety or property-protection condition.
+Use neutral questions. Preserve the claimant's account as a **reported fact** and label unverified items. Do not classify the cause as covered, excluded, sudden, gradual, or otherwise resolved during intake merely because the first description sounds plausible.
 
-Do not turn this first account into a coverage conclusion. Use neutral questions, preserve the claimant’s description, distinguish reported facts from handler observations, and record the source of each material fact ([Manual 2.E, 2.P, 2.Q, 2.R, 2.S, 2.T](repo://manuals/claims/manual.md#L405-L467)). For water losses, start with where water came from, where it traveled, and what it affected; the training module treats those as the basic fact pattern rather than a substitute for investigation ([Water Losses 101 L.1.1–L.1.6](repo://training/water-losses-101.md#L13-L27); [Water Losses 101 L.2.1–L.2.8](repo://training/water-losses-101.md#L61-L75)).
+### Acknowledge and set expectations
 
-### Acknowledge and triage
+Acknowledge receipt without promising coverage, payment, repair approval, or a result. The manual's prompt-payment control requires acknowledgment within **15 days** of receipt; retain the acknowledgment and delivery record. Open the prompt-payment diary immediately and identify the governing state standard at intake.
 
-Acknowledge receipt clearly and on time without promising payment, repair approval, or coverage. Explain the next steps in plain language and document the method, recipient, date, questions, and any escalation ([Manual 2.K–2.M](repo://manuals/claims/manual.md#L429-L439)). Check for safety hazards, active damage, suspected criminal activity, fire-origin concerns, structural instability, hazardous or contaminated conditions, and access barriers. Give reasonable protective guidance when appropriate, but do not direct unsafe entry or work; escalate specialist conditions without delay ([Manual 2.F–2.G](repo://manuals/claims/manual.md#L409-L415); [Manual 2.R](repo://manuals/claims/manual.md#L457-L459); [Manual 3.BK](repo://manuals/claims/manual.md#L1083-L1087)).
+Explain the next steps in plain language: who is handling the claim, what information is needed, whether inspection is expected, and how to communicate. Confirm identity and representative authority before disclosing material claim information. Record material verbal contacts, electronic communications, requests, responses, and follow-up dates in chronological order.
 
-Before closing intake, check for related loss reports, prior activity, and duplicate notices without consolidating distinct losses prematurely. Identify representatives, contractors, public adjusters, lenders, and other interested parties, and verify their authority before disclosing material information or routing communications ([Manual 2.H–2.J](repo://manuals/claims/manual.md#L417-L427)). Close the intake task only after the file contains reported facts, acknowledgment status, assigned handler, referrals, and pending actions ([Manual 2.CA–2.CB](repo://manuals/claims/manual.md#L701-L707)).
+If known facts create a potential coverage defense or condition issue, refer it for review. The manual requires an approved reservation-of-rights letter within **10 days** when a reservation is needed. A reservation preserves the investigation; it is not an acceptance, denial, or payment commitment. Continue necessary mitigation and fact gathering unless authorized direction says otherwise.
 
-## 2. Early controls: policy, role, authority, and reservations
+### Triage safety and specialist needs
 
-### Establish the control boundary before commitments
+Safety and emergency response take priority over inspection speed. Escalate structural instability, unsafe roof access, electrical exposure, active fire or weather conditions, suspected fraud or altered evidence, contamination, environmental concerns, and technically disputed causation. Do not provide an engineering, legal, construction, environmental, or medical opinion unless qualified and authorized.
 
-Document the assigned claim role, authority status, and restrictions from claim leadership. Verify policy status and that the reported loss concerns the policy under review before extending coverage guidance or authorizing payment. Review the applicable policy terms and approved interpretations before stating a coverage position ([Manual 1.A, 1.E–1.F](repo://manuals/claims/manual.md#L15-L19); [Manual 1.E–1.F](repo://manuals/claims/manual.md#L39-L49)). An adjuster may investigate, evaluate, negotiate, or pay only within delegated authority; the adjuster may not waive conditions, alter policy terms, or create coverage by correspondence ([Manual 1.G](repo://manuals/claims/manual.md#L51-L55)).
+Close intake activity only after the record contains the reported facts, acknowledgment status, assigned handler, outstanding actions, and required referrals. If responsibility transfers, give the receiving handler a summary of material facts, reservations, communications, and pending work and preserve the transfer acknowledgment.
 
-A referral is required before committing the carrier when the evaluated loss exceeds **$25,000**. Obtain approval for settlement or payment above assigned authority, consider total claim exposure rather than dividing transactions, and document the evaluated amount, referral, approval, and authority response ([Manual 1.V–1.W](repo://manuals/claims/manual.md#L141-L151)). Water guidance likewise separates investigation or expense authority from indemnity authority and requires referral when exposure or a coverage issue exceeds the handler’s authority ([Water guidance H.7.1–H.7.11](repo://guidelines/claims/water-loss-handling.md#L591-L611)).
+## 2. Verify the policy, edition, and authority to act
 
-### Manage timing without converting it into coverage
+Before stating a coverage position or authorizing payment, verify the policy in force for the reported loss, the insured location and property interest, declarations, limits, deductibles, endorsements, and the issued wording that governs. Do not rely on a familiar form title, quote, specimen, system summary, or a different renewal edition. Read an endorsement with the base wording it changes, and escalate conflicting or incomplete policy records rather than guessing.
 
-The key internal timing controls are:
+The [2024-03 HO-3 form](../../../forms/HO/MS/HO-3/2024-03.md) illustrates the controlling-policy boundary: it says coverage is for direct physical loss to covered property caused by a covered peril, subject to policy terms and limits; it also says coverage is determined from facts, policy terms, and applicable law, and that investigation or payment does not waive a policy term. The form is an example, not a substitute for verifying the actual issued policy and edition.
 
-1. **Acknowledgment:** acknowledge the report by the applicable claim-contact or acknowledgment deadline and escalate anything that may prevent timely acknowledgment ([Manual 1.D](repo://manuals/claims/manual.md#L33-L37); [Manual 2.K–2.L](repo://manuals/claims/manual.md#L429-L435)).
-2. **Reservation of rights:** when known facts may limit or preclude coverage but investigation must continue, use approved language and issue the reservation within **10 days**. State the known facts, potentially applicable policy language, and investigation needed; do not use vague or unsupported language ([Manual 2.X–2.Z](repo://manuals/claims/manual.md#L481-L491); [Water guidance H.6.4–H.6.7](repo://guidelines/claims/water-loss-handling.md#L487-L493)). A reservation is not a denial, acceptance, or payment commitment. Continue fact gathering and necessary mitigation unless an authorized coverage resource directs otherwise ([Manual 2.AB–2.AE](repo://manuals/claims/manual.md#L497-L511)).
-3. **Water mitigation:** the manual directs mitigation to begin promptly and, when covered water affects insured property, within **3 days after discovery** ([Manual 3.A](repo://manuals/claims/manual.md#L709-L715)). The water guidance repeats the instruction to begin reasonable mitigation within 3 days after discovery of water damage ([Water guidance H.6.8–H.6.10](repo://guidelines/claims/water-loss-handling.md#L495-L499)). This is an operational direction to reduce additional damage, not a promise that the resulting expense or claim is covered.
+The policy's post-loss duties are operationally important. In the example form, the insured must give prompt notice, protect the dwelling from further damage, preserve damaged property for inspection, provide access, cooperate, and provide requested records. Permanent repairs that may affect coverage or amount require consent, while reasonably necessary emergency measures may proceed. A sworn proof of loss may be required within the period stated by the policy. These duties do not turn internal guidance into contract language; apply the actual governing form and endorsements.
 
-The applicable policy may impose a different or additional insured duty. For example, the attached HO 04 90 endorsement requires notice within 30 days after discovery and requires reasonable protection, access, preservation, evidence, and mitigation ([HO 04 90 W.5.1–W.5.7](repo://forms/HO/MS/HO-04-90/2027-01.md#L791-L819)). That contract language must be analyzed for the policy and endorsement actually in force; the internal three-day handling instruction cannot replace or amend it.
+Use the [authority and state operations page](./conditions-authority-and-state-operations.md) when a state-specific requirement, role restriction, or approval path controls. Internal authority does not amend coverage or permit an unsupported representation.
 
-For a mold or fungi exposure, note an internal timing conflict rather than silently choosing a contractual deadline: Chapter 3 and the mold guidance direct reasonable mitigation within **3 days after discovery**, while Manual Chapter 9 describes a **5-day-after-discovery** mitigation threshold. These are internal instructions, not policy conditions. Escalate for direction when the conflict affects handling and never communicate either number as a universal insured obligation ([Manual 3.A](repo://manuals/claims/manual.md#L709-L727); [Manual 9.E](repo://manuals/claims/manual.md#L3063-L3079); [Mold Claim Handling](repo://guidelines/claims/mold-claim-handling.md#L37-L43)).
+## 3. Preserve evidence and arrange a safe investigation
 
-## 3. Investigation: develop cause, path, duration, and scope
+### Preserve before conditions change
 
-### Start with source and entry path
+Tell the claimant to take reasonable protective action when safe, but do not direct unnecessary permanent work. Request preservation of damaged components, failed pipes, hoses, valves, appliance parts, roof materials, removed materials, photographs, estimates, invoices, statements, reports, and relevant communications. If safety or lawful disposal requires removal, preserve photographs, records, samples, and custody information where practical.
 
-Do not state a coverage position until the water source is identified as far as the evidence permits. Determine whether water came from within or outside the location and distinguish plumbing discharge, appliance or fixture overflow, drain or sewer backup, sump discharge, roof or wind-driven entry, surface water, seepage, groundwater, and other external paths ([Manual 3.B–3.D](repo://manuals/claims/manual.md#L717-L733)). Ask when the water was discovered and what conditions existed immediately before and after discovery. Assess whether the event was sudden and accidental or involved uncertain duration, repeated leakage, or progressive deterioration; refer when the duration or causation issue remains material ([Manual 3.F–3.G](repo://manuals/claims/manual.md#L741-L751)).
+The [HO-3 policy duties](../../../forms/HO/MS/HO-3/2024-03.md) distinguish emergency protection from permanent repairs: protect against further damage, keep receipts, preserve property for inspection, and obtain consent before permanent work that could affect coverage or amount. The internal manual likewise says not to authorize disposal or release of material evidence before the inspection need concludes.
 
-For water-loss source development:
+### Inspect what can establish cause, scope, and condition
 
-- inspect accessible plumbing, appliances, fixtures, supply lines, drains, sewers, sump equipment, discharge arrangements, roof areas, exterior drainage, grading, and openings as the reported facts require;
-- trace water beyond the first visible area into adjacent rooms, connected assemblies, cavities, flooring, walls, ceilings, insulation, cabinetry, and contents;
-- separate the failed source component from resulting water damage, and separate building damage from personal-property damage;
-- compare the insured’s account with photographs, moisture findings, repair records, vendor observations, weather or utility information, and witness statements;
-- document pre-existing staining, rot, corrosion, deterioration, prior repairs, recurring conditions, and any competing explanation without treating them as an automatic denial.
+Arrange inspection promptly when it is necessary. Verify the loss location first, coordinate authorized access, and never direct unsafe entry. Give the inspector reported facts and access information, not a desired coverage conclusion. Use a qualified field resource or expert when ordinary adjustment cannot resolve cause, structural condition, repairability, valuation, or code impact.
 
-These are investigation controls, not coverage outcomes. Chapter 3 requires inspection before demolition when conditions permit, representative evidence when emergency work prevents a complete inspection, and qualified findings when the source cannot be reliably identified ([Manual 3.E, 3.H, 3.O–3.P](repo://manuals/claims/manual.md#L735-L757); [Manual 3.O–3.P](repo://manuals/claims/manual.md#L795-L805)). The training module reinforces that a stain, moisture reading, contractor label, or insured description is evidence to evaluate with the rest of the file, not conclusive causation by itself ([Water Losses 101 L.2.15–L.2.16, L.2.69–L.2.80](repo://training/water-losses-101.md#L89-L91); [Water Losses 101 L.2.77–L.2.80](repo://training/water-losses-101.md#L213-L219)).
+The inspection plan should address the reported damage and connected areas, not only the first visible symptom:
 
-For a roof-related report, use the roof-specific procedure as a specialty handoff rather than importing roof settlement rules into unrelated claims. It adds inspection of accessible roof surfaces, related components, and affected interiors; weather and damaged-versus-undamaged comparisons; prior-repair review; and qualified review when cause, scope, or repair feasibility cannot be resolved from available evidence. A contractor may provide scope and pricing information, but does not decide coverage ([Roof guidance H.6.11–H.6.18](repo://guidelines/claims/roof-claim-handling.md#L487-L501); [Roof guidance H.6.27–H.6.32](repo://guidelines/claims/roof-claim-handling.md#L519-L529); [Roof guidance H.7.38](repo://guidelines/claims/roof-claim-handling.md#L649-L651)).
+- **Water:** identify source and entry path; inspect before demolition when possible; inspect adjacent rooms and connected assemblies for migration; distinguish the failed component from resulting damage; verify drying before reconstruction or closure.
+- **Roof:** inspect surfacing, decking, framing, flashings, vents, gutters, roof-mounted features, attic, ceilings, walls, insulation, and interior water paths as relevant; compare damaged and undamaged areas; obtain weather, repair, age, and prior-loss information when material.
+- **All property claims:** record what was inspected, what was inaccessible, when it was inspected, who supplied each material fact, and whether a finding is reported, observed, or expert opinion.
 
-For a mold, fungi, wet- or dry-rot, or bacteria report, open the specialty exposure review and identify the condition, source, chronology, affected property, and unresolved facts. Treat growth, odor, staining, moisture readings, health complaints, and a vendor label as evidence to evaluate—not as proof of a covered microbial loss. Preserve samples and removed materials when material, separate emergency protection, investigation, fungi work, permanent repair, and non-loss work, and refer substantial contamination, bodily-injury or habitability concerns, unusual remediation, disputed causation, or other unresolved material issues. The mold guidance also calls for referral of a mold-related loss over **$10,000** before a coverage determination; this is separate from the general manual’s **$25,000** settlement or payment authority threshold ([Manual 9.A–9.O](repo://manuals/claims/manual.md#L3043-L3129); [Mold Claim Handling](repo://guidelines/claims/mold-claim-handling.md#L37-L43); [Mold Claim Handling](repo://guidelines/claims/mold-claim-handling.md#L55-L83); [Mold Claim Handling](repo://guidelines/claims/mold-claim-handling.md#L109-L119)).
+An estimate or contractor recommendation is evidence to evaluate, not an instruction to accept scope or causation. Reinspect when new evidence, completed mitigation or tear-off, a disputed condition, or supplemental damage may materially change the decision. Do not reinspect merely to repeat a completed review without a claim-related reason.
 
-### Preserve evidence and document limitations
+### Analyze causation without collapsing competing causes
 
-Protect the carrier’s opportunity to inspect and evaluate damaged property. Request preservation of failed pipes, hoses, valves, appliance parts, damaged materials, photographs, recordings, estimates, invoices, statements, moisture records, expert opinions, and relevant repair or service records when practical and safe. Do not authorize disposal of material evidence before necessary review; record what was unavailable, altered, removed, or discarded and why ([Manual 1.K–1.M](repo://manuals/claims/manual.md#L75-L91); [Manual 2.N–2.O](repo://manuals/claims/manual.md#L441-L447)).
+Determine what happened, when it happened, how the damage developed, and which property was physically affected. Compare reported facts with observed facts, photographs, weather or service records, prior repairs, prior claims, expert opinions, and physical pathways. Identify competing explanations and explain why one is supported or why further review is necessary.
 
-Photograph both context and detail: source area, water path, affected assemblies, damaged personal property, exterior conditions, moisture patterns, temporary protection, and the pre-demolition condition. Record who supplied each opinion or statement and distinguish reported information, observed findings, and expert conclusions. If access, safety, demolition, or prior repairs prevent complete observation, document the limitation and the substitute evidence used ([Manual 3.E, 3.BL, 3.BQ](repo://manuals/claims/manual.md#L735-L739); [Manual 3.BL](repo://manuals/claims/manual.md#L1089-L1093); [Manual 3.BQ](repo://manuals/claims/manual.md#L1119-L1123)).
+For water losses, the manual requires the source and entry path to be established before a coverage position. Separate plumbing discharge, drain or sewer backup, sump or overflow, surface water, seepage, roof entry, and other external water movement. Sudden discovery is not by itself proof of a sudden event; repeated leakage and progressive deterioration require duration analysis.
 
-Refer technically complex, unsafe, contaminated, disputed, or otherwise specialized conditions. Qualified resources may assist with cause, scope, valuation, repairability, engineering, environmental conditions, or recovery, but the carrier retains the claim decision and authority review ([Manual 1.K, 1.N](repo://manuals/claims/manual.md#L75-L97); [Manual 2.BN–2.BO](repo://manuals/claims/manual.md#L649-L655); [Manual 3.R–3.T](repo://manuals/claims/manual.md#L813-L829)).
+For roof losses, distinguish a covered event-created opening or physical damage from wear, deterioration, installation defects, faulty workmanship, prior damage, and maintenance conditions. Interior staining alone does not establish the timing or cause of roof damage. The roof and water guidance both require the file to connect the interior consequence to the supported source and policy terms.
 
-### Control mitigation and repair activity
+If evidence is materially conflicting, technically complex, altered, concealed, or unavailable, refer for specialist or supervisory review. Continue reasonable property protection while the issue is reviewed. Do not accuse a party of fraud based only on an inconsistency; document the factual indicator and use the designated process.
 
-Mitigation is reasonable protective action to prevent additional damage, not permanent restoration. Encourage safe emergency measures such as stopping an active discharge, removing standing water, drying affected materials, protecting unaffected property, or temporary protection. Authorize only within assigned authority and keep the approval conditional; mitigation approval is not acceptance of the full claim ([Manual 3.C](repo://manuals/claims/manual.md#L723-L727); [Water guidance H.7.6–H.7.8](repo://guidelines/claims/water-loss-handling.md#L601-L605)).
+## 4. Mitigate without converting mitigation into a coverage promise
 
-Review mitigation and restoration in separate categories:
+Mitigation protects property and preserves a fair investigation; it does not decide coverage. Separate emergency stabilization, drying, extraction, temporary covering, access, and debris handling from permanent repair, replacement, renovation, betterment, and code upgrade work. Review invoices and work records for relation to the reported loss, reasonable quantities, equipment use, affected areas, and authorized scope.
 
-- **Emergency work:** when it began, the condition addressed, affected areas, equipment and materials used, safety basis, and whether it was reasonably necessary;
-- **Permanent work:** proposed repair or replacement, supported damage, repairability, access or demolition, and any betterment, maintenance, upgrade, redesign, or unrelated renovation;
-- **Evidence and cost:** photographs before work, moisture records, itemized invoices, estimates, work orders, vendor identity, and explanation for charges that are unsupported, duplicated, excessive, or unrelated.
+### Water-loss control
 
-Do not direct nonemergency work beyond authority or require permanent repairs before cause and scope are reasonably documented. Reinspect or obtain support before reconstruction when drying or hidden moisture remains uncertain ([Manual 3.V–3.Z](repo://manuals/claims/manual.md#L837-L865); [Manual 3.AZ–3.BA](repo://manuals/claims/manual.md#L1017-L1027); [Water guidance H.6.11, H.6.20–H.6.24](repo://guidelines/claims/water-loss-handling.md#L501-L527)).
+For covered water intrusion affecting insured property, the manual requires mitigation to begin within **3 days after discovery**. Communicate the expectation promptly, document the discovery and start dates, and record any safety, access, or other reason for delay. Authorize reasonable emergency drying, extraction, stabilization, and protection when necessary, while referring contaminated water, sewage, mold, unsafe occupancy, or uncertain source conditions for qualified handling.
 
-## 4. Keep coverage, scope, payment, and recovery distinct
+Inspect before demolition when conditions permit. If emergency work precedes inspection, preserve representative evidence and evaluate whether the work was reasonable under the circumstances. Separate the cost to repair a failed or deteriorated component from resulting damage, and separate emergency charges from reconstruction. Do not approve elective upgrades, generalized renovation, or unsupported full-system replacement.
 
-### Coverage analysis follows fact development
+### Roof-loss control
 
-The investigation establishes facts; it does not decide what the policy covers. Review the applicable declarations, form edition, endorsements, definitions, grants, exclusions, conditions, deductibles, limits, and settlement terms against verified facts. Keep coverage issues and valuation issues in distinct file entries, and do not treat an estimate as a coverage decision ([Manual 1.F, 1.I–1.J](repo://manuals/claims/manual.md#L45-L73)).
+For a roof claim, the insured may incur emergency repair expense up to **$5,000 without prior approval** when immediate action is needed to protect covered property. Document the emergency condition, work performed, invoice or receipt, and whether the work was temporary protection or permanent repair. Require advance review when work exceeds available authority or appears unrelated to mitigation. Do not treat the $5,000 rule as coverage confirmation or as authority for permanent replacement.
 
-For example, the HO-3 2024-03 form provides direct-physical-loss coverage subject to exclusions and conditions, excludes sewer or drain backup and sump overflow unless a water-backup endorsement is attached, and separately describes accidental plumbing discharge and continuous or repeated leakage ([HO-3 AGR.3, AGR.9](repo://forms/HO/MS/HO-3/2024-03.md#L15-L31); [HO-3 P.29–P.33](repo://forms/HO/MS/HO-3/2024-03.md#L525-L533); [HO-3 X.7–X.9](repo://forms/HO/MS/HO-3/2024-03.md#L593-L599)). If HO 04 90 2027-01 is actually attached, its terms modify the policy where they conflict and provide the stated backup or sump coverage subject to its conditions and limit ([HO 04 90 W.1–W.5](repo://forms/HO/MS/HO-04-90/2027-01.md#L16-L36); [HO 04 90 W.1–W.4](repo://forms/HO/MS/HO-04-90/2027-01.md#L64-L80)). The adjuster must not generalize that example to a policy that does not contain the endorsement.
+Do not require permanent roof repairs before necessary inspection unless delay would cause greater damage. Temporary protection may be appropriate; permanent repair remains subject to the governing policy, supported scope, and applicable authority.
 
-### Scope and payment controls
+## 5. Evaluate coverage, scope, and valuation separately
 
-Build the estimate from credible scope, pricing, condition, repairability, replacement feasibility, pre-loss condition, betterment, depreciation, salvage, and prior damage. Clearly identify observed damage versus unverified reported damage. A water-loss scope should connect each material category of damage and each mitigation expense to the reported event, while identifying unrelated maintenance, renovation, or prior-condition work separately ([Manual 1.S–1.U](repo://manuals/claims/manual.md#L123-L139); [Manual 3.BA, 3.BM–3.BN](repo://manuals/claims/manual.md#L1023-L1027); [Manual 3.BM–3.BN](repo://manuals/claims/manual.md#L1095-L1105)).
+Use a three-part decision record:
 
-Apply the applicable deductible only after confirming the relevant coverage and allocation. Reconcile prior payments, advances, recoveries, payees, mortgagees, lienholders, and other interests before releasing funds. A payment, partial payment, estimate, or reserve is not permission to bypass authority or make duplicate payment ([Manual 1.Q–1.R](repo://manuals/claims/manual.md#L111-L121); [Manual 1.X–1.Y](repo://manuals/claims/manual.md#L153-L163)). Issue an undisputed covered amount when it can be determined without waiting for an unrelated disputed item, but preserve the unresolved issue and required approval ([Water guidance H.1.29–H.1.30](repo://guidelines/claims/water-loss-handling.md#L117-L119)).
+1. **Coverage:** Does the verified property and cause fall within the issued policy, subject to exclusions, limitations, conditions, endorsements, and applicable law?
+2. **Scope:** What physical damage was caused by that event, and what is reported but unverified, preexisting, maintenance-related, betterment, or unrelated?
+3. **Valuation:** Given the covered scope, is repair, restoration, or replacement reasonable under the applicable loss-settlement terms? What deductible, limit, sublimit, depreciation, condition adjustment, code treatment, or other restriction applies?
 
-### Preserve recovery and handle sensitive issues neutrally
+The example HO-3 form provides the controlling concepts: replacement cost is limited to like kind and quality and does not include increased value or undamaged property; the policy may pay repair or replacement cost subject to the limit; ordinance-or-law costs and improvements are limited unless separately covered; and faulty workmanship or maintenance is excluded while an otherwise covered ensuing loss may remain covered. Apply the actual form and endorsements, not these examples by analogy.
 
-Identify subrogation, salvage, contribution, recovery, other insurance, and potentially responsible parties early. Preserve failed components, records, photographs, and contacts, and do not release a responsible party or compromise recovery rights without approval ([Manual 1.AC–1.AD](repo://manuals/claims/manual.md#L183-L193); [Manual 3.AA–3.AB](repo://manuals/claims/manual.md#L867-L877)). Screen for altered evidence, duplicate or unsupported invoices, inconsistent accounts, and other fraud indicators, but record factual indicators and refer through the designated process without accusing a party ([Manual 1.AB](repo://manuals/claims/manual.md#L177-L181); [Manual 3.BE](repo://manuals/claims/manual.md#L1047-L1051)). Protect claim information, verify identity and authority, and use approved channels ([Manual 1.AF, 1.AW](repo://manuals/claims/manual.md#L201-L211); [Manual 1.AW](repo://manuals/claims/manual.md#L303-L307)).
+For roof claims, verify roof age and condition from credible records rather than relying only on a contractor statement. Apply any applicable roof schedule, settlement floor, insured-to-value requirement, matching treatment, or ordinance-or-law provision only after confirming that the governing edition and policy terms call for it. For water claims, distinguish drying and restoration from permanent reconstruction, failed-component cost, microbial or contamination treatment, and unrelated prior conditions.
 
-## 5. Diary, reassess, and close deliberately
+Use credible estimates, pricing, photographs, invoices, repair status, completion evidence, and expert findings. Apply the deductible after the covered amount is established, not as a substitute for coverage analysis. Identify mortgagees, lienholders, additional insureds, and other verified interests before directing payment. Preserve recovery, salvage, contribution, and subrogation opportunities; do not dispose of failed parts or release responsible parties prematurely.
 
-Maintain a chronological activity record, current diary, outstanding-information list, referrals, authority decisions, communications, evidence log, mitigation status, coverage analysis, valuation, payment ledger, and recovery actions. Reassess when new facts, estimates, policy information, or expert findings materially change source, duration, scope, exposure, or coverage analysis ([Manual 2.AI–2.AK](repo://manuals/claims/manual.md#L525-L535); [Manual 1.AH, 1.AR](repo://manuals/claims/manual.md#L213-L217); [Manual 1.AR](repo://manuals/claims/manual.md#L273-L277); [Manual 3.BD](repo://manuals/claims/manual.md#L1041-L1045)).
+## 6. Communicate, decide, and pay within authority
 
-Do not close while material coverage, payment, recovery, complaint, causation, or scope issues remain unresolved. Before closure, confirm that the file explains the classified water event, inspections, evidence, mitigation, supported scope, coverage position, payment status, communications, authority approvals, and remaining issues. Reopen when credible new information requires further carrier action, reviewing the prior record first ([Manual 1.AT–1.AU](repo://manuals/claims/manual.md#L285-L295); [Manual 3.BH–3.BI](repo://manuals/claims/manual.md#L1065-L1075)).
+Before communicating a position, reconcile the policy edition, reported and observed facts, causation analysis, scope, valuation, deductible, limits, payment history, and unresolved issues. Explain accepted, denied, limited, or unresolved components in claim-specific language. A partial denial must identify the observed or supported condition and the applicable policy basis; a reservation must not be described as a final decision.
 
-## Operational invariants
+The prompt-payment workflow requires:
 
-- **Investigation is not acceptance:** fact gathering, inspection, mitigation, estimates, reserves, and partial payments must not be described as acceptance of unreviewed coverage.
-- **Evidence precedes conclusions:** identify source, path, timing, condition, and affected property; attribute each fact and preserve limitations.
-- **Emergency protection is bounded:** act promptly and safely to prevent additional damage, but do not direct permanent work or promise its payment without authority and a supported scope.
-- **Coverage is policy-specific:** internal rules organize handling; the in-force policy and attached endorsements determine coverage, limits, deductibles, conditions, and settlement basis.
-- **Authority follows exposure:** a referral does not stop claim progress, and no transaction may be split to avoid an authority limit.
-- **The file must tell the story:** every material request, inspection, referral, reservation, payment, denial, reassessment, and closure decision needs a factual basis and retrievable supporting record.
+- identify the applicable state standard at intake and maintain a prompt-payment diary;
+- review and request only material information needed for coverage, valuation, or adjustment;
+- treat the claim as ready when requested material information is available, rather than waiting for immaterial items; and
+- **accept or reject within 30 days after receiving the requested items**, issuing a clear written disposition and retaining proof of delivery.
+
+If the claim is partly undisputed and partly disputed, issue undisputed payment promptly when coverage and amount are established, while continuing the material investigation of the disputed portion. Do not imply that an inspection, estimate, advance, or partial payment resolves every issue.
+
+Authority is a separate control from coverage. An evaluated amount **above $25,000** must be referred to designated authority before committing the carrier to settlement or payment. Obtain required approval for any offer, payment, denial, settlement, release, or other communication beyond assigned authority; do not split transactions to avoid a referral. Document the evaluated exposure, approval request, authority granted, payee and interest review, and payment basis.
+
+## 7. Close deliberately, and reopen when the record changes
+
+Before closure, confirm that the file contains:
+
+- the reported loss, parties, policy and governing-edition review, and chronology;
+- acknowledgment, reservation if applicable, material requests and responses, inspection assignments and findings, photographs, reports, and expert materials;
+- the cause and coverage analysis, covered and noncovered scope, valuation, deductible, limits, payments, and payment recipients;
+- mitigation and repair records, preservation or disposal decisions, recovery or subrogation review, and material communications; and
+- the final written disposition, any remaining responsibility, and the basis for closure.
+
+Close only after material coverage, causation, damage, mitigation, payment, communication, and investigation issues are resolved or explicitly transferred. A closed file must explain how the reported event was classified and resolved; closure is not a substitute for completing the investigation.
+
+Reopen or reassess when credible new information, supported supplemental damage, a handling error, a changed causation or duration finding, or a material scope or valuation issue could affect the outcome. Compare the new evidence with the prior record, document the reason for reopening, and follow the same policy, authority, and communication controls.
+
+## Quick control checklist
+
+- [ ] Claim record opened from the first loss or benefit communication.
+- [ ] Reported facts are labeled and separated from observations and expert opinions.
+- [ ] Acknowledgment sent within **15 days**; prompt-payment diary and jurisdiction recorded.
+- [ ] Reservation of rights issued within **10 days** when required and approved.
+- [ ] Policy status, governing edition, declarations, endorsements, limits, and deductibles verified.
+- [ ] Safety, access, preservation, inspection, and specialist needs addressed.
+- [ ] Covered water mitigation tracked to the **3-day** control; roof emergency protection tracked to the **$5,000** no-prior-approval threshold.
+- [ ] Coverage, causation, scope, valuation, and payment are separately supported.
+- [ ] Exposure above **$25,000** referred before settlement or payment commitment.
+- [ ] Accept/reject disposition issued within **30 days after requested items are received**.
+- [ ] Undisputed payment, recovery rights, interested parties, and final communications reviewed.
+- [ ] Closure rationale recorded, with reopening path for material new information.

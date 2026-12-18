@@ -1,182 +1,150 @@
 {
   "schemaVersion": 1,
-  "pageVersion": "sha256:1e7d910388afa43250f409012fe95cf91130af565bfd7b1380c4c256da438b99",
+  "pageVersion": "sha256:6c350b1bc567e2d58aabadfc33149f3cf3640609d3fda861660067c09a064258",
   "claims": [
     {
-      "id": "claim_d29a1f7b184548bca58010229789bf33",
-      "statement": "Personal Lines Underwriting Manual Rule 700 requires every renewal file to be reviewed for changes affecting eligibility, exposure, valuation, occupancy, or loss potential, and requires material changes, unresolved underwriting conditions, and conflicting or unavailable information to be resolved or referred before renewal terms are released.",
+      "id": "claim_06ed5f0a0c9a4e5fb2687804c791bd20",
+      "statement": "Rule 700 requires every renewal file to be reviewed for changes affecting eligibility, exposure, valuation, occupancy, or loss potential, with the outcome and any referral basis documented in the renewal file.",
       "evidence": [
         {
-          "resource": "repo://manuals/underwriting/manual.md#L9129-L9147",
-          "version": "repo-lines-v1:sha256:321abfac82a67a1029dbee055a09a9864148d6728adaae60becaedc8e0c7b278:eyJzZWxlY3RlZExpbmVDb3VudCI6MTksImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAwNTQxY2EyMDk3ODI3MjM2YjA1Njg5OGI2MDVmM2FiODk3YWFhMzQ4ZTcxMTVhZjcwNWFjMmNjYTIyOGRkMjIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijg4N2ZiYzhkYjlmNDU0NjlhNjk3NmM2ZWRjMjU1NDM5MGYzNWMzM2EwM2E5NTU3NzUzNzA2YTI1YmE5ZTBiNTIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjNjNTQ3MmUwZGRkMTU0YTFlYjg2NGYwNjA2Y2RlNDUxMDRhMGM0Y2JhNTU1YzkyNWM5ZWJjMjA3YTk0OTRkMTEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjEyMTFkMzI5YjlmNTgxNGY0ZWY1MmIzODliODdhYzNkZmJjOTQ2ZmZmOGI0MDJmMDA0MTg0MGZhZDhjMWUwZTcifQ"
-        },
-        {
-          "resource": "repo://manuals/underwriting/manual.md#L9263-L9267",
-          "version": "repo-lines-v1:sha256:449ed2379441f8e5b857963407c5065a198b5087d465aaee1037f293343c68c2:eyJzZWxlY3RlZExpbmVDb3VudCI6NSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZGY3NjljNjg5MWNhMTQzM2UxNWY2YzQ4NzU1YjM0NjA2MjA0NzA2ZjIyYmUyZjJmNDdmNDdlMTZiYzRmMzI2NiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNTdlZTBlMDI1MDViMTQ1YmNkNDQyOTYzN2E2NWU0M2MwOTdkN2Q2MTNjZDgwZTdlMmQxMDQ2YWY3NDg5YTBlNiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMzg1NTY3YjhiNDdkODUwOGVkZDk0ZjE4M2YzYWM1Yzc0YTZmNTRlYzYyMGI3MDFkYWJhZjNlMTU4MTg3MjNlZiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNTYyOWNiNGI3OWZjMTJjY2QxMWE0ZTc0ODdjZDEyOGY5OGEwOTMxMzIzYjMyNWNhYTU0OWE2N2IzZTQ5ZGQ4NyJ9"
-        },
-        {
-          "resource": "repo://manuals/underwriting/manual.md#L9461-L9465",
-          "version": "repo-lines-v1:sha256:2ec3ab51eb566cc7bee5abfeda7f3356ffdc99a3f8396a56d4e1c4f7413bc420:eyJzZWxlY3RlZExpbmVDb3VudCI6NSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZWY0MWFkOTU2NGZjMjk1YTFmYmNiOTM3ODhhYjYzZTJiMmMzYTc0YjM0YmMxNTJkZWIxMDU2MmQzMmUyNzAwZiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZDJmNmY1OTY5Zjk1OGM1MTU2OTEyNzYwNzkyNWFhNmFjY2U5MGJiZWExZDJmMDliYzRmNTg5ZjNlYjM4Y2ZlOSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiOWIzM2E4NjRkZjk0NTAxOTM3ZTA0YTIwY2FhNzJmZjhmNjVhNmU0OTdiNWYwN2ZiYjY2NzJiOTE4NDllNDY3NyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNTAwODBlZDYwZjE2NzAwZTFjODJkOTJhYjUzZDgzN2RhMTcyYTUzM2JhMTI2OTFlMzJmZTI2MmFmN2JlOWYzMCJ9"
+          "resource": "repo://manuals/underwriting/manual.md#L9129-L9142",
+          "version": "repo-lines-v1:sha256:2db1572333f1ca6c7f903ff8f540ba72c605d3d3d6b272702736659ba3524563:eyJzZWxlY3RlZExpbmVDb3VudCI6MTQsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAwNTQxY2EyMDk3ODI3MjM2YjA1Njg5OGI2MDVmM2FiODk3YWFhMzQ4ZTcxMTVhZjcwNWFjMmNjYTIyOGRkMjIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjNjNTQ3MmUwZGRkMTU0YTFlYjg2NGYwNjA2Y2RlNDUxMDRhMGM0Y2JhNTU1YzkyNWM5ZWJjMjA3YTk0OTRkMTEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImI5MDAxNGUzZTI2YjNlYmEzZjZjMDg5YTg4ODE5NGU0MGJmMGRiNGZhNWNiMzhiMDYyZjJlY2M2YzAxYjBmMTQifQ"
         }
       ]
     },
     {
-      "id": "claim_42f3ddf7b68e40b5994ecc0453e7bab7",
-      "statement": "Rule 700 requires referral of a renewal risk with two paid property claims and directs review of loss cause, severity, recurrence, corrective action, open claims, and known circumstances that may lead to a claim; the claim-count threshold is an internal underwriting referral control rather than a policy limit.",
+      "id": "claim_0a3da26f235348c5ba5badee241fa480",
+      "statement": "The renewal workflow refers a risk with two paid property claims and requires review of loss cause, severity, recurrence, corrective action, and completion of material repairs rather than relying on loss coding alone.",
       "evidence": [
         {
-          "resource": "repo://manuals/underwriting/manual.md#L9149-L9159",
-          "version": "repo-lines-v1:sha256:86d014c487d9dfc7faa402b9518d235303471a25eba6d34557859fec37172c2e:eyJzZWxlY3RlZExpbmVDb3VudCI6MTEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjM4ZjEyNDQyYzhlYWJjMmE1NDAxMDQyNjJmYzA2NTBkYmYwYjkxYzgwNzM2ZTMzZjM2N2MwNWExNDdlMDJmMzciLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImY5OWM5YWRkMDg1YzQ4MzkzNGUwYTM1M2JiYjU0ODY4MzkwNmZiMGFiZTZhMTcyNWJkZmI4NzRhYjY4MzljNGEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjM4OTVhZGVlZDllNDhlNzgxODdkZmYyZTdiMTA5ODNjYWRlNjUxYWIyOWFlM2I3OGRhNTZhMzNhNWE4NWVjNzciLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjY1Njc2MWI1YTk1NDY4NmNjMDk2ZGQyMDY2OTc5ZWE0MTAwYzI2MzEwYThlNmNmNDc5YmE2NDkxZTY5MDM5NTIifQ"
-        },
-        {
-          "resource": "repo://manuals/underwriting/manual.md#L9437-L9447",
-          "version": "repo-lines-v1:sha256:37254e0551f8d0bc08cc97f0dc5869614bc93aa5d6ff81061df26a964c7e4413:eyJzZWxlY3RlZExpbmVDb3VudCI6MTEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjhiZDUwODNmMzc5NTdiNjZhYmM3OWMzMjI1YjNkZjI5ZWJlN2UzMDMwN2VlNDZkNjMzZDRhNDU4ZmQzZTk3MjAiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImU1MWVjOTUzMjNmZTIxOTBjOTdhOWI0MmJkNDcxZjExM2FjYjMxZjhkMzhmNmY4MDBkYjMwMmY0ZmMyNTQwZDgiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjU4OTlmOTE0NzI1NmU0NTY3NzhkZTM3YTE0MmE2ZTg0Mzg5MWFlMTVmYWNkOWVhZGRkZjUxYmFiNzc1Y2M0OTQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjlkZjgzMjg5OGY0ODcwZjBkZjFhMTc0NWZmNmNlZmFiNGE4NWQyOGMwODQ3ZGQ4YzIwZjhlNjg5MWQ4MmUxZDIifQ"
+          "resource": "repo://manuals/underwriting/manual.md#L9143-L9160",
+          "version": "repo-lines-v1:sha256:fa4f9823d9ca85f020c547ba2a0649374f3cc9eeb370f990ba5353d998774018:eyJzZWxlY3RlZExpbmVDb3VudCI6MTgsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImIyMTEyYmI0MGMyNzFhOWUwZjlkNzAyZmQ0YTM4NDQxZTBkNjFjZjRhNzE0MmFiZjNhOGZkYzRiNzhlZTRjYTUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjBiMjgzNjk3NmI1M2VmNzdmN2I5ZmJiZTI3YTJiNTg0OGNmMWMzOWNjYjQxNjhjZjJhMDM2OGM2MGQxMjNmYzkiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjE2NGFhMWQyMWEzZTU1NzhjMmFiNGM1ZWM1NWJlZmQyNWViMTYxZTVmMTQ4Y2ZlZjVjNjA4NjA2NmEzNzdjOTQifQ"
         }
       ]
     },
     {
-      "id": "claim_8c65758ca7ab40b8944df37bf4a6e444",
-      "statement": "Rule 700 treats an inspection report as valid for 12 months and requires updated information when it is no longer valid or conditions may have changed; conflicting inspection information must be reconciled before renewal terms are finalized.",
+      "id": "claim_7173de477782488684f5af23dd4b1af8",
+      "statement": "Renewal underwriting must resolve material conflicts and stale inspection information, and must not assume favorable facts when material information remains unavailable after reasonable follow-up.",
       "evidence": [
         {
-          "resource": "repo://manuals/underwriting/manual.md#L9227-L9243",
-          "version": "repo-lines-v1:sha256:a524c6a7cef29dc13873cb4a0767569e64589964d46279ba0100757b9b3747f0:eyJzZWxlY3RlZExpbmVDb3VudCI6MTcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjM2Y2IzNDUyZTk1NTFlZTIyYmViMTljYTY3OTNhOGQzN2UwZDE4ZTMyODRhY2E2YzVmN2I5NTc2ZTEyODU2YmQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImJiZGNlOWUwY2ZkNmY1ZTU4MDVjMzVkODkwNTI3NjUzM2E2MzE5MDNjZGFjMGE5ZmEzMjIwZTFiNmQ4NzM5OGQiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImNjNGMwZDY4ZGE5Y2ViMDYyNWI0NzhlNDA4MWI5N2ZmOGM4YWI4YjZiZDU0MDIxYjU3MmU2ZTg0NDk5OTlhMzUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjA1ZDNiMzdiZGI1Yzc1YzYzNzZkMzJiNWE5NTg5YWUyMTdmM2FjOTg2MzA3MjY0NDc2NjY0ZjUxNzM2NjEyNTUifQ"
+          "resource": "repo://manuals/underwriting/manual.md#L9201-L9218",
+          "version": "repo-lines-v1:sha256:0ed35846578d5aa1f5ab0956a2795438b85ea0848653ec34d3f3c54ad704088a:eyJzZWxlY3RlZExpbmVDb3VudCI6MTgsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImQxZGE5YWY0MGFiMjhlNmVkM2I1YTk1MjAwMjk4MTgxNzQyNTgwZDA0NjNhYmQzMGYzY2U5MTMyNjA4NjgxZmYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjFhYmUzNzhmZDQxMTA5YjcxNjhhYTdlYzE0NmMzOTQ0MDM5Mjk2OTQ4ZjdjZjIyOTgzODg3YWJkMzJkNTYyMmYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjUzMDk0MmQxZmZlYWUzOTllODhlNWZiMjRkNmI3NmIwM2JjZjhhNWFlYzBmZjIxM2VjOWUyMDM5NTE1YTk5ZDAifQ"
+        },
+        {
+          "resource": "repo://manuals/underwriting/manual.md#L9327-L9338",
+          "version": "repo-lines-v1:sha256:97471f51a446ac574a8de37ec231436c79becd844563e85228f8716d6a958b9e:eyJzZWxlY3RlZExpbmVDb3VudCI6MTIsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjkxMTFiOThmZjdkOTEyODExMjJlMzcxNTJkYmFlMTNhZTU2NmQxY2ZlY2RiMjQ1YTA4ZDA5MjFhNDk0NmUyMmEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjYwYjY3YTEyNjAyNWY2OTlmZjJkZDFlZWNlZTUxNDY1M2JmZWVmYjgyN2ExOTM5NWFiMzU5ZTM1MjRhZjY5ZmEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjhkN2NkYTM1Y2NkNWE2ZGNmZmZiYmY0NjdjMzhkNTE0ZmVhZjNmMDVlODY2MTA0NDI2MjgzNGM3OGMwN2ZhMTEifQ"
         }
       ]
     },
     {
-      "id": "claim_42a5725157e94f3cb12906ffec5ad814",
-      "statement": "Rule 700 identifies incomplete repairs, roof or exterior deterioration, water intrusion or repeated water damage, unsafe systems, vacancy or unoccupancy, changed occupancy or use, business or short-term rental activity, ownership changes, and material construction, valuation, protection, or hazard changes as renewal review or referral concerns.",
+      "id": "claim_b4a29560cfb146c9989c83993ac60157",
+      "statement": "Rule 800 requires the carrier to classify the proposed transaction as cancellation, nonrenewal, withdrawal, or binding suspension, verify policy status and the supporting basis, and hold action when required information or approval is missing.",
       "evidence": [
         {
-          "resource": "repo://manuals/underwriting/manual.md#L9161-L9183",
-          "version": "repo-lines-v1:sha256:5a8fc6e07da07a932ee0c811f85dfe9ad0c0718865f4f2f8b7d5ccdee204175f:eyJzZWxlY3RlZExpbmVDb3VudCI6MjMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImNiNWQwYzExNWVlZmY1MDVmYmNkY2FkODRiNTc4YmZkYzMwNmNmMGRjMjgwZmNiMTE4MDQ5YWFhNDVhMjQwM2QiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImEyNmRiNTExMDY2MGIyYWM0MDgxY2Y1ZTMxYWQ1ODM2NTQ3Mzk0NGNhOTExOGJhZTkyYjhlYWQzYjUyMjdiY2MiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjFmYThmMTI2Mzk4MDE2OTc3ZmRlMzU1NDdhYjNjMTY4ZGI0NDFiODU1NWM1YmY5OTQxODg4Yjc5YWVjYWQzNjYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjE0ZDZmNGFhMzQ4YmQ4NWI1NTIxNjMxNTQ0ODU5NWVkZTJjOWZjMWJhMDk4MTRlZGYwYmM4NGQzZTcyYWI4OTgifQ"
+          "resource": "repo://manuals/underwriting/manual.md#L9497-L9530",
+          "version": "repo-lines-v1:sha256:48f0bf7ed730939257b69d0824c85d44ead462233cc07eea094d9979f6de97dc:eyJzZWxlY3RlZExpbmVDb3VudCI6MzQsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImU4MjMyM2JhMjZkOWM2MTFlZDhmZGI2ZDJlNzhjNmVmMDUwNzViNWRjYThjNzFjNmNhOGE2ZWQ5Zjk3M2EzN2UiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijg4NTVjNjExOTY2MGM2MTRkMjg1NTU0ZTUxNzY5MDY2ZTk0ZmNiNzVmZjIxNWNjYzJmYTZiNDgzOGIxODc1NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjM4MGIwMGE1Mzc2MzVhOGZiYTYwYjhlZWVhNGE0M2ViZTY2MDk3ZjUxYWM5ZjE0NDIzMTEyMTIyNzk3ZTA0MzEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjdhMDhmYmQ2ZjY0NWU1ZThkZWM4ZDJjYjRiNTk1MjRhYzQ4MjcyYzhjNDJhOTRmMjA4MzczNTViYjg2MTIyODIifQ"
         },
         {
-          "resource": "repo://manuals/underwriting/manual.md#L9185-L9225",
-          "version": "repo-lines-v1:sha256:374079aa5d9f9855683e783541a86d83ce127bc4230c90c1cd5685a085525c31:eyJzZWxlY3RlZExpbmVDb3VudCI6NDEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjBlYmYzZGZhYWIxMGFlMTMzNzM0ZjBmNTM2NjBhYjliMzRjMDViMTlhYTcyN2MxMDQ5N2JmMmNkZWNlOGNiYmEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImQ5NDExMzE3ZGQ4NzRiODE1NTMyOTcwYTAyNWJlODRlMGM4NGFjYWFhZjE4ZTZjMTljMTNkM2JlY2JmNGJlMzAiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImYxYmM4OGNlMmZhNDI0NzU1ZDE3NTFjYThhYmNmMTViNjAwMDEyNTMxYmMxODQxNDk1NGMyZTEyYzQ2MWUzOWYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImY4NDA3NWY1ZmY4MDkxYmY0NmU2YmEzNTJlYWVlMGE3NzU5OTg5ZTk0YWM2YmMxMTQ2NDJiNWZjYjBiN2Y0MTkifQ"
-        },
-        {
-          "resource": "repo://manuals/underwriting/manual.md#L9281-L9315",
-          "version": "repo-lines-v1:sha256:6d68f1e2de12c3d6ed67a17cce7fea13eb02a651be986352625832ea8aa78b05:eyJzZWxlY3RlZExpbmVDb3VudCI6MzUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImIxNDhhNDY0ZWRhOTY0Yzk0NGJlNTBkNzI0NTkxMTExMWM1NGJhNDEzNTU0MjJmZDExMzljZTVlNzczOTI4NDYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImQxYzdmYWJhODRjNDQ3Mjk4ZDYzYzNiYWFlNGVmNTczY2NjNTNjYmYyNWI5OGJlNDRlYWRjZjI5ZTQyMzI2ZjQiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6Ijk5MDRlODgyZDk1ZjU5Yjc3YjRlZWY4NjdlMjc5ZTM4ZmZmMDMwOTQ1Y2MyZGVjNmQ1M2E1N2ViN2I5NjAzY2UiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjhjMTAyODk2OWVlYjRjYzlhZmMwOTQyZWE3N2VhMjZiMmQ5ODljMTU2NzFiNzM5OGY4MzUxMmY4OTZlMzc0NDYifQ"
-        },
-        {
-          "resource": "repo://manuals/underwriting/manual.md#L9329-L9375",
-          "version": "repo-lines-v1:sha256:d36b7363eec9733ded3950e2b1634e5a894898f89f5194650220908ff4dc0569:eyJzZWxlY3RlZExpbmVDb3VudCI6NDcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjhmYWZkMzUyYTJmZThmNTVjYTczYjY4MGYyMDI1MTMxZjdlNzE3MzAzZDc2OTYzNTJjM2FjNDAxNTNhNzdjZjUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImVlZjY3NTZkZGYyYThhMWQ1MTJlMTQwOGJiMDBlNjQ5MTllOGVkMTkxZDI0YzNkOTNkNjhkYjY5ZDQwMzBjNWIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjlkZjQxNWM2ZDEzMjUyNjdlZTZlZjMxMzllOWFkNjA2MGE3NmRlZWQ5YzYxMjcxZjdjNWVkNTY2N2NlZmM1NTEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjNmMzNjYjQwZmIxMjNlN2FhMTM4N2YxZWQzMDc5OThlZGNkNjljZTQ2NmIzOTg0OTMzZDhhYTJmMGJiYmI2MmMifQ"
+          "resource": "repo://manuals/underwriting/manual.md#L9735-L9770",
+          "version": "repo-lines-v1:sha256:713d4dcf67f6f0b91038cf39927fccbb6d14171d76879875d2bdb0d4f135ebc9:eyJzZWxlY3RlZExpbmVDb3VudCI6MzYsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjI5MTNiZDIyYjNhOTJjYjVkZWEwZThhM2NjZGMzZjJhMmZkMGE2MGYyMzBjZWMxZDBjNTZjNWY0ZTA5OWYwZDIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijg4NTVjNjExOTY2MGM2MTRkMjg1NTU0ZTUxNzY5MDY2ZTk0ZmNiNzVmZjIxNWNjYzJmYTZiNDgzOGIxODc1NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjEwZTg2OTk2NTdiYzM1MjQzYTcyMTA4NDIzNDUwNjEwYTExZDBkNTk3NmNiZTRiOWVlOWYzODBlOGMwMWQ0NDgiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjJiMjhjNTEwOTQ0OTAyNDVlNGU3MTRjNmQ0MDdjYThmNzFkMzVkNWNiMzQyM2VlM2NiZjU0NGEwZGU3YTUwMmIifQ"
         }
       ]
     },
     {
-      "id": "claim_cf4a378b8b5b47ad92dbcccd74ee3400",
-      "statement": "Rule 700 requires a renewal outside assigned authority or relying on a continuing exception to have recorded current approval, and Rule 800 requires the referral or adverse-action file to preserve the basis, verified facts, authority response, approver, conditions, and final disposition.",
+      "id": "claim_e64d811f8cc84c009595af736a68b92f",
+      "statement": "Adverse-action notices must use approved reason language, identify the correct policy and insured, use an approved delivery channel and validated address, and preserve the notice image plus mailing, transmission, approval, and processing evidence.",
       "evidence": [
         {
-          "resource": "repo://manuals/underwriting/manual.md#L9257-L9261",
-          "version": "repo-lines-v1:sha256:a854c06318375caf3037950136be6ddcea114b456ee1a4b6dc9f9692e121d63a:eyJzZWxlY3RlZExpbmVDb3VudCI6NSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYjlkZjA4OTgzYmFkZTQwYzU1NTdjYTk4MmM2ZGEyOWQyZjk4MGEzMzYxMWVhMWIwYzNjNmI3ZWUyZmI0YzA2MCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZGI1MzIyYTA2YmU4NWM1ODMwOWNiYjAzNzRjMjQzODEyZjg0YTY1YTc2YzgxZmNjYTU2NWNjZmYzOTg2MWEwYyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiM2VmOWI0NjJlNjBlZTkyNjRiMDcyNDU5MmMyMWViZjFkNjc2MGM0Y2ExMDJlMjY1MmM0MTJmZTA5ZmJjNTZlNCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiYjY3NTRkYzZmMjAwYzFkNmFjNjVmOTMwMWVjNWQyNzY4YmVkNDk0OTAxNDIyYTdhMWEwM2JhYjRjYTM1MTlkZSJ9"
+          "resource": "repo://manuals/underwriting/manual.md#L9561-L9598",
+          "version": "repo-lines-v1:sha256:48ab2174d542b386f48d1d4a58c5a19dc4474cfef444aaa5b019ff200538d560:eyJzZWxlY3RlZExpbmVDb3VudCI6MzgsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjNjYTM1OGMzYTViMDcxY2M3NjdkMmY0NDQyZmVjODliNjQxYTZkZjkwNGEyNzI0MzYxOWExYTE1YjU4NjJjMTMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijg4NTVjNjExOTY2MGM2MTRkMjg1NTU0ZTUxNzY5MDY2ZTk0ZmNiNzVmZjIxNWNjYzJmYTZiNDgzOGIxODc1NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImQzZWE5YTcwOTRkMjc0ZDZhNzdiNTI4MzRiYjY1Y2UxNGQxMGU2NzI2OTA5MjU2OTIxYWFlNTRmYTRmMWYzN2MiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImI2ZmUyZDM4YzAyODQzNWE3NDYxMTBmMzBiMTE1Mjg2YTdiM2IwMTVlOTRhYTRiZDhhZmNkNzc5NmExMDZkMWYifQ"
         },
         {
-          "resource": "repo://manuals/underwriting/manual.md#L9485-L9495",
-          "version": "repo-lines-v1:sha256:e82fef9bf0e0bf96b3f1e4d67c13f9fe37a389f14613f09b09bb51745b35085a:eyJzZWxlY3RlZExpbmVDb3VudCI6MTEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjRlNmQ2Yzk5YmRjNTEyY2QwOWQwYzY5OTk3NGY1ZjAxYTI2MmY3OWNmYzdkZGEyNmM3NjZhZDQ4OGExN2UxNWUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjY3OWQyM2JkNGQ1MjNhNjAzZWNmZDZjN2M2YzI5ZWFjZTFmZWM2ZWE1NThkNjBlZjg3ZTE2ZmMwMTRlNWMwNDQiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjViNGM5YjExMjQwNjU3MDQxMzE4MTcwMzZkNjY3MmY3MDA3ODM5NmY3MDE4OTE3MDcxZTJmYmY4YzFkZTBhMTgiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjcyYjZlZDUyMDcyYjhlZGY5NGZhMGM4MGY0NTNmYWNhZmQ3ZmQzMzg4YTVlNTY2MGY2Yjg0YWJhNDNkMDRkNTAifQ"
-        },
-        {
-          "resource": "repo://manuals/underwriting/manual.md#L9511-L9521",
-          "version": "repo-lines-v1:sha256:b53b82299f190bcdbf599d094e5cd7833f13a83c102f7882051752b497013189:eyJzZWxlY3RlZExpbmVDb3VudCI6MTEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImI1ODA3NGMxNjI5NWM5MmRlNTM5ZjQyOTkzNDRlMWQwYjIwOTQ5MDk0Zjk5ODJmZjZmMTE3ZjM2ZDNlNTk4OTYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijg3YzA5MGU2NWNhMzA2N2ViNGNiYTcwNjE0OTEyYjg2NTdiNDJmMjNhZjk5YWIyYmQzYzViNzgzOTVmZjQwM2IiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjIyM2UzNTVlY2U5ZDMyMjYyNDU2NDY3MWMxMjUxNWY0YWZjYWNlY2IyMzEyNDkzOWY4MWYzYWEwMWNmOGQzYzUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjMwOGUwZjgwZGI1MWIxNjdhYmM3Yzc0OTgzNmNiNTJjODZkM2E4MzkxZjJhYjAzYTgxMGNlZGI5YzljMGExYzYifQ"
+          "resource": "repo://manuals/underwriting/manual.md#L9610-L9648",
+          "version": "repo-lines-v1:sha256:b41e268b36b36e260a7d12be8b6704892a4d9b362513e050a5010b3c90349a0b:eyJzZWxlY3RlZExpbmVDb3VudCI6MzksImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijg4NTVjNjExOTY2MGM2MTRkMjg1NTU0ZTUxNzY5MDY2ZTk0ZmNiNzVmZjIxNWNjYzJmYTZiNDgzOGIxODc1NmIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijg4NTVjNjExOTY2MGM2MTRkMjg1NTU0ZTUxNzY5MDY2ZTk0ZmNiNzVmZjIxNWNjYzJmYTZiNDgzOGIxODc1NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjU3NDQ0NWEwMmE2YWViM2M4NDVhNTI2MjE3MTk3N2I3YWYzY2IwODFjYTQ3ZDc2MGVmZjg2YTFlOTFiZjBmOWEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImFjY2RkOGU4OTI4ZGJmNGVkMjM2N2UzNWE4NDRhZDIzYWQ5Nzg2MjE5YzliMjQwMDcyYmY0MDQ4OGY5MTU3NDUifQ"
         }
       ]
     },
     {
-      "id": "claim_3f4f5bd82da04550b79d87acac22a14f",
-      "statement": "Rule 800 requires the proposed transaction to be classified as cancellation, nonrenewal, withdrawal, or binding suspension, then requires policy-status verification, a supportable basis, verified information, jurisdiction review, approved reason language, correct policy and insured identification, approved delivery, and a hold when required facts or approval are missing.",
+      "id": "claim_f5f91245abc24f928cee27f74dcf8035",
+      "statement": "Rule 800 suspends new binding when forecast landfall is within 72 hours, applies the control to new business, coverage increases, and location additions in the affected territory, and permits release only after authorized underwriting confirmation.",
       "evidence": [
         {
-          "resource": "repo://manuals/underwriting/manual.md#L9497-L9521",
-          "version": "repo-lines-v1:sha256:f2793c6ccd540a053ede5fc4aa2d7c82ed32c117f54e21dbe508fefa5fa84a7c:eyJzZWxlY3RlZExpbmVDb3VudCI6MjUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImU4MjMyM2JhMjZkOWM2MTFlZDhmZGI2ZDJlNzhjNmVmMDUwNzViNWRjYThjNzFjNmNhOGE2ZWQ5Zjk3M2EzN2UiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijg3YzA5MGU2NWNhMzA2N2ViNGNiYTcwNjE0OTEyYjg2NTdiNDJmMjNhZjk5YWIyYmQzYzViNzgzOTVmZjQwM2IiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjM4MGIwMGE1Mzc2MzVhOGZiYTYwYjhlZWVhNGE0M2ViZTY2MDk3ZjUxYWM5ZjE0NDIzMTEyMTIyNzk3ZTA0MzEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjMwOGUwZjgwZGI1MWIxNjdhYmM3Yzc0OTgzNmNiNTJjODZkM2E4MzkxZjJhYjAzYTgxMGNlZGI5YzljMGExYzYifQ"
-        },
-        {
-          "resource": "repo://manuals/underwriting/manual.md#L9547-L9569",
-          "version": "repo-lines-v1:sha256:dc6109c25aff15519836ff36678046bdb517b348e49efee271ad373a150a2499:eyJzZWxlY3RlZExpbmVDb3VudCI6MjMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjI4ZmFjODBhYTQzMjAxNjc4ZmY3MjRjYjhmZmIwNWY5NDBkMzU0MDYwMWM1YjI1NzQzMmZkMmY0YzZmYTc4MTIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijg0N2M1ODgyYzExNjkwMDBjNDQ1ZDVlMzhkYjVlYTE0ZDYxMjk3ZWZjMTZhZTY5ZjljMTlkMzk4MjY3Y2E2ODkiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjcxMDZkZWI5ZjA5ODNjMGFmZjczM2JiOTllMGIxYTQ1NmYxNDAxNTFhODBjOTk5NjI3MzExZTUzMWM4ODI4ZTQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6Ijc1ZTZhMTYwOTFhNWY3NGI5OTRmYjk2ZWJiM2YxNWNiOTY1NGFjNTAyYTVkM2M4NDdmYmI4N2IwN2I5NThhYzMifQ"
-        },
-        {
-          "resource": "repo://manuals/underwriting/manual.md#L9589-L9611",
-          "version": "repo-lines-v1:sha256:dc3a2b64c6c9a541f8194b667d9160e8b176963ead7033d47ed161c6523e8dbe:eyJzZWxlY3RlZExpbmVDb3VudCI6MjMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImJlOWQ1ZGUzOTlhMjdlMzQwNjllMzY4ZTE5NDYyMTk2YWZkMzg3Yzg3OGJjNTI1MGE1YzYxMzM2ZDU2OWJiYTMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjU4ODIwN2MwYTAwMGY0Y2RjM2JmYTc4MGE3OTg5MjJiZTMwZjcwZDY5OGM0YzllZjMwNTNmNjFkN2ZhN2M1MGUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImFmZTk0YmFkOTVhZGI2OTcxZTY5Mzg0ZDI1OGQwNjUxMDU0YmY1ZjhmZGM0NTljZWVmMzcwM2VjMzlmNDE5NGIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjBlNTQzNDYxZDdiYjFjYmFhZDZiZjYyMzAzNGY2ZWJlM2RkYTY0NTcyZDQ4Y2M3N2UyMDEyOTA2YjlhMmViM2YifQ"
-        },
-        {
-          "resource": "repo://manuals/underwriting/manual.md#L9751-L9761",
-          "version": "repo-lines-v1:sha256:7d814c7baa7e6785ff2cfa4a72237fb2f6a26899997b257e197bb5cbc5c76f57:eyJzZWxlY3RlZExpbmVDb3VudCI6MTEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijc4NjFjYjM4N2NkYjNlMzc1ZTYwMTg3MDI1MGNkMmRjYjZlNzM4ZDM5YjY2Mzg2ODBhOWRjYWNhNDIxZTI1YTUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjA1NzVkODE1ZDk4MmY0Zjc4MWY0ZWE5MzVmMDE5YWUwOTcxNjFmY2YyODEzNzFhNmQyMDcwMTE3NDVjMjQ0YTAiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImRiZWY0NDVlNzFlNDhkNmNiMDkzODBkZjEyYTJjMGMzN2UzMDYxYmI0NDQ0ZDA4M2UyOTg5MjkwYmExZTRkNmQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjdlNDlmOTZiZmFlNDk3NmNiMzZjODg2YzE0MDIxZDdmYjkyZTZkMGI1Y2NlMjFkMTQ0NzViN2Y0OTRkYmE4MDQifQ"
+          "resource": "repo://manuals/underwriting/manual.md#L9547-L9567",
+          "version": "repo-lines-v1:sha256:37453914c3aa0ba9aa5cc48417305532d232c12e188520b98cc344edfed055a4:eyJzZWxlY3RlZExpbmVDb3VudCI6MjEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjI4ZmFjODBhYTQzMjAxNjc4ZmY3MjRjYjhmZmIwNWY5NDBkMzU0MDYwMWM1YjI1NzQzMmZkMmY0YzZmYTc4MTIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImY1NzRjNjU4NWJlYmFlN2M5MTAzNzIzYjI1ZjJjYTg1MThhZWU0OTBiMmQ5Y2VlODQ1Y2E3NjY2ODNlNGU2M2UiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjcxMDZkZWI5ZjA5ODNjMGFmZjczM2JiOTllMGIxYTQ1NmYxNDAxNTFhODBjOTk5NjI3MzExZTUzMWM4ODI4ZTQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImE0MWZmMzA2MWQ0MjljMDRiOWI4ZDBiZjVhZjVmMGQ2NzFjYTQ4ZWZhZWMxY2Y2ZTI5YzMxNDA1ZDQ1NDAyZDcifQ"
         }
       ]
     },
     {
-      "id": "claim_9548df9a16e24fa086d7aefa319d6356",
-      "statement": "Rule 800 contains internal instructions for a 10-day premium-default notice and a 45-day notice of intent not to renew, but those internal timing controls do not replace controlling state law, regulator requirements, or policy-form notice periods.",
+      "id": "claim_048916b69afd4950955234dee944b684",
+      "statement": "Florida OIR-2023-04 requires a roof-related nonrenewal notice to be written and delivered at least 120 days before policy expiration, to state the specific reason and relevant roof information, and to explain any process for submitting updated information while preserving delivery and underwriting records.",
       "evidence": [
         {
-          "resource": "repo://bulletins/FL/oir-2023-04-roof-age-nonrenewal.md#L13-L25",
-          "version": "repo-lines-v1:sha256:fb6af51a74a3adcb707f829cd95f5ae944e482b6a486f901d864333d452045d2:eyJzZWxlY3RlZExpbmVDb3VudCI6MTMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjZmMGZkYzM1M2ExZmNmMjcwNzk2NDNkNTQ0MjVkYmRkNDI2MmY3ZWQxOTAxOGI0YzQ0N2E3ZThhNzAxMzQzYTIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjhkYWViOTk1ZTg3MjM3NzlmNTdlMmRiMjJiZTRmMmZmM2JmY2QzMzE5OWNkMGI0OGQ2NjJlMmNlMTEzNTc1MWMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjZhM2NmNTE5MjM1NGY3MTYxNWFjNTEwMzRiM2U5N2MyMGVkYTk5NjQzZmNhZjViYmU2ZDQxYWQ1OWJkMTIxNjciLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6Ijc4NzM3OThlMDE0ZDAzMDZlYWIzMmRjMjBkNmQ0NDBmYjg3MTU2MTJiMzQ4ZTA5OTgxOTQxZDMxODMyMzU3ZmMifQ"
-        },
-        {
-          "resource": "repo://bulletins/NY/dfs-2016-02-nonrenewal.md#L13-L19",
-          "version": "repo-lines-v1:sha256:85019507488b89657cfb83a18fccb993a131897a9e418140ecfcb438af97bf67:eyJzZWxlY3RlZExpbmVDb3VudCI6NywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNmYwZmRjMzUzYTFmY2YyNzA3OTY0M2Q1NDQyNWRiZGQ0MjYyZjdlZDE5MDE4YjRjNDQ3YTdlOGE3MDEzNDNhMiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiOTFkZGRhYzc0ZDhiNWM5OWJjMmQ1NWQyM2E3OWNmYmJhNjdjYjJjODM1NTU0NjE1NDMzOWE2MWUxMDQ2NzZlMSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNmEzY2Y1MTkyMzU0ZjcxNjE1YWM1MTAzNGIzZTk3YzIwZWRhOTk2NDNmY2FmNWJiZTZkNDFhZDU5YmQxMjE2NyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiYjZlNjAwYjQwZDhkZWRkNTY1ZDBlMmUxOWJmYWEyMjIyZmExMWZhMTkxNTNlNmE3ZWU5NjQ4ZDQyMTljYmE0MSJ9"
-        },
-        {
-          "resource": "repo://manuals/underwriting/manual.md#L13-L37",
-          "version": "repo-lines-v1:sha256:3d49e53083a482d727f10c22844a715d4ebd216e331a9bd013d016fdd337687e:eyJzZWxlY3RlZExpbmVDb3VudCI6MjUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjlkZDRmYzYwY2UzZGNhNjE2Mzk4MDdhNzYyMzY4NzQzMTgwZmJjZDI0ZTA2N2Y3ODEwZTYzYmI4N2Y2MzkzYzUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImI4NTY2OTM1ZDQyY2M2ZWYzMjgwNzY5MWNlMTk0MmE2YTRhMTc4NzUxYTVjYjBmMGU4YjNlMDU4YmU5ZWRhMDAiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjZhM2NmNTE5MjM1NGY3MTYxNWFjNTEwMzRiM2U5N2MyMGVkYTk5NjQzZmNhZjViYmU2ZDQxYWQ1OWJkMTIxNjciLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjY2M2RmYzgyN2U2NjU0ZDNhOThlNDM5YmY2M2E5OWNiMmI1ZjAzNWJiMDkxZDYwZGVhODg0ZjRhMDJmZDVlZmQifQ"
-        },
-        {
-          "resource": "repo://manuals/underwriting/manual.md#L9523-L9539",
-          "version": "repo-lines-v1:sha256:536877affcf6e5c56d16647d6284f8b03d1f795cd562fbc687db84313e494677:eyJzZWxlY3RlZExpbmVDb3VudCI6MTcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjljMDVmMGE0OTVmZGQ3OTY5MGYwZjM2OWVjZGQyMzdlZjc1ZTc2ODgyMDUwNjdlMzUyY2EwODQyOTg2NDkyZGIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImE5YTllOWRlMzI0ZmQwYjFjOTE1ODk2YTc0YWE3MzgwNDI0ODlmYzkxYTk0ZTc2ZjYyZDU2YzU1MDBjN2NmMDciLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImZkZTUyNDBkNmQwOGY3YTE5M2ZlZTQ0NDAwMzk2MzBhZWFhMWUzNWZkZDcxODMxZWQxZDZkZDUxMDA3YWE3ZDkiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjE3YjY0YjI3M2Y3NGYwMWQ2NDk3NjE4NzgxNjZiNmU0MzRjMzYxZmExOTM1MDY1N2Y5NjUwNWQzMGMzYTFlYjMifQ"
+          "resource": "repo://bulletins/FL/oir-2023-04-roof-age-nonrenewal.md#L193-L227",
+          "version": "repo-lines-v1:sha256:dab429bc7adfdcc7bc353ab6bf1ee88e53907074b95657baa8b635d62713f013:eyJzZWxlY3RlZExpbmVDb3VudCI6MzUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImUzNTZjNzM5YzA5ZmMxNjA1OTcwZGFkNmMxNzhlMTliNzIxNDM0MmFiNWVkMzcyYzM2ZmVkMjY2ZjhiNTJiNWMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImMwNzBjMTU1NTVkMzBhNTJiODI0ZWQ4MTYwOTk2ZjJlMzljYmY3YjM0OTVjYTViOWJjNDIwZTVlYjNjMWVmNDYiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6Ijk3MmZmODZiN2QwN2M3MmNlZjVhYTZiNDE2YjVjNDRiNjliYzZjNzhjNTVhOTY1OGE4Yjk0YTAwOTBmYmNiMzkiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjNjMmJkNTNiZTVmNDFlYTdjMjZiMjVjN2Y0NTQwMTI5M2NlYWI4ZDIzOTFjYjFmYjkxM2E3ZWJhOTgxZDNlZmYifQ"
         }
       ]
     },
     {
-      "id": "claim_af67ce8c3fb54350b950063ef91ad4b5",
-      "statement": "For the current New York position represented by DFS-2016-02 and HO 01 31 2016-04, nonrenewal requires at least 60 days before expiration, cancellation for a reason other than nonpayment requires at least 20 days, and nonpayment cancellation requires at least 15 days; notices require specific action, policy, effective-date, and reason information, and claims-based action requires relevant and verified claims information.",
+      "id": "claim_4a7ef195c7624817ab0ccee080bb6e41",
+      "statement": "Florida OIR-2023-04 requires credible evidence of roof replacement, repair, or improvement and timely insured-submitted information to be evaluated before finalizing a roof-age-based nonrenewal, and prohibits unsupported roof-age or condition statements.",
       "evidence": [
         {
-          "resource": "repo://bulletins/NY/dfs-2016-02-nonrenewal.md#L145-L251",
-          "version": "repo-lines-v1:sha256:5b470cdcc4ea0a0484535cd4a470e6c6616e9eae9388dba8e3ff0ec9435d06c7:eyJzZWxlY3RlZExpbmVDb3VudCI6MTA3LCJmaXJzdFNlbGVjdGVkTGluZUhhc2giOiJlOWYxNThiNmNjMTZmMzk1ZjRmYzdkNzg4ZjYyZjEzNTgwZDVjMDY4ZjAwOWNmY2I1ZjE0ZGE5ODE5ZTI4ZDA2IiwibGFzdFNlbGVjdGVkTGluZUhhc2giOiI4MzNlMWIyNWQ4Y2FmYTcyMmVmOGQ0MmE4ZmFhYjQ5ZDZiMWU5MGMwYmQ1MDE2MTJhZjNjZmU2NTRkMjk4YmQ0IiwicHJlY2VkaW5nQ29udGV4dExpbmVDb3VudCI6MywicHJlY2VkaW5nQ29udGV4dEhhc2giOiJkN2E5NjEwNzg1Y2Y3YTQ3NjMyMDg0ZmQ1MmFkZTk5OTA5OGNkYTY1NTgyNmU2NTNmM2I1YTI1ZWZhMThiMGIyIiwiZm9sbG93aW5nQ29udGV4dExpbmVDb3VudCI6MywiZm9sbG93aW5nQ29udGV4dEhhc2giOiJlMWU2ZTMyMTE3NGQwM2E5ZWVjMTE2MDQ5NWU1NDI4NDFmMWU1YzM0MzRhMjJiNDM4ODJjYzRkNzcwODNiZTQwIn0"
+          "resource": "repo://bulletins/FL/oir-2023-04-roof-age-nonrenewal.md#L107-L127",
+          "version": "repo-lines-v1:sha256:d2f2e7109e89bc72e67bf4f7e9e7f8a0ca619a7626a8588291d7e72438ad0103:eyJzZWxlY3RlZExpbmVDb3VudCI6MjEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImM1NDFlMDBiZWFlNDU5Y2ViM2EzNTE4ZmIyNGE1N2ZhYjg5NGJhNDE2YWY5NzQwYTJlZWZkYjNiYzQ5ZTExNWYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjFmMTE1ZGU2MjM1YjA4YTE5MmQzMmVmOWEzN2MyOGYxMjU3Mjk0OThmMGY0YTI0N2JkYjUwNGRkY2Y1N2NiMzQiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImI0OGFkM2NhNjcyY2VkYTg0ODI4ZDFiZGM1ZDEyMzcyMTJiYjY2ZDU5OGU5MDRjYzJhOWQwOWJmNTcwNDJjOTQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImU1YmZiOWE3OWU2NGE1ZTgwZWZkOWM0NmQxNzMwZTM5ODk5ZDEwM2JlMTdjY2EzMDA1MDZkNTA5MzllNTc3NDMifQ"
         },
         {
-          "resource": "repo://forms/HO/NY/HO-01-31/2016-04.md#L329-L341",
-          "version": "repo-lines-v1:sha256:7f76c2ddb57bdb2f3e83fa019184cafcf396e3e490088add8a63899310d288ba:eyJzZWxlY3RlZExpbmVDb3VudCI6MTMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijc5NzJjZDRkNWIxMzlhOTYwYWMyZDRjZDJmM2Y4MzA3YzAyYzNkMTA5MWRlYjRjYmYxMDYxMmRiZjc2ZTBkNGYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjI4NTAyMmZlMGVhMjJhODgyNmE5MTc1MzYyZTk1OTE0MWJmMmM5NGZkYTkzNGE3ODEzNjYzMzZhYjdjZTEyMmEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImEwMjY2ODZlMTc5OGE0YjU5ZWE5YTMzNTQyMmJhNGQ0YTYyMzcyMjFhYmQ0NTBhYjM2NDZjNjdkM2NkYzEyY2EiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6Ijc0Mjc4ZTJiMDdlODk0MzFhMTZkZjI5NjZjODdiZmYxNGE2ODEzYzYxODkyMGZmMmVlYWFiYTBkMTY5ODc1MDQifQ"
+          "resource": "repo://bulletins/FL/oir-2023-04-roof-age-nonrenewal.md#L65-L105",
+          "version": "repo-lines-v1:sha256:4a3a6a9be86e1a9d32792618173abe1d09693b874e44a676d5ef1c8ba6b51e5d:eyJzZWxlY3RlZExpbmVDb3VudCI6NDEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImI5ZjE4NWQ4YjM1YjVhZWNlMWVhMTIyMjU1ZjYzM2JmMDE4YTU3MzA5OWZjNDc5ZDZhY2ZmYWVjYWEwOTQ0ZDIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijk0NjZkYTkzNGMwYjkzYzI5OWZjZThhODdjYWUzOGMxODlkNmI3NWU3ZDhiMzJmNjVlMmJlZTIyYjMwYWM0MjYiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImU4YWIyOWVlMWZhMzVhZTMyZmU5Y2RhMTc3OTE3ZWY0YWZiZDhmZTczMTc4MGQ2NWMzZjk4Y2VmZTIzNjQ0YTciLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImU1YjgyOWJiZjFkZDkyNjkxZGQ2MzlkM2ZlYWJiZmE2ZTEwNDAzMWU0NjkzOWJhYTg1YWVlZmQ0ZTY2MTBiMzUifQ"
         }
       ]
     },
     {
-      "id": "claim_677ca2fd75d84274ab065a7e7c045ef0",
-      "statement": "For Florida HO 01 09 2023-07, the contract form states 10 days for nonpayment cancellation, 45 days for another permitted cancellation, and 135 days for nonrenewal; separately, OIR-2023-04 requires at least 120 days and specific roof-related content for a roof-age or roof-condition nonrenewal, so the applicable policy edition, action type, and regulatory requirement must be checked rather than merged into one number.",
+      "id": "claim_f431ddb1e6a64690b77e837ed8f62e10",
+      "statement": "New York DFS-2016-02 requires at least 60 days' notice for nonrenewal, 20 days for cancellation other than nonpayment, and 15 days for cancellation for nonpayment, with the notice identifying the action, policy, insurer, effective date, and specific reason and retaining delivery evidence.",
       "evidence": [
         {
-          "resource": "repo://bulletins/FL/oir-2023-04-roof-age-nonrenewal.md#L193-L237",
-          "version": "repo-lines-v1:sha256:d9a325e6ec8cb191b6252786fcc7eb924dfe7fe64dfa1fe5e9f88e4e162d29cb:eyJzZWxlY3RlZExpbmVDb3VudCI6NDUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImUzNTZjNzM5YzA5ZmMxNjA1OTcwZGFkNmMxNzhlMTliNzIxNDM0MmFiNWVkMzcyYzM2ZmVkMjY2ZjhiNTJiNWMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjRiMzkyYjdiN2EwZjVjNWE0YWZhMDkyOWQ1ZDczOGM2OGZlNmQ2NWM5MjhkZGNmYTRiZWQ0ZTYxZTUwNzk1ZWYiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6Ijk3MmZmODZiN2QwN2M3MmNlZjVhYTZiNDE2YjVjNDRiNjliYzZjNzhjNTVhOTY1OGE4Yjk0YTAwOTBmYmNiMzkiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImQ5YjU5ZWJjNGE0ZThkZjBhYzAzOGJkZGQ4NmJkOTFiZjcxOWVmNzYwZDBmNGJmYWYwNGQ0MjhlYmY0OTdkZTUifQ"
-        },
-        {
-          "resource": "repo://forms/HO/FL/HO-01-09/2023-07.md#L285-L297",
-          "version": "repo-lines-v1:sha256:32e16a59f958b92b7ad45e6bfd1b2f7e483f69d677c22c0ddaeb4a3a8a0af467:eyJzZWxlY3RlZExpbmVDb3VudCI6MTMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijc5NzJjZDRkNWIxMzlhOTYwYWMyZDRjZDJmM2Y4MzA3YzAyYzNkMTA5MWRlYjRjYmYxMDYxMmRiZjc2ZTBkNGYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjA1YWUwYmM0MWRlYmFhNWJkYWFjOTk4OTIwZjUyY2YwNWQ5ZGM0Njg2NzU0ODU3OWM0MjVlOTIwMjk2MmUxYTQiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImRkYzRkMmQwNzMyYmY5YzNlM2YxMzFkMGI3ZmFlZDg2ODZjOWYxMmJlMzI2N2NlOWM5MDZlYzIyMjU1ZDVlNDkiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjgyMmI1OWFiOTQyNzE3MjZlOTgwNDE4NmZmYTA3MDI5MDBhZmEwZTI2MjRkMjg1NDNhZjExZjMyZjI1YzU4YzUifQ"
+          "resource": "repo://bulletins/NY/dfs-2016-02-nonrenewal.md#L165-L203",
+          "version": "repo-lines-v1:sha256:9e1e7486670799c5252c8c0251b76ca3001806160778cfd5f6dd0f6418691f17:eyJzZWxlY3RlZExpbmVDb3VudCI6MzksImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjZkZTViMjkxZWY1ZGVmOThlZmU2NWIxYzg0ZmU2NjJkYTEwZTg2ZjZhMjJmNzU0MWFiMTQ0NDJjM2YxZDRkZjQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQ5NjQ5YWZhMzQ1MzZkMzczODFhZjdjMzNlN2VkOWM3OGM0MGNlMGY3MGU1NGZmNTA1YjdiMGViOGIyOGUzNTMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImI2YzE3NTdmZmNjNjIwNWM4YThiMTgyNDQ1ZTFkOGMwYmRmNzVjNmJkZjMzM2UyNjkxZTk5OTg3MjlkMzZhZTAiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjYzMWFkYjM4MmI4ZjI0ZWRhNjcyMzc1MGI3Y2FlY2M2YTlkZDdmOTdhYmM2OTVlMjZlYjQ5YTdkY2NlMmU1M2EifQ"
         }
       ]
     },
     {
-      "id": "claim_158fd422fcc244529081df1b2a0f9b30",
-      "statement": "Renewal and adverse-action files must retain the material facts and sources, loss and repair evidence, inspection review, referral and approval record, action classification, policy status, applicable jurisdiction and policy edition, timing analysis, notice version and content, delivery evidence, corrections, and final policy status.",
+      "id": "claim_b18e55fbef9d4d37a72f1b40cb44e445",
+      "statement": "The New York HO-01-31 policy form distinguishes cancellation as termination before expiration from nonrenewal at expiration, and states separate 15-day nonpayment, 20-day other-cancellation, and 60-day nonrenewal notice periods.",
       "evidence": [
         {
-          "resource": "repo://manuals/underwriting/manual.md#L8991-L9127",
-          "version": "repo-lines-v1:sha256:f9660ae9d36c34b27b0a2ee3fba0c1ea3dfd3dd76ca97f3720e992c43ed095b3:eyJzZWxlY3RlZExpbmVDb3VudCI6MTM3LCJmaXJzdFNlbGVjdGVkTGluZUhhc2giOiIxNzM3NWMwNzEzMTlmOWZlNGRjNWIxNmRiYzg0NGQzM2JjYWQzNWRiZWI0MGMwNDZiMzQ2ZjBiOGIyNGRmMGY3IiwibGFzdFNlbGVjdGVkTGluZUhhc2giOiIzNzg5ODA4MmJlMWEyMzNlMWM0NzZkMjYyYzU5ZTJhZjliMGRmY2E4Y2NiOTMzNTgwMGVjMGFkOTI0MmQ4YjBlIiwicHJlY2VkaW5nQ29udGV4dExpbmVDb3VudCI6MywicHJlY2VkaW5nQ29udGV4dEhhc2giOiIyNDk5ODY5MzA2MWJmNTc3ZWIwODY2Zjg2OWUwYzM0Mjc5ZTQ2MjUzNDhlNDM4MTIyYmVjMjllNmJjZThjYThiIiwiZm9sbG93aW5nQ29udGV4dExpbmVDb3VudCI6MywiZm9sbG93aW5nQ29udGV4dEhhc2giOiIxOGZmNjkzYzk2NWIyNGU2ODNhYjc0NmM5ZDM0YzBjYTgxMTIxY2ViMTU2NmY3ZDY1ODBiZjdiNmQ0MzVmYjIxIn0"
+          "resource": "repo://forms/HO/NY/HO-01-31/2016-04.md#L329-L375",
+          "version": "repo-lines-v1:sha256:3c7554baf41e1ec8de3475babd51f575484b68ef8b67aa34b7b4dfadd5e8218c:eyJzZWxlY3RlZExpbmVDb3VudCI6NDcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijc5NzJjZDRkNWIxMzlhOTYwYWMyZDRjZDJmM2Y4MzA3YzAyYzNkMTA5MWRlYjRjYmYxMDYxMmRiZjc2ZTBkNGYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjhiZGQyNzg0NTFlNGI4OGVlYTdkODNjM2YyODUxY2MxNWQ2MWZlMzM2ZTQ2MDUxYTQ4ZDNjMGUyZDM5OGIwMGMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImEwMjY2ODZlMTc5OGE0YjU5ZWE5YTMzNTQyMmJhNGQ0YTYyMzcyMjFhYmQ0NTBhYjM2NDZjNjdkM2NkYzEyY2EiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjA3MDkzODA3MWE1Nzg5OTliMWVkZWE3MmE4NWJlMWYyMDYxMzdiNjE0ODU2MGZkYjVhMTM1NTE2ZGU2ZjVkMTgifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_88fcbd328e0344ca9e01a29fa375340b",
+      "statement": "New York DFS-2016-02 requires claims information used for cancellation or nonrenewal to be relevant and accurate, distinguishes claims from inquiries that did not become claims, and requires a specific claims-related reason in the notice.",
+      "evidence": [
+        {
+          "resource": "repo://bulletins/NY/dfs-2016-02-nonrenewal.md#L239-L263",
+          "version": "repo-lines-v1:sha256:658da483eed53bab37d84cf9203d379658362c923ecbb8210d522befa6b494f2:eyJzZWxlY3RlZExpbmVDb3VudCI6MjUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImE1ZjBiZDY5YjNkNmNiNWViNWUyMjkxYTU4OTU5YTgxYjFhODA1MmIwY2EwNjc4NmFmMTI1YzI3NGQ2NWEyOTgiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjU1MDMyY2MyZTFjZGE4ZDY0NTdhMzM4OWNlNjU4ZTRjOGIzZTQ3YmRmMWI5ZTJkMjdkNDViMDdiMzQzMzE5NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImE3N2IzYmE4OWIwYzk2MWU2ZmU4NDc1MzEyYTk0YTc0ODczZjg1MDc0NTg3NTI4YmYyYTgxYWMyN2JlZGVmODgiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjU3ZGZlNDFiMDBlOGJhYWFiNDI4YmM1NGExZjFkOGFiMzcwOWFkNTE1NTk2Zjc5NzYwMzBlY2QzZjI0NTFlMGEifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_058ab1d33b884077accce3b5bba59c16",
+      "statement": "The New York homeowners appetite guidance requires roof-condition requirements to be applied consistently to renewals and new business, allows reliance on reliable evidence that a roof is sound and a prior concern resolved, and separates roof eligibility from valuation or loss-settlement treatment.",
+      "evidence": [
+        {
+          "resource": "repo://guidelines/appetite/ny-homeowners.md#L523-L559",
+          "version": "repo-lines-v1:sha256:d70fba177c125a6bc84e3f3f0514c6825e1f57e3ba5c8d95b5f8256b23b7b34f:eyJzZWxlY3RlZExpbmVDb3VudCI6MzcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjZjYzBmZTYwNGUzNTE5YWQ2MWM5YWJhMDg2ZjBmYzc2YjU2OTEyNTY1OGFiZWJjY2MwNzFjYjAyZmVhZmYyODAiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjVjMjE1NTlmYjNhZTQ5ZGU0ZWE0OGI1M2RmOGZhOGJlZTExOThmMWE0NTBjNzMwZTgyNGY0Yzc1MTg0YWRmMzgiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjZmZmMzMWVlZmM4OTAwYTFkMTZjYmNlMjI5ZjNlNDdhMzE5OGVlNmQ1NjdlZWJjMmJjZGE0MTAzYjI1MjljOTAiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImU5MDIyMDFjYWExZGU3NzNhMjJmZmE1ODVkYTVjZGNhN2U1ZDdmY2JmZTgzMDJkMjcwZDg4Y2Q1NjVhZWZlNTkifQ"
         },
         {
-          "resource": "repo://manuals/underwriting/manual.md#L9491-L9495",
-          "version": "repo-lines-v1:sha256:acf11fa5d9c522bdd9a8949d556be17cdea4e1b3508589688b2f965f4c47e0cb:eyJzZWxlY3RlZExpbmVDb3VudCI6NSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiOThlMjdjODk4MjljOTEzMzRhZjUxNWI0NWZjNThlOTZhODA4ODMzZjYwNWQ1NzViZjA3NWE5OWI2MGQ5YWNjOCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNjc5ZDIzYmQ0ZDUyM2E2MDNlY2ZkNmM3YzZjMjllYWNlMWZlYzZlYTU1OGQ2MGVmODdlMTZmYzAxNGU1YzA0NCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNTA5NmU0OTVjZDk2OWM2ZTQ4MDlhOWQ2YjQyNTRlNjEzZDZjY2YwMjI4ZDUyNmE4MjdkODZlMjgxYzUyZThmNiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNzJiNmVkNTIwNzJiOGVkZjk0ZmEwYzgwZjQ1M2ZhY2FmZDdmZDMzODhhNWU1NjYwZjZiODRhYmE0M2QwNGQ1MCJ9"
-        },
-        {
-          "resource": "repo://manuals/underwriting/manual.md#L9727-L9743",
-          "version": "repo-lines-v1:sha256:14437ef31d14caa9bce8e877cc55ccb970b50fc6f43081f21e44d8df6434dbe5:eyJzZWxlY3RlZExpbmVDb3VudCI6MTcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImNmNTNhNzRlNGI5N2RhY2ViNzgwMTkyZTk1NDI4YTU1ZWQxMzZjMGM4ODBjNmFjZjI0NDY1NTk2MDg5ZTc2YzMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjgzZDMyNWEzMTZmMTVmYThiZmE0NGNkMzgwNTU5MmQwOGFlNTI3NjM3ZGJmYTEyOTY3MmJiZGY1NGFlODZlMGMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjljZjgxNDgxZjdkZmZhMWJmNGJiYmNlNjhjOTljZmFiZTFkY2ZjNjE2NmI3Njc5NzdiNjlkMzJkMTM5OWRjOTUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjI5ODVkNzUxMDBmMzQzNjQxNzAyMjgwYTMyOWY4ZWE3ZWU1YzNlNjA3Y2FmMGI1MTlhZDQ5ODBjZWUyNmNlNDMifQ"
+          "resource": "repo://guidelines/appetite/ny-homeowners.md#L581-L591",
+          "version": "repo-lines-v1:sha256:717fdfed87dd1c6224b75262d43d2609a5ff36e8a2956983a965639cc7669689:eyJzZWxlY3RlZExpbmVDb3VudCI6MTEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjYzOWVlZDNlOWI1ODJjOTBkOGJiMGFiZjE3MzkxNjU5ZWYxODE4YzdiMzg1MjQyODcwMzRkYWEwYTU1OTJhMjMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQ1ZWM1ZDk5OWUzYjRlMjJiNThiODMzZDMxZGFjYTdkZTY3YWMzMWU0ODEzZTg5NTVjOGMxMDI0MTVmZGE0NDEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImU2MTZjNDcyZWFhZWE2MWQyYWY5NTFhZGY5N2E3ZWU1ZjA4OTA4ZDUxN2JmN2YzZjc5MzEyZjMzMmM3MzNlODAiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjRlMzFkNDk1MDU2YThlZTk4ZWY0OWE3MjI2MDRjMTE5YjU4YTdjMGU4NjhiMmVhM2U2YmM4MTBmYjk3YjM1OTgifQ"
         }
       ]
     }
   ],
   "verification": {
-    "by": "openwiki/0.5.2",
-    "at": "2026-09-18T05:47:51.376Z"
+    "by": "openwiki/0.10.0",
+    "at": "2026-12-18T21:12:23.571Z"
   }
 }

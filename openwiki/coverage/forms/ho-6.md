@@ -1,8 +1,11 @@
 ---
 type: coverage
-title: HO-6 Form Editions
-description: Edition-aware reference for condominium unit-owner coverage under HO-6 2014-04 and 2023-02. Compares building, other-structures, personal-property, loss-of-use, assessment, liability, and endorsement treatment, with attachment and claim-reading boundaries.
-tags: [HO-6, unit-owners, condominium, Coverage-A, loss-assessment, water-backup, rental, liability]
+title: HO-6 Form Line
+description: Compare the HO-6 unit-owners form editions 2014-04 and 2023-02, including unit-owner building property, personal property, loss assessment, liability, conditions, and the 2023-02 filing memorandum. Use the policy edition, declarations, attached endorsements, governing documents, and applicable law together when analyzing a condominium loss.
+tags: [HO-6, condominium, unit-owner, property-coverage, loss-assessment, personal-liability]
+verified:
+  - by: openwiki/0.10.0
+    at: 2026-12-18T21:12:23.571Z
 sources:
   - id: openwiki-source-e5342e2c1fb1ab6c2adceea1
     resource: repo://forms/HO/MS/HO-04-35/2014-04.md
@@ -10,136 +13,134 @@ sources:
     resource: repo://forms/HO/MS/HO-04-35/2023-02.md
   - id: openwiki-source-57869e6df01fc9fc3871c8c7
     resource: repo://forms/HO/MS/HO-04-91/2019-03.md
-  - id: openwiki-source-b238688fb17199907b043689
-    resource: repo://forms/HO/MS/HO-17-32/2014-04.md
-  - id: openwiki-source-71f6df3317c43ef42aff05fc
-    resource: repo://forms/HO/MS/HO-17-33/2014-04.md
   - id: openwiki-source-f3cb52e7b5948c2336ee1642
     resource: repo://forms/HO/MS/HO-6/2014-04.md
   - id: openwiki-source-9a3362ddf208da1fe1570617
     resource: repo://forms/HO/MS/HO-6/2023-02.md
   - id: openwiki-source-a2e29346a4e06351234756af
     resource: repo://memoranda/HO-6-2023-02.md
-  - id: openwiki-source-2cf1b29512817bd0bdda6254
-    resource: repo://training/condo-master-policy-gap.md
-generated: { by: "openwiki/0.5.2", at: "2026-09-19T07:29:25.602Z" }
-verified:
-  - by: openwiki/0.5.2
-    at: 2026-09-19T07:29:25.602Z
+generated: { by: "openwiki/0.10.0", at: "2026-12-18T21:12:23.571Z" }
 ---
+# HO-6 Form Line
 
-# HO-6 Form Editions
+## Scope and applicability
 
-## Scope and edition status
+An HO-6 is the unit-owner form. It is not a substitute for the condominium association's master policy, and the master policy is not a substitute for the unit owner's HO-6. The policy edition, declarations, attached endorsements, governing documents, and applicable law must be read together for the particular policy and loss.
 
-This page describes the repository's HO-6 unit-owner forms, not an HO-3 position generalized to condominium ownership. The **2014-04** form is effective April 1, 2014 and remains applicable to policies written under that edition. The **2023-02** form is effective February 1, 2023 and supersedes 2014-04 for policies effective on or after that date. The declarations, issued policy, applicable state material, and attached endorsements determine what governs a particular claim. ([2014-04 header](repo://forms/HO/MS/HO-6/2014-04.md#L2-L9); [2023-02 header](repo://forms/HO/MS/HO-6/2023-02.md#L2-L8))
+This page compares:
+
+- [HO-6 2014-04](../../../forms/HO/MS/HO-6/2014-04.md), effective 2014-04-01; and
+- [HO-6 2023-02](../../../forms/HO/MS/HO-6/2023-02.md), effective 2023-02-01.
+
+The 2014-04 form identifies the 2023-02 form as superseding it for policies effective on or after 2023-02-01, while preserving the 2014-04 wording for policies written under that edition. Do not select an edition from the date of loss alone: confirm the policy term, declarations, and attached forms. An endorsement attached to the policy can modify the base form; for example, compare [HO 04 35 2014-04](../../../forms/HO/MS/HO-04-35/2014-04.md) with [HO 04 35 2023-02](../../../forms/HO/MS/HO-04-35/2023-02.md).
+
+> **Contract boundary.** The HO-6 form and attached endorsements are the contractual coverage sources discussed here. The [condominium master-policy training module](../../../training/condo-master-policy-gap.md) is educational guidance, not a policy, endorsement, declaration, or association governing instrument. Association practice likewise does not enlarge the HO-6. Use the master policy and governing documents to establish ownership, responsibility, an assessment, or another fact to which the HO-6 wording refers; then apply the HO-6, its declarations and endorsements, and applicable law.
+
+## The allocation question
+
+The practical question is not simply “inside or outside the unit?” It is: **what property or obligation is involved, who owns it or is responsible for it, what caused the loss, and which policy provision responds?** The form's Coverage A grant is aimed at building property the unit owner owns or is legally responsible for. The 2023 form expressly includes attached fixtures and permanently installed building components and ties responsibility to governing documents or applicable law. The 2014 form similarly covers additions, alterations, fixtures, improvements, and betterments when the unit owner owns them or is required to insure them.
 
 ```mermaid
 flowchart TD
-  Start["Identify the policy edition"] --> Cutoff{"Effective on or after 2023-02-01"}
-  Cutoff -->|"No"| OldBase["Apply HO-6 2014-04"]
-  Cutoff -->|"Yes"| NewBase["Apply HO-6 2023-02"]
-  OldBase --> Attach14["Verify the attached endorsements"]
-  NewBase --> Attach23["Verify the attached endorsements"]
-  Attach14 --> Apply["Apply each endorsement within its stated scope"]
-  Attach23 --> Apply
-  Apply --> Resolve["Resolve coverage, limits, exclusions, and duties"]
+  start["Identify the damaged property or obligation"] --> unit["Unit-owner property or unit-owner responsibility"]
+  start --> collective["Association collective property or association responsibility"]
+  unit --> property["Apply HO-6 Section I property coverage"]
+  collective --> master["Check association responsibility and master-policy response"]
+  master --> assessment["Association charges an enforceable assessment"]
+  assessment --> lossassess["Apply HO-6 loss-assessment coverage and any attached HO 04 35"]
+  property --> cause["Apply covered-cause, exclusion, limit, deductible, and condition rules"]
+  lossassess --> cause
 ```
 
-*Caption: Select the governing HO-6 edition first; then verify the endorsements actually attached to that policy and apply their wording only within their stated scope.*
+*This diagram summarizes the allocation questions that the HO-6 and loss-assessment wording require; it does not turn association practice or the training module into contractual coverage.*
 
-An endorsement should not be applied merely because a base form mentions its subject. HO 04 35 expressly applies only while attached and controls when it conflicts with policy language. HO 04 91 has its own scope, exclusions, limit, and deductible provisions and applies only while it is in effect; confirm that it is part of the issued policy before using it. ([HO 04 35 2014-04 preamble](repo://forms/HO/MS/HO-04-35/2014-04.md#L13-L33); [HO 04 35 2023-02 preamble](repo://forms/HO/MS/HO-04-35/2023-02.md#L14-L35); [HO 04 91 preamble](repo://forms/HO/MS/HO-04-91/2019-03.md#L13-L39))
+A master policy may respond to association property while the unit owner's HO-6 responds to the unit owner's covered interest, improvements, personal property, loss of use, or liability. A unit owner should not assume that an association repair obligation automatically creates HO-6 coverage, or that a master-policy payment eliminates an HO-6 claim. Conversely, an HO-6 claim for unit-owner property does not establish that the association must repair common or collective property.
 
-## Coverage map
+## Edition comparison at a glance
 
-| Layer | 2014-04 | 2023-02 | Unit-owner reading |
+| Topic | 2014-04 | 2023-02 | Practical reading |
 |---|---|---|---|
-| Coverage A | Dwelling and unit building property | Dwelling and unit building property | The unit owner's ownership interest or contractual/legal repair responsibility, not automatically the association's entire building. |
-| Coverage B | Other Structures | Other Structures | Separate structures at the residence premises, subject to edition-specific ownership, attachment, and use rules. |
-| Coverage C | Personal Property | Personal Property | Insured-owned or insured-used contents, generally worldwide, subject to special limits. |
-| Coverage D | Loss of Use | Loss of Use | Additional living expense, fair rental value, and qualifying civil-authority loss of use after a covered loss. |
-| Section I Coverage E | Additional Coverages | Additional Coverages | Property-side benefits and sublimits, including loss assessment and landlord's furnishings. |
-| Section II Coverage E | Personal Liability | Personal Liability | Damages for covered bodily injury or property damage caused by an occurrence, with a defense for a covered suit. |
-| Section II Coverage F | Medical Payments to Others | Medical Payments to Others | No-fault medical expenses for qualifying third-party injury. |
+| Coverage A | The form describes the unit-owner portion of the dwelling and states a $5,000 maximum in the base wording. | The form states a default $10,000 Coverage A limit, subject to the declarations or endorsement, and expressly describes building property owned or legally responsible for by the unit owner. | The declarations and endorsements control the available limit; the property-responsibility question remains essential. |
+| Coverage A replacement-cost threshold | 80% insured-to-value threshold. | 80% insured-to-value threshold. | The threshold affects settlement; it does not increase the Coverage A limit. |
+| Coverage C | Personal property owned or used by the insured is covered while anywhere in the world, subject to the form's terms and special limits. | The form keeps broad personal-property coverage but reorganizes and clarifies location, ownership, temporary storage, household use, and scheduled-property provisions. | Classify permanently installed items as building property where the wording applies; do not classify an item solely by where it was found. |
+| Built-in loss assessment | Additional Coverage E.81-E.84 provides a $1,000 maximum for a qualifying covered assessment and addresses an assessment for collectively owned property. | Additional Coverage E.44-E.46 provides a $2,000 maximum, requires a legally made assessment arising from covered loss, and expressly addresses an association deductible allocated under governing documents. | This is the base-form coverage. An attached HO 04 35 may provide different or additional terms. |
+| Loss of use | Coverage D is 50% of Coverage A and addresses increased living expense and fair rental value after a covered loss. | Coverage D continues the 50% relationship and more specifically describes uninhabitability, records, lodging, meals, moving, storage, and return expenses. | Loss of use is not payment for repairing association property. |
+| Personal liability | Coverage E pays damages for which an insured is legally liable because of bodily injury or property damage caused by an occurrence and provides a defense for a covered suit. | Coverage E retains that grant and adds an express statement that the defense ends when the applicable liability limit is exhausted. | Analyze the occurrence, legal liability, exclusions, limits, and defense conditions separately from property coverage. |
 
-The labels matter: Section I Coverage E is **Additional Coverages**, while Section II Coverage E is **Personal Liability** and Section II Coverage F is **Medical Payments to Others**. Both editions contain these layers, but their operative wording and limits differ. ([2014-04 Coverages A-D](repo://forms/HO/MS/HO-6/2014-04.md#L121-L249); [2014-04 Section II E-F](repo://forms/HO/MS/HO-6/2014-04.md#L1189-L1259); [2023-02 Coverages A-D](repo://forms/HO/MS/HO-6/2023-02.md#L78-L204); [2023-02 Section II E-F](repo://forms/HO/MS/HO-6/2023-02.md#L1016-L1078))
+The comparison above is a reading aid, not a schedule of insurance. For a claim, use the applicable form's exact wording and the declarations. The 2023-02 memorandum identifies the revised $2,000 loss-assessment limit and explains that the revision clarifies the limit; it also describes reorganized and clarified Section I wording rather than creating coverage independent of the form.
 
-## Property coverages A-D
+## Section I: unit-owner property and loss of use
 
-### Coverage A — the unit-owner building-property layer
+### Coverage A — building property
 
-Under 2014-04, Coverage A covers the unit-owner's dwelling interest, alterations, appliances, fixtures, improvements, interior walls, ceilings, floors, cabinets, built-in equipment, building systems, materials, and certain connected or commonly relevant property when the insured owns it or is responsible to insure it. The form states a default **$5,000** limit and an 80% insured-to-value threshold for replacement-cost settlement. The threshold applies only when the damaged property is repaired or replaced as required by the policy and does not change the amount of insurance provided. ([2014-04 A.1-A.9](repo://forms/HO/MS/HO-6/2014-04.md#L121-L143); [2014-04 A.20-A.32](repo://forms/HO/MS/HO-6/2014-04.md#L159-L185))
+Both editions center Coverage A on the part of the dwelling that the unit owner owns or is required to insure, including qualifying fixtures, improvements, and permanently installed components. The 2014 form states that the Coverage A limit applies to the portion the unit owner owns or is responsible to insure and does not insure property belonging solely to the condominium association. The 2023 form says the same allocation more directly: the unit owner must own the property or be legally responsible for it, and property placed solely under association responsibility is outside that Coverage A provision.
 
-Under 2023-02, Coverage A applies to building property owned by or legally the responsibility of the unit owner, including attached fixtures and permanently installed components, improvements, attached additions, building systems, and repair materials. Its default limit is **$10,000** and its insured-to-value threshold is 80%. The form excludes detached structures from Coverage A and does not cover association-responsibility property unless the governing documents, an agreement, or applicable law makes the insured responsible for its repair or replacement. ([2023-02 A.1-A.27](repo://forms/HO/MS/HO-6/2023-02.md#L78-L132))
+That allocation is why a claim file should identify the damaged component rather than merely label it “interior damage.” Ask for the relevant declaration or governing-document provision, the master-policy position, and evidence of ownership or responsibility. A cabinet, flooring, wall covering, plumbing component, appliance, or betterment may require a different analysis depending on whether it is permanently installed, owned by the unit owner, or assigned to the association for insurance or repair.
 
-**Do not treat Coverage A as condominium master-policy coverage.** In both editions, the relevant boundary is the unit owner's ownership interest or contractual/legal responsibility. The 2014-04 form says its limit is intended for the portion of the dwelling the insured owns or is responsible to insure and does not insure property belonging solely to the association. The 2023-02 form likewise places association-responsibility property outside the unit owner's Coverage A unless an agreement or governing obligation makes the insured responsible. A master policy may insure association or collective property, but the HO-6 base form does not automatically insure the association's entire building. ([2014-04 A.2-A.5](repo://forms/HO/MS/HO-6/2014-04.md#L125-L135); [2023-02 A.1-A.17](repo://forms/HO/MS/HO-6/2023-02.md#L80-L112); [condominium master-policy boundary](repo://training/condo-master-policy-gap.md#L15-L25))
+The 2014 base form states a $5,000 Coverage A maximum and an 80% insured-to-value threshold. The 2023 base form states a default $10,000 limit, subject to the declarations or an endorsement, and retains an 80% threshold. Neither statement overrides the declarations or supplies a limit when the property is not within the coverage grant. Both forms exclude or limit ordinary deterioration, faulty work, gradual conditions, and other causes according to their edition-specific wording.
 
 ### Coverage B — other structures
 
-Coverage B is separate from the unit-building layer. Under 2014-04, it covers other structures at the residence premises that are set apart from the dwelling by clear space, or connected only by a fence, utility line, or similar connection, when used for a purpose related to residential use. It separately addresses structures under construction, materials and supplies, temporary removal, private garages, storage, recreation, and certain structures rented with the dwelling, while excluding land and business or other nonresidential uses. Under 2023-02, it uses the same set-apart or limited-connection concept and residential-use boundary, and expressly excludes structures rented or held for rental to another person and structures used for business. Attached structures are not Other Structures under the stated Coverage B boundary. ([2014-04 B.1-B.11](repo://forms/HO/MS/HO-6/2014-04.md#L187-L209); [2014-04 B.12-B.20](repo://forms/HO/MS/HO-6/2014-04.md#L211-L227); [2023-02 B.1-B.9](repo://forms/HO/MS/HO-6/2023-02.md#L134-L152); [2023-02 B.27-B.30](repo://forms/HO/MS/HO-6/2023-02.md#L188-L194))
+Coverage B is not a general grant for condominium common elements. It addresses qualifying other structures on the residence premises. The 2014 form describes detached or separated structures used in connection with the residence; the 2023 form likewise describes Other Structures and numerous qualifying residential structures. A common area, association-owned structure, or property assigned solely to the association does not become the unit owner's Coverage B merely because the unit owner can access it.
 
 ### Coverage C — personal property
 
-Both editions provide worldwide Coverage C treatment for personal property owned or used by an insured, with separate rules for property at the residence premises, temporarily away, in the care of the insured, or belonging to guests and others. Coverage C remains distinct from Coverage A: building components and permanently attached items are not personal property merely because they are inside the unit. ([2014-04 C.1-C.10](repo://forms/HO/MS/HO-6/2014-04.md#L253-L273); [2023-02 C.1-C.10](repo://forms/HO/MS/HO-6/2023-02.md#L196-L216))
+Coverage C protects personal property, subject to the edition's definitions, location rules, exclusions, special limits, and valuation provisions. The 2014 form begins with personal property owned or used by the insured anywhere in the world and separately addresses property at the residence premises, property belonging to others, temporary removal, improvements and betterments, and household furnishings. The 2023 form retains broad personal-property coverage but presents more location- and ownership-specific entries, including property at the residence premises, insured locations, storage, temporary residences, household members, and scheduled property.
 
-The 2023-02 special limits are generally higher than 2014-04: money is **$250** versus **$200**; theft of jewelry is **$2,000** versus **$1,500**; theft of firearms is **$2,500** versus **$2,000**; watercraft is **$1,500** versus **$1,000**; business property at the residence premises is **$3,000** versus **$2,500**; and electronic apparatus in a motor vehicle is **$1,500** versus **$1,000**. The silverware limit remains **$2,500** in both editions. These are limits within Coverage C, not automatic additions to it. ([2014-04 C.11-C.18](repo://forms/HO/MS/HO-6/2014-04.md#L273-L289); [2023-02 C.49-C.56](repo://forms/HO/MS/HO-6/2023-02.md#L294-L310))
+Several 2023 special limits differ from the 2014 wording. The 2014 form states, among other limits, $200 for money and precious metals, $1,500 for theft of jewelry, $2,000 for theft of firearms, $1,000 for watercraft and trailers, $2,500 for business property at the residence premises, and $1,000 for electronic apparatus in a motor vehicle. The 2023 form states $250, $2,000, $2,500, $1,500, $3,000, and $1,500 respectively. The 2023 memorandum records these revisions and explains that the revised wording identifies the applicable limit. These are special limits within otherwise covered categories; they do not create coverage for excluded property or excluded causes of loss.
 
 ### Coverage D — loss of use
 
-Both editions set Coverage D at **50% of the Coverage A limit**. It addresses necessary increased living expenses, fair rental value for a rented or held-for-rental portion made unfit by a covered loss, and qualifying civil-authority loss of use. The insured must support expenses or rental value and avoid unnecessary or excessive costs. ([2014-04 D.1-D.18](repo://forms/HO/MS/HO-6/2014-04.md#L371-L405); [2023-02 D.1-D.14](repo://forms/HO/MS/HO-6/2023-02.md#L314-L342))
+Coverage D is for the unit owner's loss of use, not for the association's building repair bill. Both editions use a 50% relationship to Coverage A. The trigger is a covered loss that makes the residence premises unfit or uninhabitable under the applicable wording. The 2023 form gives more detailed entries for increased living expenses, temporary lodging, meals and services, moving and storage, return expenses, and fair rental value. Keep those expense questions separate from Coverage A building damage and from an association assessment.
 
-The 2023-02 wording expressly requires notice when the premises becomes uninhabitable and again when it becomes habitable, limits payment after access is restored, and requires reasonable efforts concerning an existing rental arrangement. It also requires records and cooperation in determining whether the premises can be occupied. The 2014-04 form similarly limits payment to the period the covered loss makes the premises unfit and excludes duplicated, avoidable, voluntary, or unnecessarily delayed expenses. ([2023-02 D.10-D.24](repo://forms/HO/MS/HO-6/2023-02.md#L332-L362); [2014-04 D.5-D.30](repo://forms/HO/MS/HO-6/2014-04.md#L381-L431))
+## Loss assessment: base form versus attached endorsement
 
-## Perils, exclusions, settlement, and claim conditions
+The built-in provision changed between editions:
 
-The 2014-04 form's property-peril section lists named property perils including fire, lightning, windstorm or hail, explosion, riot, aircraft, vehicles, smoke, vandalism or malicious mischief, theft, falling objects, weight of ice/snow/sleet, accidental water or steam discharge, freezing, electrical current, and volcanic eruption. It separately excludes flood, surface water, subsurface water, sewer or drain backup, sump overflow, earth movement, gradual seepage, defective conditions, pollutants, intentional loss, and other listed causes. The 2023-02 form likewise requires direct physical loss caused by a covered named peril, while retaining exclusions for flood, surface water, groundwater, gradual leakage, and sewer, drain, sump, or related-equipment backup unless an applicable endorsement provides otherwise. ([2014-04 P.1-P.54](repo://forms/HO/MS/HO-6/2014-04.md#L579-L687); [2023-02 P.1-P.70](repo://forms/HO/MS/HO-6/2023-02.md#L514-L654); [2023-02 X.1-X.12](repo://forms/HO/MS/HO-6/2023-02.md#L656-L745))
+- **2014-04 base form:** Additional Coverage E.81-E.84 addresses an assessment charged by a condominium or other property-owners association because of covered loss to collectively owned property, excludes maintenance, construction, and improvement assessments, and states a $1,000 maximum in addition to the applicable limit of insurance.
+- **2023-02 base form:** Additional Coverage E.44-E.46 addresses a legally made assessment for covered loss to property owned collectively by unit owners, states a $2,000 maximum, and expressly covers an association deductible when the deductible is allocated to the unit owner under governing documents. It still excludes an assessment for maintenance, repair, or replacement not caused by covered loss.
 
-Both editions make post-loss conduct material: prompt notice, protection from further damage, preservation and inspection of damaged property, records, cooperation, proof of loss when requested, and preservation of recovery rights. Both state a **$500 minimum Section I deductible**, require a signed sworn proof of loss within **60 days after request**, and provide payment within **60 days after agreement** on the covered loss. Appraisal addresses disagreement about the amount of loss; it does not decide whether a policy or endorsement creates coverage. ([2014-04 deductible and conditions](repo://forms/HO/MS/HO-6/2014-04.md#L903-L929); [2014-04 proof, payment, and appraisal](repo://forms/HO/MS/HO-6/2014-04.md#L963-L1061); [2023-02 deductible and conditions](repo://forms/HO/MS/HO-6/2023-02.md#L842-L906); [2023-02 proof, payment, and appraisal](repo://forms/HO/MS/HO-6/2023-02.md#L870-L952))
+The [2023-02 filing memorandum](../../../memoranda/HO-6-2023-02.md) confirms the $2,000 revision and says that the new wording clarifies that an assessment must arise from a covered cause of loss and satisfy applicable conditions. Treat that memorandum as an explanation of the filing, not as an independent grant or limit.
 
-The 2023-02 source contains apparent drafting defects that should not be silently normalized: its vacancy definition repeats the claims-manual phrase, and several provisions repeat words such as “attachedunless.” Apply the filed form as written and escalate an ambiguity rather than importing a correction from the memorandum or training. ([2023-02 DEF.13](repo://forms/HO/MS/HO-6/2023-02.md#L70-L76); [2023-02 Section I exclusions](repo://forms/HO/MS/HO-6/2023-02.md#L656-L664); [memorandum's explanatory rationale](repo://memoranda/HO-6-2023-02.md#L67-L75))
+An attached [HO 04 35 2014-04](../../../forms/HO/MS/HO-04-35/2014-04.md) or [HO 04 35 2023-02](../../../forms/HO/MS/HO-04-35/2023-02.md) must be read with the base form when it is scheduled as attached. The 2014 endorsement says it modifies the policy and controls when it conflicts with a policy provision. The 2023 endorsement defines “Collective Property,” “Master Policy,” “Deductible,” and “Loss Assessment,” and covers an assessment arising from a covered cause of loss, a master-policy deductible, or covered association liability, subject to its own limits, exclusions, and conditions. Do not assume that the base-form $1,000 or $2,000 limit is the endorsement limit, or that an endorsement is attached merely because an association has a master policy.
 
-## Section II: liability and medical payments
+For any assessment, verify at least:
 
-In both editions, Section II Coverage E pays damages for which an insured is legally liable because of bodily injury or property damage caused by an occurrence and provides a defense against a covered suit. The 2014-04 form excludes, among other things, expected or intended injury, business and professional services, motor vehicles, aircraft, watercraft, contractual liability, pollutants, communicable disease, controlled substances, and abuse or sexual misconduct. The 2023-02 form retains the basic grant and defense but organizes a broader, more granular exclusion set, including business and rental activity, property in an insured's care or custody, professional services, communicable disease, abuse, cyber/data-related conduct, and water or animal risks. ([2014-04 E.1-E.23](repo://forms/HO/MS/HO-6/2014-04.md#L1189-L1235); [2023-02 E.1-E.23](repo://forms/HO/MS/HO-6/2023-02.md#L1016-L1062); [2023-02 Section II exclusions](repo://forms/HO/MS/HO-6/2023-02.md#L1120-L1220))
+1. the association's authority under its governing documents;
+2. the property or liability event that caused the assessment;
+3. whether the event and property satisfy the applicable covered-cause requirements;
+4. the amount legally allocated to this unit owner;
+5. whether the assessment is a deductible, ordinary maintenance, improvement, penalty, reserve contribution, or another excluded amount; and
+6. the applicable base-form or attached-endorsement limit, deductible, other insurance, and notice/cooperation conditions.
 
-Coverage F is no-fault medical-payments coverage for qualifying third-party injury. The 2014-04 form covers necessary medical expenses for a person on an insured location with permission and certain off-premises injuries arising from the location, insured activities, a residence employee, or an insured's animal. The 2023-02 form retains those pathways, states a three-year period for incurred medical expenses, and excludes injury to the insured, household residents, residence employees in specified circumstances, and categories such as workers compensation, business, professional services, vehicles, watercraft, aircraft, abuse, and criminal acts. ([2014-04 F.1-F.27](repo://forms/HO/MS/HO-6/2014-04.md#L1257-L1299); [2023-02 F.1-F.27](repo://forms/HO/MS/HO-6/2023-02.md#L1064-L1118))
+## Section II: personal liability and medical payments
 
-## Filing memorandum: useful rationale, not controlling wording
+Both editions' Coverage E grants personal liability coverage for damages for which an insured is legally liable because of bodily injury or property damage caused by an occurrence. Both provide a defense for a covered suit and exclude major exposures such as intentional injury, business activity, motor vehicle, watercraft, aircraft, contractual liability, and damage to property owned or controlled by an insured, subject to their edition-specific exceptions and wording.
 
-The HO-6-2023-02 filing memorandum is explanatory context only. It describes the revision as clarifying covered-property descriptions, loss settlement, post-loss information and cooperation, water-related causes, loss of use, liability, medical payments, and selected limits. It gives rationale for the 2023-02 personal-property special limits, **$2,000** base loss assessment, **15% of Coverage A** ordinance-or-law coverage, and **$3,000** landlord's furnishings. Those explanations help a reviewer locate changes; they do not amend either form, establish endorsement attachment, or decide a claim. The operative form and attached endorsement control. ([memorandum summary](repo://memoranda/HO-6-2023-02.md#L13-L75); [memorandum limit rationale](repo://memoranda/HO-6-2023-02.md#L145-L185); [2023-02 operative additional coverages](repo://forms/HO/MS/HO-6/2023-02.md#L410-L464))
+The 2023 form expressly states that the duty to defend ends when the applicable liability limit is exhausted through judgments or settlements. It also separates the defense, notice, cooperation, voluntary-payment, and other conditions into a more compact Section II presentation. A liability assessment by an association is not automatically a Coverage E claim: first determine whether the assessment is being sought because of covered bodily injury or property damage for which the insured is legally liable, or whether it is an association property assessment governed by the loss-assessment provision or HO 04 35.
 
-## Unit-owner endorsements
+For business or personal-injury edge cases, see [Incidental business and personal injury](../liability/incidental-business-and-personal-injury.md). That related page is a cross-reference, not a replacement for the applicable HO-6 edition and endorsements.
 
-### Loss assessment — HO 04 35
+## Conditions and claim handling
 
-HO 04 35 is attachment-dependent and changes the base loss-assessment treatment. Its 2014-04 edition covers an insured's share of an association assessment arising from covered association property loss or a covered liability claim and sets a maximum of **$10,000**. Its 2023-02 edition covers assessments arising from direct physical loss to collective property, a covered master-policy deductible, or covered association liability and raises the maximum to **$25,000**. The 2023-02 wording requires the assessment to be legally chargeable to the unit owner and limits payment to the covered, properly allocated portion; both editions exclude maintenance, betterment, fines, contractual or speculative obligations, and other stated boundaries. ([HO 04 35 2014-04 coverage](repo://forms/HO/MS/HO-04-35/2014-04.md#L35-L69); [HO 04 35 2014-04 exclusions](repo://forms/HO/MS/HO-04-35/2014-04.md#L101-L121); [HO 04 35 2023-02 coverage](repo://forms/HO/MS/HO-04-35/2023-02.md#L66-L139); [HO 04 35 2023-02 limit and exclusions](repo://forms/HO/MS/HO-04-35/2023-02.md#L283-L350))
+The conditions in both editions make coverage analysis operational as well as substantive. The insured must give prompt notice, protect property from further damage, preserve damaged property and evidence when reasonably possible, provide requested records, cooperate in investigation and defense, and avoid voluntary payment or assumption of an obligation without consent except for permitted protective or emergency measures.
 
-The base 2014-04 form separately provides a **$1,000** loss-assessment additional coverage for covered association property damage, while 2023-02 provides a **$2,000** base provision for covered property damage or association assessment. Those base limits must not be confused with the higher HO 04 35 limit when that endorsement is attached. ([2014-04 E.25-E.31](repo://forms/HO/MS/HO-6/2014-04.md#L483-L495); [2023-02 E.44-E.46](repo://forms/HO/MS/HO-6/2023-02.md#L448-L456))
+The 2014 form states these duties throughout the Coverage A, Coverage C, Coverage E, and Section II provisions. The 2023 form places parallel duties in its property and Section II conditions and specifically addresses records involving a condominium association, property manager, contractor, or governmental authority. Its Section II conditions also state that a failure may support denial when it materially prejudices the insurer's ability to investigate, settle, or defend. The duty to comply does not make an otherwise excluded association loss covered; it determines how a reported claim is investigated and administered.
 
-A loss assessment is not automatically covered because an association issued it or because a master policy had a loss. Review the association's authority, the damaged property, the cause, the allocation to the unit owner, the legal obligation, other insurance, and the attached HO 04 35 wording. ([HO 04 35 2014-04 records and conditions](repo://forms/HO/MS/HO-04-35/2014-04.md#L71-L99); [HO 04 35 2023-02 records and conditions](repo://forms/HO/MS/HO-04-35/2023-02.md#L301-L328); [condominium assessment guidance](repo://training/condo-master-policy-gap.md#L141-L159))
+When an assessment or unit loss is reported, preserve the assessment notice, declaration or governing-document excerpt, master-policy information, invoices, repair scope, photographs, cause-of-loss evidence, and any communications allocating responsibility. Send demands and legal papers promptly. Do not treat an association's decision to repair, charge a deductible, or call an amount an “assessment” as conclusive of the HO-6 response; test it against the form and any attached endorsement.
 
-### Water backup — HO 04 91
+## Water-backup boundary
 
-The 2023-02 base form preserves the sewer, drain, sump, and related-equipment backup exclusion unless an applicable water-backup endorsement provides otherwise. HO 04 91 supplies coverage for direct physical loss to covered building or personal property caused by water backing through a sewer or drain or overflowing or discharging from a sump or related equipment. It covers resulting damage and reasonable water-removal, cleaning, drying, and debris-removal expenses, but not flood, surface water, groundwater, gradual leakage, or repair of the failed sewer or sump system itself. ([2023-02 water exclusion](repo://forms/HO/MS/HO-6/2023-02.md#L656-L666); [HO 04 91 grant and exclusions](repo://forms/HO/MS/HO-04-91/2019-03.md#L41-L111))
+[HO 04 91 2019-03](../../../forms/HO/MS/HO-04-91/2019-03.md) is a separate water-backup endorsement for unit owners, not an edition of the HO-6 base form. Its grant addresses direct physical loss to covered property caused by water backing up through a sewer or drain or overflowing or discharging from a sump, sump pump, or related equipment, subject to the endorsement's limit, exclusions, and conditions. It can therefore matter when a condominium loss involves water, but it does not convert association property into HO-6 property or decide which party must repair a common system.
 
-HO 04 91's limit-of-liability section states a **$7,500** maximum for water-backup and sump-overflow loss. Its deductible section defines a deductible, but the repository text then anomalously states in W.3 that **$750** is the most the insurer will pay rather than unambiguously stating that $750 is the deductible. This is a drafting ambiguity: do not silently rewrite that provision as a $750 deductible; verify the issued policy and escalate the discrepancy while applying the text as written. ([HO 04 91 limit](repo://forms/HO/MS/HO-04-91/2019-03.md#L113-L127); [HO 04 91 deductible section](repo://forms/HO/MS/HO-04-91/2019-03.md#L161-L181))
+For a broader property-coverage map, see [Parts and property coverages](../parts/property-a-d.md), and for an assessment-focused cross-reference see [Loss assessment](../property/loss-assessment.md). For edition-selection context, see [Editions and state attachments](../../policy-assembly/editions-and-state-attachments.md).
 
-### Rental to others — HO 17 32
+## Source map
 
-HO 17 32 is the repository's 2014-04 unit-owner rental endorsement. Its terms apply to a unit that is part of the insured policy and only while the unit is rented to others or held available for rental occupancy. It changes covered-property treatment for tenant-use appliances, furnishings, equipment, improvements, and maintenance property and provides loss-of-rent coverage when a covered loss makes the rental unit unfit. It does not insure a tenant's personal property merely because it is in the unit. ([HO 17 32 scope and conflict rule](repo://forms/HO/MS/HO-17-32/2014-04.md#L13-L39); [HO 17 32 coverage](repo://forms/HO/MS/HO-17-32/2014-04.md#L41-L85))
-
-The endorsement sets a **$5,000** landlord's-furnishings limit, part of Coverage C, and requires evidence that the unit was rented or held available at the time of loss. The 2023-02 base form separately contains **$3,000** landlord's-furnishings coverage and Coverage D fair-rental-value language; do not apply the 2014-04 endorsement's terms to a 2023-02 policy without checking the schedule and actual attached endorsements. ([HO 17 32 limit and proof](repo://forms/HO/MS/HO-17-32/2014-04.md#L139-L159); [2023-02 landlord's furnishings](repo://forms/HO/MS/HO-6/2023-02.md#L458-L466); [2023-02 Coverage D](repo://forms/HO/MS/HO-6/2023-02.md#L316-L334))
-
-### Coverage A special coverage — HO 17 33
-
-HO 17 33 is a 2014-04 endorsement that modifies Coverage A. It covers direct physical loss to Coverage A property on a risk-of-direct-physical-loss basis subject to its exclusions and limitations and sets a **$25,000 Coverage A limit**. It addresses the unit portion, attached fixtures, alterations, appliances, improvements, and repair materials while retaining exclusions for flood, surface water, groundwater, sewer or sump backup, and many other causes. ([HO 17 33 preamble and grant](repo://forms/HO/MS/HO-17-33/2014-04.md#L13-L49); [HO 17 33 water exclusions](repo://forms/HO/MS/HO-17-33/2014-04.md#L51-L65); [HO 17 33 limit](repo://forms/HO/MS/HO-17-33/2014-04.md#L137-L153))
-
-HO 17 33 modifies the 2014-04 Coverage A limit and peril treatment; it does not turn the endorsement into association master-policy coverage and preserves its stated water-backup exclusions. Verify that this specific endorsement is part of the policy and that its line-specific amendment is the one being applied. ([2014-04 Coverage A boundary](repo://forms/HO/MS/HO-6/2014-04.md#L121-L193); [2023-02 Coverage A boundary](repo://forms/HO/MS/HO-6/2023-02.md#L78-L132))
-
-## Practical claim-reading sequence
-
-1. Identify the policy's written edition and use that edition's Coverage A-D, peril, exclusion, condition, settlement, and Section II text.
-2. Separate unit-owner building responsibility under Coverage A from personal property under Coverage C and loss of use under Coverage D. Determine ownership and contractual repair responsibility rather than assuming that the association's master policy or the HO-6 covers every item in the unit.
-3. Identify the direct physical loss or occurrence, location, cause, and named-peril or excluded-cause boundary; do not treat a water event as covered merely because it is sudden.
-4. Check the declarations for limits and deductibles, then check the endorsements actually attached to the policy for a write-back, modified limit, special Coverage A treatment, rental treatment, or loss-assessment treatment.
-5. Apply post-loss duties and the applicable endorsement limit and deductible. Appraisal addresses amount of loss, not whether the policy or an endorsement creates coverage. ([2014-04 post-loss, settlement, and appraisal](repo://forms/HO/MS/HO-6/2014-04.md#L903-L1061); [2023-02 post-loss, settlement, and appraisal](repo://forms/HO/MS/HO-6/2023-02.md#L842-L966); [condominium claim sequence](repo://training/condo-master-policy-gap.md#L559-L577))
+- [HO-6 2014-04](../../../forms/HO/MS/HO-6/2014-04.md)
+- [HO-6 2023-02](../../../forms/HO/MS/HO-6/2023-02.md)
+- [HO 04 35 2014-04 — Loss Assessment Coverage](../../../forms/HO/MS/HO-04-35/2014-04.md)
+- [HO 04 35 2023-02 — Loss Assessment Coverage](../../../forms/HO/MS/HO-04-35/2023-02.md)
+- [HO 04 91 2019-03 — Water Backup](../../../forms/HO/MS/HO-04-91/2019-03.md)
+- [Filing Memorandum — HO-6 2023-02](../../../memoranda/HO-6-2023-02.md)
+- [Condominium master-policy training module](../../../training/condo-master-policy-gap.md) — educational context only, not contractual authority.

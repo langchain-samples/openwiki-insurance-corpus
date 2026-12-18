@@ -1,13 +1,14 @@
 ---
-type: coverage
-title: DP-3 Dwelling Property Special Form Editions
-description: Edition-aware reference for the DP-3 Dwelling Property Special Form, covering the 2012-11, 2020-08, and 2026-01 forms, their supersession chain, Coverages A–E, perils, settlement, exclusions, claim duties, endorsements, and state overlays.
-tags: [dwelling property, DP-3, special form, property coverage, state amendments]
+type: coverage form comparison
+title: DP-3 Form Line
+description: Comparative guide to the DP-3 Dwelling Property 3 editions in the corpus, including Coverage A-D, peril and exclusion architecture, conditions, settlement, liability-related language, and the Florida and Texas state overlays. It also summarizes the 2020-08 and 2026-01 filing memoranda and identifies which edition applies by effective date.
+tags: [DP-3, dwelling property, property coverage, form editions, state overlays, filing memoranda]
+verified:
+  - by: openwiki/0.10.0
+    at: 2026-12-18T21:12:23.571Z
 sources:
   - id: openwiki-source-3c9f3e7c3b76f6a61601b18d
     resource: repo://forms/DP/FL/DP-01-09/2021-03.md
-  - id: openwiki-source-0ac4f0d1fc1220eee9804cfe
-    resource: repo://forms/DP/MS/DP-04-95/2021-05.md
   - id: openwiki-source-2df49a4c1f1ae37b72a78afd
     resource: repo://forms/DP/MS/DP-3/2012-11.md
   - id: openwiki-source-c531dafe936bf2c73c0f7189
@@ -20,151 +21,162 @@ sources:
     resource: repo://memoranda/DP-3-2020-08.md
   - id: openwiki-source-937248036a7bdc72c8e4e601
     resource: repo://memoranda/DP-3-2026-01.md
-  - id: openwiki-source-23775c3de52f3ab95a13cb8b
-    resource: repo://README.md
-  - id: openwiki-source-a6e7a7f52df2ed58605a3898
-    resource: repo://training/guidance-versus-contract.md
-generated: { by: "openwiki/0.5.2", at: "2026-09-19T07:29:25.602Z" }
-verified:
-  - by: openwiki/0.5.2
-    at: 2026-09-19T07:29:25.602Z
+generated: { by: "openwiki/0.10.0", at: "2026-12-18T21:12:23.571Z" }
 ---
-# DP-3 Dwelling Property Special Form Editions
 
-## Scope and edition rule
+# DP-3 Form Line
 
-This page documents the **DP-3 Dwelling Property 3 — Special Form**, not an HO form. Read an issued DP-3 as the edition identified in the policy assembly, together with its declarations, attached endorsements, and state amendments. A memorandum explains filing intent; it is not contract language. If a memorandum and the issued form differ, the issued form controls. ([2020-08 memorandum](repo://memoranda/DP-3-2020-08.md#L14-L21); [2026-01 memorandum](repo://memoranda/DP-3-2026-01.md#L204-L207))
+The DP-3 line is a **coverage** form family. This page compares the corpus editions and does not treat an endorsement as a new base DP-3. The base editions are effective on **2012-11-01**, **2020-08-01**, and **2026-01-01** respectively; the 2012-11 form is superseded by 2020-08 for policies effective on or after 2020-08-01, and 2020-08 is superseded by 2026-01 for policies effective on or after 2026-01-01. Each superseded form remains relevant to policies written under it: [DP-3 2012-11](../../../forms/DP/MS/DP-3/2012-11.md), [DP-3 2020-08](../../../forms/DP/MS/DP-3/2020-08.md), and [DP-3 2026-01](../../../forms/DP/MS/DP-3/2026-01.md).
 
-The editions form a supersession chain:
+> **Edition rule.** Read the declarations, effective date, base form, and attached endorsements together. Do not use a later DP-3 edition to answer a claim governed by an earlier edition.
 
-```mermaid
-flowchart LR
-  old["DP-3 2012-11"] --> mid["DP-3 2020-08"]
-  mid --> current["DP-3 2026-01"]
-  endorsement["DP endorsement"] --> assembly["Issued policy assembly"]
-  overlay["State amendment"] --> assembly
-  old --> assembly
-  mid --> assembly
-  current --> assembly
-```
-*The diagram shows edition selection and policy assembly; a later edition does not silently replace an earlier issued edition.*
+## At a glance
 
-| Edition | Effective-date interval | Status | Edition-safe reading |
+| Edition or overlay | Role | Coverage A | Coverage B | Coverage C | Coverage D | Distinctive settlement or administration point |
+|---|---|---:|---:|---:|---:|---|
+| **DP-3 2012-11** | Superseded base form | Replacement-cost settlement when Coverage A meets an **80%** insured-to-value threshold | **10%** of Coverage A | **0%** | **20%** of Coverage A | Open-peril treatment for building property; named-peril list for personal property; 5% debris removal and 10% ordinance-or-law allowance |
+| **DP-3 2020-08** | Superseded base form | Replacement-cost settlement when Coverage A is at least **90%** of dwelling replacement cost | **10%** of Coverage A | **0%** | **25%** of Coverage A | Expanded loss-of-use and additional-coverage wording; 10% debris removal and 15% ordinance-or-law allowance |
+| **DP-3 2026-01** | Current base form in the corpus | Coverage A states an **80%** amount-of-insurance threshold and makes roof surfacing ACV unless a roof-schedule endorsement changes it | **15%** of Coverage A | **0%** | **30%** of Coverage A | More explicit insurable-interest, roof, claims, mortgagee, and appraisal language; 15% debris removal and 20% ordinance-or-law allowance |
+| **DP 01 09 FL 2021-03** | Florida state overlay, not a base edition | Amends the attached policy only within its stated scope | Amends the attached policy only within its stated scope | Amends the attached policy only within its stated scope | Amends the attached policy only within its stated scope | Windstorm/hail deductible, named-storm period, Florida notice and claims handling, seacoast provisions, and a five-year suit period |
+| **DP 01 45 TX 2022-01** | Texas state overlay, not a base edition | Amends the attached policy only within its stated scope | Amends the attached policy only within its stated scope | Amends the attached policy only within its stated scope | Amends the attached policy only within its stated scope | Windstorm/hail deductible, named-storm period, Texas notice and claims handling, seacoast provisions, and a two-year suit period |
+
+The percentages above are not interchangeable across editions. The [2020-08 filing memorandum](../../../memoranda/DP-3-2020-08.md) explains the 2020-08 changes to the 25% Coverage D limit, 10% debris allowance, 10% landscaping allowance, $750 per-item landscaping limit, and 15% ordinance-or-law allowance. The [2026-01 filing memorandum](../../../memoranda/DP-3-2026-01.md) explains the move to 30% Coverage D, 15% debris removal, 10% landscaping with a $1,000 per-item limit, $1,000 fire-department service-charge limit, and 20% ordinance-or-law coverage.
+
+## Coverage A-D comparison
+
+### Coverage A — Dwelling
+
+* **DP-3 2012-11.** Coverage A insures the dwelling and attached building property, including permanently installed fixtures and equipment, construction materials at the residence premises, and related structural components. The form uses an **80%** insured-to-value threshold for replacement-cost settlement. It distinguishes the dwelling from detached other structures and excludes land. See the [2012-11 Coverage A provisions](../../../forms/DP/MS/DP-3/2012-11.md#ia--coverage-a--dwelling).
+* **DP-3 2020-08.** Coverage A continues to cover the described dwelling, attached structures, fixtures, appliances, and construction materials, but the replacement-cost threshold is **90% of the dwelling's replacement cost**. The 2020-08 text also expressly addresses sudden and accidental water damage, freezing protection, falling objects, glass, collapse, and reasonable protective repairs within Coverage A. See the [2020-08 Coverage A provisions](../../../forms/DP/MS/DP-3/2020-08.md#ia--coverage-a--dwelling).
+<!-- openwiki: broken internal link [../../../memoranda/DP-3-2026-01.md#changes-to-section-i-coverages-and-limits] heading anchor "changes-to-section-i-coverages-and-limits" does not exist in "../../../memoranda/DP-3-2026-01.md". Fix the href or restore the target, then delete this comment. -->
+* **DP-3 2026-01.** Coverage A covers the described dwelling and permanently attached property, but expressly states the 80% amount-of-insurance threshold and separately imposes ACV settlement on roof surfacing unless an actual-cash-value roof-schedule endorsement is attached. The form also separates outdoor foundations and slabs from land, and treats attached security, fire-protection, communication, solar, and service equipment as dwelling property when the stated conditions are met. See the [2026-01 Coverage A provisions](../../../forms/DP/MS/DP-3/2026-01.md#ia--coverage-a--dwelling) and the [2026-01 filing explanation of the 80% settlement condition](../../../memoranda/DP-3-2026-01.md#changes-to-section-i-coverages-and-limits).
+
+### Coverage B — Other Structures
+
+* **DP-3 2012-11.** Coverage B is **10% of Coverage A** and covers qualifying structures set apart from the dwelling by clear space, subject to residential/incidental-use restrictions and exclusions for business, rental, neglect, demolition, and defective construction. See the [2012-11 Coverage B provisions](../../../forms/DP/MS/DP-3/2012-11.md#ib--coverage-b--other-structures).
+* **DP-3 2020-08.** Coverage B remains **10% of Coverage A**, but the form describes qualifying structures connected by only a fence, utility line, or similar connection, and provides detailed treatment for garages, pools, utility buildings, outdoor cooking structures, temporary vacancy, construction, and materials. See the [2020-08 Coverage B provisions](../../../forms/DP/MS/DP-3/2020-08.md#ib--coverage-b--other-structures).
+<!-- openwiki: broken internal link [../../../memoranda/DP-3-2026-01.md#changes-to-section-i-coverages-and-limits] heading anchor "changes-to-section-i-coverages-and-limits" does not exist in "../../../memoranda/DP-3-2026-01.md". Fix the href or restore the target, then delete this comment. -->
+* **DP-3 2026-01.** Coverage B increases to **15% of Coverage A**. It covers qualifying detached or lightly connected structures, including construction, temporary removal for repair, fences, driveways, garages, storage structures, utility equipment, pools, and structures damaged while moved on the residence premises. The form keeps the separate limit and excludes land and property without an insured interest. See the [2026-01 Coverage B provisions](../../../forms/DP/MS/DP-3/2026-01.md#ib--coverage-b--other-structures) and the [2026-01 memorandum explanation of the 15% limit](../../../memoranda/DP-3-2026-01.md#changes-to-section-i-coverages-and-limits).
+
+### Coverage C — Personal Property
+
+* **DP-3 2012-11.** Coverage C has a **0% limit** in the supplied form. It covers qualifying personal property at the residence premises, temporarily away, in a newly acquired residence, in storage, and in certain rented residential locations, but applies numerous exclusions for animals, vehicles, business property, money and documents, deterioration, theft-related classes, and gradual water or moisture damage. Its property-peril grant is expressly limited to perils described in the peril section rather than the building open-peril grant. See the [2012-11 Coverage C provisions](../../../forms/DP/MS/DP-3/2012-11.md#ic--coverage-c--personal-property) and [personal-property peril provisions](../../../forms/DP/MS/DP-3/2012-11.md#ip--perils-insured-against).
+* **DP-3 2020-08.** Coverage C also has a **0% limit**, and covers personal property at or temporarily away from the residence premises, including students' property, newly acquired-residence property, property in storage, property in transit, and property temporarily held by service providers. Business use, rental property, tenant property, and specified documents and accounts remain restricted. See the [2020-08 Coverage C provisions](../../../forms/DP/MS/DP-3/2020-08.md#ic--coverage-c--personal-property).
+* **DP-3 2026-01.** Coverage C remains **0% of Coverage A**, but the property description is substantially more granular: resident-family-member property, students, newly acquired property, documents and media, jewelry, collectibles, electronics, property in care of another, property in hotels, property being serviced, and property removed to protect it from a covered peril are addressed separately. The 2026-01 form still limits payment to the applicable Coverage C limit and other limitations. See the [2026-01 Coverage C provisions](../../../forms/DP/MS/DP-3/2026-01.md#ic--coverage-c--personal-property).
+
+### Coverage D — Fair Rental Value and Additional Living Expense
+
+Coverage D changes materially by edition:
+
+| Edition | Fair rental value | Additional living expense | Limit |
+|---|---|---|---:|
+| **DP-3 2012-11** | Applies when a covered peril makes rented premises uninhabitable; payment is for the lost fair rental value actually sustained | Necessary increase in household living expense to maintain the normal standard of living | **20% of Coverage A** |
+| **DP-3 2020-08** | Applies when covered loss makes the rented part untenantable and measures the actual lost rental value, including relevant rental-agreement factors | Necessary, reasonable increase for lodging, meals, transportation, moving/storage, and household services | **25% of Coverage A** |
+| **DP-3 2026-01** | Applies when covered loss makes the rented part unfit for normal use; continuing expenses and avoided expenses are accounted for | Necessary, reasonable increase to maintain normal living, with explicit mitigation, alternative-source, pet-care, moving, civil-authority, and return-to-occupancy provisions | **30% of Coverage A** |
+
+The applicable text is [2012-11 Coverage D](../../../forms/DP/MS/DP-3/2012-11.md#id--coverage-d--fair-rental-value-and-e--additional-living-expense), [2020-08 Coverage D](../../../forms/DP/MS/DP-3/2020-08.md#id--coverage-d--fair-rental-value-and-e--additional-living-expense), and [2026-01 Coverage D](../../../forms/DP/MS/DP-3/2026-01.md#id--coverage-d--fair-rental-value-and-e--additional-living-expense). The 2020-08 memorandum identifies the 25% change and ties loss of use to a covered loss; the 2026-01 memorandum identifies the 30% change and further separates fair rental value from additional living expense.
+
+## Perils and exclusions
+
+### Peril architecture
+
+* **DP-3 2012-11** uses an open-peril grant for Coverage A and B building property, while Coverage C personal property is covered only for perils expressly listed. The peril section then addresses direct physical loss, ensuing loss, earth movement, water, utility failure, war, nuclear hazard, intentional acts, defective work, wear, pollutants, fungi, animals, structural movement, collapse, weather entry, theft, fire, windstorm/hail, explosion, smoke, riot, aircraft, vehicles, water-system events, freezing, electrical current, volcanic eruption, and the direct-physical-loss requirement. See [2012-11 perils](../../../forms/DP/MS/DP-3/2012-11.md#ip--perils-insured-against).
+* **DP-3 2020-08** retains a peril grant for Coverage A and B and expressly lists covered causes such as fire, lightning, windstorm, hail, explosion, smoke, vandalism, malicious mischief, weight of ice/snow/sleet, falling objects, sudden water or steam discharge, freezing with protective duties, artificial current, aircraft, vehicles, spacecraft, riot, and volcanic eruption. It then excludes or limits water, earth movement, defective work, wear and tear, microbial conditions, ordinance or law, neglect, intentional loss, illegal activity, war, nuclear hazard, power failure, animal damage, vacancy, theft, roof surfacing, seepage, sump/septic/drainage conditions, business activity, vehicles, utility lines, electronic disturbance, and other listed causes. See [2020-08 perils](../../../forms/DP/MS/DP-3/2020-08.md#ip--perils-insured-against).
+* **DP-3 2026-01** states that a covered peril must directly cause a distinct physical alteration of covered property and excludes loss consisting solely of diminished value, loss of use, delay, or loss of market. It separately enumerates water and earth movement, gradual conditions, defective work, freezing, theft, vacancy, collapse, landscaping, fungi, sudden versus repeated water discharge, fire, lightning, explosion, windstorm, hail, weight of ice/snow/sleet, falling objects, aircraft, vehicles, riot, electrical current, governmental action, war, and nuclear hazard. The form also makes the roof-age schedule irrelevant to whether a peril is covered; it controls settlement only when applicable. See [2026-01 perils](../../../forms/DP/MS/DP-3/2026-01.md#ip--perils-insured-against).
+
+### Recurrent exclusion families
+
+The editions share the same broad exclusion families, but their scope and exceptions change:
+
+* **Water.** The 2012-11, 2020-08, and 2026-01 forms exclude flood, surface water, waves, tidal water, subsurface water, and sewer/drain or sump-related water, while separately recognizing sudden and accidental plumbing/heating/air-conditioning/sprinkler/appliance discharge under the applicable edition. Repeated seepage or leakage remains excluded in each edition. The 2020-08 and 2026-01 forms add more explicit sump, septic, drainage, utility-service, and system-repair limitations.
+* **Earth movement and structural movement.** Each base edition excludes earth movement and structural settling/cracking/shrinking/bulging/expansion, with ensuing or separately caused covered damage treated according to that edition's wording. The 2026-01 form defines covered collapse as abrupt falling down or caving in that makes the building unoccupiable for its intended purpose, while excluding conditions that merely place a building in danger of falling.
+* **Defective work and gradual conditions.** Faulty planning, design, workmanship, construction, repair, renovation, maintenance, wear, deterioration, corrosion, rot, mold/fungi/bacteria, and mechanical or latent defects are excluded across the line. The forms generally preserve direct physical loss separately caused by a covered peril, but the exception and microbial/remediation limits must be read in the applicable edition.
+* **Vacancy, theft, and business use.** The editions restrict vandalism, malicious mischief, freezing, theft, construction theft, rental property, business activity, and property held for sale or rental. The time thresholds differ: 2012-11 uses a 60-day vacancy rule in its exclusion section; 2020-08 uses 30 days for the stated vandalism/malicious-mischief exclusion; 2026-01 uses 45 days for the stated theft/vandalism circumstance and separately makes vacancy and unoccupancy duties explicit. Do not carry one threshold into another edition.
+<!-- openwiki: broken internal link [../../../memoranda/DP-3-2026-01.md#changes-to-section-i-coverages-and-limits] heading anchor "changes-to-section-i-coverages-and-limits" does not exist in "../../../memoranda/DP-3-2026-01.md". Fix the href or restore the target, then delete this comment. -->
+* **Roof, landscaping, and cosmetic damage.** The 2020-08 form contains roof-age, cosmetic-damage, and outdoor-property limitations. The 2026-01 form makes roof surfacing ACV under Coverage A unless a roof-schedule endorsement applies and separately excludes cosmetic or non-functional loss in its peril and exclusion architecture. The [2026-01 memorandum](../../../memoranda/DP-3-2026-01.md#changes-to-section-i-coverages-and-limits) identifies the roof settlement clarification and the expanded treatment of specified causes for trees, shrubs, and plants.
+
+<!-- openwiki: broken internal link [../../../memoranda/DP-3-2020-08.md#changes-to-exclusions-and-conditions] heading anchor "changes-to-exclusions-and-conditions" does not exist in "../../../memoranda/DP-3-2020-08.md". Fix the href or restore the target, then delete this comment. -->
+<!-- openwiki: broken internal link [../../../memoranda/DP-3-2026-01.md#changes-to-exclusions-and-conditions] heading anchor "changes-to-exclusions-and-conditions" does not exist in "../../../memoranda/DP-3-2026-01.md". Fix the href or restore the target, then delete this comment. -->
+The [2020-08 exclusions-and-conditions memorandum](../../../memoranda/DP-3-2020-08.md#changes-to-exclusions-and-conditions) describes the filing's clarifications to water, earth movement, power failure, intentional loss, war, nuclear hazard, governmental action, theft, business property, animals, deductible application, proof of loss, appraisal, payment, subrogation, cancellation, and other conditions. The [2026-01 exclusions-and-conditions memorandum](../../../memoranda/DP-3-2026-01.md#changes-to-exclusions-and-conditions) describes the corresponding 2026-01 clarifications, including gradual water escape, vacancy, innocent-insured treatment, utility failures, electrical current, theft/mysterious disappearance, the $1,500 minimum all-other-perils deductible, 60-day proof of loss, appraisal, 30-day payment, mortgagee interests, and post-loss duties.
+
+## Settlement and additional coverages
+
+Settlement is edition-specific even where the coverage name is unchanged:
+
+| Feature | DP-3 2012-11 | DP-3 2020-08 | DP-3 2026-01 |
 |---|---|---|---|
-| **2012-11** | 2012-11-01 through 2020-07-31 | Superseded | Continue applying it to policies written under this edition. It has open-peril building wording, a named-peril personal-property structure, an 80% Coverage A threshold, and lower listed limits. |
-| **2020-08** | 2020-08-01 through 2025-12-31 | Superseded | Continue applying it to policies written under this edition. It raises the Coverage A threshold to 90%, raises Coverage D to 25%, and expands claim and additional-coverage wording. |
-| **2026-01** | 2026-01 onward | Current edition in this repository | Use for policies effective in this interval unless the policy assembly says otherwise. It returns Coverage A to 80%, raises Coverage B and D, and reorganizes the peril, roof, water, and claim provisions. |
+| Dwelling replacement-cost threshold | 80% insured-to-value threshold | 90% of dwelling replacement cost | 80% amount-of-insurance threshold; roof surfacing is ACV unless the specified roof-schedule endorsement applies |
+| Debris removal | Additional amount of **5%** of direct physical loss payment | Additional amount of **10%** when the stated condition is met | Additional amount of **15%** of the applicable amount of insurance when the stated amount is exhausted |
+| Trees, shrubs, plants | **5% of Coverage A**, **$500** per item | **10% of Coverage A**, **$750** per item | **10% of applicable amount of insurance**, **$1,000** per item, including removal in the item limit |
+| Fire-department service charge | **$500** maximum | **$750** maximum | **$1,000** maximum |
+| Ordinance or law | **10% of Coverage A** | **15% of Coverage A** | **20% of applicable amount of insurance** |
+| Claims payment timing stated in Section I conditions | **60 days** after agreement, final judgment, or appraisal award | **45 days** after agreement on amount of loss | **30 days** after agreement or final appraisal award |
+| Proof of loss after request | **60 days** | **90 days** | **60 days** |
 
-The 2020 filing memorandum describes changes chiefly as clarification and coordination of definitions, coverages, limits, deductibles, post-loss duties, exclusions, and resulting-loss language. The 2026 memorandum says the overall dwelling-policy structure is retained while terminology, organization, conditions, exclusions, and coverage provisions are clarified. These memoranda explain why wording moved or became more explicit; they do not create coverage. ([2020 memorandum, summary](repo://memoranda/DP-3-2020-08.md#L14-L21); [2020 memorandum, coverage changes](repo://memoranda/DP-3-2020-08.md#L300-L323); [2026 memorandum, summary](repo://memoranda/DP-3-2026-01.md#L196-L207))
+<!-- openwiki: broken internal link [../../../memoranda/DP-3-2020-08.md#changes-to-section-i-coverages-and-limits] heading anchor "changes-to-section-i-coverages-and-limits" does not exist in "../../../memoranda/DP-3-2020-08.md". Fix the href or restore the target, then delete this comment. -->
+<!-- openwiki: broken internal link [../../../memoranda/DP-3-2020-08.md#changes-to-exclusions-and-conditions] heading anchor "changes-to-exclusions-and-conditions" does not exist in "../../../memoranda/DP-3-2020-08.md". Fix the href or restore the target, then delete this comment. -->
+<!-- openwiki: broken internal link [../../../memoranda/DP-3-2026-01.md#changes-to-section-i-coverages-and-limits] heading anchor "changes-to-section-i-coverages-and-limits" does not exist in "../../../memoranda/DP-3-2026-01.md". Fix the href or restore the target, then delete this comment. -->
+<!-- openwiki: broken internal link [../../../memoranda/DP-3-2026-01.md#changes-to-exclusions-and-conditions] heading anchor "changes-to-exclusions-and-conditions" does not exist in "../../../memoranda/DP-3-2026-01.md". Fix the href or restore the target, then delete this comment. -->
+The supporting provisions are in the [2012-11 additional coverages and conditions](../../../forms/DP/MS/DP-3/2012-11.md#ie--additional-coverages), [2020-08 additional coverages and conditions](../../../forms/DP/MS/DP-3/2020-08.md#ie--additional-coverages), and [2026-01 additional coverages and conditions](../../../forms/DP/MS/DP-3/2026-01.md#ie--additional-coverages). The filing memoranda explain that these are filing-level changes or clarifications rather than a general rule that applies to every DP-3 policy: [2020-08 coverage and limits](../../../memoranda/DP-3-2020-08.md#changes-to-section-i-coverages-and-limits), [2020-08 conditions](../../../memoranda/DP-3-2020-08.md#changes-to-exclusions-and-conditions), [2026-01 coverage and limits](../../../memoranda/DP-3-2026-01.md#changes-to-section-i-coverages-and-limits), and [2026-01 conditions](../../../memoranda/DP-3-2026-01.md#changes-to-exclusions-and-conditions).
 
-### What the filing memoranda add
+Across the three forms, repair, replacement, ACV, deductible, limits, appraisal, mitigation, salvage, and proof-of-loss provisions interact. A claim should therefore be evaluated in this order: identify the governing edition and overlay; classify the damaged property under Coverage A, B, C, or D; determine whether the applicable peril grants coverage; apply exclusions and ensuing-loss language; then apply the applicable limit, deductible, valuation, proof, and settlement conditions.
 
-The memoranda are useful change logs, not substitute policy language. The **2020-08** memorandum records a **3% filed rate change** and separates that rating action from the form wording; the operative edition nevertheless changes important administration points, including the 90% Coverage A threshold, 25% Coverage D limit, $1,000 minimum deductible, 90-day proof-of-loss deadline, and 45-day payment period. ([2020 rate impact](repo://memoranda/DP-3-2020-08.md#L1698-L1713); [2020-08 Coverage A and D](repo://forms/DP/MS/DP-3/2020-08.md#L151-L158); [2020-08 claim conditions](repo://forms/DP/MS/DP-3/2020-08.md#L1840-L1887); [2020-08 payment](repo://forms/DP/MS/DP-3/2020-08.md#L2009-L2015))
+## Liability-related provisions
 
-The **2026-01** memorandum records a **7% filed rate change**, expressly distinguishing rating action from the form revision. Its substantive change explanations track the revised treatment of gradual deterioration, corrosion, mold, pollution, seepage, backup, flood, earth movement, faulty work and ensuing loss, collapse, mitigation duties, deductibles, appraisal, and payment. The issued form—not the memorandum—controls those results. ([2026 structure and scope](repo://memoranda/DP-3-2026-01.md#L196-L207); [2026 exclusion changes](repo://memoranda/DP-3-2026-01.md#L860-L949); [2026 rate impact](repo://memoranda/DP-3-2026-01.md#L1727-L1757); [2026 claim changes](repo://memoranda/DP-3-2026-01.md#L1086-L1175))
+<!-- openwiki: broken internal link [../../../memoranda/DP-3-2020-08.md#changes-to-section-ii] heading anchor "changes-to-section-ii" does not exist in "../../../memoranda/DP-3-2020-08.md". Fix the href or restore the target, then delete this comment. -->
+<!-- openwiki: broken internal link [../../../memoranda/DP-3-2026-01.md#changes-to-section-ii] heading anchor "changes-to-section-ii" does not exist in "../../../memoranda/DP-3-2026-01.md". Fix the href or restore the target, then delete this comment. -->
+The base-form files supplied for DP-3 2012-11, 2020-08, and 2026-01 are primarily presented as Section I property forms. They define liability-related terms such as **bodily injury**, **property damage**, and **occurrence**, and they contain liability-adjacent conditions and exclusions—such as legal papers, cooperation, medical examination, contractual liability, subrogation, and no-action requirements—but the supplied base-form text does not contain a separately headed Coverage L/M Section II block. The [2020-08 filing memorandum](../../../memoranda/DP-3-2020-08.md#changes-to-section-ii) and [2026-01 filing memorandum](../../../memoranda/DP-3-2026-01.md#changes-to-section-ii) nevertheless describe Section II filing changes, so Section II liability coverage should be verified in the actual policy assembly rather than inferred from a DP-3 base-form filename.
 
-## How to read a DP-3 loss
+For the memorandum-recorded liability changes:
 
-The operational sequence is **covered property → direct physical loss → applicable covered peril → exclusions and limitations → coverage limit and deductible → valuation and claim conditions**. Building coverage is broad direct-physical-loss coverage subject to exclusions; personal property is subject to the edition's covered-peril schedule. The 2012 form states the distinction expressly: Coverage A and B respond to an open peril, while Coverage C responds only when a peril is expressly described. The 2020 and 2026 forms preserve the same practical separation through their Coverage A/B grants and peril schedules. ([2012-11 perils](repo://forms/DP/MS/DP-3/2012-11.md#L1297-L1316); [2020-08 perils](repo://forms/DP/MS/DP-3/2020-08.md#L1213-L1231); [2026-01 perils](repo://forms/DP/MS/DP-3/2026-01.md#L1225-L1240))
+* **2020-08 memorandum.** The filing memorandum describes Coverage L as requiring legal responsibility for bodily injury or property damage and separately describing a defense obligation; it describes Coverage M as accident-based medical payments without regard to legal liability; and it records clarifications for business pursuits, professional services, motor vehicles, watercraft, aircraft, controlled substances, communicable disease, claim notice, cooperation, legal papers, suit conditions, bankruptcy, other insurance, severability, and concealment/fraud. These are memorandum descriptions of the Section II filing, not a substitute for an attached Section II form.
+* **2026-01 memorandum.** The filing memorandum describes liability coverage as applying to damages for which an insured is legally liable, with defense for potentially covered suits ending when the applicable limit is exhausted. It also describes exclusions or limits for expected or intended injury, business pursuits, professional services, contractual liability, property in the insured's ownership/care/control or on which work is performed, motor vehicles, watercraft, aircraft, and recreational equipment; it separately describes medical payments, claim notice within 60 days, cooperation, legal papers, voluntary payments, suit, transfer of rights, other insurance, territory, and separability of insureds.
 
-```mermaid
-flowchart TD
-  report["Reported physical loss"] --> property["Is the property covered under the applicable DP section?"]
-  property -->|no| decline["No payment under that coverage"]
-  property -->|yes| peril["Is the cause within the applicable covered-peril wording?"]
-  peril -->|no| decline
-  peril -->|yes| exclusion["Does an exclusion or limitation apply?"]
-  exclusion -->|yes| decline
-  exclusion -->|no| duties["Complete notice mitigation inspection and proof duties"]
-  duties --> value["Apply valuation limit and deductible"]
-  value --> pay["Pay covered direct physical loss within the applicable limit"]
-```
-*This is a decision aid, not a replacement for the applicable edition, declarations, endorsement, or state amendment.*
+Thus, “liability-related” does not mean that Coverage L or Coverage M is automatically present in every DP-3 base form. Confirm the policy's Section II attachment and any state-specific amendment before stating that a liability limit or defense obligation applies.
 
-## Coverage map and limits
-
-| Coverage | 2012-11 | 2020-08 | 2026-01 |
-|---|---|---|---|
-| **A — Dwelling** | Dwelling and attached property, fixtures, equipment, and construction materials. Replacement cost requires insurance of at least **80%** of pre-loss replacement cost. ([A](repo://forms/DP/MS/DP-3/2012-11.md#L183-L201)) | Dwelling, attached structures, fixtures, equipment, and construction materials. Replacement-cost eligibility requires **90%** of replacement cost. ([A](repo://forms/DP/MS/DP-3/2020-08.md#L151-L168)) | The form states that the most payable under Coverage A is **80%** and separately settles roof surfacing on an ACV basis; use the issued form's complete settlement provisions rather than importing the earlier editions' threshold language. ([A](repo://forms/DP/MS/DP-3/2026-01.md#L154-L166)) |
-| **B — Other Structures** | Detached or qualifying separately connected structures; **10% of Coverage A**. ([B](repo://forms/DP/MS/DP-3/2012-11.md#L313-L323)) | Qualifying detached structures; **10% of Coverage A**. ([B](repo://forms/DP/MS/DP-3/2020-08.md#L298-L308)) | Qualifying other structures and certain construction materials; **15% of Coverage A**, limited to the insured's interest. ([B](repo://forms/DP/MS/DP-3/2026-01.md#L291-L316); [interest](repo://forms/DP/MS/DP-3/2026-01.md#L383-L390)) |
-| **C — Personal Property** | The scheduled limit is **0% of Coverage A**; property at the premises, temporarily away, in a newly acquired residence, in a rented private residence, and in storage is addressed by the form. ([C](repo://forms/DP/MS/DP-3/2012-11.md#L472-L504)) | The scheduled limit is **0% of Coverage A**; the form expressly addresses away-from-premises, newly acquired, storage, moving, and carrier/service-provider locations. ([C](repo://forms/DP/MS/DP-3/2020-08.md#L458-L515)) | The scheduled limit is **0% of Coverage A**; the form addresses property at or away from the premises, newly acquired property, transported property, storage, and other specified locations. ([C](repo://forms/DP/MS/DP-3/2026-01.md#L410-L426); [transport and removal](repo://forms/DP/MS/DP-3/2026-01.md#L449-L465)) |
-| **D — Fair Rental Value** | Covered loss making rented or held-for-rental space uninhabitable; **20% of Coverage A**. ([D](repo://forms/DP/MS/DP-3/2012-11.md#L766-L785)) | Covered loss making rented space untenantable; **25% of Coverage A**, with payment limited to actual lost rental value. ([D](repo://forms/DP/MS/DP-3/2020-08.md#L630-L652)) | Covered loss making a residential rented part unfit for normal use; **30% of Coverage A**, limited to actual lost rental value and the reasonable restoration period. ([D](repo://forms/DP/MS/DP-3/2026-01.md#L696-L737)) |
-| **E — Additional Living Expense and additional coverages** | Necessary increase in household living expenses, plus the edition's debris, vegetation, fire-department, removed-property, collapse, glass, ordinance-or-law, and other grants. ([D/E](repo://forms/DP/MS/DP-3/2012-11.md#L787-L825); [E limits](repo://forms/DP/MS/DP-3/2012-11.md#L919-L1000)) | Necessary increase in household living expenses, plus expanded debris, vegetation, fire-department, removed-property, collapse, glass, and ordinance-or-law provisions. ([D/E](repo://forms/DP/MS/DP-3/2020-08.md#L688-L754); [E limits](repo://forms/DP/MS/DP-3/2020-08.md#L774-L802)) | Necessary increase in household living expenses when the premises is unfit, plus detailed mitigation, removal, drying, repair, vegetation, fire-department, and ordinance-or-law provisions. ([D/E](repo://forms/DP/MS/DP-3/2026-01.md#L739-L805); [E limits](repo://forms/DP/MS/DP-3/2026-01.md#L836-L896)) |
-
-### Coverage A settlement changes
-
-* **2012-11:** replacement cost is available at the 80% threshold; the form pays like kind and quality subject to the applicable limit and replacement-cost terms. ([2012-11](repo://forms/DP/MS/DP-3/2012-11.md#L183-L196))
-* **2020-08:** the threshold rises to 90% of replacement cost. ([2020-08](repo://forms/DP/MS/DP-3/2020-08.md#L151-L158))
-* **2026-01:** Coverage A states that the most payable is 80% and separately settles roof surfacing on an ACV basis. The supplied 2026 Coverage A wording should be applied as written rather than assuming the 2012 or 2020 threshold and fallback rules. ([2026-01](repo://forms/DP/MS/DP-3/2026-01.md#L154-L166))
-
-A state attachment can further modify settlement. For example, Florida DP 01 09 applies ACV to covered roof damage when the roof is at least ten years old unless another policy provision is broader. ([Florida roof provision](repo://forms/DP/FL/DP-01-09/2021-03.md#L587-L609))
-
-## Perils and recurring exclusions
-
-Across the editions, ordinary DP-3 treatment excludes flood and surface water, water below ground, sewer or drain backup without applicable coverage, earth movement, ordinance-or-law costs unless provided, gradual seepage or leakage, faulty work, deterioration, and other listed causes. Resulting or ensuing direct physical loss remains covered only where the applicable edition says so. ([2012-11](repo://forms/DP/MS/DP-3/2012-11.md#L1322-L1386); [2020-08](repo://forms/DP/MS/DP-3/2020-08.md#L1283-L1308); [2026-01](repo://forms/DP/MS/DP-3/2026-01.md#L1270-L1304))
-
-Important boundaries are:
-
-* **Water:** flood, surface water, tidal water, overflow of a body of water, below-ground water, and sewer, drain, or sump backup are excluded in the base forms. Sudden accidental discharge from an eligible plumbing, heating, air-conditioning, sprinkler, or household-appliance system is treated separately; the failed system itself is generally not covered. ([2020-08](repo://forms/DP/MS/DP-3/2020-08.md#L1283-L1289); [2026-01](repo://forms/DP/MS/DP-3/2026-01.md#L1274-L1282); [system discharge](repo://forms/DP/MS/DP-3/2026-01.md#L1342-L1353))
-* **Weather entry:** rain, snow, sleet, sand, or dust entering a building requires prior covered damage that creates an opening. ([2020-08](repo://forms/DP/MS/DP-3/2020-08.md#L1419-L1421); [2026-01](repo://forms/DP/MS/DP-3/2026-01.md#L1296-L1299))
-* **Faulty work and wear:** the defective work, material, deterioration, or mechanical failure is excluded; a separate ensuing direct physical loss can remain covered when the edition's peril wording permits it. ([2020-08](repo://forms/DP/MS/DP-3/2020-08.md#L1300-L1308); [2026-01](repo://forms/DP/MS/DP-3/2026-01.md#L1261-L1268))
-* **Vacancy:** vacancy affects freezing and vandalism or malicious mischief, and theft restrictions apply to construction and rented portions. Do not carry a vacancy period or trigger from one edition into another. ([2020-08](repo://forms/DP/MS/DP-3/2020-08.md#L1382-L1397); [2026-01](repo://forms/DP/MS/DP-3/2026-01.md#L1301-L1312))
-* **Coverage C:** the 2012 form expressly requires a peril described in the peril section; the 2020 and 2026 forms likewise require a covered peril under their respective schedules. The enumerated 2026 schedule includes fire or lightning, windstorm or hail, explosion, riot or civil commotion, aircraft, vehicles, smoke, vandalism or malicious mischief, falling objects, weight of ice, snow or sleet, accidental system discharge, freezing, and artificially generated electrical current. ([2012-11 C-peril rule](repo://forms/DP/MS/DP-3/2012-11.md#L1302-L1316); [2020-08 schedule](repo://forms/DP/MS/DP-3/2020-08.md#L1237-L1281); [2026-01 schedule](repo://forms/DP/MS/DP-3/2026-01.md#L1355-L1392))
-
-### Additional Coverages E
-
-The monetary changes are material and must be read edition by edition:
-
-* **2012-11:** extra debris removal is **5%** of the direct physical loss amount; trees, shrubs, and plants are **5% of Coverage A** with a **$500** per-item cap; fire-department service charges are **$500**. ([2012-11 E](repo://forms/DP/MS/DP-3/2012-11.md#L919-L1000))
-* **2020-08:** extra debris removal is **10%**; trees, shrubs, and plants are **10%** in the aggregate with a **$750** per-item cap; fire-department service charges are **$750**. ([2020-08 E](repo://forms/DP/MS/DP-3/2020-08.md#L774-L802); [vegetation and service](repo://forms/DP/MS/DP-3/2020-08.md#L878-L936))
-* **2026-01:** extra debris removal is **15%**; trees, shrubs, and plants are **10%** with a **$1,000** per-item cap; fire-department service charges are **$1,000**. The form also details temporary removal, water mitigation, emergency repairs, and ordinance-or-law coverage. ([2026-01 E](repo://forms/DP/MS/DP-3/2026-01.md#L848-L896); [mitigation](repo://forms/DP/MS/DP-3/2026-01.md#L904-L999); [ordinance or law](repo://forms/DP/MS/DP-3/2026-01.md#L1171-L1206))
-
-## Conditions, claim handling, and settlement control
-
-All editions require prompt notice, mitigation, preservation and inspection of damaged property, records or inventories, cooperation, proof of loss, and preservation of recovery rights. Appraisal determines the amount of loss rather than coverage, causation, policy interpretation, or legal issues. Deadlines and payment mechanics remain edition-specific:
-
-| Edition | Claim and proof mechanics | Settlement controls |
-|---|---|---|
-| **2012-11** | Signed sworn proof of loss within **60 days after request**; appraiser selection within **20 days**. ([2012-11](repo://forms/DP/MS/DP-3/2012-11.md#L1947-L1961); [appraisal](repo://forms/DP/MS/DP-3/2012-11.md#L2045-L2063)) | Minimum deductible **$500**; payment within **60 days** after agreement, final judgment, or appraisal award. ([deductible](repo://forms/DP/MS/DP-3/2012-11.md#L2006-L2016); [payment](repo://forms/DP/MS/DP-3/2012-11.md#L2139-L2149)) |
-| **2020-08** | Minimum deductible **$1,000**; signed sworn proof within **90 days after request**; appraiser selection within **30 days**. ([conditions](repo://forms/DP/MS/DP-3/2020-08.md#L1840-L1887); [appraisal](repo://forms/DP/MS/DP-3/2020-08.md#L1975-L1996)) | Payment within **45 days** after agreement on amount; appraisal remains limited to amount of loss. ([payment](repo://forms/DP/MS/DP-3/2020-08.md#L2009-L2015)) |
-| **2026-01** | Minimum applicable deductible **$1,500**; signed sworn proof within **60 days after request**; appraiser selection within **20 days**. ([conditions](repo://forms/DP/MS/DP-3/2026-01.md#L1711-L1779); [deductible and appraisal](repo://forms/DP/MS/DP-3/2026-01.md#L1796-L1807); [appraisal](repo://forms/DP/MS/DP-3/2026-01.md#L1873-L1899)) | Payment within **30 days** after agreement or a final appraisal award. ([2026-01 payment](repo://forms/DP/MS/DP-3/2026-01.md#L1901-L1907)) |
-
-The 2020 form expressly declines denial for an immaterial omission or error that does not prejudice the insurer's rights; the 2026 form likewise makes prejudice material to several duty-based claim effects. Do not back-apply those later formulations to an earlier policy without checking its own wording. ([2020-08](repo://forms/DP/MS/DP-3/2020-08.md#L1943-L1956); [2026-01](repo://forms/DP/MS/DP-3/2026-01.md#L1825-L1844))
-
-## DP-specific endorsement: DP 04 95 Water Backup
-
-**DP 04 95 Water Backup — Dwelling Property (2021-05)** is optional. It modifies the policy only while attached, controls conflicting base-form language, and leaves unaffected policy provisions in force. Without it, the base-form sewer, drain, sump, flood, surface-water, and below-ground-water exclusions apply. ([attachment and precedence](repo://forms/DP/MS/DP-04-95/2021-05.md#L13-L39); [base water exclusions](repo://forms/DP/MS/DP-3/2020-08.md#L1283-L1289))
-
-When attached, it covers direct physical loss from water or waterborne material backing up through a sewer or drain, or overflowing or discharging from a sump, sump pump, or related equipment. It does not pay to repair the failed sewer, drain, sump, pump, or related equipment and retains exclusions for flood, surface water, below-ground water, gradual seepage, pollutants, fungi or mold, neglect, and faulty work. ([coverage and exclusions](repo://forms/DP/MS/DP-04-95/2021-05.md#L41-L85)) The aggregate limit is **$5,000** and the water-backup deductible is **$1,000**, applied to the covered water-backup loss. ([limit](repo://forms/DP/MS/DP-04-95/2021-05.md#L113-L143); [deductible](repo://forms/DP/MS/DP-04-95/2021-05.md#L179-L199))
-
-## State overlays
-
-A state amendment is an overlay in the policy assembly. Apply an attached state endorsement when it conflicts with the base form, then apply the remaining DP-3 provisions. It does not turn DP-3 into an HO form or silently rewrite provisions outside its stated scope. A DP endorsement or state amendatory form is contract language only within its stated terms and only when issued and attached; unchanged base-form terms remain applicable. A regulator bulletin may constrain disclosure or administration but does not itself create a deductible or coverage term, while a manual, training page, or filing memorandum supplies internal or explanatory guidance rather than modifying the policy. ([repository document families](repo://README.md#L15-L22); [guidance versus contract](repo://training/guidance-versus-contract.md#L15-L23); [DP 04 95 attachment](repo://forms/DP/MS/DP-04-95/2021-05.md#L13-L39); [Florida attachment](repo://forms/DP/FL/DP-01-09/2021-03.md#L13-L57); [Texas attachment](repo://forms/DP/TX/DP-01-45/2022-01.md#L13-L59))
+## State overlays: keep them separate from the base edition
 
 ### Florida — DP 01 09 (2021-03)
 
-The Florida endorsement applies to the attached policy, controls conflicts, and leaves unaffected language in force. ([scope and precedence](repo://forms/DP/FL/DP-01-09/2021-03.md#L13-L57)) It imposes a **2% to 10%** windstorm-and-hail deductible, requires **45 days' notice** for an increase, and defines the Named Storm Period through **72 hours after** the official designation ends. ([deductible](repo://forms/DP/FL/DP-01-09/2021-03.md#L59-L79); [increase notice](repo://forms/DP/FL/DP-01-09/2021-03.md#L169-L187); [storm period](repo://forms/DP/FL/DP-01-09/2021-03.md#L237-L283)) It also supplies Florida cancellation and claim-handling rules, including **14-day acknowledgment**, **90-business-day** decision after requested items, and **20-business-day** payment after acceptance. ([cancellation](repo://forms/DP/FL/DP-01-09/2021-03.md#L285-L345); [claims](repo://forms/DP/FL/DP-01-09/2021-03.md#L407-L467)) The Florida roof rule and Seacoast Territory duties are additional overlay provisions. ([roof and seacoast](repo://forms/DP/FL/DP-01-09/2021-03.md#L509-L543); [roof settlement](repo://forms/DP/FL/DP-01-09/2021-03.md#L587-L609))
+The [Florida amendatory endorsement](../../../forms/DP/FL/DP-01-09/2021-03.md) says it amends the attached policy only to the extent its terms apply and controls over a conflicting policy provision. It is a Florida overlay, not a fifth DP-3 edition. Its principal operational changes include:
+
+* a windstorm-and-hail deductible between **2% and 10%**, applied to covered direct physical loss and to the total covered loss from the same occurrence;
+* notice of an increase in the windstorm deductible at least **45 days** before the effective date;
+* a named-storm period beginning with the official designation and ending **72 hours** after the designation ends;
+* Florida-specific cancellation/nonrenewal and claims-handling language, including claim acknowledgment within 14 days, acceptance or rejection within 90 business days after requested items are received, and payment within 20 business days after acceptance;
+* a Florida **five-year** action period in the endorsement's suit-against-us provision; and
+* an actual-cash-value rule for covered roof damage when the roof is **10 years or older**, unless broader policy language applies.
+
+Those provisions change administration, deductibles, notice, roof settlement, and suit timing; they do not create property coverage where the attached DP-3 does not otherwise provide it.
 
 ### Texas — DP 01 45 (2022-01)
 
-The Texas endorsement applies to Texas property and losses subject to Texas law, controls conflicts, and amends only the provisions it identifies. ([scope and precedence](repo://forms/DP/TX/DP-01-45/2022-01.md#L13-L59)) It imposes a **1% to 5%** windstorm-or-hail deductible, requires **30 days' notice** for a deductible increase, and defines the Named Storm Period through **72 hours after** designation ends. ([deductible](repo://forms/DP/TX/DP-01-45/2022-01.md#L61-L89); [increase notice](repo://forms/DP/TX/DP-01-45/2022-01.md#L215-L265); [storm period](repo://forms/DP/TX/DP-01-45/2022-01.md#L281-L329)) Texas claim administration includes **15-day acknowledgment**, a **15-business-day** decision after requested items, and payment within **five business days** after acceptance. ([cancellation and nonrenewal](repo://forms/DP/TX/DP-01-45/2022-01.md#L331-L399); [claims](repo://forms/DP/TX/DP-01-45/2022-01.md#L495-L587))
+The [Texas amendatory endorsement](../../../forms/DP/TX/DP-01-45/2022-01.md) applies to Texas property and losses subject to Texas law, expressly says that unchanged policy terms remain in effect, and controls in a conflict. It is a Texas overlay, not a replacement for DP-3 2012-11, 2020-08, or 2026-01. Its principal operational changes include:
 
-## Edition-safe implementation checklist
+* a windstorm-or-hail deductible between **1% and 5%**, applied after determining the covered amount and generally not more than once to the same covered loss;
+* notice of a windstorm-deductible increase at least **30 days** before it takes effect;
+* a named-storm period ending **72 hours** after official termination of the designation;
+* Texas cancellation/nonrenewal and claims-handling provisions, including claim acknowledgment within 15 days, decision within 15 business days after requested items are received, and payment within five business days after acceptance;
+* a Texas **two-year** action period from accrual of the cause of action; and
+* a seacoast windstorm deductible capped at **10%** for a Windstorm Loss, with one occurrence treatment for damage at the same covered location.
 
-1. Identify the edition and effective date from the policy assembly; do not replace 2012-11 or 2020-08 with 2026-01 merely because the later form is available.
-2. Read the declarations for Coverage A and the actual scheduled limits. The percentages above describe the form, not a promise that every declarations page uses them unchanged.
-3. Classify the loss under A, B, C, D, or an E additional coverage. Building coverage does not make Coverage C all-risk, and Coverage C is listed at 0% in all three supplied editions.
-4. Apply the applicable edition's peril wording, exclusions, valuation, and conditions, then check attached DP endorsements and state overlays. For sewer, drain, or sump backup, check DP 04 95 before denying—but only if attached.
-5. Apply the edition-specific deductible, proof-of-loss and appraisal deadlines, and payment rule. A later edition's limit or deadline is not retroactive.
-6. Record the exact state-amendment provision and the DP-3 provision it modifies. Florida and Texas deductible, storm-period, cancellation, claims, and (for Florida) roof rules are overlays, not general DP-3 text.
+The Texas endorsement also requires the policy's other applicable conditions and does not create coverage for an otherwise excluded peril or property. Its deductible, named-storm, claim, seacoast, and suit provisions must therefore be read with the governing base DP-3 edition.
 
-## Source set
+## Filing memoranda and premium impact
 
-* [DP-3 2012-11](repo://forms/DP/MS/DP-3/2012-11.md)
-* [DP-3 2020-08](repo://forms/DP/MS/DP-3/2020-08.md)
-* [DP-3 2026-01](repo://forms/DP/MS/DP-3/2026-01.md)
-* [Filing Memorandum — DP-3 Edition 2020-08](repo://memoranda/DP-3-2020-08.md)
-* [Filing Memorandum — DP-3 Edition 2026-01](repo://memoranda/DP-3-2026-01.md)
-* [DP 04 95 Water Backup — Dwelling Property](repo://forms/DP/MS/DP-04-95/2021-05.md)
-* [DP 01 09 Florida Amendatory Endorsement](repo://forms/DP/FL/DP-01-09/2021-03.md)
-* [DP 01 45 Texas Amendatory Endorsement](repo://forms/DP/TX/DP-01-45/2022-01.md)
+<!-- openwiki: broken internal link [../../../memoranda/DP-3-2020-08.md#summary-of-filing] heading anchor "summary-of-filing" does not exist in "../../../memoranda/DP-3-2020-08.md". Fix the href or restore the target, then delete this comment. -->
+<!-- openwiki: broken internal link [../../../memoranda/DP-3-2020-08.md#rate-and-premium-impact] heading anchor "rate-and-premium-impact" does not exist in "../../../memoranda/DP-3-2020-08.md". Fix the href or restore the target, then delete this comment. -->
+The two memoranda describe the rationale and administrative effect of the later base-form revisions. The 2020-08 memorandum emphasizes clarified definitions, property classification, Coverage A-D limits, debris/landscaping/fire-department/ordinance-or-law amounts, deductible handling, proof of loss, payment, appraisal, subrogation, cancellation, and Section II wording. Its rate-and-premium section states a **3%** filed rate change and distinguishes that rating action from the form wording. See [2020-08 summary and rate impact](../../../memoranda/DP-3-2020-08.md#summary-of-filing) and [2020-08 rate impact](../../../memoranda/DP-3-2020-08.md#rate-and-premium-impact).
+
+<!-- openwiki: broken internal link [../../../memoranda/DP-3-2026-01.md#summary-of-filing] heading anchor "summary-of-filing" does not exist in "../../../memoranda/DP-3-2026-01.md". Fix the href or restore the target, then delete this comment. -->
+<!-- openwiki: broken internal link [../../../memoranda/DP-3-2026-01.md#rate-and-premium-impact] heading anchor "rate-and-premium-impact" does not exist in "../../../memoranda/DP-3-2026-01.md". Fix the href or restore the target, then delete this comment. -->
+The 2026-01 memorandum retains the overall dwelling-policy structure but reorganizes and clarifies terminology, coverage classification, water and exclusion language, roof settlement, additional coverages, appraisal, mortgagee treatment, legal action, and Section II. Its rate-and-premium section states a **7%** filed rate change and expressly separates rating action from the form revision. See [2026-01 summary](../../../memoranda/DP-3-2026-01.md#summary-of-filing) and [2026-01 rate impact](../../../memoranda/DP-3-2026-01.md#rate-and-premium-impact).
+
+A filing memorandum explains why an edition changed; it does not silently amend a different edition or a state overlay. For policy interpretation, cite both the applicable base form and the corresponding memorandum, and cite the Florida or Texas endorsement separately when the risk is in that state.
+
+## Related reading
+
+* [Coverage A-D](../parts/property-a-d.md) — property coverage structure.
+* [Water damage](../perils/water-damage.md) — water exclusions and sudden-discharge issues.
+* [Roof settlement](../settlement/roof-settlement.md) — roof valuation and age/schedule treatment.
+* [Editions and state attachments](../../policy-assembly/editions-and-state-attachments.md) — assembling the governing form and overlay.

@@ -1,158 +1,194 @@
 ---
 type: claims-guidance
-title: "Claims Manual: Liability, Specialty Property, and Recovery"
-description: "Cross-system handling guidance for liability, condominium and loss-assessment, scheduled-property, microbial and roof-related referrals, subrogation, salvage, fraud, and recovery decisions. Use the applicable policy or endorsement for coverage and insured-interest conclusions, and the claims manual for investigation, authority, documentation, referral, and closure controls."
-tags: [claims, liability, condominium, scheduled-property, subrogation, salvage, referrals]
+title: Liability, Specialty Claims, and Recovery
+description: Manual handling routes for liability, mold, condominium, scheduled and high-value property, ordinance or law, subrogation, salvage, and other specialist claims. Use this page to separate coverage analysis, responsibility for the property, recovery rights, and payment authority before committing the carrier.
+tags: [claims, liability, specialty-claims, mold, condominium, scheduled-property, ordinance-or-law, subrogation, salvage]
+verified:
+  - by: openwiki/0.10.0
+    at: 2026-12-18T21:12:23.571Z
 sources:
   - id: openwiki-source-ca7a750da91cc1e96f01bfb9
     resource: repo://forms/HO/MS/HO-04-35/2023-02.md
-  - id: openwiki-source-9317c9df787e726c2de69887
-    resource: repo://forms/HO/MS/HO-04-61/2012-02.md
-  - id: openwiki-source-7176aead92778c93cb0441d2
-    resource: repo://forms/HO/MS/HO-3/2024-03.md
-  - id: openwiki-source-ea6397bf6ad5bac1c652ab3a
-    resource: repo://forms/HO/MS/HO-4/2021-10.md
-  - id: openwiki-source-9a3362ddf208da1fe1570617
-    resource: repo://forms/HO/MS/HO-6/2023-02.md
+  - id: openwiki-source-88c622c73b9f6c05a612e286
+    resource: repo://forms/HO/MS/HO-04-61/2020-11.md
   - id: openwiki-source-b835c3d80d50a5ec159c2c2a
     resource: repo://guidelines/claims/liability-claim-handling.md
   - id: openwiki-source-826017f9c17ff1c446a5e4f6
     resource: repo://guidelines/claims/mold-claim-handling.md
-  - id: openwiki-source-98996e9748507677077d5997
-    resource: repo://guidelines/claims/roof-claim-handling.md
   - id: openwiki-source-77e27410bda4d59c2b779d5e
     resource: repo://manuals/claims/manual.md
   - id: openwiki-source-2cf1b29512817bd0bdda6254
     resource: repo://training/condo-master-policy-gap.md
-generated: { by: "openwiki/0.5.2", at: "2026-09-19T07:29:25.602Z" }
-verified:
-  - by: openwiki/0.5.2
-    at: 2026-09-19T07:29:25.602Z
+generated: { by: "openwiki/0.10.0", at: "2026-12-18T21:12:23.571Z" }
 ---
 
-# Claims Manual: Liability, Specialty Property, and Recovery
+# Liability, Specialty Claims, and Recovery
 
-## Scope and control boundary
+Specialty handling begins with routing, not with a payment answer. The claims manual requires the adjuster to identify subrogation, salvage, contribution, and recovery opportunities; preserve evidence; and avoid actions that impair recovery rights. It also requires authority review before a claim above $25,000 is committed to payment or settlement. Those are handling controls, not coverage grants: the issued policy, endorsements, and applicable law control coverage.
 
-This page is internal claims-handling guidance. It organizes investigation, authority, payment, referral, recovery, and closure; it does not grant coverage, waive a condition, amend a policy, or decide legal liability. The issued policy, declarations, endorsements, state forms, governing condominium documents, facts, and applicable law control coverage. An inspection, specialist referral, estimate, mitigation authorization, reserve, partial payment, or recovery review is handling activity—not a coverage grant or waiver ([claims manual, Chapters 1 and 20](repo://manuals/claims/manual.md#L15-L73); [liability guidance](repo://guidelines/claims/liability-claim-handling.md#L13-L41)).
+Use this page with [Liability Claim Handling Guidance](../guidelines/liability-claim-handling.md), [Fungi and Mold Claim Handling Guidance](../guidelines/mold-claim-handling.md), [Loss Assessment Coverage](../../coverage/property/loss-assessment.md), and [Personal Property Limits and Scheduling](../../coverage/property/personal-property-limits-and-scheduling.md). The specialist guidance is internal operating material and does not replace the contract.
 
-Keep these questions separate:
+## Route the claim before you promise payment
 
-- **Liability:** What occurrence, alleged injury or damage, insured status, defense issue, damages, and responsible conduct must be investigated?
-- **Specialty property:** Which condominium interest, assessment, scheduled item, roof component, or microbial condition is involved, and what evidence establishes ownership, condition, cause, scope, and value?
-- **Recovery:** Could a contractor, manufacturer, utility, association, neighbor, vendor, tenant, operator, or other outside party have caused or contributed to covered damage, and have rights and evidence been protected?
-- **Authority:** What may the assigned handler investigate, communicate, retain, approve, pay, settle, release, or close, and what must be referred?
-
-An estimate measures claimed damage; it does not answer coverage, causation, fault, or authority. Record coverage analysis separately from cause, scope, valuation, payment, and recovery analysis.
-
-## Common handling flow
+The first decision is which interests and workstreams are present. A single event can contain direct property damage, a third-party liability allegation, an association assessment, a scheduled-item valuation issue, and a recovery opportunity. Open and document each applicable path instead of allowing one label, such as “water loss” or “condo claim,” to decide the outcome.
 
 ```mermaid
 flowchart TD
-    A["Notice or occurrence received"] --> B["Open file and verify parties policy location and authority"]
-    B --> C["Protect people property and evidence"]
-    C --> D{"Handling path"}
-    D -->|"Liability"| L["Investigate allegations injury damage insured status and defense"]
-    D -->|"Condominium or assessment"| Cn["Separate unit common association and assessment interests"]
-    D -->|"Scheduled or high value"| S["Match item schedule ownership condition value and custody"]
-    D -->|"Mold microbial or roof"| X["Preserve source evidence and refer specialized issues"]
-    D -->|"Possible third party"| R["Open recovery review and protect rights"]
-    L --> V["Apply the issued form and endorsements"]
-    Cn --> V
-    S --> V
-    X --> V
-    R --> V
-    V --> E{"Referral or authority trigger"}
-    E -->|"Yes"| H["Suspend affected commitment and obtain direction"]
-    E -->|"No"| N["Continue within delegated authority"]
-    H --> P["Evaluate scope value payment and recovery together"]
-    N --> P
-    P --> Q["Document disposition and unresolved issues"]
-    Q --> Z["Close only when handling and recovery controls are complete"]
+    Start["Reported claim"] --> Facts["Identify cause, damaged property, parties, and policy"]
+    Facts --> Liability{"Third party alleges injury or damage?"}
+    Liability -->|Yes| LiabilityPath["Separate liability investigation and coverage review"]
+    Liability -->|No| Property["Evaluate insured property and applicable coverage"]
+    Facts --> Moisture{"Mold, microbial matter, or persistent moisture?"}
+    Moisture -->|Yes| MoldPath["Mold file, mitigation, source and scope review"]
+    Facts --> Shared{"Association or shared-property interest?"}
+    Shared -->|Yes| CondoPath["Determine responsibility, master policy, and assessment"]
+    Facts --> Scheduled{"Scheduled or high-value item?"}
+    Scheduled -->|Yes| ValuePath["Match schedule, preserve custody, validate value"]
+    Property --> Code{"Ordinance or law cost claimed?"}
+    Code -->|Yes| CodePath["Confirm covered loss and enforced requirement"]
+    Facts --> Recovery{"Outside party may have caused or contributed?"}
+    Recovery -->|Yes| RecoveryPath["Preserve evidence and refer recovery"]
+    LiabilityPath --> Authority["Check referral and payment authority"]
+    MoldPath --> Authority
+    CondoPath --> Authority
+    ValuePath --> Authority
+    CodePath --> Authority
+    RecoveryPath --> Authority
+    Authority --> Decision["Document supported coverage, responsibility, recovery, and payment decision"]
 ```
 
-*Caption: Claim intake branches into liability, specialty-property, microbial or roof, and recovery work, then reunites at policy review, authority, payment, evidence, and closure controls.*
+*This flow shows the parallel workstreams that may be required before a final claim decision.*
+
+### Universal intake controls
+
+1. **Identify the contract first.** Confirm the policy period, governing form edition, endorsements, schedules, insured interest, applicable limits and deductibles, and any other insurance. A guide or estimate cannot expand coverage.
+2. **Separate four questions in the file.** Record (a) what happened and what property was damaged, (b) which policy provision may respond, (c) who owns or must repair the property, and (d) who may ultimately bear or recover the cost. Do not treat maintenance responsibility as proof of insurance responsibility, or an assessment as proof of covered loss.
+3. **Preserve before altering.** Photograph the condition and suspected cause, retain relevant materials and records, and document mitigation, access limits, custody, and any work already performed. The manual requires preservation before repairs, cleanup, disposal, or salvage activity can alter evidence.
+4. **Keep emergency protection distinct from permanent work.** Reasonable steps to prevent additional damage may be necessary while coverage remains under review. Emergency stabilization is not an approval of remediation, replacement, code upgrades, or other disputed work.
+5. **Use neutral communications.** Explain what is being investigated, request targeted information, and avoid admissions, promises, unsupported health conclusions, or contractor-driven coverage conclusions.
 
 ## Liability claims
 
-### Intake, investigation, and defense
+A conventional negligence report can remain in ordinary handling when the claimant, insured, location, alleged conduct, and claimed bodily injury, property damage, or personal and advertising injury are reasonably identifiable. The liability guidance ties that handling to the applicable liability coverage grant and the Duties in the Event of Occurrence, Offense, Claim, or Suit condition. Analyze the insured’s alleged conduct and the claimant’s alleged harm separately from any first-party property adjustment.
 
-Open a liability file on notice of an occurrence, offense, claim, or suit, even when the report is informal. Verify the reporting party before disclosing claim information; identify named and additional insureds, claimant, date and location, alleged conduct, bodily injury, property damage, witnesses, representative authority, and unverified facts. Obtain and preserve demands, complaints, summonses, service details, photographs, recordings, messages, reports, contracts, invoices, repair information, and physical evidence. Treat allegations and incident reports as information to investigate, not as established fault ([claims manual, Chapter 8](repo://manuals/claims/manual.md#L2527-L2621); [liability guidance, H.6.1–H.6.7](repo://guidelines/claims/liability-claim-handling.md#L541-L553)).
+For every liability matter, establish:
 
-Review the policy in force for the occurrence or offense before assigning counsel or stating a position. Compare the allegations with the complete coverage grant, exclusions, endorsements, conditions, insured status, limits, other insurance, and recovery provisions. A potential defense issue must not be treated as resolved merely because indemnity is uncertain. When allegations potentially fall within the grant and no exclusion clearly eliminates the defense obligation, obtain authority and appoint counsel through the approved process; provide counsel the pleadings, service information, coverage correspondence, known facts, evidence, contacts, and deadlines, while protecting privileged coverage analysis ([liability guidance, H.6.6–H.6.13](repo://guidelines/claims/liability-claim-handling.md#L551-L565)).
+- the claimant’s status and the insured’s duty, control, or relationship to the location or operation;
+- the accident or occurrence, claimed injury or damage, causation, notice, defenses, and damages;
+- whether the allegation concerns ongoing operations, completed operations, rented premises, contractual liability, auto exposure, personal and advertising injury, or another distinct provision; and
+- whether a suit, demand, release, tender, indemnity agreement, or additional-insured issue requires defense or legal review.
 
-Use the applicable form rather than importing a result from another homeowners line:
+Do not use a first-party roof valuation schedule, coinsurance threshold, or property settlement concept to decide third-party fault or damages. The liability guidance expressly requires a separate liability analysis under the liability insuring agreement. Do not direct the insured to admit fault, promise payment, or accept responsibility; the no-voluntary-payment condition remains relevant.
 
-- **HO-3 2024-03:** Coverage E pays damages for which an insured is legally liable because of bodily injury or property damage caused by an occurrence to which coverage applies and provides a defense against a covered claim or suit. It requires prompt occurrence notice, forwarding legal papers, cooperation, and consent before voluntary payment, assumption of an obligation, or expense; its exclusions and transfer-of-recovery wording must also be reviewed ([HO-3 Coverage E](repo://forms/HO/MS/HO-3/2024-03.md#L933-L981)).
-- **HO-4 2021-10:** Coverage E provides an insurer-paid defense against a claim or suit seeking covered damages and separately addresses defense expenses, taxed costs, bonds, post-judgment interest, cooperation, and voluntary payments. Its form-specific exclusions control property in an insured’s care, business, professional services, vehicles, watercraft, and other allegations ([HO-4 Coverage E](repo://forms/HO/MS/HO-4/2021-10.md#L1007-L1073)).
-- **HO-6 2023-02:** Coverage E pays covered damages for which an insured is legally liable because of bodily injury or property damage caused by an occurrence and provides a defense against a covered suit. It has its own notice, legal-paper, cooperation, consent, insured-status, and exclusion wording ([HO-6 Coverage E](repo://forms/HO/MS/HO-6/2023-02.md#L1016-L1062)).
+### Liability referral boundaries
 
-For each matter, separate alleged fault from confirmed fault and evaluate duty, notice, control, breach or alleged conduct, occurrence, causation, injury or damage, loss of use, expenses, comparative responsibility, defenses, and damages. Do not admit fault, promise payment, settle, assume an obligation, or give legal advice without authority. Monitor pleadings, discovery, experts, mediation, trial preparation, defense expense, reserve or exposure changes, and settlement posture; continue necessary defense or ordinary investigation while a related issue is being reviewed ([claims manual, Chapter 8](repo://manuals/claims/manual.md#L2587-L2693); [liability guidance, H.6.25–H.6.29](repo://guidelines/claims/liability-claim-handling.md#L589-L597)).
+Refer for coverage or legal review when an exclusion, endorsement, condition, release, contractual allocation, conflict between insureds, or conflict between the defense and coverage positions may affect the matter. Refer when related allegations may affect limits, aggregates, notice, defense strategy, or recovery rights. A liability matter with evaluated exposure above $50,000 requires referral under the liability guidance, even though the general manual also requires authority review above $25,000. Never split related allegations or estimates to avoid review. Continue necessary defense and investigation activity unless the referral direction says otherwise.
 
-### Liability and property concepts stay separate
+When a third party may have caused or contributed to the insured’s covered damage, open the recovery path as well as the liability path. Do not concede liability for the carrier or insured to a potentially responsible party; forward correspondence, demands, and release proposals to the recovery or subrogation unit.
 
-Roof age, property deductibles, coinsurance, roof settlement schedules, property estimates, and first-party repair decisions are not proof of a third party’s negligence, causation, damages, or liability coverage. Roof-related liability handling requires evidence about condition, notice, control, maintenance, warnings, the alleged harm, and responsible parties; the liability guidance expressly requires a separate analysis ([liability guidance, roof and liability boundary](repo://guidelines/claims/liability-claim-handling.md#L175-L255)). A property loss and a third-party allegation arising from the same event may share facts, but maintain distinct coverage, damage, defense, and recovery records.
+## Mold, fungi, and persistent moisture
 
-### Prior losses, fraud, and sensitive allegations
+Open the mold handling path as soon as the report suggests visible growth, odor, staining, moisture intrusion, concealed damage, or microbial matter. The mold guidance requires a separate mold handling file and a cause-based review. Visible mold does not itself establish a covered loss: distinguish direct physical loss from damage caused by fungi or mold, and evaluate whether the condition arose from a sudden covered water event, long-term seepage, humidity, condensation, maintenance, construction defect, or another excluded cause under the applicable policy provision.
 
-Search for prior losses, allegations, demands, complaints, releases, and related incidents. Ask focused questions, classify each matter as an occurrence, offense, claim, suit, or circumstance, compare the allegations, preserve source records, and do not treat the absence of a known prior loss or an administrative claim code as proof of anything. The liability guideline refers exposure above **$50,000** and related or conflicting prior matters for review; this is an internal escalation control, not a policy limit or coverage rule ([liability guidance, H.5.1–H.5.29](repo://guidelines/claims/liability-claim-handling.md#L419-L475)).
+At intake and inspection:
 
-Treat suspected material misrepresentation, fraud, concealment, collusion, intentional conduct, arson, altered evidence, inconsistent accounts, staged damage, or unsupported billing as investigation indicators. Preserve relevant evidence and refer through the designated investigation, coverage, or claim-leadership process; do not accuse an insured, claimant, contractor, vendor, or association representative in routine communications. Do not allow a fraud concern to become an unsupported delay or an automatic denial ([claims manual fraud controls](repo://manuals/claims/manual.md#L171-L181); [claims manual referral triggers](repo://manuals/claims/manual.md#L6305-L6319); [liability guidance](repo://guidelines/claims/liability-claim-handling.md#L589-L597)). Serious injury, fatality, abuse, molestation, harassment, protected persons, governmental involvement, employment or professional services, pollution, structural failure, products, completed work, vehicles, aircraft, weapons, and complex contractual allegations require early referral and controlled handling ([claims manual, Chapter 8](repo://manuals/claims/manual.md#L2623-L2679); [claims manual, sensitive allegations](repo://manuals/claims/manual.md#L2851-L2945)).
+- identify when the condition was discovered, the reported moisture source, prior repairs or losses, occupancy, and actions taken before notice;
+- photograph or video accessible affected areas before removal when safe and practicable; preserve samples, removed materials, environmental reports, and remediation records when they may establish cause or extent;
+- separate emergency extraction, drying, containment, and debris handling from remediation, testing, repair, and replacement;
+- inspect or obtain reliable inspection evidence, review mitigation invoices and affected locations, and do not treat a vendor’s conclusion as the coverage decision; and
+- reserve the coverage determination until cause, scope, policy provisions, limitations, exclusions, and applicable authority are evaluated.
 
-### Authority and reservation timing
+The mold guidance requires referral before a coverage determination when the claimed amount exceeds $10,000. It also requires referral for widespread or hidden moisture migration, an unidentified source, long-term or repeated leakage, conflicting inspection evidence, early demolition, unsupported remediation invoices, related prior losses, outside-party responsibility, laboratory or environmental findings beyond ordinary handling, health or habitability allegations, regulatory involvement, or a materially expanding scope. Extensive environmental testing, intrusive sampling, specialized analysis, and work that may materially affect coverage or settlement require appropriate authority.
 
-Evaluate total known exposure, including indemnity, allocated expense, anticipated defense cost, contribution, and related obligations—not only the demand. Confirm authority before an offer, demand acceptance, defense or expert retention, expense, settlement, release, contribution statement, or mediation position. Do not split transactions to evade referral; renew approval when facts, parties, exposure, terms, or release language materially changes. Keep undisputed handling moving while another issue is disputed ([liability guidance, H.7.1–H.7.15](repo://guidelines/claims/liability-claim-handling.md#L619-L647); [claims manual, Chapter 8](repo://manuals/claims/manual.md#L2965-L2993)).
+The adjuster may authorize reasonable investigation and emergency protection within assigned authority, but must not communicate that inspection, mitigation, or vendor assignment means mold remediation is covered. A reservation, limitation, denial, or settlement involving disputed fungi or mold costs requires the appropriate review and approval.
 
-The sources contain different internal reservation targets: the general manual says **10 days** when coverage remains unresolved, while the liability guideline says **15 days** after information identifies a potential coverage defense. Neither source changes the policy. Do not silently choose between conflicting internal instructions; refer the discrepancy to the responsible coverage resource, use the approved applicable standard, and document the issue, facts, authority, delivery, recipients, and resulting communication ([claims manual, 19.B–19.C](repo://manuals/claims/manual.md#L6293-L6303); [liability guidance, H.6.8](repo://guidelines/claims/liability-claim-handling.md#L551-L559)).
+See [Mold Claim Handling Guidance](../guidelines/mold-claim-handling.md) for the detailed moisture and microbial workflow. For a water loss that involves mold, use the water path for the initiating event and the mold path for microbial cause, scope, and remediation; do not collapse them into one coverage conclusion.
 
-## Condominium, association, and loss-assessment claims
+## Condominium and association claims
 
-Classify each damaged interest before authorizing repair: individual unit property, interior finish or improvement, common or limited common element, association-owned asset, shared system, personal property, liability damage, or assessment. Identify the owner or tenant, association, manager, access controller, repair authority, and authorized payee. Inspect beyond the first visible room when water, smoke, or system damage can cross units, walls, floors, ceilings, or common areas. Keep unit-owner, association, and vendor submissions separate and remove duplicate scope before payment ([claims manual, Chapter 14](repo://manuals/claims/manual.md#L4721-L4851); [training context](repo://training/condo-master-policy-gap.md#L59-L139)).
+A condominium loss can involve at least three distinct interests: association or common property, the unit owner’s insured property and improvements, and an assessment charged to the unit owner. Determine ownership and repair responsibility from the declaration, association governing documents, master policy, unit-owner policy, inspection, and repair scope. A visible location inside a unit does not by itself establish who owns the damaged component or which policy must pay. Maintenance responsibility likewise does not automatically decide insurance responsibility.
 
-Ownership, repair responsibility, and insurance responsibility are different questions. Compare the declaration, master policy, unit-owner policy, endorsements, repair history, association decisions, and inspection evidence. An association’s repair choice, maintenance rule, invoice, or decision not to file a master-policy claim is not a coverage conclusion. Document and refer conflicts rather than resolving them by assumption ([claims manual](repo://manuals/claims/manual.md#L4805-L4815); [condominium responsibility context](repo://training/condo-master-policy-gap.md#L133-L195)). For water, establish source and path before applying a position; distinguish failed-part damage from resulting damage, repeated leakage, surface water, sewer or drain backup, sump conditions, roof opening, and outside water entry, and preserve source evidence ([claims manual](repo://manuals/claims/manual.md#L4757-L4821)).
+For a unit or association report, obtain separate damage statements from the unit owner and association when both seek payment. Identify the damaged component, the source of loss, the party responsible for repair, the applicable master-policy treatment, unit improvements or betterments, personal property, loss of use, deductibles, and any assessment notice. Analyze the cause of loss and the damaged property separately: a common pipe may cause damage to unit-owner property without making the association responsible for every item, and association responsibility for a repair does not automatically create unit-owner coverage.
 
-A loss-assessment demand is not automatically covered because an association issued it or common property was damaged. Obtain the demand, governing documents, allocation, master-policy information, cause evidence, repair scope, payment or deductible information, and proof of the amount legally chargeable to the insured. Separate covered direct physical loss or covered liability from maintenance, reserves, improvements, code or regulatory costs, fines, penalties, interest, contract-only obligations, excluded causes, and another member’s allocation.
+### Loss assessment is not a shortcut around the gap
 
-The base forms have limited assessment provisions. HO-3 2024-03 provides up to **$2,000** for a qualifying assessment for direct physical loss to collectively owned property caused by a covered cause, subject to its issued deductible rules ([HO-3 assessment](repo://forms/HO/MS/HO-3/2024-03.md#L437-L439); [HO-3 deductible](repo://forms/HO/MS/HO-3/2024-03.md#L769-L779)). HO-6 2023-02 provides up to **$2,000** for a legally made condominium assessment arising from covered collective-property loss and separately addresses an association deductible allocated under governing documents, with its own notice, records, inspection, cooperation, exclusion, settlement, and recovery duties ([HO-6 assessment](repo://forms/HO/MS/HO-6/2023-02.md#L452-L456); [HO-6 assessment duties](repo://forms/HO/MS/HO-6/2023-02.md#L1268-L1294)). When attached, HO 04 35 2023-02 modifies the applicable policy with up to **$25,000** for qualifying legally chargeable and properly allocated assessment components, subject to its documentation, deductible, recovery, and exclusion terms; it does not convert maintenance, improvement, invalid, voluntary, or otherwise unchargeable amounts into covered loss ([HO 04 35](repo://forms/HO/MS/HO-04-35/2023-02.md#L70-L145); [HO 04 35 limit and duties](repo://forms/HO/MS/HO-04-35/2023-02.md#L243-L273); [HO 04 35 exclusions](repo://forms/HO/MS/HO-04-35/2023-02.md#L285-L360)).
+<!-- openwiki: broken internal link [../../forms/HO/MS/HO-04-35/2023-02.md] file "../../forms/HO/MS/HO-04-35/2023-02.md" does not exist. Fix the href or restore the target, then delete this comment. -->
+The governing endorsement edition matters. The 2023-02 [HO 04 35 Loss Assessment Coverage form](../../forms/HO/MS/HO-04-35/2023-02.md) states that it supersedes the 2014-04 edition for policies effective on or after 2023-02-01; use the edition attached to the policy.
 
-Do not authorize voluntary payment, assumption, settlement, or release of a responsible party without the required consent and recovery review. Record legal basis, allocation, cause, limit, deductible, other recoveries, payee, and each disputed component. Refer condominium exposure at or above **$100,000** for large-loss reporting while continuing ordinary handling unless directed otherwise ([claims manual, 14.F](repo://manuals/claims/manual.md#L4745-L4755)).
+Under the 2023-02 form, loss assessment coverage applies to an assessment charged against the insured by an association. The assessment must be legally chargeable to the insured as owner or tenant and must arise from either:
 
-## Mold, microbial, and roof-related specialist controls
+- direct physical loss to collective property caused by a covered cause of loss, including an assessment for a deductible under a master policy; or
+- property damage for which the association is legally liable, resulting from an occurrence to which the coverage applies.
 
-A mold, fungi, wet or dry rot, bacteria, or microbial report requires an exposure review, prompt inspection when possible, classification of the condition, identification of the moisture source and chronology, preservation of samples and removed materials when material, and separation of direct physical damage, mitigation, testing, remediation, repair, replacement, maintenance, and preventive work. Visible growth, odor, a vendor label, testing, or remediation does not establish coverage. The manual requires reasonable mitigation to begin within **5 days after discovery**; the mold guideline gives a **3-day** target. These are conflicting internal directions, not policy conditions, so escalate the conflict and document the approved instruction rather than communicating either number as a contractual deadline ([claims manual, Chapter 9](repo://manuals/claims/manual.md#L3043-L3127); [mold guideline](repo://guidelines/claims/mold-claim-handling.md#L601-L665)).
+The form defines collective property to include property owned collectively or property the association is responsible for under an agreement or governing instrument. It pays only the insured’s properly allocated share, not another member’s share, and does not cover an assessment for property owned solely by the insured. An assessment is not covered merely because the association issued it: obtain the assessment notice, governing authority, loss facts, master-policy or association records, allocation, and any recovery or other-insurance information. Separate covered and excluded amounts rather than paying an unallocated demand.
 
-Refer mold or microbial claims, disputed causation, substantial contamination, bodily injury, habitability, unusual remediation, uncertain water origin, repeated water damage, or inability to inspect before final disposition. Preserve photographs, moisture readings, source evidence, samples, invoices, environmental reports, and prior-condition records. Do not provide medical, environmental, construction, or legal advice; do not characterize mold cause or extent without the required direction ([claims manual referral triggers](repo://manuals/claims/manual.md#L6353-L6409); [mold guideline controls](repo://guidelines/claims/mold-claim-handling.md#L617-L675)).
-
-For a roof-related liability allegation, investigate condition, notice, control, maintenance, warnings, temporary repairs, roof materials, related property, weather, and the alleged injury or damage. Roof age alone is not proof of knowledge or negligence, and a property roof schedule or settlement floor does not determine third-party liability. For a first-party roof claim, preserve the scene, inspect safely, separate covered physical damage from wear, defective work, maintenance, and undamaged uniformity work, and obtain authority before permanent repair, specialist retention, or compromise while coverage remains unresolved ([liability roof guidance](repo://guidelines/claims/liability-claim-handling.md#L175-L255); [roof claim authority](repo://guidelines/claims/roof-claim-handling.md#L477-L523); [roof authority controls](repo://guidelines/claims/roof-claim-handling.md#L577-L651)). A contractor or specialist may provide scope, pricing, or technical evidence; it cannot decide coverage.
+Payment authority and coverage authority remain separate. Confirm the endorsement limit, deductible, policy terms, and required approval before communicating a payment position. If the assessment includes covered and uncovered charges, or the association’s allocation, responsibility, or authority is disputed, refer before finalizing the position.
 
 ## Scheduled and high-value property
 
-Separate scheduled from unscheduled property at intake. Match each claimed item to the schedule description, markings, inscriptions, serial number, appraisal, or other identifier; establish ownership or financial interest, location and use at loss, pre-loss condition, cause, value, repairability, custody, and residual value. Refer disputed ownership, conflicting descriptions, theft accounts, altered or substituted items, inadequate value support, authenticity or provenance issues, repeated losses, shipment/storage/exhibition custody, and material vendor or custodian disputes ([claims manual, Chapter 17](repo://manuals/claims/manual.md#L5783-L5849); [claims manual, scheduled-property referrals](repo://manuals/claims/manual.md#L5871-L5977)). Use qualified evaluators for authentication, provenance, restoration, or specialized valuation; a repair estimate is not proof of pre-loss value.
+<!-- openwiki: broken internal link [../../forms/HO/MS/HO-04-61/2020-11.md] file "../../forms/HO/MS/HO-04-61/2020-11.md" does not exist. Fix the href or restore the target, then delete this comment. -->
+Treat the schedule as an identity and coverage boundary, not as a generic description of valuable property. The claims manual requires the adjuster to identify each scheduled item, separate it from unscheduled personal property, compare the claim to the schedule, and record identifying marks, inscriptions, serial information, ownership, prior condition, and value. The 2020-11 [HO 04 61 Scheduled Personal Property form](../../forms/HO/MS/HO-04-61/2020-11.md) covers only property specifically described in the Schedule and requires the insured to have an ownership interest or legal responsibility and an insurable interest at the time of loss. Its coverage can follow the described property away from the residence, but it does not extend to similar property that is not described.
 
-The supplied scheduled-property wording is **HO 04 61 2012-02**, marked superseded by HO 04 61 2020-11 for policies effective on or after 2020-11-01. Use the 2012-02 controls only when that edition is the issued wording. Under that edition, the schedule must distinguish the item from like property, the applicable limit is the maximum for the scheduled item or group rather than extra insurance, and payment remains limited by the insured’s financial interest and valuation terms. Preserve the property and permit inspection before repair, restoration, disposal, sale, or replacement; apply the form’s disappearance, dishonest-act, voluntary-parting, deterioration, salvage, and recovered-item provisions as issued ([HO 04 61 edition notice](repo://forms/HO/MS/HO-04-61/2012-02.md#L1-L9); [HO 04 61 limits](repo://forms/HO/MS/HO-04-61/2012-02.md#L209-L313); [HO 04 61 requirements](repo://forms/HO/MS/HO-04-61/2012-02.md#L743-L829)). Verify the actual schedule and endorsement before relying on this path.
+Before settlement or disposition:
 
-For theft, preserve law-enforcement information and evidence of possession, access, discovery, and identity. Retain damaged high-value property while inspection, appraisal, recovery, restoration, and salvage review remain open; control custody and vendor transfers, assess restoration before replacement, and document final disposition for every item.
+- obtain the schedule, policy edition, item description, claimed cause, proof of ownership, prior-condition evidence, and value support;
+- preserve the damaged item and its condition; do not authorize repair, cleaning, restoration, or disposal before necessary inspection;
+- preserve theft reports, custody records, shipping or entrusted-possession records, and recovery information;
+- apply the correct scheduled-item deductible, sublimit, and applicable valuation terms; and
+- keep item-specific payment and final-disposition notes so scheduled and unscheduled property are not combined.
 
-## Subrogation, contribution, salvage, and recovery
+Use a qualified evaluator when authentication, provenance, restoration, collectible value, or specialized valuation cannot be resolved from ordinary market evidence. Refer ownership disputes, conflicting schedule descriptions, suspected alteration or substitution, authenticity disputes, missing or disputed custody, inadequate value support for antiques or collectibles, repeated similar losses, shipment or entrusted-possession losses, and disputed vendor, dealer, repairer, appraiser, or custodian roles. Do not treat a repair estimate as proof of pre-loss value, or an internet listing as proof of a completed market transaction.
 
-Open a recovery review as soon as facts indicate that an outside party caused or contributed to covered damage. Notify the subrogation unit within **10 days** after identifying a recoverable loss. Identify parties and contacts; obtain the insured’s account, chronology, photographs, witnesses, video, access records, contracts, work orders, invoices, warranties, mitigation records, prior repairs, and communications. Refer product, contractor, utility, vehicle, water, fire, electrical, theft, vandalism, shared-system, common-area, neighboring-property, service-provider, manufacturer, leased, rented, borrowed, or entrusted-property losses when another party may be responsible ([claims manual, Chapter 18](repo://manuals/claims/manual.md#L5985-L6091); [recovery referrals](repo://manuals/claims/manual.md#L6231-L6259)).
+## Ordinance or law
 
-Protect both the carrier’s and insured’s recovery interests. Do not authorize a release, waiver, unapproved settlement, return of potentially defective property, destructive testing, repair, cleaning, dismantling, or disposal before the required preservation and subrogation review. Do not concede liability for the insured or carrier; forward demands and correspondence from responsible parties, insurers, representatives, or attorneys to the recovery resource. Continue ordinary adjustment of the insured’s covered loss unless the subrogation unit directs otherwise ([claims manual, recovery controls](repo://manuals/claims/manual.md#L5997-L6013); [claims manual, recovery restrictions](repo://manuals/claims/manual.md#L6099-L6115); [liability guidance](repo://guidelines/claims/liability-claim-handling.md#L567-L587)). A recovery opportunity or referral is not an admission of liability, a coverage grant, or a waiver.
+Ordinance or law is an additional-cost analysis attached to a covered property loss; it is not a way to turn maintenance, deterioration, voluntary improvement, or an authority’s general requirement into covered damage. The manual requires confirmation of covered direct physical loss before opening ordinance-or-law handling, identification of the damaged component, and separation of damaged from undamaged property.
 
-Treat salvage as evidence and value. Retain damaged property for the manual’s **60-day** salvage-inspection period when inspection may be needed; segregate it, protect it from weather, contamination, theft, commingling, and further damage, record storage and custody transfers, obtain vendor information, and do not dispose of it until subrogation review is complete or release authority is documented. Notify the subrogation unit before destructive testing or return of potentially defective property, and record recovery-related storage, inspection, and preservation expenses separately ([claims manual, salvage controls](repo://manuals/claims/manual.md#L6123-L6169); [claims manual, recovery expenses and continuation](repo://manuals/claims/manual.md#L6255-L6277)). The applicable form may separately permit transfer of title or adjustment for recovered property; reconcile payment, ownership, salvage, and recovery under the issued form rather than assuming one follows from another ([HO-3 recovery](repo://forms/HO/MS/HO-3/2024-03.md#L975-L981); [HO 04 35 recovery](repo://forms/HO/MS/HO-04-35/2023-02.md#L127-L137)).
+Use this sequence:
 
-## Referral, authority, and closure
+1. Establish the covered direct physical loss and the baseline repair or replacement scope without the claimed requirement.
+2. Obtain the applicable authority’s requirement, confirm that it applies to this location, occupancy, repair scope, and time of enforcement, and distinguish mandatory work from contractor preference.
+3. Obtain separate estimates for baseline restoration and required compliant work. Allocate demolition, professional services, permits, testing, temporary measures, environmental handling, and debris rather than combining them.
+4. Exclude elective improvements in appearance, capacity, efficiency, utility, marketability, or redesign unless the authority requires them. Do not presume a whole-building scope from a partial loss.
+5. Inspect or document completed work when the compliance amount is material, reconcile change orders and estimate revisions, and identify the ordinance-or-law amount separately from direct repair cost.
 
-Refer before material disposition when exposure exceeds **$25,000**, coverage is disputed, a reservation is involved, suspected material misrepresentation or fraud exists, or the matter involves arson, fatality, serious injury, governmental or code action, environmental contamination, mold or microbial growth, collapse, structural instability, earth movement, flood or uncertain water, vacancy, business use, disputed insured or lienholder rights, attorney or public-adjuster involvement, appraisal or mediation, punitive or bad-faith demands, unusual valuation, fine art or unique property, contractor or workmanship dispute, product or utility failure, subrogation potential, material salvage, disputed scope or cause, inconsistent statements, or inability to inspect. The manual’s list is a referral and authority control, not a coverage conclusion ([claims manual, authority](repo://manuals/claims/manual.md#L141-L151); [claims manual, referral triggers](repo://manuals/claims/manual.md#L6287-L6459); [claims manual, specialty triggers](repo://manuals/claims/manual.md#L6491-L6615)).
+Do not authorize code-related work before the coverage position is supported, except necessary emergency protection within authority. The manual permits emergency repair expense without prior approval up to $2,500, subject to preserving invoices, photographs, and damaged materials when practicable. Refer condemnation, unsafe-structure determinations, occupancy restrictions, unclear authority requirements, structural disputes, and unresolved coverage questions. The controlling policy’s Ordinance or Law provision—not the contractor’s estimate—determines what additional amount is payable.
 
-A referral does not automatically stop necessary mitigation, investigation, defense, or undisputed payment. It stops the affected unauthorized commitment. Record the issue, facts for and against the proposed action, evidence, deadline, requested decision, recipient, date, authority status, direction received, and communication issued. Do not waive policy terms, split transactions to avoid authority, or represent that approval is assured ([claims manual, Chapters 1 and 2](repo://manuals/claims/manual.md#L141-L193); [liability authority controls](repo://guidelines/claims/liability-claim-handling.md#L619-L681)).
+## Subrogation, contribution, and salvage
 
-Before closure, confirm the controlling form and provisions; verified parties, interests, and payees; cause and scope; separate liability, condominium, scheduled-property, microbial, roof, and recovery analyses; mitigation and evidence status; valuation, deductible, limits, payments, releases, and authority approvals; referrals; salvage and recovery disposition; material communications; and unresolved issues. Close a condominium file only when material property-interest and responsibility questions are addressed; close a scheduled-property file only when every item has a final disposition; close a recovery referral only after required documentation and disposition direction are complete. Reopen or re-refer when credible new information changes damage, cause, interest, valuation, payment, defense, or recovery status ([claims manual, condominium closure](repo://manuals/claims/manual.md#L5027-L5067); [scheduled-property closure](repo://manuals/claims/manual.md#L5971-L5981); [recovery closure](repo://manuals/claims/manual.md#L6273-L6283)).
+Recovery is a parallel workstream, not a post-claim cleanup task. Open a subrogation review when a party outside the insured may have caused or contributed to covered damage. The manual requires notice to the subrogation unit within 10 days after identifying a recoverable loss. Record the responsible party, chronology, cause facts, evidence, contracts, warranties, invoices, photographs, witnesses, and preservation steps.
 
-## Source map
+Before repair, cleanup, disposal, salvage transfer, or destructive testing:
 
-- Internal authority, fraud, liability, mold, condominium, scheduled-property, recovery, salvage, referral, and closure controls: [Property Claims Handling Manual](repo://manuals/claims/manual.md#L13-L193), [Liability Claims](repo://manuals/claims/manual.md#L2525-L3041), [Mold, Fungi and Bacteria](repo://manuals/claims/manual.md#L3043-L3385), [Condominium and Association Losses](repo://manuals/claims/manual.md#L4719-L5067), [Scheduled and High-Value Property](repo://manuals/claims/manual.md#L5781-L5981), [Subrogation and Salvage](repo://manuals/claims/manual.md#L5983-L6283), and [Referral Triggers](repo://manuals/claims/manual.md#L6285-L6627).
-- Liability interpretation, prior losses, roof-condition separation, defense, fraud, authority, and reservation handling: [Liability Claim Handling Guidance](repo://guidelines/claims/liability-claim-handling.md#L13-L41), [prior losses](repo://guidelines/claims/liability-claim-handling.md#L417-L535), [handling](repo://guidelines/claims/liability-claim-handling.md#L539-L615), and [authority](repo://guidelines/claims/liability-claim-handling.md#L617-L687).
-- Microbial and roof specialist handling: [Mold Claim Handling](repo://guidelines/claims/mold-claim-handling.md#L37-L125) and [Roof Claim Handling Guidance](repo://guidelines/claims/roof-claim-handling.md#L66-L170).
-- Coverage anchors: [HO-3 Coverage E](repo://forms/HO/MS/HO-3/2024-03.md#L933-L981), [HO-4 Coverage E](repo://forms/HO/MS/HO-4/2021-10.md#L1007-L1073), [HO-6 Coverage E](repo://forms/HO/MS/HO-6/2023-02.md#L1016-L1062), [HO-3 and HO-6 assessments](repo://forms/HO/MS/HO-3/2024-03.md#L437-L439), [HO-6 assessment](repo://forms/HO/MS/HO-6/2023-02.md#L452-L456), and [HO 04 35](repo://forms/HO/MS/HO-04-35/2023-02.md#L70-L145).
-- Scheduled-property edition and controls: [HO 04 61 2012-02 edition notice](repo://forms/HO/MS/HO-04-61/2012-02.md#L1-L9), [limits and valuation](repo://forms/HO/MS/HO-04-61/2012-02.md#L209-L313), and [special requirements](repo://forms/HO/MS/HO-04-61/2012-02.md#L743-L829).
+- secure photographs, video, access records, witness information, contracts, work orders, invoices, warranties, mitigation records, product packaging, labels, and affected components;
+- refer product, contractor, utility, vehicle, water, fire, electrical, theft, or vandalism causes when another party may be responsible;
+- preserve the insured’s deductible recovery interest and do not permit the insured to release a potentially responsible party without subrogation review;
+- do not accept recovery payment, execute a release, settle a recovery demand, or concede responsibility without subrogation-unit direction; and
+- forward correspondence from a responsible party, insurer, representative, or attorney to the subrogation unit.
+
+The manual requires damaged property to be retained for 60 days when salvage inspection may be needed. Segregate potentially material salvage from routine disposal, protect it from weather, contamination, theft, and further damage, identify any salvage vendor and custody transfer, and do not dispose of it until subrogation review is complete or release authority is documented. Salvage evaluation does not reduce a separately supported ordinance-or-law demolition requirement.
+
+The scheduled-property form also requires the insured to preserve rights of recovery against a carrier or other responsible person for covered transportation loss. The 2023-02 loss-assessment form provides for subrogation after payment and requires the insured not to impair those rights. These contract duties reinforce the manual’s recovery controls; they do not authorize an adjuster to make a recovery settlement outside assigned authority.
+
+## Other specialist paths and authority boundaries
+
+Refer rather than force a routine answer when the issue cannot be reliably resolved from ordinary inspection and the applicable contract. Typical triggers include:
+
+- **Coverage or legal:** an exclusion, endorsement, condition, reservation, release, suit, contractual tender, additional-insured issue, conflict, or unclear policy edition;
+- **Technical or safety:** structural instability, unsafe access, concealed damage, competing expert opinions, destructive testing, authenticity or provenance questions, or a repair method requiring specialized expertise;
+- **Fraud or document integrity:** altered evidence, inconsistent accounts, duplicate invoices, unsupported charges, staged damage, suspected substitution, or misrepresentation indicators; and
+- **Shared responsibility or recovery:** association, landlord, tenant, neighbor, contractor, vendor, utility, manufacturer, carrier, custodian, or other outside party may own, control, have caused, or be responsible for the damaged property.
+
+Apply the most specific referral rule when multiple paths overlap. Examples include mold over $10,000, liability exposure over $50,000, and the general claims-manual authority referral for evaluated amounts above $25,000. Do not treat a threshold as a coverage decision, and do not avoid a threshold by fragmenting a related claim. Document the trigger, evidence provided, requested decision, authority response, and interim actions.
+
+### Final file checklist
+
+Before a final payment, denial, limitation, settlement, or closure, the file should show:
+
+- the governing policy and endorsement edition and the coverage provision applied;
+- the cause, damaged property, ownership or repair responsibility, and allocation of any shared or assessed amount;
+- evidence preserved before repair, disposal, salvage, demolition, or destructive testing;
+- specialist, legal, recovery, or authority referrals and their outcomes;
+- separate treatment of direct damage, remediation, code compliance, betterment, deductible, salvage, and recovery; and
+- the payment authority, payee, amount, prior payments, recoveries, and clear explanation given to the insured or claimant.
+
+A referral is a control point, not a coverage answer. Continue necessary mitigation, investigation, defense, communication, and evidence preservation while the referred issue is resolved, unless the assigned authority directs otherwise.

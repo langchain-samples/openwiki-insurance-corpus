@@ -2,375 +2,375 @@
   "schemaVersion": 1,
   "pages": {
     "/openwiki/claims/guidelines/liability-claim-handling.md": {
-      "pageVersion": "sha256:082d03ea02e79e304f87aa14a38df8f0a3c41e5501ef63b3ce27d9bcda46a981",
-      "completedBy": "openwiki/0.5.2",
-      "completedRunId": "ea9d9c16-28d0-4175-a8c8-3a0c45a71a47",
-      "gitHead": "338ef3e2393124fc472a5a302c39ad2971c9187b",
-      "sourceFingerprint": "sha256:15ecf414f6b640f3e7a513ed4b4cbd5fe417ff07b6d61c3dfef94ea4b8b85648"
+      "pageVersion": "sha256:f16856c55a06c217e1f9cfffa3d56fe6beb6f37bcc730d537f29fe9c3b052445",
+      "completedBy": "openwiki/0.10.0",
+      "completedRunId": "3d42cd55-a45e-4f3d-9718-070efbdd12c7",
+      "gitHead": "3b4f86f7c6973e9411a74d99f773863c102866d0",
+      "sourceFingerprint": "sha256:2932dcaa488316b8ba2906c1b81c3c0ef7874c70630c844b1f2b6ada58fc43a0"
     },
     "/openwiki/claims/guidelines/mold-claim-handling.md": {
-      "pageVersion": "sha256:4f7b67b35c131b86fc7c1e364e95d571ca9a718d2d32a099fc120d43620c89ff",
-      "completedBy": "openwiki/0.5.2",
-      "completedRunId": "ea9d9c16-28d0-4175-a8c8-3a0c45a71a47",
-      "gitHead": "338ef3e2393124fc472a5a302c39ad2971c9187b",
-      "sourceFingerprint": "sha256:15ecf414f6b640f3e7a513ed4b4cbd5fe417ff07b6d61c3dfef94ea4b8b85648"
+      "pageVersion": "sha256:821eb802497491c14dd9d08191f1b8beb248158b2cab026a33fc314179fdebcb",
+      "completedBy": "openwiki/0.10.0",
+      "completedRunId": "3d42cd55-a45e-4f3d-9718-070efbdd12c7",
+      "gitHead": "3b4f86f7c6973e9411a74d99f773863c102866d0",
+      "sourceFingerprint": "sha256:2932dcaa488316b8ba2906c1b81c3c0ef7874c70630c844b1f2b6ada58fc43a0"
     },
     "/openwiki/claims/guidelines/roof-claim-handling.md": {
-      "pageVersion": "sha256:a0dd8f1b9d382974bac5103cd08847e5e0570c86d505702e23e10ef95c591bba",
-      "completedBy": "openwiki/0.5.2",
-      "completedRunId": "ea9d9c16-28d0-4175-a8c8-3a0c45a71a47",
-      "gitHead": "338ef3e2393124fc472a5a302c39ad2971c9187b",
-      "sourceFingerprint": "sha256:15ecf414f6b640f3e7a513ed4b4cbd5fe417ff07b6d61c3dfef94ea4b8b85648"
+      "pageVersion": "sha256:e0854e6c91eceb66036e2105b2209fd1e2b0fc2c31896b687f42b7f934ae7b48",
+      "completedBy": "openwiki/0.10.0",
+      "completedRunId": "3d42cd55-a45e-4f3d-9718-070efbdd12c7",
+      "gitHead": "3b4f86f7c6973e9411a74d99f773863c102866d0",
+      "sourceFingerprint": "sha256:2932dcaa488316b8ba2906c1b81c3c0ef7874c70630c844b1f2b6ada58fc43a0"
     },
     "/openwiki/claims/guidelines/water-loss-handling.md": {
-      "pageVersion": "sha256:ad4687a358c6d3bd2266bf0d53f4aaaeb92aad3c35c8adfc420deb96f71bbb09",
-      "completedBy": "openwiki/0.5.2",
-      "completedRunId": "ea9d9c16-28d0-4175-a8c8-3a0c45a71a47",
-      "gitHead": "338ef3e2393124fc472a5a302c39ad2971c9187b",
-      "sourceFingerprint": "sha256:15ecf414f6b640f3e7a513ed4b4cbd5fe417ff07b6d61c3dfef94ea4b8b85648"
+      "pageVersion": "sha256:7db2087cda4ec25b56e4681ef35759e012fcc85dd1a44734ae681eb44edc68e9",
+      "completedBy": "openwiki/0.10.0",
+      "completedRunId": "3d42cd55-a45e-4f3d-9718-070efbdd12c7",
+      "gitHead": "3b4f86f7c6973e9411a74d99f773863c102866d0",
+      "sourceFingerprint": "sha256:2932dcaa488316b8ba2906c1b81c3c0ef7874c70630c844b1f2b6ada58fc43a0"
     },
     "/openwiki/claims/manual/conditions-authority-and-state-operations.md": {
-      "pageVersion": "sha256:a7bb1a28974fc78e2b74fbecc9ddc491b6414b62f79bc916e32adbe75cdaf83b",
-      "completedBy": "openwiki/0.5.2",
-      "completedRunId": "ea9d9c16-28d0-4175-a8c8-3a0c45a71a47",
-      "gitHead": "338ef3e2393124fc472a5a302c39ad2971c9187b",
-      "sourceFingerprint": "sha256:15ecf414f6b640f3e7a513ed4b4cbd5fe417ff07b6d61c3dfef94ea4b8b85648"
+      "pageVersion": "sha256:5f2d853651ec947c0af03b85ad09ad954cef5801a10c0870fd312dd42d80283f",
+      "completedBy": "openwiki/0.10.0",
+      "completedRunId": "3d42cd55-a45e-4f3d-9718-070efbdd12c7",
+      "gitHead": "3b4f86f7c6973e9411a74d99f773863c102866d0",
+      "sourceFingerprint": "sha256:2932dcaa488316b8ba2906c1b81c3c0ef7874c70630c844b1f2b6ada58fc43a0"
     },
     "/openwiki/claims/manual/intake-investigation-and-mitigation.md": {
-      "pageVersion": "sha256:74542162046438e8e80701305927119b0ff7cbe12e0a8dbcafcd7dd53a184a0b",
-      "completedBy": "openwiki/0.5.2",
-      "completedRunId": "ea9d9c16-28d0-4175-a8c8-3a0c45a71a47",
-      "gitHead": "338ef3e2393124fc472a5a302c39ad2971c9187b",
-      "sourceFingerprint": "sha256:15ecf414f6b640f3e7a513ed4b4cbd5fe417ff07b6d61c3dfef94ea4b8b85648"
+      "pageVersion": "sha256:abaeb8d2516e906ffdb73a706a3628e8003c832230fceb2c54ddbbd951530b38",
+      "completedBy": "openwiki/0.10.0",
+      "completedRunId": "3d42cd55-a45e-4f3d-9718-070efbdd12c7",
+      "gitHead": "3b4f86f7c6973e9411a74d99f773863c102866d0",
+      "sourceFingerprint": "sha256:2932dcaa488316b8ba2906c1b81c3c0ef7874c70630c844b1f2b6ada58fc43a0"
     },
     "/openwiki/claims/manual/liability-specialty-and-recovery.md": {
-      "pageVersion": "sha256:6ae7255cdf43d29c562dd594be4acaead0ee30b9794e6579a42654557334a52b",
-      "completedBy": "openwiki/0.5.2",
-      "completedRunId": "ea9d9c16-28d0-4175-a8c8-3a0c45a71a47",
-      "gitHead": "338ef3e2393124fc472a5a302c39ad2971c9187b",
-      "sourceFingerprint": "sha256:15ecf414f6b640f3e7a513ed4b4cbd5fe417ff07b6d61c3dfef94ea4b8b85648"
+      "pageVersion": "sha256:af2f96c7bf1af325e617931e3f76a63c65acc7761db73a574cdb48a765b308bf",
+      "completedBy": "openwiki/0.10.0",
+      "completedRunId": "3d42cd55-a45e-4f3d-9718-070efbdd12c7",
+      "gitHead": "3b4f86f7c6973e9411a74d99f773863c102866d0",
+      "sourceFingerprint": "sha256:2932dcaa488316b8ba2906c1b81c3c0ef7874c70630c844b1f2b6ada58fc43a0"
     },
     "/openwiki/claims/manual/property-perils-and-loss-types.md": {
-      "pageVersion": "sha256:8572045b6daea5134de45afdca7107db50d608cb307d589b9c43458abd64b761",
-      "completedBy": "openwiki/0.5.2",
-      "completedRunId": "ea9d9c16-28d0-4175-a8c8-3a0c45a71a47",
-      "gitHead": "338ef3e2393124fc472a5a302c39ad2971c9187b",
-      "sourceFingerprint": "sha256:15ecf414f6b640f3e7a513ed4b4cbd5fe417ff07b6d61c3dfef94ea4b8b85648"
+      "pageVersion": "sha256:63976199336ea3cc4bb11a0ba9249816e34af0ed3e04e143a8a3af8a92a9e438",
+      "completedBy": "openwiki/0.10.0",
+      "completedRunId": "3d42cd55-a45e-4f3d-9718-070efbdd12c7",
+      "gitHead": "3b4f86f7c6973e9411a74d99f773863c102866d0",
+      "sourceFingerprint": "sha256:2932dcaa488316b8ba2906c1b81c3c0ef7874c70630c844b1f2b6ada58fc43a0"
     },
     "/openwiki/coverage/conditions/ordinance-law.md": {
-      "pageVersion": "sha256:5b3441998c101b3a6a806ebd5fa3a5f8dd76093e0186102be2113a387fda4b8b",
-      "completedBy": "openwiki/0.5.2",
-      "completedRunId": "ea9d9c16-28d0-4175-a8c8-3a0c45a71a47",
-      "gitHead": "338ef3e2393124fc472a5a302c39ad2971c9187b",
-      "sourceFingerprint": "sha256:15ecf414f6b640f3e7a513ed4b4cbd5fe417ff07b6d61c3dfef94ea4b8b85648"
+      "pageVersion": "sha256:21bc33d429687179a095226360b28a54903eb881e356cfae6e3c7d66c412979a",
+      "completedBy": "openwiki/0.10.0",
+      "completedRunId": "3d42cd55-a45e-4f3d-9718-070efbdd12c7",
+      "gitHead": "3b4f86f7c6973e9411a74d99f773863c102866d0",
+      "sourceFingerprint": "sha256:2932dcaa488316b8ba2906c1b81c3c0ef7874c70630c844b1f2b6ada58fc43a0"
     },
     "/openwiki/coverage/forms/dp-3.md": {
-      "pageVersion": "sha256:d9a44f9daea3109e8d5d5c2ef29d84a284817bb2e2e0f93cca353484d808d796",
-      "completedBy": "openwiki/0.5.2",
-      "completedRunId": "ea9d9c16-28d0-4175-a8c8-3a0c45a71a47",
-      "gitHead": "338ef3e2393124fc472a5a302c39ad2971c9187b",
-      "sourceFingerprint": "sha256:15ecf414f6b640f3e7a513ed4b4cbd5fe417ff07b6d61c3dfef94ea4b8b85648"
+      "pageVersion": "sha256:da5b533eefc33e77e9dcce4a19cfb4da52662829a6e568d5f84d0aab1be57266",
+      "completedBy": "openwiki/0.10.0",
+      "completedRunId": "3d42cd55-a45e-4f3d-9718-070efbdd12c7",
+      "gitHead": "3b4f86f7c6973e9411a74d99f773863c102866d0",
+      "sourceFingerprint": "sha256:2932dcaa488316b8ba2906c1b81c3c0ef7874c70630c844b1f2b6ada58fc43a0"
     },
     "/openwiki/coverage/forms/ho-3.md": {
-      "pageVersion": "sha256:62fc37676d2dfc2db09df05afcb741c5d245b11ca76d8c6cf2c842a0677f8574",
-      "completedBy": "openwiki/0.5.2",
-      "completedRunId": "ea9d9c16-28d0-4175-a8c8-3a0c45a71a47",
-      "gitHead": "338ef3e2393124fc472a5a302c39ad2971c9187b",
-      "sourceFingerprint": "sha256:15ecf414f6b640f3e7a513ed4b4cbd5fe417ff07b6d61c3dfef94ea4b8b85648"
+      "pageVersion": "sha256:78384c92c499602668dd6364a01e36929c5a5441e83dee24497ef7f63692f36d",
+      "completedBy": "openwiki/0.10.0",
+      "completedRunId": "3d42cd55-a45e-4f3d-9718-070efbdd12c7",
+      "gitHead": "3b4f86f7c6973e9411a74d99f773863c102866d0",
+      "sourceFingerprint": "sha256:2932dcaa488316b8ba2906c1b81c3c0ef7874c70630c844b1f2b6ada58fc43a0"
     },
     "/openwiki/coverage/forms/ho-4.md": {
-      "pageVersion": "sha256:9b8c2b6ca6f927e8c689858ea9719d93609c7f3814210b60c5d38d8faebb2d09",
-      "completedBy": "openwiki/0.5.2",
-      "completedRunId": "ea9d9c16-28d0-4175-a8c8-3a0c45a71a47",
-      "gitHead": "338ef3e2393124fc472a5a302c39ad2971c9187b",
-      "sourceFingerprint": "sha256:15ecf414f6b640f3e7a513ed4b4cbd5fe417ff07b6d61c3dfef94ea4b8b85648"
+      "pageVersion": "sha256:f2dc4829256aaceb2233a60e2bd3385623647135b183cccfc357807f1cac2432",
+      "completedBy": "openwiki/0.10.0",
+      "completedRunId": "3d42cd55-a45e-4f3d-9718-070efbdd12c7",
+      "gitHead": "3b4f86f7c6973e9411a74d99f773863c102866d0",
+      "sourceFingerprint": "sha256:2932dcaa488316b8ba2906c1b81c3c0ef7874c70630c844b1f2b6ada58fc43a0"
     },
     "/openwiki/coverage/forms/ho-5.md": {
-      "pageVersion": "sha256:422ec0e33b6962813630abebe65d8d6db2fa58d73939b511a015dcd8ddcc3c18",
-      "completedBy": "openwiki/0.5.2",
-      "completedRunId": "ea9d9c16-28d0-4175-a8c8-3a0c45a71a47",
-      "gitHead": "338ef3e2393124fc472a5a302c39ad2971c9187b",
-      "sourceFingerprint": "sha256:15ecf414f6b640f3e7a513ed4b4cbd5fe417ff07b6d61c3dfef94ea4b8b85648"
+      "pageVersion": "sha256:7924f22e16965985cfbcb366f6901aefd2ef06a21dbd7106ed1ddd60be28bf66",
+      "completedBy": "openwiki/0.10.0",
+      "completedRunId": "3d42cd55-a45e-4f3d-9718-070efbdd12c7",
+      "gitHead": "3b4f86f7c6973e9411a74d99f773863c102866d0",
+      "sourceFingerprint": "sha256:2932dcaa488316b8ba2906c1b81c3c0ef7874c70630c844b1f2b6ada58fc43a0"
     },
     "/openwiki/coverage/forms/ho-6.md": {
-      "pageVersion": "sha256:721df1ca37d6237de9a27f2fbf4ceb6088d6a54a5fd2f8b78972b07e06452764",
-      "completedBy": "openwiki/0.5.2",
-      "completedRunId": "ea9d9c16-28d0-4175-a8c8-3a0c45a71a47",
-      "gitHead": "338ef3e2393124fc472a5a302c39ad2971c9187b",
-      "sourceFingerprint": "sha256:15ecf414f6b640f3e7a513ed4b4cbd5fe417ff07b6d61c3dfef94ea4b8b85648"
+      "pageVersion": "sha256:29644607c0b03e49ab41a34eca57949bd397ce4945d99320f2126a09649aba7f",
+      "completedBy": "openwiki/0.10.0",
+      "completedRunId": "3d42cd55-a45e-4f3d-9718-070efbdd12c7",
+      "gitHead": "3b4f86f7c6973e9411a74d99f773863c102866d0",
+      "sourceFingerprint": "sha256:2932dcaa488316b8ba2906c1b81c3c0ef7874c70630c844b1f2b6ada58fc43a0"
     },
     "/openwiki/coverage/liability/incidental-business-and-personal-injury.md": {
-      "pageVersion": "sha256:1d18cc524265c73835dd81f4b769572a5f9a2b9dfad8fc838c631fc80b05cb62",
-      "completedBy": "openwiki/0.5.2",
-      "completedRunId": "ea9d9c16-28d0-4175-a8c8-3a0c45a71a47",
-      "gitHead": "338ef3e2393124fc472a5a302c39ad2971c9187b",
-      "sourceFingerprint": "sha256:15ecf414f6b640f3e7a513ed4b4cbd5fe417ff07b6d61c3dfef94ea4b8b85648"
+      "pageVersion": "sha256:5e3a530aac09c2b2bfda7702c9504a8b59ab3e98a3257b7d5653e8f177c53876",
+      "completedBy": "openwiki/0.10.0",
+      "completedRunId": "3d42cd55-a45e-4f3d-9718-070efbdd12c7",
+      "gitHead": "3b4f86f7c6973e9411a74d99f773863c102866d0",
+      "sourceFingerprint": "sha256:2932dcaa488316b8ba2906c1b81c3c0ef7874c70630c844b1f2b6ada58fc43a0"
     },
     "/openwiki/coverage/parts/liability-e-f.md": {
-      "pageVersion": "sha256:9d8903881c3ad092862a02f549e8329d32d6c9e5885947119a31098c9faa7b0b",
-      "completedBy": "openwiki/0.5.2",
-      "completedRunId": "ea9d9c16-28d0-4175-a8c8-3a0c45a71a47",
-      "gitHead": "338ef3e2393124fc472a5a302c39ad2971c9187b",
-      "sourceFingerprint": "sha256:15ecf414f6b640f3e7a513ed4b4cbd5fe417ff07b6d61c3dfef94ea4b8b85648"
+      "pageVersion": "sha256:5ff2773942b6e13871acd2d46ff659d17309c954338711b7f1e39d7c6a30d2b6",
+      "completedBy": "openwiki/0.10.0",
+      "completedRunId": "3d42cd55-a45e-4f3d-9718-070efbdd12c7",
+      "gitHead": "3b4f86f7c6973e9411a74d99f773863c102866d0",
+      "sourceFingerprint": "sha256:2932dcaa488316b8ba2906c1b81c3c0ef7874c70630c844b1f2b6ada58fc43a0"
     },
     "/openwiki/coverage/parts/property-a-d.md": {
-      "pageVersion": "sha256:28d2f4958605b5dc1e90a1dec49afc7aef7cc53bb13ed9bff713ba8fe57da4ef",
-      "completedBy": "openwiki/0.5.2",
-      "completedRunId": "ea9d9c16-28d0-4175-a8c8-3a0c45a71a47",
-      "gitHead": "338ef3e2393124fc472a5a302c39ad2971c9187b",
-      "sourceFingerprint": "sha256:15ecf414f6b640f3e7a513ed4b4cbd5fe417ff07b6d61c3dfef94ea4b8b85648"
+      "pageVersion": "sha256:d3853adf5d6008b97dbb239f17a4a9afc00db352d2dc19b37ccbb844da2eb2cd",
+      "completedBy": "openwiki/0.10.0",
+      "completedRunId": "3d42cd55-a45e-4f3d-9718-070efbdd12c7",
+      "gitHead": "3b4f86f7c6973e9411a74d99f773863c102866d0",
+      "sourceFingerprint": "sha256:2932dcaa488316b8ba2906c1b81c3c0ef7874c70630c844b1f2b6ada58fc43a0"
     },
     "/openwiki/coverage/perils/earthquake.md": {
-      "pageVersion": "sha256:d491a25e685cdd069f5e292b724b729e0b950320b99b6f7d5aefcf124ab0e031",
-      "completedBy": "openwiki/0.5.2",
-      "completedRunId": "ea9d9c16-28d0-4175-a8c8-3a0c45a71a47",
-      "gitHead": "338ef3e2393124fc472a5a302c39ad2971c9187b",
-      "sourceFingerprint": "sha256:15ecf414f6b640f3e7a513ed4b4cbd5fe417ff07b6d61c3dfef94ea4b8b85648"
+      "pageVersion": "sha256:99d8b6c78aa8bf90528cbc207c2d5d9f5d1b31f31175cf723ebf0820fe62dc06",
+      "completedBy": "openwiki/0.10.0",
+      "completedRunId": "3d42cd55-a45e-4f3d-9718-070efbdd12c7",
+      "gitHead": "3b4f86f7c6973e9411a74d99f773863c102866d0",
+      "sourceFingerprint": "sha256:2932dcaa488316b8ba2906c1b81c3c0ef7874c70630c844b1f2b6ada58fc43a0"
     },
     "/openwiki/coverage/perils/fungi-and-bacteria.md": {
-      "pageVersion": "sha256:b1c24a752ea4467cfa63e8e708ea392c43f1d410e510c0103ec9df8f014cdbea",
-      "completedBy": "openwiki/0.5.2",
-      "completedRunId": "ea9d9c16-28d0-4175-a8c8-3a0c45a71a47",
-      "gitHead": "338ef3e2393124fc472a5a302c39ad2971c9187b",
-      "sourceFingerprint": "sha256:15ecf414f6b640f3e7a513ed4b4cbd5fe417ff07b6d61c3dfef94ea4b8b85648"
+      "pageVersion": "sha256:50a2bd8558a08ff9a90991aed14c8b8bc7791ce0d3c5c9fd67f1bdd40338aeed",
+      "completedBy": "openwiki/0.10.0",
+      "completedRunId": "3d42cd55-a45e-4f3d-9718-070efbdd12c7",
+      "gitHead": "3b4f86f7c6973e9411a74d99f773863c102866d0",
+      "sourceFingerprint": "sha256:2932dcaa488316b8ba2906c1b81c3c0ef7874c70630c844b1f2b6ada58fc43a0"
     },
     "/openwiki/coverage/perils/water-backup.md": {
-      "pageVersion": "sha256:c6160caaa8bfd768d847e246ac65b5e8278c76a58c7abc4b9e2b47746d467557",
-      "completedBy": "openwiki/0.5.2",
-      "completedRunId": "ea9d9c16-28d0-4175-a8c8-3a0c45a71a47",
-      "gitHead": "338ef3e2393124fc472a5a302c39ad2971c9187b",
-      "sourceFingerprint": "sha256:15ecf414f6b640f3e7a513ed4b4cbd5fe417ff07b6d61c3dfef94ea4b8b85648"
+      "pageVersion": "sha256:58ae05a2c4c09647242e401f73ae636a90a3947d463b081d41e9cac85358a034",
+      "completedBy": "openwiki/0.10.0",
+      "completedRunId": "3d42cd55-a45e-4f3d-9718-070efbdd12c7",
+      "gitHead": "3b4f86f7c6973e9411a74d99f773863c102866d0",
+      "sourceFingerprint": "sha256:2932dcaa488316b8ba2906c1b81c3c0ef7874c70630c844b1f2b6ada58fc43a0"
     },
     "/openwiki/coverage/perils/water-damage.md": {
-      "pageVersion": "sha256:d02bd102943fe9d4206dd151213d92bb86fb10fb82654d0dd359b95b7f1bbce9",
-      "completedBy": "openwiki/0.5.2",
-      "completedRunId": "ea9d9c16-28d0-4175-a8c8-3a0c45a71a47",
-      "gitHead": "338ef3e2393124fc472a5a302c39ad2971c9187b",
-      "sourceFingerprint": "sha256:15ecf414f6b640f3e7a513ed4b4cbd5fe417ff07b6d61c3dfef94ea4b8b85648"
+      "pageVersion": "sha256:dc7918845f2219e74ee1827936f2a5f1935b4436d2d69bff903d5c617d5a2e31",
+      "completedBy": "openwiki/0.10.0",
+      "completedRunId": "3d42cd55-a45e-4f3d-9718-070efbdd12c7",
+      "gitHead": "3b4f86f7c6973e9411a74d99f773863c102866d0",
+      "sourceFingerprint": "sha256:2932dcaa488316b8ba2906c1b81c3c0ef7874c70630c844b1f2b6ada58fc43a0"
     },
     "/openwiki/coverage/perils/wind-hail-deductibles.md": {
-      "pageVersion": "sha256:46406bf8c699c7c11bcaae62173f9f139a66fa07388168685d50201d8ab6b1ed",
-      "completedBy": "openwiki/0.5.2",
-      "completedRunId": "ea9d9c16-28d0-4175-a8c8-3a0c45a71a47",
-      "gitHead": "338ef3e2393124fc472a5a302c39ad2971c9187b",
-      "sourceFingerprint": "sha256:15ecf414f6b640f3e7a513ed4b4cbd5fe417ff07b6d61c3dfef94ea4b8b85648"
+      "pageVersion": "sha256:137d316ab9dba313e3087f2db1eb89a514f159880d8c4524e78ab19e5ea8206f",
+      "completedBy": "openwiki/0.10.0",
+      "completedRunId": "3d42cd55-a45e-4f3d-9718-070efbdd12c7",
+      "gitHead": "3b4f86f7c6973e9411a74d99f773863c102866d0",
+      "sourceFingerprint": "sha256:2932dcaa488316b8ba2906c1b81c3c0ef7874c70630c844b1f2b6ada58fc43a0"
     },
     "/openwiki/coverage/property/additional-structures-and-insured-interests.md": {
-      "pageVersion": "sha256:e9dcd2a57dcfd158c7ecf8542402a2495e4af1fe33aae34c8a37a13a17998950",
-      "completedBy": "openwiki/0.5.2",
-      "completedRunId": "ea9d9c16-28d0-4175-a8c8-3a0c45a71a47",
-      "gitHead": "338ef3e2393124fc472a5a302c39ad2971c9187b",
-      "sourceFingerprint": "sha256:15ecf414f6b640f3e7a513ed4b4cbd5fe417ff07b6d61c3dfef94ea4b8b85648"
+      "pageVersion": "sha256:c211f36a4990636904ddd477a3cd714a2a86fc9a31d7e01aff65c6f7ec9cf119",
+      "completedBy": "openwiki/0.10.0",
+      "completedRunId": "3d42cd55-a45e-4f3d-9718-070efbdd12c7",
+      "gitHead": "3b4f86f7c6973e9411a74d99f773863c102866d0",
+      "sourceFingerprint": "sha256:2932dcaa488316b8ba2906c1b81c3c0ef7874c70630c844b1f2b6ada58fc43a0"
     },
     "/openwiki/coverage/property/loss-assessment.md": {
-      "pageVersion": "sha256:02b147a03fc1cfbf3114572053bc9df9093c1aeae563773464da91180a53085f",
-      "completedBy": "openwiki/0.5.2",
-      "completedRunId": "ea9d9c16-28d0-4175-a8c8-3a0c45a71a47",
-      "gitHead": "338ef3e2393124fc472a5a302c39ad2971c9187b",
-      "sourceFingerprint": "sha256:15ecf414f6b640f3e7a513ed4b4cbd5fe417ff07b6d61c3dfef94ea4b8b85648"
+      "pageVersion": "sha256:61099d38aa834d827c1fce64a2c1556958e9e01a97c8e5e65527997e7e279ae2",
+      "completedBy": "openwiki/0.10.0",
+      "completedRunId": "3d42cd55-a45e-4f3d-9718-070efbdd12c7",
+      "gitHead": "3b4f86f7c6973e9411a74d99f773863c102866d0",
+      "sourceFingerprint": "sha256:2932dcaa488316b8ba2906c1b81c3c0ef7874c70630c844b1f2b6ada58fc43a0"
     },
     "/openwiki/coverage/property/personal-property-limits-and-scheduling.md": {
-      "pageVersion": "sha256:f5c7230156dcb21649bbeba0a9b0e9c7f8d623b521b591300d457f3a141ea078",
-      "completedBy": "openwiki/0.5.2",
-      "completedRunId": "ea9d9c16-28d0-4175-a8c8-3a0c45a71a47",
-      "gitHead": "338ef3e2393124fc472a5a302c39ad2971c9187b",
-      "sourceFingerprint": "sha256:15ecf414f6b640f3e7a513ed4b4cbd5fe417ff07b6d61c3dfef94ea4b8b85648"
+      "pageVersion": "sha256:3acd199f231b54a421e1a3dea29a1451b4240d2d2076d6224ff4afe855281087",
+      "completedBy": "openwiki/0.10.0",
+      "completedRunId": "3d42cd55-a45e-4f3d-9718-070efbdd12c7",
+      "gitHead": "3b4f86f7c6973e9411a74d99f773863c102866d0",
+      "sourceFingerprint": "sha256:2932dcaa488316b8ba2906c1b81c3c0ef7874c70630c844b1f2b6ada58fc43a0"
     },
     "/openwiki/coverage/settlement/roof-settlement.md": {
-      "pageVersion": "sha256:a71e3e76207d721e61151aa7363fc0772b296345fc21798425cb51f237e01094",
-      "completedBy": "openwiki/0.5.2",
-      "completedRunId": "ea9d9c16-28d0-4175-a8c8-3a0c45a71a47",
-      "gitHead": "338ef3e2393124fc472a5a302c39ad2971c9187b",
-      "sourceFingerprint": "sha256:15ecf414f6b640f3e7a513ed4b4cbd5fe417ff07b6d61c3dfef94ea4b8b85648"
+      "pageVersion": "sha256:eead0427b6608d01d212f42c5f25a722a52f13c187697ef45a89617fa68ee9f3",
+      "completedBy": "openwiki/0.10.0",
+      "completedRunId": "3d42cd55-a45e-4f3d-9718-070efbdd12c7",
+      "gitHead": "3b4f86f7c6973e9411a74d99f773863c102866d0",
+      "sourceFingerprint": "sha256:2932dcaa488316b8ba2906c1b81c3c0ef7874c70630c844b1f2b6ada58fc43a0"
     },
     "/openwiki/policy-assembly/editions-and-state-attachments.md": {
-      "pageVersion": "sha256:1050d9c5397fa879ecf4954a7244f1c91205872ca9b56af7f279319048973b4e",
-      "completedBy": "openwiki/0.5.2",
-      "completedRunId": "ea9d9c16-28d0-4175-a8c8-3a0c45a71a47",
-      "gitHead": "338ef3e2393124fc472a5a302c39ad2971c9187b",
-      "sourceFingerprint": "sha256:15ecf414f6b640f3e7a513ed4b4cbd5fe417ff07b6d61c3dfef94ea4b8b85648"
+      "pageVersion": "sha256:6f88c3308b53c1db327d1d636eb995d8acfa1114aa392413bb6703b16e8a0418",
+      "completedBy": "openwiki/0.10.0",
+      "completedRunId": "3d42cd55-a45e-4f3d-9718-070efbdd12c7",
+      "gitHead": "3b4f86f7c6973e9411a74d99f773863c102866d0",
+      "sourceFingerprint": "sha256:2932dcaa488316b8ba2906c1b81c3c0ef7874c70630c844b1f2b6ada58fc43a0"
     },
     "/openwiki/quickstart.md": {
-      "pageVersion": "sha256:5cad87c379912bd2bdd221a529aed84cbd20c9ccf4f66c7bf6e79cd3695978d3",
-      "completedBy": "openwiki/0.6.1",
-      "completedRunId": "e009ba41-7eea-4b28-860e-02831087395b",
-      "gitHead": "338ef3e2393124fc472a5a302c39ad2971c9187b",
-      "sourceFingerprint": "sha256:15ecf414f6b640f3e7a513ed4b4cbd5fe417ff07b6d61c3dfef94ea4b8b85648"
+      "pageVersion": "sha256:966dcf8efe7b0509f3b9fa227a1a83f28c58d5ec281724cacd3b34f79d52914f",
+      "completedBy": "openwiki/0.10.0",
+      "completedRunId": "3d42cd55-a45e-4f3d-9718-070efbdd12c7",
+      "gitHead": "3b4f86f7c6973e9411a74d99f773863c102866d0",
+      "sourceFingerprint": "sha256:2932dcaa488316b8ba2906c1b81c3c0ef7874c70630c844b1f2b6ada58fc43a0"
     },
     "/openwiki/state-overlays/california.md": {
-      "pageVersion": "sha256:d3b74860488d4581f8e6aa731e146a3cd7bf25bfe2c83a91e6b40adfe76ddaef",
-      "completedBy": "openwiki/0.5.2",
-      "completedRunId": "ea9d9c16-28d0-4175-a8c8-3a0c45a71a47",
-      "gitHead": "338ef3e2393124fc472a5a302c39ad2971c9187b",
-      "sourceFingerprint": "sha256:15ecf414f6b640f3e7a513ed4b4cbd5fe417ff07b6d61c3dfef94ea4b8b85648"
+      "pageVersion": "sha256:16ac9d483c27d544c85bd88f961351ec113a2ab0ae51e85fa8e90ec4fece8226",
+      "completedBy": "openwiki/0.10.0",
+      "completedRunId": "3d42cd55-a45e-4f3d-9718-070efbdd12c7",
+      "gitHead": "3b4f86f7c6973e9411a74d99f773863c102866d0",
+      "sourceFingerprint": "sha256:2932dcaa488316b8ba2906c1b81c3c0ef7874c70630c844b1f2b6ada58fc43a0"
     },
     "/openwiki/state-overlays/colorado.md": {
-      "pageVersion": "sha256:8cf38b0f777fc1a5d3f31134a5bbfcef46cae69e9dace0b338d1a621a50636db",
-      "completedBy": "openwiki/0.5.2",
-      "completedRunId": "ea9d9c16-28d0-4175-a8c8-3a0c45a71a47",
-      "gitHead": "338ef3e2393124fc472a5a302c39ad2971c9187b",
-      "sourceFingerprint": "sha256:15ecf414f6b640f3e7a513ed4b4cbd5fe417ff07b6d61c3dfef94ea4b8b85648"
+      "pageVersion": "sha256:d682a107965eff290614afecabac02bf1a719f896f4d92ef87cd5f6f2c86915e",
+      "completedBy": "openwiki/0.10.0",
+      "completedRunId": "3d42cd55-a45e-4f3d-9718-070efbdd12c7",
+      "gitHead": "3b4f86f7c6973e9411a74d99f773863c102866d0",
+      "sourceFingerprint": "sha256:2932dcaa488316b8ba2906c1b81c3c0ef7874c70630c844b1f2b6ada58fc43a0"
     },
     "/openwiki/state-overlays/florida.md": {
-      "pageVersion": "sha256:da9d2809ded1c6c5944df1f99bae15f41d6ed065eadd87f21ca3235027e886c1",
-      "completedBy": "openwiki/0.5.2",
-      "completedRunId": "ea9d9c16-28d0-4175-a8c8-3a0c45a71a47",
-      "gitHead": "338ef3e2393124fc472a5a302c39ad2971c9187b",
-      "sourceFingerprint": "sha256:15ecf414f6b640f3e7a513ed4b4cbd5fe417ff07b6d61c3dfef94ea4b8b85648"
+      "pageVersion": "sha256:fe30445157fff9fc937f007e721bd308388b988e3e6ae39c7f0d3a94cd4bf37a",
+      "completedBy": "openwiki/0.10.0",
+      "completedRunId": "3d42cd55-a45e-4f3d-9718-070efbdd12c7",
+      "gitHead": "3b4f86f7c6973e9411a74d99f773863c102866d0",
+      "sourceFingerprint": "sha256:2932dcaa488316b8ba2906c1b81c3c0ef7874c70630c844b1f2b6ada58fc43a0"
     },
     "/openwiki/state-overlays/illinois.md": {
-      "pageVersion": "sha256:297e45ca660af6c3db19a234af0adfb048ddf47c20dbd83a92a8f8fa7946eb08",
-      "completedBy": "openwiki/0.5.2",
-      "completedRunId": "59a2e31a-9263-41bf-82c3-a73a04b098e8",
-      "gitHead": "338ef3e2393124fc472a5a302c39ad2971c9187b",
-      "sourceFingerprint": "sha256:15ecf414f6b640f3e7a513ed4b4cbd5fe417ff07b6d61c3dfef94ea4b8b85648"
+      "pageVersion": "sha256:635b1e06815aa00882a86e684a0e24c35fda68d0bee255e916921c5fd5eb882f",
+      "completedBy": "openwiki/0.10.0",
+      "completedRunId": "3d42cd55-a45e-4f3d-9718-070efbdd12c7",
+      "gitHead": "3b4f86f7c6973e9411a74d99f773863c102866d0",
+      "sourceFingerprint": "sha256:2932dcaa488316b8ba2906c1b81c3c0ef7874c70630c844b1f2b6ada58fc43a0"
     },
     "/openwiki/state-overlays/louisiana.md": {
-      "pageVersion": "sha256:67405714755e618fc56f0651962b76d2342d8b67e86a685d45d97a5209f572a4",
-      "completedBy": "openwiki/0.5.2",
-      "completedRunId": "59a2e31a-9263-41bf-82c3-a73a04b098e8",
-      "gitHead": "338ef3e2393124fc472a5a302c39ad2971c9187b",
-      "sourceFingerprint": "sha256:15ecf414f6b640f3e7a513ed4b4cbd5fe417ff07b6d61c3dfef94ea4b8b85648"
+      "pageVersion": "sha256:29447abb1322ca2ff963324ceb9339942e34cf96b980f47e8cc32bbc7361b631",
+      "completedBy": "openwiki/0.10.0",
+      "completedRunId": "3d42cd55-a45e-4f3d-9718-070efbdd12c7",
+      "gitHead": "3b4f86f7c6973e9411a74d99f773863c102866d0",
+      "sourceFingerprint": "sha256:2932dcaa488316b8ba2906c1b81c3c0ef7874c70630c844b1f2b6ada58fc43a0"
     },
     "/openwiki/state-overlays/new-york.md": {
-      "pageVersion": "sha256:4634b1a0e38c77a27d4cf331e6db9bf9183ed64de47b05b58783479f804572fa",
-      "completedBy": "openwiki/0.5.2",
-      "completedRunId": "59a2e31a-9263-41bf-82c3-a73a04b098e8",
-      "gitHead": "338ef3e2393124fc472a5a302c39ad2971c9187b",
-      "sourceFingerprint": "sha256:15ecf414f6b640f3e7a513ed4b4cbd5fe417ff07b6d61c3dfef94ea4b8b85648"
+      "pageVersion": "sha256:4e5d9a349960489650825749ca989c5e8b187111aa61b1ee3ab3270259863f05",
+      "completedBy": "openwiki/0.10.0",
+      "completedRunId": "3d42cd55-a45e-4f3d-9718-070efbdd12c7",
+      "gitHead": "3b4f86f7c6973e9411a74d99f773863c102866d0",
+      "sourceFingerprint": "sha256:2932dcaa488316b8ba2906c1b81c3c0ef7874c70630c844b1f2b6ada58fc43a0"
     },
     "/openwiki/state-overlays/north-carolina.md": {
-      "pageVersion": "sha256:0ba0ba59d198a8a53297c427c8c5bd6b2e4ec33cf7443dade48105856b2040f7",
-      "completedBy": "openwiki/0.5.2",
-      "completedRunId": "59a2e31a-9263-41bf-82c3-a73a04b098e8",
-      "gitHead": "338ef3e2393124fc472a5a302c39ad2971c9187b",
-      "sourceFingerprint": "sha256:15ecf414f6b640f3e7a513ed4b4cbd5fe417ff07b6d61c3dfef94ea4b8b85648"
+      "pageVersion": "sha256:89edfa7556dae7461049c58fbbb7d56d63cf0b0ee05403c718bf9c447effb2dc",
+      "completedBy": "openwiki/0.10.0",
+      "completedRunId": "3d42cd55-a45e-4f3d-9718-070efbdd12c7",
+      "gitHead": "3b4f86f7c6973e9411a74d99f773863c102866d0",
+      "sourceFingerprint": "sha256:2932dcaa488316b8ba2906c1b81c3c0ef7874c70630c844b1f2b6ada58fc43a0"
     },
     "/openwiki/state-overlays/texas.md": {
-      "pageVersion": "sha256:f7e9a86d488937a9e6ade862aa075df11929ec76cd19ba7c072cc9a3d763eb9b",
-      "completedBy": "openwiki/0.5.2",
-      "completedRunId": "ea9d9c16-28d0-4175-a8c8-3a0c45a71a47",
-      "gitHead": "338ef3e2393124fc472a5a302c39ad2971c9187b",
-      "sourceFingerprint": "sha256:15ecf414f6b640f3e7a513ed4b4cbd5fe417ff07b6d61c3dfef94ea4b8b85648"
+      "pageVersion": "sha256:de5b5c97d344b61cc84d8f19d60b2b14264809c0b2e15b02d7f2d7bcaf41881e",
+      "completedBy": "openwiki/0.10.0",
+      "completedRunId": "3d42cd55-a45e-4f3d-9718-070efbdd12c7",
+      "gitHead": "3b4f86f7c6973e9411a74d99f773863c102866d0",
+      "sourceFingerprint": "sha256:2932dcaa488316b8ba2906c1b81c3c0ef7874c70630c844b1f2b6ada58fc43a0"
     },
     "/openwiki/underwriting/guidelines/binding-authority.md": {
-      "pageVersion": "sha256:f1227ec909ee1a140a4a081827a442644c2bbfa6bbd6fb08a0a33fc478427ae2",
-      "completedBy": "openwiki/0.5.2",
-      "completedRunId": "ea9d9c16-28d0-4175-a8c8-3a0c45a71a47",
-      "gitHead": "338ef3e2393124fc472a5a302c39ad2971c9187b",
-      "sourceFingerprint": "sha256:15ecf414f6b640f3e7a513ed4b4cbd5fe417ff07b6d61c3dfef94ea4b8b85648"
+      "pageVersion": "sha256:c39d165f8efeb7f2c6b05d141acb72ede2ce24a728cc84708348ae0ca98175e2",
+      "completedBy": "openwiki/0.10.0",
+      "completedRunId": "3d42cd55-a45e-4f3d-9718-070efbdd12c7",
+      "gitHead": "3b4f86f7c6973e9411a74d99f773863c102866d0",
+      "sourceFingerprint": "sha256:2932dcaa488316b8ba2906c1b81c3c0ef7874c70630c844b1f2b6ada58fc43a0"
     },
     "/openwiki/underwriting/guidelines/california-appetite.md": {
-      "pageVersion": "sha256:5f2950ca9a56581b3d646181948f9db84968ba269a8b6151f2df3c954c68cdd9",
-      "completedBy": "openwiki/0.5.2",
-      "completedRunId": "ea9d9c16-28d0-4175-a8c8-3a0c45a71a47",
-      "gitHead": "338ef3e2393124fc472a5a302c39ad2971c9187b",
-      "sourceFingerprint": "sha256:15ecf414f6b640f3e7a513ed4b4cbd5fe417ff07b6d61c3dfef94ea4b8b85648"
+      "pageVersion": "sha256:4e2eac1ecb167490c9e377ef3e9730cf21eca8a4ee0f4322a90e95b0a0d3b001",
+      "completedBy": "openwiki/0.10.0",
+      "completedRunId": "3d42cd55-a45e-4f3d-9718-070efbdd12c7",
+      "gitHead": "3b4f86f7c6973e9411a74d99f773863c102866d0",
+      "sourceFingerprint": "sha256:2932dcaa488316b8ba2906c1b81c3c0ef7874c70630c844b1f2b6ada58fc43a0"
     },
     "/openwiki/underwriting/guidelines/florida-appetite.md": {
-      "pageVersion": "sha256:139ef6323c85936243c996fa00cee414c2ebfe483b98f9aaff03571590382561",
-      "completedBy": "openwiki/0.5.2",
-      "completedRunId": "ea9d9c16-28d0-4175-a8c8-3a0c45a71a47",
-      "gitHead": "338ef3e2393124fc472a5a302c39ad2971c9187b",
-      "sourceFingerprint": "sha256:15ecf414f6b640f3e7a513ed4b4cbd5fe417ff07b6d61c3dfef94ea4b8b85648"
+      "pageVersion": "sha256:bf5e9ba44aeb7233019bba8248f29bbe0d17aab4b2265c5f7288a9320adf5dde",
+      "completedBy": "openwiki/0.10.0",
+      "completedRunId": "3d42cd55-a45e-4f3d-9718-070efbdd12c7",
+      "gitHead": "3b4f86f7c6973e9411a74d99f773863c102866d0",
+      "sourceFingerprint": "sha256:2932dcaa488316b8ba2906c1b81c3c0ef7874c70630c844b1f2b6ada58fc43a0"
     },
     "/openwiki/underwriting/guidelines/louisiana-appetite.md": {
-      "pageVersion": "sha256:16cdc14845cd2e7c9979e884c81b4ed5d4a30f14eee7c454604338069357e815",
-      "completedBy": "openwiki/0.5.2",
-      "completedRunId": "ea9d9c16-28d0-4175-a8c8-3a0c45a71a47",
-      "gitHead": "338ef3e2393124fc472a5a302c39ad2971c9187b",
-      "sourceFingerprint": "sha256:15ecf414f6b640f3e7a513ed4b4cbd5fe417ff07b6d61c3dfef94ea4b8b85648"
+      "pageVersion": "sha256:87464b044134c8b6e312bf431382dad9f9213948d9516afe2412fda17221cfd9",
+      "completedBy": "openwiki/0.10.0",
+      "completedRunId": "3d42cd55-a45e-4f3d-9718-070efbdd12c7",
+      "gitHead": "3b4f86f7c6973e9411a74d99f773863c102866d0",
+      "sourceFingerprint": "sha256:2932dcaa488316b8ba2906c1b81c3c0ef7874c70630c844b1f2b6ada58fc43a0"
     },
     "/openwiki/underwriting/guidelines/new-york-appetite.md": {
-      "pageVersion": "sha256:d09e4ba41765c83645005cdbc99a71b4b8bd3a3a09415318335ff9ad508f035d",
-      "completedBy": "openwiki/0.5.2",
-      "completedRunId": "ea9d9c16-28d0-4175-a8c8-3a0c45a71a47",
-      "gitHead": "338ef3e2393124fc472a5a302c39ad2971c9187b",
-      "sourceFingerprint": "sha256:15ecf414f6b640f3e7a513ed4b4cbd5fe417ff07b6d61c3dfef94ea4b8b85648"
+      "pageVersion": "sha256:2ca2035fd2117af08935cade56975adbf1165eeed3b5ff0983376da21c01e6bd",
+      "completedBy": "openwiki/0.10.0",
+      "completedRunId": "3d42cd55-a45e-4f3d-9718-070efbdd12c7",
+      "gitHead": "3b4f86f7c6973e9411a74d99f773863c102866d0",
+      "sourceFingerprint": "sha256:2932dcaa488316b8ba2906c1b81c3c0ef7874c70630c844b1f2b6ada58fc43a0"
     },
     "/openwiki/underwriting/guidelines/north-carolina-appetite.md": {
-      "pageVersion": "sha256:d07813c50733df3fae505ce9ccf7858bf3fe4fe6ea9a71b8ef5039daf0761831",
-      "completedBy": "openwiki/0.5.2",
-      "completedRunId": "ea9d9c16-28d0-4175-a8c8-3a0c45a71a47",
-      "gitHead": "338ef3e2393124fc472a5a302c39ad2971c9187b",
-      "sourceFingerprint": "sha256:15ecf414f6b640f3e7a513ed4b4cbd5fe417ff07b6d61c3dfef94ea4b8b85648"
+      "pageVersion": "sha256:3d463d7db36a827738fe66899c09e904771dd46aeb3c3ec629009a121dd8f370",
+      "completedBy": "openwiki/0.10.0",
+      "completedRunId": "3d42cd55-a45e-4f3d-9718-070efbdd12c7",
+      "gitHead": "3b4f86f7c6973e9411a74d99f773863c102866d0",
+      "sourceFingerprint": "sha256:2932dcaa488316b8ba2906c1b81c3c0ef7874c70630c844b1f2b6ada58fc43a0"
     },
     "/openwiki/underwriting/guidelines/referral-authority.md": {
-      "pageVersion": "sha256:a6d21e921eef385ea72a3a9e4f122339ce4ea13bcaa20d17d5666bdcbc2da330",
-      "completedBy": "openwiki/0.5.2",
-      "completedRunId": "ea9d9c16-28d0-4175-a8c8-3a0c45a71a47",
-      "gitHead": "338ef3e2393124fc472a5a302c39ad2971c9187b",
-      "sourceFingerprint": "sha256:15ecf414f6b640f3e7a513ed4b4cbd5fe417ff07b6d61c3dfef94ea4b8b85648"
+      "pageVersion": "sha256:a9dec095f7bbbdf69dde40c618c5cbb585607e00783b1d09514f855db5d1d46c",
+      "completedBy": "openwiki/0.10.0",
+      "completedRunId": "3d42cd55-a45e-4f3d-9718-070efbdd12c7",
+      "gitHead": "3b4f86f7c6973e9411a74d99f773863c102866d0",
+      "sourceFingerprint": "sha256:2932dcaa488316b8ba2906c1b81c3c0ef7874c70630c844b1f2b6ada58fc43a0"
     },
     "/openwiki/underwriting/guidelines/texas-appetite.md": {
-      "pageVersion": "sha256:a61cec87ab48525692a76a7b9d8e7214ab9038a631e0c95daab0399a0f0d278c",
-      "completedBy": "openwiki/0.5.2",
-      "completedRunId": "ea9d9c16-28d0-4175-a8c8-3a0c45a71a47",
-      "gitHead": "338ef3e2393124fc472a5a302c39ad2971c9187b",
-      "sourceFingerprint": "sha256:15ecf414f6b640f3e7a513ed4b4cbd5fe417ff07b6d61c3dfef94ea4b8b85648"
+      "pageVersion": "sha256:823b9f4fce073cf5a1a192c9c6bf9f8e6304734798921609aaabde6ea195fb35",
+      "completedBy": "openwiki/0.10.0",
+      "completedRunId": "3d42cd55-a45e-4f3d-9718-070efbdd12c7",
+      "gitHead": "3b4f86f7c6973e9411a74d99f773863c102866d0",
+      "sourceFingerprint": "sha256:2932dcaa488316b8ba2906c1b81c3c0ef7874c70630c844b1f2b6ada58fc43a0"
     },
     "/openwiki/underwriting/manual/authority-referrals-and-clearance.md": {
-      "pageVersion": "sha256:d20af5979d4093bd13899260b0fd3a6ca4eef5967ac3b2d63718601827ad85e5",
-      "completedBy": "openwiki/0.5.2",
-      "completedRunId": "59a2e31a-9263-41bf-82c3-a73a04b098e8",
-      "gitHead": "338ef3e2393124fc472a5a302c39ad2971c9187b",
-      "sourceFingerprint": "sha256:15ecf414f6b640f3e7a513ed4b4cbd5fe417ff07b6d61c3dfef94ea4b8b85648"
+      "pageVersion": "sha256:cb019d4634cc2426657adf37ffaf2596eeea354ddbd6eb949369e66a432d62d6",
+      "completedBy": "openwiki/0.10.0",
+      "completedRunId": "3d42cd55-a45e-4f3d-9718-070efbdd12c7",
+      "gitHead": "3b4f86f7c6973e9411a74d99f773863c102866d0",
+      "sourceFingerprint": "sha256:2932dcaa488316b8ba2906c1b81c3c0ef7874c70630c844b1f2b6ada58fc43a0"
     },
     "/openwiki/underwriting/manual/eligibility-and-product-lines.md": {
-      "pageVersion": "sha256:3862c82d0a32ab9212b6c540fc37778c2d8d5f7b22c1adec10062d8501e26eb2",
-      "completedBy": "openwiki/0.5.2",
-      "completedRunId": "ea9d9c16-28d0-4175-a8c8-3a0c45a71a47",
-      "gitHead": "338ef3e2393124fc472a5a302c39ad2971c9187b",
-      "sourceFingerprint": "sha256:15ecf414f6b640f3e7a513ed4b4cbd5fe417ff07b6d61c3dfef94ea4b8b85648"
+      "pageVersion": "sha256:a27f5c2a24b4f1cd29a433e3cc378997166654e1ff8cb01f1829146b4f45ef89",
+      "completedBy": "openwiki/0.10.0",
+      "completedRunId": "3d42cd55-a45e-4f3d-9718-070efbdd12c7",
+      "gitHead": "3b4f86f7c6973e9411a74d99f773863c102866d0",
+      "sourceFingerprint": "sha256:2932dcaa488316b8ba2906c1b81c3c0ef7874c70630c844b1f2b6ada58fc43a0"
     },
     "/openwiki/underwriting/manual/endorsements-and-deductibles.md": {
-      "pageVersion": "sha256:6b4bda0c83c6dacea65737c2e3b662b6722b2945b43de4e5c1c34925ea8c7196",
-      "completedBy": "openwiki/0.5.2",
-      "completedRunId": "ea9d9c16-28d0-4175-a8c8-3a0c45a71a47",
-      "gitHead": "338ef3e2393124fc472a5a302c39ad2971c9187b",
-      "sourceFingerprint": "sha256:15ecf414f6b640f3e7a513ed4b4cbd5fe417ff07b6d61c3dfef94ea4b8b85648"
+      "pageVersion": "sha256:7736091c23f587c5776385fd4390ac3fdc4e03fecc0080dc7e0751f3e07d5961",
+      "completedBy": "openwiki/0.10.0",
+      "completedRunId": "3d42cd55-a45e-4f3d-9718-070efbdd12c7",
+      "gitHead": "3b4f86f7c6973e9411a74d99f773863c102866d0",
+      "sourceFingerprint": "sha256:2932dcaa488316b8ba2906c1b81c3c0ef7874c70630c844b1f2b6ada58fc43a0"
     },
     "/openwiki/underwriting/manual/inspection-and-records.md": {
-      "pageVersion": "sha256:d5da196c8cc713c6fb55dcac93f87e9ad0750192128d7fbc11050e711846ac9c",
-      "completedBy": "openwiki/0.5.2",
-      "completedRunId": "ea9d9c16-28d0-4175-a8c8-3a0c45a71a47",
-      "gitHead": "338ef3e2393124fc472a5a302c39ad2971c9187b",
-      "sourceFingerprint": "sha256:15ecf414f6b640f3e7a513ed4b4cbd5fe417ff07b6d61c3dfef94ea4b8b85648"
+      "pageVersion": "sha256:84933182293ff395cb6296e3192f9d0a3800ffc9b0e9545c853f658d88e42374",
+      "completedBy": "openwiki/0.10.0",
+      "completedRunId": "3d42cd55-a45e-4f3d-9718-070efbdd12c7",
+      "gitHead": "3b4f86f7c6973e9411a74d99f773863c102866d0",
+      "sourceFingerprint": "sha256:2932dcaa488316b8ba2906c1b81c3c0ef7874c70630c844b1f2b6ada58fc43a0"
     },
     "/openwiki/underwriting/manual/liability-losses-and-occupancy.md": {
-      "pageVersion": "sha256:717984296477b13ae99526347d4512da2bd4f9f7db8160675059efc9d23c0d55",
-      "completedBy": "openwiki/0.5.2",
-      "completedRunId": "ea9d9c16-28d0-4175-a8c8-3a0c45a71a47",
-      "gitHead": "338ef3e2393124fc472a5a302c39ad2971c9187b",
-      "sourceFingerprint": "sha256:15ecf414f6b640f3e7a513ed4b4cbd5fe417ff07b6d61c3dfef94ea4b8b85648"
+      "pageVersion": "sha256:617b2443a42ee5201da7effbe4e6c6a9e4fa9ed19cfa90740f11883140de590d",
+      "completedBy": "openwiki/0.10.0",
+      "completedRunId": "3d42cd55-a45e-4f3d-9718-070efbdd12c7",
+      "gitHead": "3b4f86f7c6973e9411a74d99f773863c102866d0",
+      "sourceFingerprint": "sha256:2932dcaa488316b8ba2906c1b81c3c0ef7874c70630c844b1f2b6ada58fc43a0"
     },
     "/openwiki/underwriting/manual/property-and-water-risk.md": {
-      "pageVersion": "sha256:381edf5e587ca669c362e98a3dfafaa249646f8e85ffb38a108cbcb0a0615c99",
-      "completedBy": "openwiki/0.5.2",
-      "completedRunId": "ea9d9c16-28d0-4175-a8c8-3a0c45a71a47",
-      "gitHead": "338ef3e2393124fc472a5a302c39ad2971c9187b",
-      "sourceFingerprint": "sha256:15ecf414f6b640f3e7a513ed4b4cbd5fe417ff07b6d61c3dfef94ea4b8b85648"
+      "pageVersion": "sha256:6305f29e030e710fd385fa084529d5e3ccfe8bc206330a0d896d030252451143",
+      "completedBy": "openwiki/0.10.0",
+      "completedRunId": "3d42cd55-a45e-4f3d-9718-070efbdd12c7",
+      "gitHead": "3b4f86f7c6973e9411a74d99f773863c102866d0",
+      "sourceFingerprint": "sha256:2932dcaa488316b8ba2906c1b81c3c0ef7874c70630c844b1f2b6ada58fc43a0"
     },
     "/openwiki/underwriting/manual/renewal-and-adverse-action.md": {
-      "pageVersion": "sha256:1e7d910388afa43250f409012fe95cf91130af565bfd7b1380c4c256da438b99",
-      "completedBy": "openwiki/0.5.2",
-      "completedRunId": "59a2e31a-9263-41bf-82c3-a73a04b098e8",
-      "gitHead": "338ef3e2393124fc472a5a302c39ad2971c9187b",
-      "sourceFingerprint": "sha256:15ecf414f6b640f3e7a513ed4b4cbd5fe417ff07b6d61c3dfef94ea4b8b85648"
+      "pageVersion": "sha256:6c350b1bc567e2d58aabadfc33149f3cf3640609d3fda861660067c09a064258",
+      "completedBy": "openwiki/0.10.0",
+      "completedRunId": "3d42cd55-a45e-4f3d-9718-070efbdd12c7",
+      "gitHead": "3b4f86f7c6973e9411a74d99f773863c102866d0",
+      "sourceFingerprint": "sha256:2932dcaa488316b8ba2906c1b81c3c0ef7874c70630c844b1f2b6ada58fc43a0"
     },
     "/openwiki/underwriting/manual/state-exceptions.md": {
-      "pageVersion": "sha256:0b395886cf9b132a9d597a5dba642944095a723aa38aa8bc3bae8bf90ab1a539",
-      "completedBy": "openwiki/0.5.2",
-      "completedRunId": "59a2e31a-9263-41bf-82c3-a73a04b098e8",
-      "gitHead": "338ef3e2393124fc472a5a302c39ad2971c9187b",
-      "sourceFingerprint": "sha256:15ecf414f6b640f3e7a513ed4b4cbd5fe417ff07b6d61c3dfef94ea4b8b85648"
+      "pageVersion": "sha256:822d601f35df5a245e0486e8a869908726df19242206934f9922d4dfd073b0a3",
+      "completedBy": "openwiki/0.10.0",
+      "completedRunId": "3d42cd55-a45e-4f3d-9718-070efbdd12c7",
+      "gitHead": "3b4f86f7c6973e9411a74d99f773863c102866d0",
+      "sourceFingerprint": "sha256:2932dcaa488316b8ba2906c1b81c3c0ef7874c70630c844b1f2b6ada58fc43a0"
     },
     "/openwiki/underwriting/rating/inputs-and-adjustments.md": {
-      "pageVersion": "sha256:2b475ec6cbe9ff6c2057856f04621475ad2c1b1aa08dfb8976376ec28f3662c3",
-      "completedBy": "openwiki/0.5.2",
-      "completedRunId": "ea9d9c16-28d0-4175-a8c8-3a0c45a71a47",
-      "gitHead": "338ef3e2393124fc472a5a302c39ad2971c9187b",
-      "sourceFingerprint": "sha256:15ecf414f6b640f3e7a513ed4b4cbd5fe417ff07b6d61c3dfef94ea4b8b85648"
+      "pageVersion": "sha256:0e1fae98827c2b6f63f3af2186fa0771f17a2bd000534ebc319ca853a3a074d3",
+      "completedBy": "openwiki/0.10.0",
+      "completedRunId": "3d42cd55-a45e-4f3d-9718-070efbdd12c7",
+      "gitHead": "3b4f86f7c6973e9411a74d99f773863c102866d0",
+      "sourceFingerprint": "sha256:2932dcaa488316b8ba2906c1b81c3c0ef7874c70630c844b1f2b6ada58fc43a0"
     }
   }
 }

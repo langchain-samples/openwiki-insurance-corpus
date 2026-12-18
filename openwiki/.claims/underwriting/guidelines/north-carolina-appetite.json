@@ -1,424 +1,154 @@
 {
   "schemaVersion": 1,
-  "pageVersion": "sha256:d07813c50733df3fae505ce9ccf7858bf3fe4fe6ea9a71b8ef5039daf0761831",
+  "pageVersion": "sha256:3d463d7db36a827738fe66899c09e904771dd46aeb3c3ec629009a121dd8f370",
   "claims": [
     {
-      "id": "claim_f8eb871373e94ad8800aee690ac41e26",
-      "statement": "North Carolina homeowners underwriting uses a three-layer boundary: the appetite guide and Rule 550 are internal eligibility, referral, evidence, and authority controls; NCDOI-2018-03 and NCDOI-2021-06 govern disclosure and claims administration; and HO 01 32 controls only the contract provisions it changes when attached.",
+      "id": "claim_c12644c4f3e94c539d071b68bb4882e6",
+      "statement": "The North Carolina homeowners appetite guide is internal underwriting guidance: it supports eligibility and referral decisions but does not alter policy coverage, which remains controlled by the issued policy, declarations, forms, endorsements, and applicable law.",
       "evidence": [
         {
-          "resource": "repo://bulletins/NC/ncdoi-2018-03-fungi-disclosure.md#L13-L29",
-          "version": "repo-lines-v1:sha256:095330273e37f837cc8f6846f210f5eaf94779d8965668dd1165ff4cce51cbdb:eyJzZWxlY3RlZExpbmVDb3VudCI6MTcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjZmMGZkYzM1M2ExZmNmMjcwNzk2NDNkNTQ0MjVkYmRkNDI2MmY3ZWQxOTAxOGI0YzQ0N2E3ZThhNzAxMzQzYTIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjRhY2NiNWY2YWM4YzkzZmNiMWQzN2VmMjYyZjdlOTliOWU5ZDFhOGZhYTQ5NDdmOGJkZWU4ZDU5MGI5NjA3ZDIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjZhM2NmNTE5MjM1NGY3MTYxNWFjNTEwMzRiM2U5N2MyMGVkYTk5NjQzZmNhZjViYmU2ZDQxYWQ1OWJkMTIxNjciLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjhiYTAwNmU3YTRmYjEzYjExY2ZjNWY5NDIxNDI3OTA5ZTEzOTNjNjdjMzU0MDg0NDYwNWEwMmIzNzU4MWUyNGYifQ"
-        },
-        {
-          "resource": "repo://bulletins/NC/ncdoi-2021-06-claims-handling.md#L13-L23",
-          "version": "repo-lines-v1:sha256:bda651c367d834eea15a6bca305722127f4a2de1946baeecfb47d9aa917d5d65:eyJzZWxlY3RlZExpbmVDb3VudCI6MTEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjZmMGZkYzM1M2ExZmNmMjcwNzk2NDNkNTQ0MjVkYmRkNDI2MmY3ZWQxOTAxOGI0YzQ0N2E3ZThhNzAxMzQzYTIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImFkOGZlNDQ5ODNlMzM2ODljMzMzMmQ3ODIwZWQzODYyNmQ3MTNkMWY1MDk4ZjRkZjAzYzIxYjQ3ZDY1NmJhNzEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjZhM2NmNTE5MjM1NGY3MTYxNWFjNTEwMzRiM2U5N2MyMGVkYTk5NjQzZmNhZjViYmU2ZDQxYWQ1OWJkMTIxNjciLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjBiYjBmOWMwYzExZDRhM2MxZmJmNmRkZmExOGI1NzY4MjM5MWNkOTA5MjhjNzE3YjRiNjQzYjA0Y2ZkOTA3ODMifQ"
-        },
-        {
-          "resource": "repo://forms/HO/NC/HO-01-32/2018-05.md#L13-L31",
-          "version": "repo-lines-v1:sha256:7ef4d55d7963146383e9d8caeb97da1b4db8dcd5f9ff176c96eaa5256498f821:eyJzZWxlY3RlZExpbmVDb3VudCI6MTksImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImU0Y2E3NjA1NzBhNDViMDllYzU0MGMzZWE2NzhhNWI2ODM2M2NiNzM1YTA4Y2Y4MmRiZGQxZGJjNjVjMjliODEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImRmNTc4M2Y0NDZjNDVmNzMwNmM0ZjFjZDQzYTZmZWYwNDYwN2EwYTYxY2VkZTU1YTBlZDgxNzI4NGQ1N2JlMDYiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjZhM2NmNTE5MjM1NGY3MTYxNWFjNTEwMzRiM2U5N2MyMGVkYTk5NjQzZmNhZjViYmU2ZDQxYWQ1OWJkMTIxNjciLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjZjMDdlZjljNTdmOTI5NGFiNDcxZTEyODBmNTM3OWM0ZjNlMGJhMDAwODEzNTg0YTE5ZTFmZTE1MzMwOTQzZmEifQ"
-        },
-        {
-          "resource": "repo://guidelines/appetite/nc-homeowners.md#L13-L106",
-          "version": "repo-lines-v1:sha256:159b5b016c8875fd2c0a95288faeb599f7c7a1cb6b091a5a14a006101e761567:eyJzZWxlY3RlZExpbmVDb3VudCI6OTQsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjE3NTY3MmZhNDVmMTJkNjQ3YTEyN2Q4NDZkYjg4YzdjODFmYWQ5YTk3NTVmZTZkOWM0MmQwOTAzYjZiY2Y1M2UiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjRkZjY2ZTdiMTdlMjQ2YjZiYmJlNDU2ZmE0N2QxMDNmMzlkNmVkZjU2NThjOGU4OTRhZTVmNTE0MzIyMjcwNjYiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjZhM2NmNTE5MjM1NGY3MTYxNWFjNTEwMzRiM2U5N2MyMGVkYTk5NjQzZmNhZjViYmU2ZDQxYWQ1OWJkMTIxNjciLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImU3MWRkNjRlN2RjM2ExNDYyZjE5NjQxOTdiMWY2ZTMzMjcwN2RmYmYwMzY2YzIwN2E1MjYxNjFjNjU5N2NkYzYifQ"
-        },
-        {
-          "resource": "repo://manuals/underwriting/manual.md#L21-L43",
-          "version": "repo-lines-v1:sha256:9018a70de2c0ab9c44552cbb7019b684a9c5c4824599f98e825faff3b5d59997:eyJzZWxlY3RlZExpbmVDb3VudCI6MjMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjViZmQyMWZkYTcwYmI1YzQ4YjE4OGI1ZWVjZDJlYzdhYjFmMjRlNjhmOThlNzM2MTE5ODk4YThhMmZjYjAzOTUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImFmNDlmZDY3Mzg4YzFjM2NmZmVkMDFjZDU4Zjc4Yzc3NDA4ZTIyMGQ1ZmMxZjgyMjQ2NWQ3ODc0MTVhNTEzNmMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjY4YjFhZWQ4YjE2MGFkYzlmNGZjZjhjYjc1NzcxOTI5ODBhYmUwMTQ2MzMxMWMxMDg2YzI2Nzk3YThiYmU5ZTkiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjI1Njk3Y2ZiYWI1NDU4OGQwMjliYWM3Mjg4ZDMxYTU2MjJhZjM5YjJmMWY3YjE0ODExMGUyNjU4MjY1YTRmZTYifQ"
+          "resource": "repo://guidelines/appetite/nc-homeowners.md#L16-L35",
+          "version": "repo-lines-v1:sha256:ea394698462d952699211e4f67d4e93ef83dfad6fe4ed7d9d4c5d220f89e287b:eyJzZWxlY3RlZExpbmVDb3VudCI6MjAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImNlNDM5MmI1OWJkZmNiOWM5ODkzYjkwMzAyZmYwMzY3NTljNmE5YzczMWI3YTA2ZWM3MjNhOWFjMzU4OTM3MmQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImY2MzBlZmFlZThhYTAxMWZjMDdhMWI4MDBjNWZiNTE1MmQzOTVmNzI1MTk0NmM3MTlhNmU4MmFhMjhhOTlhYmYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImFlYjFjN2MyN2U0NTNmMDQ1YmJjOGZiMWVjODRlZDRlMDJmZjhiYzAwN2YxNzU4NzY1ZWU2Y2U1ZWE5ZDcyNjAifQ"
         }
       ]
     },
     {
-      "id": "claim_5207f6ad89cc4f43bc66ff0b912269ce",
-      "statement": "The NC internal appetite permits Coverage A from $150,000 through $1,000,000, requires a roof inspection before binding at roof age 18 years or greater, requires a wind-mitigation inspection when Coverage A exceeds $500,000, and refers two paid property claims in the preceding three-year review.",
+      "id": "claim_b14a97a807b04c29b0b6bf2858571ac3",
+      "statement": "North Carolina homeowners Coverage A eligibility is $150,000 to $1,000,000, while Rule 550 requires referral before binding for any Coverage A above $700,000.",
       "evidence": [
         {
-          "resource": "repo://guidelines/appetite/nc-homeowners.md#L1077-L1127",
-          "version": "repo-lines-v1:sha256:8a2c8a6f5f2cbd4af1acb2917b71db137f32334bf3eb3f041e7331a5ea19c64c:eyJzZWxlY3RlZExpbmVDb3VudCI6NTEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImMxZTJlY2Y3MTFiNzYxOGExZDA1NTZiZDhmNTdkNWE0ZTkwYjBlOWQxZWNhYWQ0MGI1MDNmZTA2YzA5N2Q5NmMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijc3NTgwYTc3OGRkODNhMTExNzg0NTBlYWI1MzNjMTNhNzY4YTU5NjY2NzkxMjFmOTc2ODNhYzdiMzQzMzUwMDIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjQxZWJjZTBkYjk0Y2NiNGNlZGI5NmEyODA2ZTVkZmI2NzFlMzhlMTNkMDdlNTA4NjFkOTdlYTZhZTAwNGE3NmMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjExYTE4MjUyY2ExZTVhMWE4MjZmOTA5YjU4OWFhNDJmZDE5OGVhOWM4NzJmNGM4NzU3ZjNkNzVhMWNjYzlkMzUifQ"
+          "resource": "repo://guidelines/appetite/nc-homeowners.md#L120-L126",
+          "version": "repo-lines-v1:sha256:90c1daafee2bb47f74587c37cbf437911bc086211259158a1a9395a4aad39e7b:eyJzZWxlY3RlZExpbmVDb3VudCI6NywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNWUyZjE2YTI3MDAzMjUzNTMwODg5MjcxODY5ZTBlZmY3ZmMwNzgwMjZjZTZlMTY5YzQ0MzlhNjZmNDM2NWQyNiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMDg1MjMwOWU5YmI1MTg0Yjk5YmZkMDNmYzdhZjM4ZjQyZmQ2NTAyYzUyY2M5MjhjZmQ0NjFjNWY2YTI0ODZmNSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMGNjYjQ0NmI3MzI4MTgxNTMyNDQyMWU5YjE3NjViMDQ1MDQxZjJhMGM5YzAzODRkZGJlM2E1MTY2YzFmMDA0ZCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiOWFkOGQ1YzllNzRhYjZkNDM5OGRlZGM3MmE5Mjk2ZjEwMjQ0Yjk2NTI2MTBiNTZlY2Q3YTc1NmY0NDcyOWU3OSJ9"
         },
         {
-          "resource": "repo://guidelines/appetite/nc-homeowners.md#L120-L128",
-          "version": "repo-lines-v1:sha256:bee1fb92c8dc5a490415c3846f2d1281f32abbec281666c7725226c7a0fc8dea:eyJzZWxlY3RlZExpbmVDb3VudCI6OSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNWUyZjE2YTI3MDAzMjUzNTMwODg5MjcxODY5ZTBlZmY3ZmMwNzgwMjZjZTZlMTY5YzQ0MzlhNjZmNDM2NWQyNiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiOThiZmUwYjNiN2M5MDFjYzUwYzlkM2M4ZTNkNTg4OWVkOTJlMDRmYWFkMzllNjU2OTI0N2RmNDZhMGVhZTY3NCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMGNjYjQ0NmI3MzI4MTgxNTMyNDQyMWU5YjE3NjViMDQ1MDQxZjJhMGM5YzAzODRkZGJlM2E1MTY2YzFmMDA0ZCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMTMyMjA1YzhhZjhmMWIzNjUwOWIyNTFkMWNiNWNhOWNkNGVlYjNjNDk4NDc1NzQ3YmZmYTU4MGM2ZTY5YTlkNCJ9"
-        },
-        {
-          "resource": "repo://guidelines/appetite/nc-homeowners.md#L459-L470",
-          "version": "repo-lines-v1:sha256:c9c33767aee57de01d2820d7d98ef60b3d11c0ac040ef514c2237ddb7fe7b085:eyJzZWxlY3RlZExpbmVDb3VudCI6MTIsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjI3ZmZkNjljMDYwYWI0YjY2M2ZjMzM2NTM4YTk1Y2E1MzNlNTMyNDVkOTA1M2RjZDU5NDRmOTU1NGZlYTNhOWIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjRiNTg3YmQ0MGJhMDg0ZDY4ZjMxMjZhOTg0YTFjODRhMWY0Y2RmYTY3MDdmNmY4ZThjYmRlMmZkMjE4YWI3ZDIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImQzYjg0OWI0MTQyYWQwZjdjZjI3ZmUzMDhhNGFjMDFhMjgxZDA2NDg4N2RhNTI4MmQ4NzEyNzJmZDkxNzcwYzciLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjA4MDc4MDYxZDViZWEyYThhODNjZTExYjUzY2MwZDVkNmRmNTFkN2JhZDg4MGM0ZGVmOWMxMDA1ZTExNWQ2YTgifQ"
-        },
-        {
-          "resource": "repo://guidelines/appetite/nc-homeowners.md#L680-L700",
-          "version": "repo-lines-v1:sha256:ddba515e9b211ac05ee9946ff7d3b5d89f02549419ca78c889e170b8d31e800b:eyJzZWxlY3RlZExpbmVDb3VudCI6MjEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjA0MmU3OTBjZjA2ZThiZWJkMGIwNmE5MWNjNmM2YmIyNGEwYmZiNzUxNGIyOTkyZjM1NGZhNDFmMzFhYTdhZTkiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjZjM2QyYTk2MDIxNDk5MjE4NjZlNjBhNzZiZmI3YThkNjc4ZDZkZmNjNTZkMWY2YzRhNDhiZmVhN2I5ZjVmNmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImExZGIyOTIzMjQwYmQ3ZjcxMTRiMmU1NGVhNGYyOWUxMjliNTBlZDI4YWE0OGUxYjA4OTBhMmE2YmYwOTVmZDAiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjA2Mzc5NTkzNGNjZGQ5N2UyMzEwZjg3OTYzNTUyNjE1YzUyYjc4MmNjZDliZWJmOWY0MTA2ZGNmZmMwZGQyYWYifQ"
+          "resource": "repo://manuals/underwriting/manual.md#L7531-L7538",
+          "version": "repo-lines-v1:sha256:6adaf90eda21c3b6648bd06e2976e468da6c49591d651788dba38f4607227011:eyJzZWxlY3RlZExpbmVDb3VudCI6OCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZmZkMzgwNTA4ZjAxYTNiYWMxZjA1NWY1NGU3ZmRmOWUxYTJjZDEyYTcxOWI4ZTE0YjNkYzJlMmFlMjBjZWVmZiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiYWQ2MGUxMjAwNzUxYWExYmM0MmZkZGE4Njk5NWI5YmJjMjJiNTM4ZTJmM2ExNDgxZGJhZGI5NmYzNDA2MDdlYSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNWU0ZTVmOTllNDIzNjdjN2Q0MmI0YzZlZjNmNWI0ZTE1NmE1MjdkYjQwNWEwOGFlNzAzYTA3ZjAzOGI2OWEzMyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNWI3ZTA0ODMzNDczZmQ2NzVhYWVlMGM3ZTU2MTcxNWIyNTkzZTE0OTYzMzVlNWYwZDFjZjYyZTdmMmVmN2Y5YyJ9"
         }
       ]
     },
     {
-      "id": "claim_8aef74e9665e40a5aa0ce6c00634dfbf",
-      "statement": "NC delegated authority permits binding Coverage A up to $700,000 only when the risk otherwise fits the approved appetite; requests above that amount must be referred before terms are offered, and the exposure must not be split or restructured to evade referral.",
+      "id": "claim_5a9a4d31bed4468fa8b855f75ec29988",
+      "statement": "The intended North Carolina homeowners account is a maintained owner-occupied private residence with dependable oversight; Rule 550 requires referral for unresolved ownership or occupancy, business or care activity, unclear rental or short-term lodging, vacancy or unoccupancy, and major renovation or repair.",
       "evidence": [
         {
-          "resource": "repo://guidelines/appetite/nc-homeowners.md#L1473-L1512",
-          "version": "repo-lines-v1:sha256:c12d47a5d731fc60fffb01c51b45f59ca5d6f79a5c39da2e17f93a872cd12778:eyJzZWxlY3RlZExpbmVDb3VudCI6NDAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjUxMGQ2ZTdhMjE1OTJmZDJjMTJkMzdlNDQ0ODEzM2FmMWVjMjQxYmE4NzI5ZTg0NTViNWU2ZGZmMGNhOWI3NzQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjFlMzBhYzA1NzAwYjYyM2M2MTBmOWY2Yjk5ZGZhMjc0ZjBjNmRhOWVhZWQ1Zjg1ZDZhZTJiZjdhMjMyNGQ3MjYiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjE4NTM3MzdkMmMzZjBkMjRmN2FkYzc2MDIyZjgzM2MyNTJmMTNjNjA3MjQyMDk2MmUxNWViYzRjNmM0OTZlNjYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImRmMWRhZmFkNDFmNmNmOTcwMmRlN2NjOWUzYzk0NTRkZGFlZTk4ZTA0N2RiOTZmMTdhYjk2YzE0ZjZmNGRmZGIifQ"
+          "resource": "repo://guidelines/appetite/nc-homeowners.md#L130-L136",
+          "version": "repo-lines-v1:sha256:bbf498ecba9052955e18c03a5e185ea357f3ff5a5e301e5ca4bbceb2f41b0b55:eyJzZWxlY3RlZExpbmVDb3VudCI6NywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYTk0NzIzNDhhYzc3ZjA3MjI5NjAxMmU1NzJlN2I0MWZlYjA5MTFkN2M3MDk4MTBmMGQwZGVmOWZmMTYzOGRjYyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiYTY1MzI1ZDJlMWZjZjhmYjczODhkYWQ0YzU3MmFmNWZkY2IxYzUyNjhlZDQ3MTliODhmNTE0ZWRiMTZkZDJlZiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiOWFkOGQ1YzllNzRhYjZkNDM5OGRlZGM3MmE5Mjk2ZjEwMjQ0Yjk2NTI2MTBiNTZlY2Q3YTc1NmY0NDcyOWU3OSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiYThlYTdmYTYyNjY0NzM3NmIwYWRiZDEzYjQ0YzE0NjFiMGYwOTRjNzk4MGU3NjNhNjNmMDdmMWJiYTEyMjBlZiJ9"
         },
         {
-          "resource": "repo://manuals/underwriting/manual.md#L27-L49",
-          "version": "repo-lines-v1:sha256:c807c462c94f5127e6da96af3d9034045723a6193095406b42b345c0c2cbf039:eyJzZWxlY3RlZExpbmVDb3VudCI6MjMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImI1NDJlMGI4MDk2YmVmMDdmODlmM2ZhMzMwZDE0ODI5NDFjYzJhZjI0NDU0ZWY3NWUyNTllZDU1OTU3NzM5YTEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImNjYWIxMWFlZWM5MDM2ZDYwMDc3MGQ3Mjc1YTE0MjJhMjVmNGZhZTBmMTllZWY0NzZlMTVkZDM4NTI3NGVlOTciLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjdhYzdjNTBjOTcwMzg2NWQ4NjgxODMxNjBkMmIyZDA5OTNlZmFhODZlYzYwNWY0MzM4YjFmYzAyZWIyMDE4NTMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjY4MjE0YzNhMGJiODIyYWE0Mzc2MTkzZmQ0OGU2M2Q1YWVjYjJjZDgwYWIyYTU0ZWU0ZGZlMjFhMjFjNTM3YzQifQ"
-        },
-        {
-          "resource": "repo://manuals/underwriting/manual.md#L3991-L4015",
-          "version": "repo-lines-v1:sha256:a10c347da8e522f4ed648735c8c7f8f7f81122637737e5840f1cc00a440a5ea9:eyJzZWxlY3RlZExpbmVDb3VudCI6MjUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImJkYWE2MzVkOWI4Y2IyNjA3NjQyZjk2ODFlOTRmY2JiMWM3M2UwZjZjNGQ4NDU5Njg0YjMyMjhmY2ExOTlhYTkiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjA4NjBhYjY1NmQwZjk0OTk2Y2E5MDQ1M2IzMTNjZDU3Zjk0OGJlNzlmMzMxNTc0NWYwNmQ5ODdkMzdlOTM2YmMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjJiNzExN2Q4M2Q0ZDMxMWVkZTFlN2JkZDdhNTBjODkwN2MzNTFjNjIyNjFkNDAzNTUwMjllY2NmZGM4ZWI4MGMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjkxNTFlNmJiYzc2M2NjYmI0MGIyYzlmMmIxZDk1YzJhZWYxY2E4ZDUwMzkyZGFhZTZmMzIyODU3MTVhYTYxNzMifQ"
-        },
-        {
-          "resource": "repo://manuals/underwriting/manual.md#L7531-L7539",
-          "version": "repo-lines-v1:sha256:ea4d663c414660e203a6e49d77d99e85424c4cb9912a845a2c6bf6da871f54d9:eyJzZWxlY3RlZExpbmVDb3VudCI6OSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZmZkMzgwNTA4ZjAxYTNiYWMxZjA1NWY1NGU3ZmRmOWUxYTJjZDEyYTcxOWI4ZTE0YjNkYzJlMmFlMjBjZWVmZiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMzk4MTk2NDAwZWMzNWRhYjMwNDk2MzEwOTcxYmFiNTgyMTUwODZmYTViMjNlYjhjOTcxNzFlYWVkNzFhYmZmMiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNWU0ZTVmOTllNDIzNjdjN2Q0MmI0YzZlZjNmNWI0ZTE1NmE1MjdkYjQwNWEwOGFlNzAzYTA3ZjAzOGI2OWEzMyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiOTA1OTM5MmQ5NjNjZjg4YTE5YzM2MzRhN2EyNjQ0YjlhNGEyZThmY2Q5MzllZWI2MjFkMGM1YmY0NjkxNDdmOCJ9"
+          "resource": "repo://manuals/underwriting/manual.md#L7540-L7580",
+          "version": "repo-lines-v1:sha256:db1a0c2432798531317f50a537c81816a6607d9137578fc812788b30bad87d8b:eyJzZWxlY3RlZExpbmVDb3VudCI6NDEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImJiYWVlNTQ4NDJiNDllNWM4YjA3OTg1NmE3ZmQyNWY1YzI4NTM1MWZlYmRkODJjMTlmNmVlNTJkNzM4ZGQ2ZjAiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjhkMjY4MDZmMTAzYjBhMzUwNmM4YjI5N2IzZDIzMTllYTc4ZTdhNWE1ZWY3OTAwYzY0NTIxNjExNmM5YzQ1YjQifQ"
         }
       ]
     },
     {
-      "id": "claim_b90629a8c559458d9b354124c321b92c",
-      "statement": "NC roof underwriting requires current, supportable evidence of age, material, condition, repairs, and serviceability, and requires referral or hold for leakage, deterioration, structural distress, defective details, unresolved storm damage, obscured condition, or unsupported future repair; an internal roof rule is not a claim-settlement exclusion.",
+      "id": "claim_d52d968ade4a48d99d4caf5e604e43b1",
+      "statement": "A roof inspection is required before binding when roof age is at least 18 years, and the risk must not be accepted with active leakage, widespread deterioration, unrepaired storm damage, visible structural impairment, unresolved repair concerns, or roof condition that cannot be reasonably determined.",
       "evidence": [
         {
-          "resource": "repo://forms/HO/NC/HO-01-32/2018-05.md#L13-L57",
-          "version": "repo-lines-v1:sha256:0b64ccadf8ce26d405fd97af0603387af3b4b45211f5b873016b0978f90ffea5:eyJzZWxlY3RlZExpbmVDb3VudCI6NDUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImU0Y2E3NjA1NzBhNDViMDllYzU0MGMzZWE2NzhhNWI2ODM2M2NiNzM1YTA4Y2Y4MmRiZGQxZGJjNjVjMjliODEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImM4YWYxOWQ2N2ZhY2YwMDFkMGZiYzVkOWFhMWJkYjRjY2VjZTQyZTc3YjI0ZmQ2YjM5NjgxNzFlMGQzZjkyMzkiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjZhM2NmNTE5MjM1NGY3MTYxNWFjNTEwMzRiM2U5N2MyMGVkYTk5NjQzZmNhZjViYmU2ZDQxYWQ1OWJkMTIxNjciLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjNlYmQ0MDY2NTVlM2Q0Yjk2NmI4NTAzMGFkNmI0YjBkODgwNWFlMWZkZTlkMjdlYTZmMGZlMWE3MjZhYzUyMDQifQ"
+          "resource": "repo://guidelines/appetite/nc-homeowners.md#L453-L520",
+          "version": "repo-lines-v1:sha256:5acc237cacad990ff96c5f7e06e211e0a815a68bcb7feb8182e6e0f655010979:eyJzZWxlY3RlZExpbmVDb3VudCI6NjgsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijk3ZmJiOTlkODFmMDQ4MDIzYzFlODRjMDQ1OTc0ODJmMzczMTEyNWFlZjQzMmZjYzJhNzdmYTdmYTVlNTE5ZTQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImE0NjUyYTc5NWVjMzM3M2U4YmIxNTA0ZWRkYzg3ZjA5ZjcwOGQyZTA2NDM2OWJkNWNjODk3ODBlMDY5MTEyMzIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjNlZTEwMWJhYWI4NGJmZGE0OWQyMGUyYjkwNDRhYmVlZTE3YTY0MTJhNTAwN2EwMDY4ODU5MzM4YWRlZTNhYzkiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjQ2NTNkZjVmMTUxOWZhMWFkMzUzM2Y2NzVjNjBlMDA4NmI5ZWVkNzIxMDYwZTBhYjk2Yzk1ZDI2MWE5ODM0NmMifQ"
         },
         {
-          "resource": "repo://guidelines/appetite/nc-homeowners.md#L459-L501",
-          "version": "repo-lines-v1:sha256:d49937a196895468bbc4799a54dd41e6529a879742cc9f3f837bf86d64a812b4:eyJzZWxlY3RlZExpbmVDb3VudCI6NDMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjI3ZmZkNjljMDYwYWI0YjY2M2ZjMzM2NTM4YTk1Y2E1MzNlNTMyNDVkOTA1M2RjZDU5NDRmOTU1NGZlYTNhOWIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAyMzI3MjBmOTBmY2E4ODk1ZGNjMjBhYzliYjY2YTcwOGM0NzBjMTViM2VhNTlmN2YwMTJhZTBiMzM2NDE1OTciLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImQzYjg0OWI0MTQyYWQwZjdjZjI3ZmUzMDhhNGFjMDFhMjgxZDA2NDg4N2RhNTI4MmQ4NzEyNzJmZDkxNzcwYzciLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjE2MDI4ZWQ5NmFjOThjMDdmNjg2ZDVmMzgyZjhkMzIxYWVhYTRlODhhMmJlNGE5MDJlNDkzZjEzNTQ1M2NkMzcifQ"
-        },
-        {
-          "resource": "repo://guidelines/appetite/nc-homeowners.md#L482-L572",
-          "version": "repo-lines-v1:sha256:31628ea57120071015a1096e1a0dc11f23693cbbe48ed405a0da2c586379718e:eyJzZWxlY3RlZExpbmVDb3VudCI6OTEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjM0YTMxYjljODM5ZGJmYzFjZGZiYzZhNDBjY2E2MjM3MmE0NjE0ZWFiMGIxZmEwNThiM2I3NDkxMDA5MWFlYzMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijk1ZWVmNmVjYWIyMjkyMDBjZGFjY2Y2MmY3NTI4OWI5NGY5NmM3YzU1MWFlYWU1NzkwNzljNjEzYzczMjE5YzAiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6Ijg4Njg4MGFlYjM4NzQxMmQwZDRiMWY3YTk4MWFjNTc3ZjVhNjcyYjViNDhhODg3ZTA1NGFiYTg5Y2IwNGFkNTkiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImMzNzU1MTBhNzc0NDQ5NDY4NGI3NTY1ZDMwMjc4NzY5MzI3NGMzZTk4ZWJkZDZjNTQ2MjEyMDZkOGFmNGY3ODAifQ"
-        },
-        {
-          "resource": "repo://guidelines/appetite/nc-homeowners.md#L603-L646",
-          "version": "repo-lines-v1:sha256:cf25489c5df0d0fe1e93d852467ac3c1900b25fcb582c26090eaf9365f07fa2c:eyJzZWxlY3RlZExpbmVDb3VudCI6NDQsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImYwNmUxNmMwYjkwODFkNzFhMzRiYjI5N2Q2MDZhNDQ3NTc3YzhkZTQ4NDQ1ODlhNGU0MzgwZWRmNzQxNjQwYjAiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImIzNDFhNGRlYjY3Mjk4ODJiYWIxMzJjMzk3ZmZlMDQ0MjEyMDFiN2M2ZjQzYzFjNjYzNmQxNTA5YmU2MzFkNTIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjJiZmExOWE1YzRmMWVmYWUyMGQ2ODI0ZDg4MmQ3OTdiYzFlOWM5MDg0NTAxNmU2YzI3YTIzYTQyYmEzODRkNjUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjczYzk5NWYzYjBhMTdiMTFkNTM3NzgxMTIxYzYzMjY0OGM4MWI4MDIwOWUxNjBhYjIxMWJhMjc3NGZiMzNlZTIifQ"
-        },
-        {
-          "resource": "repo://manuals/underwriting/manual.md#L33-L37",
-          "version": "repo-lines-v1:sha256:2632f1ea45321c2674c5f8b99865fb79c41a040ae8094cd48201ff6af9e5f186:eyJzZWxlY3RlZExpbmVDb3VudCI6NSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiOTRjNzRjYTZkMmI0ZGEzMTI0ODkzNTVkNzJlYzdhZjYzMjc2MjViYzc2NGYwOWQwOWJiZWU1ZDA3NWYzYjVjZCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiYjg1NjY5MzVkNDJjYzZlZjMyODA3NjkxY2UxOTQyYTZhNGExNzg3NTFhNWNiMGYwZThiM2UwNThiZTllZGEwMCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMjI2Y2QzNWRmYWJkNWVlZmViNmQwNTJkNDhjMzQxMThjZThhNDhhNzliODIyMzc3YjlmMmFiZjk4YjI4ODQ5NCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNjYzZGZjODI3ZTY2NTRkM2E5OGU0MzliZjYzYTk5Y2IyYjVmMDM1YmIwOTFkNjBkZWE4ODRmNGEwMmZkNWVmZCJ9"
+          "resource": "repo://manuals/underwriting/manual.md#L7538-L7544",
+          "version": "repo-lines-v1:sha256:20c6dcad7b7c84bd77dfc9fab9cdd1d98a215c7dce077ed881e8d9f151d37890:eyJzZWxlY3RlZExpbmVDb3VudCI6NywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYWQ2MGUxMjAwNzUxYWExYmM0MmZkZGE4Njk5NWI5YmJjMjJiNTM4ZTJmM2ExNDgxZGJhZGI5NmYzNDA2MDdlYSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMDFiYTQ3MTljODBiNmZlOTExYjA5MWE3YzA1MTI0YjY0ZWVlY2U5NjRlMDljMDU4ZWY4Zjk4MDVkYWNhNTQ2YiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMjUxYzZiNWIzODkxM2Q1MzUxZmVhZTBhOTgwZDUzY2ZlYWQ1OGRkMmRiMGFkZDMwZDcxOGMzNjE4ZTQyYmJlYSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMDU2ZmRiZmE5ODRmZWM1ZDAyZDIyYTg4NDBjM2JjMmJkMDRhYjljMjAwYzQ4OTBlM2NlNzQ2NGI1YjcxODJkYSJ9"
         }
       ]
     },
     {
-      "id": "claim_46f84787dc954c4d952948c5dba0ef28",
-      "statement": "NC water-risk review begins with the physical source and path and requires referral or hold for active or recurring water conditions, unresolved moisture, drainage or below-grade entry, defective plumbing or protective devices, and incomplete remediation; water-backup eligibility and limits must be taken from the actual endorsement and declarations rather than from an internal referral rule.",
+      "id": "claim_809dfd247f2b4a3caeb8e74bac90b223",
+      "statement": "North Carolina wind and hail underwriting requires a wind mitigation inspection when Coverage A exceeds $500,000; coastal and catastrophe-exposed locations require territory and exposure review, and coastal-territory wind-limit or inadequately described coastal risks are referred.",
       "evidence": [
         {
-          "resource": "repo://guidelines/appetite/nc-homeowners.md#L885-L932",
-          "version": "repo-lines-v1:sha256:79ea17a7f92d0f0b97ddc57f51cc2c0f17874743130f44f3c81cc4222416b30a:eyJzZWxlY3RlZExpbmVDb3VudCI6NDgsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjE4NWMwNGVlZmMyY2ZjYzc1ZGRkNmVhNzM1ZmFkZTljMDZkNTY0M2Y4NTg3NWVkYzNhOTQzNDAwYzM4MzQ5ODkiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImY1N2Y0ZDAzMTNhYzZiNzc5NTFjOTI0ZWQ2MDNjMjA3OGQ1M2QwOWE5NDk3MzU4OTYwNjU5Y2M2MDA3MzA3MzgiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjY0ZmQ4MjliNjE0Zjg1ODlhMjk4YWY3NDFjZTJiNDU0N2QzMWQ5ZWJiMDhhNmNlMmI0NjVlZDExODk4ZDlkZDEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImExNWQzMGNhMGRhOGIwZTRkYzA4MTY3NTA2NjAzYTg2ZTM1OWIxNTUyMWNmNTNlZjNiMjMwMTg2MWMzOWFkODEifQ"
+          "resource": "repo://guidelines/appetite/nc-homeowners.md#L635-L675",
+          "version": "repo-lines-v1:sha256:9a32c67bae0149505fdef195ffd9744ccef25491d818322ad6278eb3b2f91ec2:eyJzZWxlY3RlZExpbmVDb3VudCI6NDEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImM3MWIzYTVkOTEwZWM2ZDAxNjI1NDE3NTE3MDM0OTFjNWYzNDRiYThmZjI3YmUzOWY5YzBjZjMwOTI1ZmYxMWIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImY5MTM0NTcyZDZhZGJiOTBjYmMzMjI1YmUxNjg2NGVhN2FiZjNmOTI4MWJmOTdmZTAxZTZkZjk3Mzk5MDdiNDEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjJjNjI4NzcxZWY0ZDQ4NmIzODM4ODhjMmM1YTUwMTIyMDY4NzYwZWVmZTgwMzVlZWZjOTJjNTZjOWIwODExYjMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImEzYTc4MTdkNzVmMDFiZTk1NTdmMzUxZmI0MzM2YTAxYWI1MjcwMTI4NzUyODdiZjdkZmVmYzdiYjA3YzI0ZDEifQ"
         },
         {
-          "resource": "repo://guidelines/appetite/nc-homeowners.md#L973-L1025",
-          "version": "repo-lines-v1:sha256:b889dac8b3fa1b4847a8908f010fba71e5c65ccb02b4b465dc690bfc54d3bbfe:eyJzZWxlY3RlZExpbmVDb3VudCI6NTMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQzNmRjNzg5NDNhYzE2Y2YzNTQ5MGRjODczM2U4OGZkODNjNjRkYjZhY2MxYWE4OWY4NDU4ODQzZThmNTI1NzIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImY1MTRhOTU3NThjNjE3Mjg0YzkzNDYzNDIxNWY4MzRhZmZiNzljZTcxNTVmYWM3OTBlYWQwNDhmZjliMjM2NDEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImNkYWVjMGU2YjIxOTg2MzIwN2YzNjllNzYzZmQ4ZDQ0MTJhYzRkM2UyNmUyM2FhODZiNTlmOWYxOTdlOTgyODMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6Ijc5MDE3M2E3YTAwZTAxYWVhZDFmYzkwZTM5MzU2YTQzYmQxZDU2NGM5OGE4ZDk3NmYxNTNlMDRlMGFjYjliNDIifQ"
+          "resource": "repo://manuals/rating/manual.md#L153-L161",
+          "version": "repo-lines-v1:sha256:1ea6c0f4a15c978f88864354704b2c5f4d016e595b2e53a2ad8316a5e06726ce:eyJzZWxlY3RlZExpbmVDb3VudCI6OSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMmI3OGVjZTM2OTBkZjUxMzBhZjkzZDAzZmVmZjFkMjZlNGQ3ODIzN2I1OTNhZjBiMDkzNjA5Y2Q5ZjU0N2YyNiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNTQ4YjMzYWMxYTkzN2EwOGZhMTQ0NGQ3MjljN2Q3YTY3NWJlZjI1YTFiODc4MjI2MTVkNWRiNjQ5MzU5MjJhOCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNTg3YzM5NTQ5ZDkwNjQ1NDJlODhlNWJlZDQwY2NhOTcwODQ3MWI4YmYyNWJjZjZkMTgwYjUzZjAxMzAxZWQ2NCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiODE1M2JkYTA5OTIyODQxYzA0NjViMzMzN2MxODI1NmJlZDczYjlhNjI0NTBlZGY5NjhjNjI1NjY5NDAzMDA4NCJ9"
         },
         {
-          "resource": "repo://manuals/underwriting/manual.md#L7581-L7591",
-          "version": "repo-lines-v1:sha256:e49784d019bc7515b4ed96836a20e681d0582566f9f62170da99a9cb723a4e02:eyJzZWxlY3RlZExpbmVDb3VudCI6MTEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImMzMTZlMjE0ZWQzMjM5MmE0NmFlNWY1YTg2MDJkMjI0N2YwYjNjY2M5ZGEyYzkwZjNjMzFlNjVhZWFmNTM5NTciLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImZmMDY0MDhjMmY5MjhhNWYzZTYwYzM1MmZmNTY4OTkxNjJkYTk1ZmM4ZWIwMGE5N2Y2NWVhZjQyMmNkYzhhZGYiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjljYjNjZmE3YWIyOTU5ODVmOWNkNDMwMWY2ODU1YmNmMjZjZmQ5MGYzZjM4ZDUyM2JiMzBiMzcyMDRjZDU4NGYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImFlNTU3ODc5ZDBkMjRjYzljZTA3NGM4YTRjN2YwZTcwMDY4MjkwZTExMzk2ZThlNTMwNzBkZTFhNDUzMTY5N2EifQ"
-        },
-        {
-          "resource": "repo://manuals/underwriting/manual.md#L7697-L7711",
-          "version": "repo-lines-v1:sha256:779e97fef5b89390a67ebb270597648bef14c5ba9c669d366162dd9262eb8eae:eyJzZWxlY3RlZExpbmVDb3VudCI6MTUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjZiOTk1YjI3M2RjODdkN2NlMTBkM2Q4OTliNTBjZDU2MTk5ZjRlMmU0OWQxODIwZmFjNWRjOTRjNjU5ZjdhOWEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjFiNDNjZDVhZTdiZjI2M2M2MTFjNTQ0MzgzMzkyZTMxNjYwMjNkOTE2MTEyYmIyNWU0ZWUyY2RjZWIxNDZmMGYiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjMwMzRhNWUzZWEyMTI2ODEwODNjMDc3MTkzZTE2NzhlYzgwYzIyZTg4NzgyZTgxYjY2ZjJiMGE5ZDczYzk4ODQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImE0ZGIzMzUxNmZiYjczMWM5NWNhMzViM2Y2ZmI0ZTg5YTAyODEwNGI2ZDk4MTBjNzM0YWU5ODIyNTg0NWNlNjUifQ"
+          "resource": "repo://manuals/rating/manual.md#L8185-L8194",
+          "version": "repo-lines-v1:sha256:7826f4bde97d80e460b61df0e74342771732b32303cc55362db40fa54fe1c475:eyJzZWxlY3RlZExpbmVDb3VudCI6MTAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjBhZGIwM2IzMDc0YWRjZjI1MjdiMTJhZDRkYmI4ZjA3NDRhMzgyNWU0MjVhNTY3Nzk0YWMxNDk3NDRjNzdkODUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjhlMDJlODNjODdlNDVmMjM1OTZiN2U4YzE4MTMxNTNlY2MwM2QxZmQxYjQyYzMwYzM2YWZlYTQ1OGMxOWJmY2EiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjY2MzM1MjY0NDgwOTJiMjNmNzgwNTg2ZjAyODJmOTRiM2JhOTA3MzU2N2JiNTc2ZTE1ZjNjNzc1NzgxOTQ0OTIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjRkMzBhYzIwYTkyZGNkMTE3ODA1ZDMzODczODJmMTkwNjJhYzIwZDY2NmM1NGJmNjhlZDA3ODhiYTI5MWU3OGUifQ"
         }
       ]
     },
     {
-      "id": "claim_49054bcfc4ab47bea1cb8b005b1d5d69",
-      "statement": "For an attached HO 01 32, the contractual windstorm-and-hail deductible applies only to covered loss directly caused by windstorm or hail and is between 1% and 5%; an increase requires written notice at least 30 days before its effective date, and a Named Storm Period or Seacoast Territory does not itself create coverage.",
+      "id": "claim_58a369810aeb481f8252dea86b5d1dc7",
+      "statement": "For property in a defined North Carolina Seacoast Territory, the Windstorm Deductible may not exceed 10% of Coverage A; rating and underwriting must also verify named-storm applicability and supporting mitigation information before applying coastal treatment or credits.",
       "evidence": [
         {
-          "resource": "repo://forms/HO/NC/HO-01-32/2018-05.md#L211-L275",
-          "version": "repo-lines-v1:sha256:03b96847c52cfbda431b90053339bbd6d33c1b593227f2f81ffcfc6b86fc8c9a:eyJzZWxlY3RlZExpbmVDb3VudCI6NjUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImNjMzU0MjM2NTljNTk5NGIyMDE2MDg3ZGQ3ZjE1NGY1YmJiODgzNjYzMmMwOTEyZGJiOWVkMWU3ZjIzYzcxYjQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjE1YTkzYTc3ZTUzNTViMGEwODRhNTIyMjc4MWVjNTIwMTg2MWYzZmM5OGMxNjI5YmI5MTI5NWJkZDNiNzg0ZDEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjIyYWQwYzUxOWY2OTU5MWY2ZTRmN2Q3ZWU5MzQyYzNiZjgzNWFkOTgyMmFjOGYwNmMzYzI1YjI4NTY5ZjFhNGQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjRjZmM4Yzk5ZmEzYjZlYjJiMmM3NmI2ZmQ0ZjljYmYzNjQzMDc2YzEzMGM5MGNhMWZjOThjNWQ3MWU0YzI0NjcifQ"
+          "resource": "repo://forms/HO/NC/HO-01-32/2018-05.md#L560-L575",
+          "version": "repo-lines-v1:sha256:62311d8180c002504004f825b5a4d67daf2ac8678df3e0a8a5090d2c3ca474c1:eyJzZWxlY3RlZExpbmVDb3VudCI6MTYsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijk5ZDg2NTRkMzY5MDQ1NTg3ODcyZWI4ZDFhYTRmNzBmODdmZDljZTJhMTEwOWNiZjE2MzE5NzZjZjRkNTZhNTkiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjQ1YTE4OWRmNTdkNzZiMjJiZTg1NjM2MmE2ZDA0YjFiNmI5MDQ3MTk2MTEyYzRkOWIzOGNkNTNjN2JlYzFkYzYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImFhZTYyMGIzYWE0NTZhOGU0NjMzOTNkNDdiMDc3MzM0NzIzNzU0OWRmMzFlMGI4ZmMxYWQwNTI3NWQxNjMxMGYifQ"
         },
         {
-          "resource": "repo://forms/HO/NC/HO-01-32/2018-05.md#L279-L335",
-          "version": "repo-lines-v1:sha256:247e88ce5f1491728f632f5dbaa5e2ece9db406547b1dd363c135bea8022a64e:eyJzZWxlY3RlZExpbmVDb3VudCI6NTcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjM4OTczNDMxODQwMzczZmUyOWY1NWJlN2M2OWJmZGNkOTJkOWI2NjkwZTk3MjBiODg3MzNhY2MyMGI2YWI3OWYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjFkYWYwMGU2MTI4MGFkYjE4OTA5NjY1YWY2M2ViYTcwYjEzMGQ2NmU3ZjE2MzBiNjA2ODllYjMxNmIxNTU0ZmMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjRjZmM4Yzk5ZmEzYjZlYjJiMmM3NmI2ZmQ0ZjljYmYzNjQzMDc2YzEzMGM5MGNhMWZjOThjNWQ3MWU0YzI0NjciLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjNmMDkzNTk0YTRlZjkzZTUwNzlmNTMyMzM0ZWQ5MWU3MGU5ODEyNzI5YjgzZGQyZWRhMTFlNTE3NzI3NGZhZmMifQ"
+          "resource": "repo://manuals/rating/manual.md#L4323-L4378",
+          "version": "repo-lines-v1:sha256:a1ad4f90fff77aed3acf16411d9e9db2970cd2c615e44332dbca618f08525d6f:eyJzZWxlY3RlZExpbmVDb3VudCI6NTYsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImUxYTg1YmNjMTIyOWFiYTE3YzczOThkNDUwOTQzYjIwMmM4NDhmODc3MWVhZDg3Y2FhNmM3ZGZkY2YyZDMyNjciLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImVhNGUwMjkxOWIwZWZjZDFjOGY2YzUxZjUzNjJlOGViZWFjZTcwZmFhNmRlZTBiOTQwYWNmYmRjMWJlM2Y4YmQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjNlNTcyNGFkNTk5ODA4ZGI5OTJhODcxYmQ2M2Y5MjY1MjQ2OTE1MGU3ZWM3ZjU1YjA1ZDRlYzI5NzEyNjYxMmQifQ"
         },
         {
-          "resource": "repo://forms/HO/NC/HO-01-32/2018-05.md#L557-L623",
-          "version": "repo-lines-v1:sha256:39db156ca2b504115cd43206de4c299d856ac94f63d0cb8757925b8c71031f31:eyJzZWxlY3RlZExpbmVDb3VudCI6NjcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImVjMGIwYzc2NTllOGYyNGVkODI2MTQwNzFiOWRmZWQ5ZWMzOTE5ZDUwYjY0MDhkNWVhYzFkNjNmMmRhOGU1ZGMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjczZmZmMzhhNmEyYjJlZTQxZTZiN2IwOWVlMTVlZGY5MjYyMjA5OWI2YTg2YWNmMjFlYzQyNzE4ZTgxMTZiMzciLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjNlZTlhMDBmMWVkNDAzYWMwZTg4OGUyMzE5OGM4OTg5YzRlN2UxNjQyMDAwNjU5OGY0MmQxNDU1OTViOTE4ZDkiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjQ2ODMwNDRkZWUxYWE4MzNhMzU3NGJiMTY2OTk3MDdjMDIyYjY5ZjVjOGMxNzU2NGE2YWFjNDAzZGEyN2RkNmEifQ"
-        },
-        {
-          "resource": "repo://forms/HO/NC/HO-01-32/2018-05.md#L59-L109",
-          "version": "repo-lines-v1:sha256:1cf3f1f232ceee573ebaf368e7464c76d91b58a414277d7e0d34c4a17a612a6b:eyJzZWxlY3RlZExpbmVDb3VudCI6NTEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjExYWVhYTc5ZmE2OTFlNWJlYTA0YjYzNWQ3MDI5MTBhNzllYTY4NGQxOWNhNWQxMmI4ODQzMzVjYzRmZmI0ZDciLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjUyNmZjZWZjYzY2N2Q5YmQ0ZmUxMTgzYTA4MWM5NTM0ZWNlYjEwNWUzZTFiYzE3ZDNmNzRiYTcwODkxZGUwZDciLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImIzNDU0NTFlZWU4Nzg5Y2JlNWQ1YTYyNjI2Y2RkOGRjMjNmZDdhYmQ2ZmM5ZDVmZTRmMzg4Y2EwYzUwMmYzYjAiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImFiOTdiZDNhYWYzZGQ1ODFjNmU0NzlmM2E1N2I4MTI2M2M4MGViMzYxYjlkNjQ2NTdiZTQ4ZjA5NDhlNThkNGMifQ"
+          "resource": "repo://manuals/rating/manual.md#L8185-L8220",
+          "version": "repo-lines-v1:sha256:3dbcfdc0069fa3f14c9909c2c10b0d2f3489ece4c139bd638b0ae7c210e930ae:eyJzZWxlY3RlZExpbmVDb3VudCI6MzYsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjBhZGIwM2IzMDc0YWRjZjI1MjdiMTJhZDRkYmI4ZjA3NDRhMzgyNWU0MjVhNTY3Nzk0YWMxNDk3NDRjNzdkODUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjY2MzM1MjY0NDgwOTJiMjNmNzgwNTg2ZjAyODJmOTRiM2JhOTA3MzU2N2JiNTc2ZTE1ZjNjNzc1NzgxOTQ0OTIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjZkNTk4YTViZWQ0ZTI1NDU3ZWNiMjNkZDQzOTgyMmNlMTU2OGMxMzg4OTUzYTVhZDUxZDU5NmNjZGEzYzU5NzAifQ"
         }
       ]
     },
     {
-      "id": "claim_7343b8ef95214525874c022dc439f431",
-      "statement": "The NC loss-history control reviews the preceding three years and refers two paid property claims, but also requires evaluation of cause, recurrence, repair quality, mitigation, current condition, discrepancies, and unresolved hazards rather than relying on claim count alone.",
+      "id": "claim_59586305b0ec46f5ae9ced6e3577f873",
+      "statement": "North Carolina water-risk appetite requires review of active or recurring water conditions, drainage, lower-level moisture, plumbing and private water/sewer arrangements, and prior sewer, drain, or sump discharge; water-backup analysis must distinguish backup sources from failed pipes, surface water, flood, tidal water, and storm surge.",
       "evidence": [
         {
-          "resource": "repo://guidelines/appetite/nc-homeowners.md#L1077-L1127",
-          "version": "repo-lines-v1:sha256:8a2c8a6f5f2cbd4af1acb2917b71db137f32334bf3eb3f041e7331a5ea19c64c:eyJzZWxlY3RlZExpbmVDb3VudCI6NTEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImMxZTJlY2Y3MTFiNzYxOGExZDA1NTZiZDhmNTdkNWE0ZTkwYjBlOWQxZWNhYWQ0MGI1MDNmZTA2YzA5N2Q5NmMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijc3NTgwYTc3OGRkODNhMTExNzg0NTBlYWI1MzNjMTNhNzY4YTU5NjY2NzkxMjFmOTc2ODNhYzdiMzQzMzUwMDIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjQxZWJjZTBkYjk0Y2NiNGNlZGI5NmEyODA2ZTVkZmI2NzFlMzhlMTNkMDdlNTA4NjFkOTdlYTZhZTAwNGE3NmMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjExYTE4MjUyY2ExZTVhMWE4MjZmOTA5YjU4OWFhNDJmZDE5OGVhOWM4NzJmNGM4NzU3ZjNkNzVhMWNjYzlkMzUifQ"
+          "resource": "repo://guidelines/appetite/nc-homeowners.md#L205-L270",
+          "version": "repo-lines-v1:sha256:35a8ba95223044ca21193589a07387804592b6a46759a1ea42f0b99675376126:eyJzZWxlY3RlZExpbmVDb3VudCI6NjYsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjNkNWI5YmMzYzQ5NWE0ZWIxOGY5MTQwMjFkNmM3NWQ2ZjRlMzg3MDYxMDk4MWQwNmJhNDkxZjk3NWU2OWQ1Y2UiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImRlNzNkNzRkY2VkNTVmNDZiNmZiMmM0M2YzYzE5NzNmMjM3OTFlOGQxNTJkNTA1MjA0MmJjYzk3YjY4Mzg4NWMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImU0YTg4OWRlMzQ0NTYxOWRhOWExYjk5MDI1YTBlYWE3NWZjYzdiNWY2ZGE1MmJmY2M3MTkyNzQ0NDBlZDk2ZjgiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjUxYmZjNjQzMjQwOGU3ODA2NzI4Mjc5NDY2ZDUyOTIxNDBjNTI1YjdhODA3ZmJkMDVmYjg2OGRlZjM2Mzg5MjAifQ"
         },
         {
-          "resource": "repo://manuals/underwriting/manual.md#L7657-L7675",
-          "version": "repo-lines-v1:sha256:115bd0771b4dc71539a041536414fbbf9fbc6f7e8f42f600fe6829db6c489a41:eyJzZWxlY3RlZExpbmVDb3VudCI6MTksImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjcyZjNjMzJkMTAwNjEwZTYxYWQ1NmM0YTZkYTgwZmVlMzc5MTViOWYwNGI4YTEyYjhhNmIwMDhlNjUyZjQxODciLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjY4M2Y0ZGVkNzkxZDlhOWFkNGRkYzczMWE4Mjg2MGM4NzA2YzQ4NzhmNmJkZTliY2NmNmEwMDlkMjhhYTZlMzYiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjVhZmUyOTkzNDMzMmVmZTNmNWMyMjFhYTg4ZDI0YWY2ZWNlNjkwMDdlNmRmNmFiNGQ4NGRjNmZiZGQ5OGRhNDciLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjM2ZmNlMDg1MWExMzE0ZGE0OTA1M2JjZDQyM2U2YzA0ZWU3NTk4ZjgwMjU2NDE4Y2Q2OTFlNDczZGE1NmNjMGQifQ"
+          "resource": "repo://guidelines/appetite/nc-homeowners.md#L900-L985",
+          "version": "repo-lines-v1:sha256:2edd6b85bfb6c5df7dee2f0dd29e278592e9537c56e89d0ceed35db8a8afac24:eyJzZWxlY3RlZExpbmVDb3VudCI6ODYsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijc3ZjYxMDFhNTkxMjU5ZjY1MzQwOGZlM2RhNmUxM2VkZGRkOTJjYjQzNzZiMjNmODIzOTI3MzYyZWRmNGQ0YzEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjNkZjY2ODFkOGZiODgxYWZlOTA1ZTQ2MWM5MjMzMjQ2MzFiN2EzZTY5ZGI2MmJiZDUxMWYwMzkzMTExOGRjYzAiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6Ijk1ZDAzMzljNzk2ZDM5MjA1Zjg4ODA3OGQ1ZDhkMzdjOTM3MDllMWMwMGUyZTdlMjM3NTgyMTIwMzQxMzgwZGQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjVhN2Y4YTc1M2NjNTg4MTkzZWIyYTkyZmE3YzdkMTZmMjE5OGIzYTVhYjA2MjhkOTQ5NTg0NjFiNGVmYmVmNzIifQ"
         },
         {
-          "resource": "repo://manuals/underwriting/manual.md#L8805-L8953",
-          "version": "repo-lines-v1:sha256:af7b7925c9cbff847c8cf8b8ee569ef2d495e2a602ca47cd418c44e2871a0abf:eyJzZWxlY3RlZExpbmVDb3VudCI6MTQ5LCJmaXJzdFNlbGVjdGVkTGluZUhhc2giOiIwOWY3ODU3ZWJiNThiZTI2MDllY2NkZDFjYzM0NDhhODY4YjI4ODE2ZmY3ZWI5NDlmZmJkM2IxM2RjODI2MDc3IiwibGFzdFNlbGVjdGVkTGluZUhhc2giOiI2MjMwMTBjY2U2ODljY2E0ODNiN2YzZThkYTc0MmQ2YjRhY2QxOWIxZDEwZmRjZTE4Y2Y0MjM2ZGRjYjEwMjZlIiwicHJlY2VkaW5nQ29udGV4dExpbmVDb3VudCI6MywicHJlY2VkaW5nQ29udGV4dEhhc2giOiI4Zjg5ZGUxMTQ4YjRjMGY4Y2NkYWRmZGE1ZjVlNmFjNzFiYTY1MWY3MjMwMjZiNWE0NjVhZGE3NTgwMmQ4M2UzIiwiZm9sbG93aW5nQ29udGV4dExpbmVDb3VudCI6MywiZm9sbG93aW5nQ29udGV4dEhhc2giOiJhOTQ5YmJjZmFhODdlM2U3YzViZDhlYTFhMWRiNzE1YzMzZDI1MGQ2YzU2ODg5MTMxNjNhZDM3Y2UwMTk2ZWY2In0"
+          "resource": "repo://manuals/underwriting/manual.md#L7701-L7718",
+          "version": "repo-lines-v1:sha256:9539cf209f70db3f37555291289304011c41ff9ceb3d693f11c4eecc25959fcd:eyJzZWxlY3RlZExpbmVDb3VudCI6MTgsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjlkMWE0ZGRmNjBhYmJhYTQ3ZDNjZGI2ZDU0NjE0MWYxOTdiODMyMGZjOTM0N2FlYmU2ODc5NDUxZDY1NWFjM2YiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjM2MzkzNTg3ZmZhMTBiZjc1NjE3MmJkNGQzNjdjYjU0YzY3ZjViOGY1ZTZiNGNkMWU0ZTQyYjljZTMyMTY1N2UiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjBjZTg4NjhiNDVhZGUyYTlhMDUyOWFlYzVhNjI5NjFlNTFlZTdlYTY4ZjBmMzc2MmJjZTJmOTI4ZWY2MWVjYjMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImM5NTc1NWZiMWExMjhhNDIyOWZmOTI4YzBlMWY3MDdjMjlmZDQxNmRjZTI0N2I0OWYxNWQ5NjkwZDEyNzQzZDYifQ"
         }
       ]
     },
     {
-      "id": "claim_308e8738740e49f18fb3070a91efd570",
-      "statement": "The internal NC claims handoff opens and documents the claim promptly, verifies the policy package, protects property, uses a seven-day-after-discovery mitigation checkpoint and a 60-day suspected-water-backup intake target when practicable, investigates cause and scope, requests relevant evidence, escalates complex or adverse matters, and closes only after known issues are resolved.",
+      "id": "claim_ede5dbcea7a947c7b6a85908dfdf1897",
+      "statement": "The North Carolina appetite guide requires referral for two paid property claims within the prior three years and for incomplete, conflicting, or unresolved loss information; prior repairs must be evaluated for cause, completeness, and recurrence potential.",
       "evidence": [
         {
-          "resource": "repo://guidelines/appetite/nc-homeowners.md#L1027-L1073",
-          "version": "repo-lines-v1:sha256:f76a710cf7b0725583b3d152cb53844222697b7771bf88939646177606825bf4:eyJzZWxlY3RlZExpbmVDb3VudCI6NDcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjY4MjNiYmMwODA0YjgzMzhhNzdmNzE4ODQ5MWRiMTlhYjAxMjM5MDQxOGM5OGU0NjQ5NTgxZjgzOGI1M2FiMzYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjRjMTA0NzM3YmEwOTU1ZWExM2MyNzE3MzhiNTBlNmNmYjkwNjU3ODYwM2M3OWZlOTA2OGUwMDBjMjZjZDgzMjkiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjFjZTUyYTE2OGJkYTQ2MTZhZGZkMWMxNjM4NmM2N2U0YzVlZWNiNzE0YTBmNzM3MWFkZWYxZGEwODJmMDdjMzQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjQxZWJjZTBkYjk0Y2NiNGNlZGI5NmEyODA2ZTVkZmI2NzFlMzhlMTNkMDdlNTA4NjFkOTdlYTZhZTAwNGE3NmMifQ"
+          "resource": "repo://guidelines/appetite/nc-homeowners.md#L1080-L1160",
+          "version": "repo-lines-v1:sha256:1ada3ac4c53540c3d592b7b1e54ee6857302a90c8ff28bc27fc25bd9c11253b9:eyJzZWxlY3RlZExpbmVDb3VudCI6ODEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjhhYjViMzNiZTAyNGRmOWJmMTNjZDQ0YThiZDQzZDc1OWNiMTVkYjkwYzc1ZWQ4YWU5ZmEyNDdhZGYzNTJlMzUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjFhZjljOGM3YTM1ODNhN2E4YWQ0MzFmZDBmMmJlYWM2ZWQ2YzUwMWJmY2YwNWFjOGJiYjJlODAyODkzNjk5YjYiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjgzNzMzYzcyMDA4YmQ3YmJmY2Y2NTkwNDIyODk0ZTNkYzg5MDEzOGU5YmNjZDc2MGU1OTI3OWI5YmEzZTA3OWEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjdmODMyZGQ0MGQxNGYyMjUwMGJkNzBlOWRkNjQ1MDU2ZmQyNmUzODA1ZjhhODE5ZGRiNzQ0ZjBiNTMwNDEyYjEifQ"
         },
         {
-          "resource": "repo://guidelines/appetite/nc-homeowners.md#L1235-L1311",
-          "version": "repo-lines-v1:sha256:66523bb8bee7e524ff09f66be6b5b0f6dea838ffaba35abe67c361c6e3be789f:eyJzZWxlY3RlZExpbmVDb3VudCI6NzcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImEzNGU2ZjFiMGEwMGRiNTZiOTQ2MThjNDFmZTc3MGQ3NDNjMzgyNjE4NDg4Yzk1OWRlNmJmOTQ2YWM2MzgwN2IiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjhkYjBkMDk5OGM4NmUxNjQ3Nzk5OWEzMmNiOTViYzhlMDJkMzUyYjMwNGYyZGRhOTZjMThhZTJjZjQzZjZiOGMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImEyZjRlMGZlZDVjNjljNDBhMGNiNGVjMGI4ZjY1Y2Q4ZTNiMmQwMTU1NzlhZWIyOWQ4MmQzOTZlZjhmZWFhZWQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjgyMGU4ZDZkODE5Y2ZkOWM5M2QyMDQ0NGQ4NjFmNzBkMWJiMmYzNTNmYjBmMTliM2I4MjIwYmEwZDk4MTFkMDgifQ"
-        },
-        {
-          "resource": "repo://guidelines/appetite/nc-homeowners.md#L1313-L1469",
-          "version": "repo-lines-v1:sha256:2f8bce0e1db2e95b521240911bda5dffeaf6b4047378112ba04bbd0d3d19b0a1:eyJzZWxlY3RlZExpbmVDb3VudCI6MTU3LCJmaXJzdFNlbGVjdGVkTGluZUhhc2giOiI4OGNhYTQ0NmY3YTNkZTZkNjQzYmJhYzI4ODFlMmZiMTJlYThiZWM5NmE3ZTA5YjYwM2EyMDFjYmEzMzI2ZWUzIiwibGFzdFNlbGVjdGVkTGluZUhhc2giOiJiZWFjOWRlN2RjNTA3MWEzNDExN2I1NmQxYzA0OTUwMDk1MzZiMmFiZjgwYjU1Y2UzNTE4Y2ZmMjY0YjdiZWFiIiwicHJlY2VkaW5nQ29udGV4dExpbmVDb3VudCI6MywicHJlY2VkaW5nQ29udGV4dEhhc2giOiI5MzBjYWQ3MTkyZDA3MjdhMGQxOTY3ZDZlMjFlNmI2NTQ1NmMwYmNmNzljNGFkMTIyYjJkYzU4MmNiN2IwMmQ3IiwiZm9sbG93aW5nQ29udGV4dExpbmVDb3VudCI6MywiZm9sbG93aW5nQ29udGV4dEhhc2giOiIxODUzNzM3ZDJjM2YwZDI0ZjdhZGM3NjAyMmY4MzNjMjUyZjEzYzYwNzI0MjA5NjJlMTVlYmM0YzZjNDk2ZTY2In0"
+          "resource": "repo://manuals/underwriting/manual.md#L7670-L7700",
+          "version": "repo-lines-v1:sha256:a3c8e0706620ab53c6c6ce9df83db82c092ecc2d70a3887ef72e0986dea605cc:eyJzZWxlY3RlZExpbmVDb3VudCI6MzEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImVkY2FmNGFjMDI3YWYwZDc5YzdlY2JkMTJmZDMxZjI2ZTI4MzIzNjJmYWQ4YTBlZDg5NGIxMTY5ZjU4MWUxMWYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjIyYTFkODJhMDU4OTk2YmI3MmI3ZjA4YmY1ZWU2NWNkZTU0ODA2YTlkZGM2NmZkODdjMDExZDE4NDVkNGIzZDQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImE4ZTg4NTEzNDc2YjA3ZjdiZDdhNDRlZDFlODVkZDBhMGNhZDkzM2IyNWZiYTBjNTY2ZmZlZjZkYmYxYWU2ODUifQ"
         }
       ]
     },
     {
-      "id": "claim_1006ecf5e20f474ca7ce7229080cf1f2",
-      "statement": "For the applicable NC contract and claims bulletin, claim receipt is acknowledged within 30 days, a claim is accepted or rejected within 30 business days after needed requested items are received, and an accepted claim is paid within 30 business days after payment becomes due; written decisions must identify relevant policy provisions and material facts.",
+      "id": "claim_ebfc2b6e65cd45ddb51c7bef304d9280",
+      "statement": "North Carolina claims standards require claim acknowledgment within 30 days after receipt and acceptance or denial within 30 business days after all requested items necessary for evaluation are received, with reasonable investigation and a clear written, policy-based explanation.",
       "evidence": [
         {
-          "resource": "repo://bulletins/NC/ncdoi-2021-06-claims-handling.md#L167-L209",
-          "version": "repo-lines-v1:sha256:4f1a5ba7f45491e8db8af212eb79e289be4d6e64d80d31a1ec1c3c2bca960488:eyJzZWxlY3RlZExpbmVDb3VudCI6NDMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImU5ZjE1OGI2Y2MxNmYzOTVmNGZjN2Q3ODhmNjJmMTM1ODBkNWMwNjhmMDA5Y2ZjYjVmMTRkYTk4MTllMjhkMDYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjgwNTc3NTM3ZTAxMjFjOWUyYWI2ZjBhM2E1YTFjNjkwZDdlNmFlMjM5NGMzNzY0NzEzOGNmMmE2Y2IyZTRhMzkiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjAzM2JmNTJiMDAxYjAwZTYxZTUwMzgxNmExMGU2OTY2MmQ0MjNhNTBmMzk5MDBhZjZlZDIzNmIzYzRjYzQzNDUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImVjMGY4ODNlOGJiOTJkNjNkMzk0MzU4YWU4NTAyZDIzODM0ZGFkZGI3ZDkxZGZhZTc5M2JiMzZjNjRkMDBlNTYifQ"
-        },
-        {
-          "resource": "repo://bulletins/NC/ncdoi-2021-06-claims-handling.md#L245-L285",
-          "version": "repo-lines-v1:sha256:4eb28c2b10e82848aed003f753e8abf7e2a409f0b305e5bf7d0049e621e92cdc:eyJzZWxlY3RlZExpbmVDb3VudCI6NDEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjBhYzQ5NjVhNzU5ZWQ5MzIzNWY3M2UxYWJmZWFjNzcyZTkyOGZiNTRkNDFjNmEyNThmZGZlMGQ4OGUzNjcxYTkiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImYwZWQyYzZlNGU4OTAzOTU3OTE3YTg3MDdjZjlkY2RmMGU2M2JhMzQwYWViZTU1MmRjOWExZDgxYzAwMWU2YjAiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjQ4N2FjNTljMmY0YWJkYjM0MDkzMDQ2Zjc5YzQzOTZhY2E3NTcyODkyYjIzNTk5ZGEwNjFkZTVmNjQ3MjY0ZTEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjU3ZGZlNDFiMDBlOGJhYWFiNDI4YmM1NGExZjFkOGFiMzcwOWFkNTE1NTk2Zjc5NzYwMzBlY2QzZjI0NTFlMGEifQ"
-        },
-        {
-          "resource": "repo://forms/HO/NC/HO-01-32/2018-05.md#L455-L529",
-          "version": "repo-lines-v1:sha256:051fa59d89d420aeeb468ff3dc34fd6fced6a83d8d6bf949418a82e689524364:eyJzZWxlY3RlZExpbmVDb3VudCI6NzUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijk3MGUxMjNhZWRlZDFmZjllNGY1N2ZjMDk0NTFkZGYxZmI1Zjg1NzVmZDJjYjhmMjY4Mjk5NWZiOTljNTVhOGEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImE0YzM1YTIyNWQwN2I1NGRlN2JmMDc2ZGQwZDRiOGQ0YmJhNTFhN2E1ZDk5MWM4MzQyNjE3MTMxODFjMGQwODciLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjE4MDMyNjM0ZmQyZTk3NjU5OWZjZDcwMWFmMDg4YTE1NTFiOWRiZWM3MTliZDY3MWY5ZDIzYjRkZGVmN2RmNTMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImI1NTM4ZGMwNDUyYmMwNmU4Y2NmMjRlYzA5YWM3ZDYzMDQ4YjJmMjM3NWRiOTg1YmMyYWZlNjlhNWI5MmVkYzYifQ"
+          "resource": "repo://bulletins/NC/ncdoi-2021-06-claims-handling.md#L225-L245",
+          "version": "repo-lines-v1:sha256:8618eda5809eb843a147405520e375d37d315831ebb1d1fd392bd4be1bbbc00f:eyJzZWxlY3RlZExpbmVDb3VudCI6MjEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijg5OGMxMmUxMmUyM2E0NWY5ZmVhYWQzYmU0OGJkMmQ4NmQ4MTkxODgzOGVhNTI0MTJkMzE3OGZiZWNmMzcyYzQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjBhYzQ5NjVhNzU5ZWQ5MzIzNWY3M2UxYWJmZWFjNzcyZTkyOGZiNTRkNDFjNmEyNThmZGZlMGQ4OGUzNjcxYTkiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjgwZDE1M2JlMTJhYzFkYTYzYzI5NGZmOTgyOTVmNWQ3ZGQyMjIwNTMyYzYxZmY1YzlhNTdjZDM5NzI3MjRlZjUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6Ijc0OGNiMDRhZDIzNmE5OTY3NjBmNmQ5N2Q5YzgwZDNiNGNjM2ViNTg5NGE1NmM4NWI0ZDQ1YmI0OTU0ODg2MTgifQ"
         }
       ]
     },
     {
-      "id": "claim_ca57f0790d9a45b1978eb4f8d0729e5a",
-      "statement": "NCDOI-2018-03 requires a clear, conspicuous, understandable, retainable fungi, wet-rot, dry-rot, or bacteria limitation disclosure, including the statement that the most the insurer will pay is $5,000, for applicable policy transactions; the disclosure must match the policy and cannot create or alter coverage.",
+      "id": "claim_5c4df0e669c34b7a856ed5c08ca583a1",
+      "statement": "The HO 01 32 North Carolina endorsement limits all loss caused by fungi, wet or dry rot, or bacteria to $5,000 regardless of the number of insureds, claims, damaged properties, or occurrences, and the North Carolina fungi bulletin requires a clear, conspicuous disclosure stating that the most the insurer will pay is $5,000.",
       "evidence": [
         {
-          "resource": "repo://bulletins/NC/ncdoi-2018-03-fungi-disclosure.md#L181-L257",
-          "version": "repo-lines-v1:sha256:6b7e37d2f33f29cbc3e8a7db26438a92504b8b0d08b034a27fbf574256bb94c5:eyJzZWxlY3RlZExpbmVDb3VudCI6NzcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImU5ZjE1OGI2Y2MxNmYzOTVmNGZjN2Q3ODhmNjJmMTM1ODBkNWMwNjhmMDA5Y2ZjYjVmMTRkYTk4MTllMjhkMDYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjhiZDc0MDM3YmI1N2I2ZjI4YTI1MTdlNTIzNjZlYzJjN2JjN2UzNWQ5MzljZDFkYTU3NGI4NTM0ZmNmNTExNWMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImQyZDI3MzMzNTFkNTNjYmYyY2FjYjhkMjM2YWMyZjlmOWQyMTUzMzg3NmY4NzRkMmFkZDEwMzlhNTVkYWQ0ODYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImQ5YjU5ZWJjNGE0ZThkZjBhYzAzOGJkZGQ4NmJkOTFiZjcxOWVmNzYwZDBmNGJmYWYwNGQ0MjhlYmY0OTdkZTUifQ"
+          "resource": "repo://bulletins/NC/ncdoi-2018-03-fungi-disclosure.md#L80-L105",
+          "version": "repo-lines-v1:sha256:cf3bfe5c83ff2a79dea85c8fd1f41bf45399987dc0a57a5b7f514661bb5437ee:eyJzZWxlY3RlZExpbmVDb3VudCI6MjYsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjMyOWIwN2NlMzY3MDM5ZWNjMmM3ZmE3ZjI5Mzg3MjliYjUwM2EyYjBlNTE5ZTYzYzBlOWYxMDk4NjI0ZTZiYmQiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImEwMGRjOWQ3OTU1N2NjOTMwNjE5YTkzMDMxNDU4ODRhNTMwYzdiMWZiYjNjNWE0NzFmN2MzZGMwNTA3NzI1YjYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImZiNDkwYTFkZTBjMmVhYjQyMzA3ODkyMGE4NTk4OWFmZjc4ZjgxNGQxNTg2NGMyZWZhMjBjNDIwZDk4NWEzZjEifQ"
         },
         {
-          "resource": "repo://bulletins/NC/ncdoi-2018-03-fungi-disclosure.md#L59-L117",
-          "version": "repo-lines-v1:sha256:363ff1a33ed45741feae008e679b9559845ab5efc393236045224374cba1018e:eyJzZWxlY3RlZExpbmVDb3VudCI6NTksImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjI2MmIwODMxZjc5NGExZTFlYWFhMTVmODNkOWYyYTRkMTNhYmQwMWQxYTNhMTY3MDYxY2Y1NDc0ZWMzNjczYmYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjA0MTlmMzczNDQzYzI5YmU2NjIwOTU0MjM0NmEyYmNiNDE5NDA1YmEwNmFjNzU5ZmI1ZTMwYjQ3MzU2MGZlNmUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImNhZWRhYzBjY2Y0MzgwYTM1MTU2ZWUzMDA2Y2JmZmVkOTY2NDU1MmJlOGE1NzE4MTU5YWNmODZlZDJjZjQwOGYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjYzMGJjZGQyNjUxNTYwYzMzNmJmMDNmZjcxNjQ4MThjMWUwM2I0ZWY4ZTlhNmYxOWJhMGZkMjUwM2QwMWZiYWMifQ"
-        },
-        {
-          "resource": "repo://forms/HO/NC/HO-01-32/2018-05.md#L667-L687",
-          "version": "repo-lines-v1:sha256:82992793fb5439e358254c04e027e10835743e5da46de9d03852e45b49cbc294:eyJzZWxlY3RlZExpbmVDb3VudCI6MjEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjgxZDkxNzYwOTE5ZGM0ZTFkN2RlYzQxZDI4YzZmOTdjNDNiZDY3ZTUxNzg3NTRjMDI3NmI1OTJkZjNmZjhlNWQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImEwNDJiZTRlMzc4YzFiZmVjNjUwNGJkOGNiMGM2YThhNWRkMWRkYjcxYWQ1ODYyNzAzMTRjZDRkNjcwNzJhN2QiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImFjNWZkOTJlM2Q0ODhmODg3YzIxYTUwNWIzNWU3MmZhMGI0MWRhZmQ1ZDRhZWI0Nzc3NDVkODA0MjdjMzAyNzYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjVmYjUyOWVjNzJiODhkZmRmOGU1MjIwYmU4ZGY1YmU3MmI2OTdlZjc3ZWY1NjhlM2ZkZTIxYjg5ZWM5NmE3MzgifQ"
-        }
-      ]
-    },
-    {
-      "id": "claim_c0205be878fd496a98fe554e04cbab2a",
-      "statement": "When HO 01 32 is attached, its contract states a $5,000 maximum for all loss caused by fungi, wet or dry rot, or bacteria and requires express coverage for such loss; a fungi allegation or observation still requires reasonable investigation and a written, policy-based explanation before limitation or denial.",
-      "evidence": [
-        {
-          "resource": "repo://bulletins/NC/ncdoi-2018-03-fungi-disclosure.md#L259-L313",
-          "version": "repo-lines-v1:sha256:1c7668eb7a985348c3aead44fad143e2fa8bd4ddae4938b7a9a4000a63860fbe:eyJzZWxlY3RlZExpbmVDb3VudCI6NTUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjBhYzQ5NjVhNzU5ZWQ5MzIzNWY3M2UxYWJmZWFjNzcyZTkyOGZiNTRkNDFjNmEyNThmZGZlMGQ4OGUzNjcxYTkiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImE5MTIwMjRkMGU5OGNiZWJjMTVhOTFkN2FhMzg1ODZiNjI2ZmQwNjlmZjE0YjU4YTk4YzA4OTBmYzU1NDc3MmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjdhNmU1MGVjNzQwMDlhZjU4NWQzNzEwZWEyMDEyZjlhNDA4NWMyYTYwNWM1MWZhNTkyYmU0MTkyNmZlZjU2OWIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjU3ZGZlNDFiMDBlOGJhYWFiNDI4YmM1NGExZjFkOGFiMzcwOWFkNTE1NTk2Zjc5NzYwMzBlY2QzZjI0NTFlMGEifQ"
-        },
-        {
-          "resource": "repo://forms/HO/NC/HO-01-32/2018-05.md#L667-L687",
-          "version": "repo-lines-v1:sha256:82992793fb5439e358254c04e027e10835743e5da46de9d03852e45b49cbc294:eyJzZWxlY3RlZExpbmVDb3VudCI6MjEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjgxZDkxNzYwOTE5ZGM0ZTFkN2RlYzQxZDI4YzZmOTdjNDNiZDY3ZTUxNzg3NTRjMDI3NmI1OTJkZjNmZjhlNWQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImEwNDJiZTRlMzc4YzFiZmVjNjUwNGJkOGNiMGM2YThhNWRkMWRkYjcxYWQ1ODYyNzAzMTRjZDRkNjcwNzJhN2QiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImFjNWZkOTJlM2Q0ODhmODg3YzIxYTUwNWIzNWU3MmZhMGI0MWRhZmQ1ZDRhZWI0Nzc3NDVkODA0MjdjMzAyNzYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjVmYjUyOWVjNzJiODhkZmRmOGU1MjIwYmU4ZGY1YmU3MmI2OTdlZjc3ZWY1NjhlM2ZkZTIxYjg5ZWM5NmE3MzgifQ"
-        }
-      ]
-    },
-    {
-      "id": "claim_16e6496d242c40a8b376768b9edb73fb",
-      "statement": "NCDOI-2021-06 keeps the insurer responsible for claims handled by employees, adjusters, producers, administrators, vendors, and other representatives and requires procedures, supervision, training, quality review, privacy controls, complaint escalation, and records sufficient to show the basis for material decisions.",
-      "evidence": [
-        {
-          "resource": "repo://bulletins/NC/ncdoi-2021-06-claims-handling.md#L119-L149",
-          "version": "repo-lines-v1:sha256:bb7cd503509cedc75c85618ecf96028695555a5c8ff59f84dd04b14948ceb17b:eyJzZWxlY3RlZExpbmVDb3VudCI6MzEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImYzNmFkN2ZiMWZiNWVlOTQ4MmVkMjMwMmU4Nzg0ODExNmFiMDhhOWYwZWQ1ZjNiOTcwZDY4NTZkYzZhNGU4NDkiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImYyNjFhYzdmZWRiN2Q3YjcxMzJiY2MxMjAwOTk2YmYwNDAyYTk5YzQxZTA3MzliOTcxM2JjMzhmNzM1MWI3NzAiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6Ijc1YTcyZWY0YTQwMmQ4OWY1ZDA0ZGMyZWE4YjRhNDM5ZTY1Njg3NmY4NzcxMDk5YzJkMzIyMjQzNWM2ZjgzNmEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImEzODE3YzcyN2U3MGNlNTQ3ZTkzMjQzNTliMWM2ZDBkOGExNmI5MmUzY2VlN2U3Yzk4ZDlhZTExNjAzMzY2MjYifQ"
-        },
-        {
-          "resource": "repo://bulletins/NC/ncdoi-2021-06-claims-handling.md#L13-L47",
-          "version": "repo-lines-v1:sha256:7c41d85fc319f0dcc97a19823f2e498d76eee5652b50bd82de431894e92a807a:eyJzZWxlY3RlZExpbmVDb3VudCI6MzUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjZmMGZkYzM1M2ExZmNmMjcwNzk2NDNkNTQ0MjVkYmRkNDI2MmY3ZWQxOTAxOGI0YzQ0N2E3ZThhNzAxMzQzYTIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImI1ZTc3MmEzMTgzYWY4NDA2ZTVjZGVlMDRkZjI2Nzc1NDE2YWIwYmZhN2I5MjQ0MDg0MjI4NDE0NDU3NjlhMWEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjZhM2NmNTE5MjM1NGY3MTYxNWFjNTEwMzRiM2U5N2MyMGVkYTk5NjQzZmNhZjViYmU2ZDQxYWQ1OWJkMTIxNjciLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjJlZDdhYTE2Y2U0ZDhkNzFhZjc5NzY0M2EyMDdkZjEwZGRiNjc2ZTRkMGUxYTQ3MjQ2N2E3YTkzYjkyODhiNjQifQ"
-        },
-        {
-          "resource": "repo://bulletins/NC/ncdoi-2021-06-claims-handling.md#L49-L61",
-          "version": "repo-lines-v1:sha256:7c79e55499f1ba97b48ef8e367058b1393d53dce22546ebf800302687aeab662:eyJzZWxlY3RlZExpbmVDb3VudCI6MTMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjI2MmIwODMxZjc5NGExZTFlYWFhMTVmODNkOWYyYTRkMTNhYmQwMWQxYTNhMTY3MDYxY2Y1NDc0ZWMzNjczYmYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjViZjlhZTVlY2JkNmNkMmQ3MDdkOTEzNDE5ODA2OTJhNDc1NzZmOGZjZWRjZWM2NDg3MGYwZGVlNGU2MDg5NTMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImZkYWY0MjM3Yjg3MDhjZjYwZmNjNTYyNWE0MzA1ZmY5Njc0MmNlMjc1ZjAyZjIwZjJlMDQ5NzZjNTQ4MWYzYjkiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjI1NTEwNDIxMWEzYWZlNTY4ZjFlOWVkODY3MGFiNDlhNWU3NzI3YTg1ZjcwOGQ0ZjA2MGUyZWFhYTMxZDBjYzQifQ"
-        }
-      ]
-    },
-    {
-      "id": "claim_72780b21a0014c01ab58c3f9dac2d145",
-      "statement": "A required NC referral remains on hold until authorized direction is recorded and conditions are satisfied; approval is risk- and term-specific, verbal assurance or silence is not approval, material changes require reassessment, and the underwriting file must retain the trigger, sources, authority, conditions, communications, and final disposition.",
-      "evidence": [
-        {
-          "resource": "repo://guidelines/appetite/nc-homeowners.md#L1546-L1654",
-          "version": "repo-lines-v1:sha256:e21c9cbcb9d41f908b5c439f5a12bd6a1c8d4e62802617e840450bdfc948e42b:eyJzZWxlY3RlZExpbmVDb3VudCI6MTA5LCJmaXJzdFNlbGVjdGVkTGluZUhhc2giOiJlNzhkMzg0MDdmNmY5YzFkNzkwNTExYzg0ZmZmZmMxZDBhYzAzNzk5MTZjNzczOWU5ZmQzZDUxZWE4M2U5N2E4IiwibGFzdFNlbGVjdGVkTGluZUhhc2giOiIzNWZmYWU1NjZkMzg0OTEyOGFjMjMwNGY4YmE3ZDBiZTRiZDUxNjk0YmFlZTEyMDM0ZGQ2NmUzNWZjMjZhMzFiIiwicHJlY2VkaW5nQ29udGV4dExpbmVDb3VudCI6MywicHJlY2VkaW5nQ29udGV4dEhhc2giOiJlOTNmZjFkMzQ2YjcyYzcwOGY3YTMwZmM2MWFhYmVlNGJiMzY1MDI2Nzk0ZTMyMWNhMGNiNjYzYTU5YWQwZjQ5IiwiZm9sbG93aW5nQ29udGV4dExpbmVDb3VudCI6MywiZm9sbG93aW5nQ29udGV4dEhhc2giOiI2ODc0NTUzYTk3NDQwYjUzNmRmNzNmNGJlOTk4NjdjMGU3NTI2N2VjYWRiYWJlNTdmNTlkZTA3NjY4NTk2NzkyIn0"
-        },
-        {
-          "resource": "repo://manuals/underwriting/manual.md#L4131-L4147",
-          "version": "repo-lines-v1:sha256:e59a6218df5bcaae78c3b03adde3e16647be491bad6eb1d7ca963e56c65ac763:eyJzZWxlY3RlZExpbmVDb3VudCI6MTcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImZkYWFkM2I5ZTlkN2NkNGI0ODE2YjM1Zjk0MzQ2NzI0MzIxYzhlN2U2NmE5MTI0NTkxZTdjNzk2ZTRiMzdmZWIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjBjNGRhMGEzNzZkZjVjN2ZiMjBjMjc5MTVmYmZiNzExYmE2YjNkNzkyMmFkOTU5OWQ1OGViZGNkOWIzOWU3YzYiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjYyMTJmMmU2ZWJmOGM2YjMzODRjZWRkYTczNTFmZjA5Mjk5OTMxNTQyN2UzNjgyZGMzNmI3YWQ1NjMyNzY1OGMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImU0MmVlYTM5NTU0YmY1ZDQ0NWJhODU3ZWZjZDFlNzViZmNhZDQ1M2NmMjUzMDQ3ZjhlMGJjYWU1MzAwYjk3YTAifQ"
-        },
-        {
-          "resource": "repo://manuals/underwriting/manual.md#L8835-L8857",
-          "version": "repo-lines-v1:sha256:bb4afe5faeee736d97e26f72431ccb1c141de45adb8fbb774cd1a785ca69af35:eyJzZWxlY3RlZExpbmVDb3VudCI6MjMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijc1MGMyMTI3OWEzNWM4OTUwYjYyNGRjZmMzOTE2M2RjZjg4ZWFmZDEwZDYzMWZiNDc5YjA4Yzg1YzAyZGI4MzgiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjZiYTRmZDU4NTc3NGM4ZTQ2MDllNDhjMTU0YWQxZmZiNDYzNTE3ZGNmZDM4ZWIzMTM4Yjk4OTI4ZmVmMzA3ZWQiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjJiYTUyM2ViZDg5OTljOWRjM2JiMTI1MzRiY2UyZDFhNzdlNzY4NDZhNzRlMjkzYjEzNDhmY2EzZDk0YmZkMmIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUxNGEzNjI0ZjM1YzE1ZjcxMWMzMDIwMTNiMmY3NmY1M2Q1OWE3MTNjNWFiZjZjOGRhZGU1MTVlNjM4ZjI0NjYifQ"
-        },
-        {
-          "resource": "repo://manuals/underwriting/manual.md#L8997-L9013",
-          "version": "repo-lines-v1:sha256:814624b7b0405bc2839fbd4480efd1cf496fdda312a97cbf36c2dd3690622055:eyJzZWxlY3RlZExpbmVDb3VudCI6MTcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImU5MjAyNjVmYmU1MTVmODI1NDEwZmVlZWRjM2UyOTVjYjQ3OTEwZDQ4NDFlNjQwZWUzODE3NTdkNWY2MDRkMGQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImVmMmZhNzFhY2E0YzZmYjc2ZDQ3MTc2MDllNDAwMmRiY2MxMTVmNDk4OWE0YWI4YzIyZmZjZGExMDM0MzAzMTkiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImE1NDNiZjlkOWNlODQyZDljNWVmNmEwMDU1ODZlZDVmZjE0MDlkODk2ZGUzNmI3ZTU3YWNkZDY3MGZlYWJjNTAiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImE1OWVmMzJiNzkzOWIwYWMxOTdhNzcwNGMzMTczM2Y4Zjk5ZGE4NjRjMzQ2ZmUyNGFkZTM4YzFjMzE5ZWM3ZGIifQ"
-        }
-      ]
-    },
-    {
-      "id": "claim_137d292b04e246e29480902059c6fcb2",
-      "statement": "The NC underwriting record must distinguish reported from verified facts, record sources and dates, preserve discrepancies and adverse information even when a risk is accepted, document authority and referral reasons, and retain completion evidence before closing a corrective requirement.",
-      "evidence": [
-        {
-          "resource": "repo://manuals/underwriting/manual.md#L8805-L8953",
-          "version": "repo-lines-v1:sha256:af7b7925c9cbff847c8cf8b8ee569ef2d495e2a602ca47cd418c44e2871a0abf:eyJzZWxlY3RlZExpbmVDb3VudCI6MTQ5LCJmaXJzdFNlbGVjdGVkTGluZUhhc2giOiIwOWY3ODU3ZWJiNThiZTI2MDllY2NkZDFjYzM0NDhhODY4YjI4ODE2ZmY3ZWI5NDlmZmJkM2IxM2RjODI2MDc3IiwibGFzdFNlbGVjdGVkTGluZUhhc2giOiI2MjMwMTBjY2U2ODljY2E0ODNiN2YzZThkYTc0MmQ2YjRhY2QxOWIxZDEwZmRjZTE4Y2Y0MjM2ZGRjYjEwMjZlIiwicHJlY2VkaW5nQ29udGV4dExpbmVDb3VudCI6MywicHJlY2VkaW5nQ29udGV4dEhhc2giOiI4Zjg5ZGUxMTQ4YjRjMGY4Y2NkYWRmZGE1ZjVlNmFjNzFiYTY1MWY3MjMwMjZiNWE0NjVhZGE3NTgwMmQ4M2UzIiwiZm9sbG93aW5nQ29udGV4dExpbmVDb3VudCI6MywiZm9sbG93aW5nQ29udGV4dEhhc2giOiJhOTQ5YmJjZmFhODdlM2U3YzViZDhlYTFhMWRiNzE1YzMzZDI1MGQ2YzU2ODg5MTMxNjNhZDM3Y2UwMTk2ZWY2In0"
-        },
-        {
-          "resource": "repo://manuals/underwriting/manual.md#L8997-L9013",
-          "version": "repo-lines-v1:sha256:814624b7b0405bc2839fbd4480efd1cf496fdda312a97cbf36c2dd3690622055:eyJzZWxlY3RlZExpbmVDb3VudCI6MTcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImU5MjAyNjVmYmU1MTVmODI1NDEwZmVlZWRjM2UyOTVjYjQ3OTEwZDQ4NDFlNjQwZWUzODE3NTdkNWY2MDRkMGQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImVmMmZhNzFhY2E0YzZmYjc2ZDQ3MTc2MDllNDAwMmRiY2MxMTVmNDk4OWE0YWI4YzIyZmZjZGExMDM0MzAzMTkiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImE1NDNiZjlkOWNlODQyZDljNWVmNmEwMDU1ODZlZDVmZjE0MDlkODk2ZGUzNmI3ZTU3YWNkZDY3MGZlYWJjNTAiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImE1OWVmMzJiNzkzOWIwYWMxOTdhNzcwNGMzMTczM2Y4Zjk5ZGE4NjRjMzQ2ZmUyNGFkZTM4YzFjMzE5ZWM3ZGIifQ"
-        }
-      ]
-    },
-    {
-      "id": "claim_0e45c94509b843faa86b6bd755a9cc66",
-      "statement": "North Carolina underwriting records must tie each material decision to the operative transaction package and preserve state-specific evidence: verify the North Carolina HO-3 policy/form position, effective date, and attached HO 01 32 (2018-05) when applicable; retain the matching fungi disclosure with delivery and filing or approval records; and preserve dated claim-handoff records and delegated-party oversight when a loss is routed.",
-      "evidence": [
-        {
-          "resource": "repo://bulletins/NC/ncdoi-2018-03-fungi-disclosure.md#L1-L7",
-          "version": "repo-lines-v1:sha256:134e4f9fc3bc509e955415c0da407db646fe006270c28955369902284c798bf5:eyJzZWxlY3RlZExpbmVDb3VudCI6NywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZjUyZDcxMTEwM2Q1MGE0Mzc4MzBjNmZiY2QwNGZiNGJhYjQ5YTBmODJmNmQyNmQxYzc5MWM2ZTg0ODhkZDA5MCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZjUyZDcxMTEwM2Q1MGE0Mzc4MzBjNmZiY2QwNGZiNGJhYjQ5YTBmODJmNmQyNmQxYzc5MWM2ZTg0ODhkZDA5MCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjAsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiODhlMjc0NjVkMDBmYmE1MjdiOWZhYzExMjE5ZjcwOTc3YTY4NDAyYWEyMTQ2YmZjNGNjNGNjMjBiZjQ0MzJmNiJ9"
-        },
-        {
-          "resource": "repo://bulletins/NC/ncdoi-2018-03-fungi-disclosure.md#L181-L227",
-          "version": "repo-lines-v1:sha256:d5c049a01b28a474fa769ebf08f608a8d41512c57fbde8e446bba6fa4950cb18:eyJzZWxlY3RlZExpbmVDb3VudCI6NDcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImU5ZjE1OGI2Y2MxNmYzOTVmNGZjN2Q3ODhmNjJmMTM1ODBkNWMwNjhmMDA5Y2ZjYjVmMTRkYTk4MTllMjhkMDYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjEzYjlkODYwYTIyY2U0MDZlNjdlY2ZhMGRiOGNlZWE0NWRiMzg1OTgxZDcxZjFmMWEwMGUxZjU0MTMwYTZiNzUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImQyZDI3MzMzNTFkNTNjYmYyY2FjYjhkMjM2YWMyZjlmOWQyMTUzMzg3NmY4NzRkMmFkZDEwMzlhNTVkYWQ0ODYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjI5ODFiOTk5NWFlNWRjMmYxNDc1ZjkyODgxN2ZjNzRlYjcxZmY2MTlkNTA1ZTJmZjgwZDMzYTZkY2Y0N2RiY2QifQ"
-        },
-        {
-          "resource": "repo://bulletins/NC/ncdoi-2018-03-fungi-disclosure.md#L315-L347",
-          "version": "repo-lines-v1:sha256:f46edf2c19c860f172924611145a583c0de0edf9baec2c1902014c7d7aa1ded2:eyJzZWxlY3RlZExpbmVDb3VudCI6MzMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjExNDEyM2QxZDI5NzJhNmUzODM3OWM5NGNmMDI4NDIwODQ4YThjY2M0MWEwNmYwYzFmMTdlMDMwNDA5NTMwODkiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImM2MDBmMTkyYjg4ZjQwOWQzZjdkMWM3ZWUwOWZkM2VhZGViZmNhMjFiNzBhNTU4OWQ5Y2ZmYjBhNjc5YTVjNmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjgzNWE0NmEzY2FlMjZhNjg3MTBiODg3YzJmYzBjN2FjNzk4NWUzOTcwMGUyNDNkYmU3ODU0ZjAxZjBhMjZhMjkiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjowLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUifQ"
-        },
-        {
-          "resource": "repo://bulletins/NC/ncdoi-2018-03-fungi-disclosure.md#L91-L109",
-          "version": "repo-lines-v1:sha256:ac5ccab76bc6b6e8846fe1c7005228bad05c9546fd6efcc6c426cce001d9ca85:eyJzZWxlY3RlZExpbmVDb3VudCI6MTksImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjVlMmVkYjBkZDViZTM2M2IzNmUwNTFhZTU5MjdhMTJkMzk2NWI0Y2VlMWVjYWJlNDE5Yzk5YjA5OWI5OThmMzYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImZlYzk4MGJiNWRmODI0MDhkYmQxNzFkZWM2M2EwZmU0YjY1NGQwNDZkMmRjYjc2ZjUzYjczNDNlNDYyOTQzMjUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImQzNWNkM2U5NzUzMjY0NmEyYjY4YTQzOWFiMmEyYzc5Y2NmY2Y3NTdlZjE1MGQ4MjlmOGNhMjk4NWFiNjMxNjEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjVmOGIzYjNkMjk1NjA3Yzc0ZTg0ZWM4MmFkMWFjMzNiMjZmOGFjYzY1NGRjZThmNWIyYmI2NGFmNWU1MzA4ZjQifQ"
-        },
-        {
-          "resource": "repo://bulletins/NC/ncdoi-2021-06-claims-handling.md#L13-L47",
-          "version": "repo-lines-v1:sha256:7c41d85fc319f0dcc97a19823f2e498d76eee5652b50bd82de431894e92a807a:eyJzZWxlY3RlZExpbmVDb3VudCI6MzUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjZmMGZkYzM1M2ExZmNmMjcwNzk2NDNkNTQ0MjVkYmRkNDI2MmY3ZWQxOTAxOGI0YzQ0N2E3ZThhNzAxMzQzYTIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImI1ZTc3MmEzMTgzYWY4NDA2ZTVjZGVlMDRkZjI2Nzc1NDE2YWIwYmZhN2I5MjQ0MDg0MjI4NDE0NDU3NjlhMWEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjZhM2NmNTE5MjM1NGY3MTYxNWFjNTEwMzRiM2U5N2MyMGVkYTk5NjQzZmNhZjViYmU2ZDQxYWQ1OWJkMTIxNjciLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjJlZDdhYTE2Y2U0ZDhkNzFhZjc5NzY0M2EyMDdkZjEwZGRiNjc2ZTRkMGUxYTQ3MjQ2N2E3YTkzYjkyODhiNjQifQ"
-        },
-        {
-          "resource": "repo://bulletins/NC/ncdoi-2021-06-claims-handling.md#L287-L307",
-          "version": "repo-lines-v1:sha256:941bd392c516d518660cba4794b97c73c0bdd03ac103aa7512808d8e344b34c3:eyJzZWxlY3RlZExpbmVDb3VudCI6MjEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjExNDEyM2QxZDI5NzJhNmUzODM3OWM5NGNmMDI4NDIwODQ4YThjY2M0MWEwNmYwYzFmMTdlMDMwNDA5NTMwODkiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjE4OTRmNThiOTU5ZjdmOWZiMmQ1NWVlOWU5MzdhNzE4Y2E4NzViZDU5OWRhN2Q1MGU3OTBhNWM4NzM0MmFkODgiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjIyYjllZWJjNTE5YzdhZTBiMWQwNzQyYjNkZDc5M2VmYWIxN2IzZjRhNzkxZTI5NzY2MWUxODI1M2RlOWMyYzYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImY5MGFkMzU2NTY4ZmY0ODlhZmYxN2U3ZTZiY2M1N2Y4Yjk4N2JlMjI4ZjQ4MDAzODI4ZjM3MTg3MzAxNmZmN2UifQ"
-        },
-        {
-          "resource": "repo://bulletins/NC/ncdoi-2021-06-claims-handling.md#L49-L73",
-          "version": "repo-lines-v1:sha256:5c8cd4105c2cc43347943848ada1331f094e501c0b24fab1f519c8ef609bb6f7:eyJzZWxlY3RlZExpbmVDb3VudCI6MjUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjI2MmIwODMxZjc5NGExZTFlYWFhMTVmODNkOWYyYTRkMTNhYmQwMWQxYTNhMTY3MDYxY2Y1NDc0ZWMzNjczYmYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjNmMzIyMTBiYjNjODllZDljY2Q4ZTg3ZmUxM2Q0NWIxMzE0NDYxOTNlYmM5YzFlZmE4NTk0YTIxYzNiYmUyZmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImZkYWY0MjM3Yjg3MDhjZjYwZmNjNTYyNWE0MzA1ZmY5Njc0MmNlMjc1ZjAyZjIwZjJlMDQ5NzZjNTQ4MWYzYjkiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6Ijk0ZTA3MGJjN2I0OWNhN2I2YzI4ZDgxYTg4ZTFkODVjMDA5YTdjZTFlZjIzNWFkY2I1ZDdhYWJhMWZlYTY2MmMifQ"
-        },
-        {
-          "resource": "repo://forms/HO/NC/HO-01-32/2018-05.md#L1-L31",
-          "version": "repo-lines-v1:sha256:5a1dfa1500c7a561cee9292c17ab583cb867bf6683d1f720c36dc4f5d70d1b0d:eyJzZWxlY3RlZExpbmVDb3VudCI6MzEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImY1MmQ3MTExMDNkNTBhNDM3ODMwYzZmYmNkMDRmYjRiYWI0OWEwZjgyZjZkMjZkMWM3OTFjNmU4NDg4ZGQwOTAiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImRmNTc4M2Y0NDZjNDVmNzMwNmM0ZjFjZDQzYTZmZWYwNDYwN2EwYTYxY2VkZTU1YTBlZDgxNzI4NGQ1N2JlMDYiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjowLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjZjMDdlZjljNTdmOTI5NGFiNDcxZTEyODBmNTM3OWM0ZjNlMGJhMDAwODEzNTg0YTE5ZTFmZTE1MzMwOTQzZmEifQ"
-        }
-      ]
-    },
-    {
-      "id": "claim_6e69323be403411bb83e0ada4e561fc2",
-      "statement": "North Carolina underwriting has two cumulative roof-evidence gates: the general Manual Rule 600 requires a roof survey before binding when roof age reaches 15 years, while the North Carolina guide and Rule 550 require a roof inspection at 18 years or greater; the earlier general survey control is not waived by the later state-specific inspection threshold.",
-      "evidence": [
-        {
-          "resource": "repo://guidelines/appetite/nc-homeowners.md#L459-L475",
-          "version": "repo-lines-v1:sha256:ba647011ecd5cb8b497ded59e37b8a2abcbefc04d10d987f805e7c6d07250b5a:eyJzZWxlY3RlZExpbmVDb3VudCI6MTcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjI3ZmZkNjljMDYwYWI0YjY2M2ZjMzM2NTM4YTk1Y2E1MzNlNTMyNDVkOTA1M2RjZDU5NDRmOTU1NGZlYTNhOWIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjNkYjg4Njk4NjZlMDZjYjNlMjIxZjc0NmU2OWJlYzIyYjY1NjhlMWI1OGU0YTVhODBhNzYxMzA4MGY2MTA5OTUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImQzYjg0OWI0MTQyYWQwZjdjZjI3ZmUzMDhhNGFjMDFhMjgxZDA2NDg4N2RhNTI4MmQ4NzEyNzJmZDkxNzcwYzciLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjQ0MjQyNDkwNDRmYWYzNzU3OTE4ZDFlN2FkNGRlZmE5MWU4ZDZmYjQxMzUzMjRjZWJjN2YzODg0MmY0ZDE0YzYifQ"
-        },
-        {
-          "resource": "repo://manuals/underwriting/manual.md#L7531-L7539",
-          "version": "repo-lines-v1:sha256:ea4d663c414660e203a6e49d77d99e85424c4cb9912a845a2c6bf6da871f54d9:eyJzZWxlY3RlZExpbmVDb3VudCI6OSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZmZkMzgwNTA4ZjAxYTNiYWMxZjA1NWY1NGU3ZmRmOWUxYTJjZDEyYTcxOWI4ZTE0YjNkYzJlMmFlMjBjZWVmZiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMzk4MTk2NDAwZWMzNWRhYjMwNDk2MzEwOTcxYmFiNTgyMTUwODZmYTViMjNlYjhjOTcxNzFlYWVkNzFhYmZmMiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNWU0ZTVmOTllNDIzNjdjN2Q0MmI0YzZlZjNmNWI0ZTE1NmE1MjdkYjQwNWEwOGFlNzAzYTA3ZjAzOGI2OWEzMyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiOTA1OTM5MmQ5NjNjZjg4YTE5YzM2MzRhN2EyNjQ0YjlhNGEyZThmY2Q5MzllZWI2MjFkMGM1YmY0NjkxNDdmOCJ9"
-        },
-        {
-          "resource": "repo://manuals/underwriting/manual.md#L8501-L8513",
-          "version": "repo-lines-v1:sha256:4428d2351b1181fbd912a0f09a2de4d9220f72ad6851bb3d62c7f99050094532:eyJzZWxlY3RlZExpbmVDb3VudCI6MTMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImQ1ODE2OTcyZDQxZDQ2NTdiYWIwMjRhMmJjZmI5OTA5ODUzNDllMTFhMGYxMTI2NGJiNmQ2ZjRlN2EwMmRlMWUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjFmZWE4NjllN2IzZTZiMGZhN2U4ZDYzNDYxYTE0ZWFmZDM2ZWExMjA5MjZmZWUxNTU2ZjMxYWI3YmM0M2E0NmUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjM1OTgxYzNhNzA0MmQwNmY5ZjhlMGIwODgzYWFmYTMyNDUwZjk0Njk1NzY1NDk0YjE4NzBhNzE1YTEwYjRiY2EiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjI5NzRjNjdmNGQ0M2NhZDRmZDA2MzA1NjU2NzUxMDlkYzM3MmFkMTBjNTQ5YzBlZjU4ODJmODM3NjQ3NjFkNmUifQ"
-        }
-      ]
-    },
-    {
-      "id": "claim_d2331b83d88a4496878f81a5acf7a978",
-      "statement": "Manual Rule 600 requires an inspection when material underwriting information is incomplete, inconsistent, or unreliable, and the inspection lifecycle requires reliable evidence, prompt review, objective corrective requirements, reliable completion evidence, and closure only after findings are resolved, referred, or accepted within authority; an inspection is underwriting evidence rather than professional repair advice.",
-      "evidence": [
-        {
-          "resource": "repo://manuals/underwriting/manual.md#L8501-L8507",
-          "version": "repo-lines-v1:sha256:6c0f151bebd4b6447b2fca2c91aca80b516d3f4492d230c66b028fd0970b8e00:eyJzZWxlY3RlZExpbmVDb3VudCI6NywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZDU4MTY5NzJkNDFkNDY1N2JhYjAyNGEyYmNmYjk5MDk4NTM0OWUxMWEwZjExMjY0YmI2ZDZmNGU3YTAyZGUxZSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZDRlYjBiYWFiNmY3ODc5YmNmOWNjMjRmNDNhYjQ0ZDM5ODc2MGJkZTdiMmY5ZGIyY2U5YTA1NDZlM2NjZDE0NSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMzU5ODFjM2E3MDQyZDA2ZjlmOGUwYjA4ODNhYWZhMzI0NTBmOTQ2OTU3NjU0OTRiMTg3MGE3MTVhMTBiNGJjYSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZjQ5ZWQxYzVjMjlkZDNmYmFmNWQ2ODU5YTEzY2ZlNGY2OTM4NzM3ZDI3MDUwYmYxMjM2ZmNjMjZjYTI3MDNmNyJ9"
-        },
-        {
-          "resource": "repo://manuals/underwriting/manual.md#L8737-L8801",
-          "version": "repo-lines-v1:sha256:31e45297c78cfda84d4155c27ecf7de6e23cdacfe8380b01d4a870c5912417cf:eyJzZWxlY3RlZExpbmVDb3VudCI6NjUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijk1M2JlNDFlM2I2NDBjMTY5YzdlZDI3ZjM3MjJhNmEzMDYzZjQ0Y2JiMDY5NGNkMTExZDNjNmZiODEwZjA1OGEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjBjOGY2YTk4MmEwNTRjYTY3MjFlOTNkNmE5NWI5MzRhNWJmOTEyNjQzMWUwZjFjMmIyMzUyN2JhNTE2Mjk0YzAiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjM2YTdmOGIyMGM4OGYxODMwNTk1YWNkZTAzNWJjNmNlMGY3ODAxYTY2MDg5ZjY5NWY0NDFmYjFmZGQwNjRmNjYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjhmODlkZTExNDhiNGMwZjhjY2RhZGZkYTVmNWU2YWM3MWJhNjUxZjcyMzAyNmI1YTQ2NWFkYTc1ODAyZDgzZTMifQ"
-        }
-      ]
-    },
-    {
-      "id": "claim_9c823a128d374880bc964de9dea43395",
-      "statement": "Manual Rule 610.AA states that an inspection report is valid for “18 from its completion” without identifying the unit; underwriting must not invent a freshness period from that wording and must escalate unclear Manual direction before relying on an interpretation that could change the decision.",
-      "evidence": [
-        {
-          "resource": "repo://manuals/underwriting/manual.md#L105-L109",
-          "version": "repo-lines-v1:sha256:555c4e448f4157207f8a88aa86fea038d4b385ee408852980e128e3682279d5a:eyJzZWxlY3RlZExpbmVDb3VudCI6NSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiY2NlOTNkMTJiNTY2MjAzYzBjOThmYmQwNDlhZDY4MmZkOTg5Y2E2ODgwYjdhNjJjZmYwZWE1NWUxY2I5MTI1MiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiN2Y2YmJkOTIwNTA2YjFlOTEzYzY0N2E0MTI5MjcwZDNlZDY0MTRjNzU0MDk1MDNjODUxZDliMmExMTFhMGFmYiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiODNmOWEyNjYzZTY5MjkzZDZmMGM5YTJlN2ZlYjJjN2I3ZDAxNGU3NmYwMWY4YTYyYmRhZWE3Y2FkYThkYTU2NyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNWJiM2JmMDM5NTk0YTgxMzdhZTBiOTc5YzgyMDcwMmFiZWE5NDc5YmI4NmFlZmZhZjA0MjExMzVlMzAxYzk1YyJ9"
-        },
-        {
-          "resource": "repo://manuals/underwriting/manual.md#L8961-L8965",
-          "version": "repo-lines-v1:sha256:029f2847f79aad780523bceddcf9ee5633359bd395449949cd402bf1699475b7:eyJzZWxlY3RlZExpbmVDb3VudCI6NSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYjU5YWUxYzk1MjJjMjZjMTExYzJhNjQzYWVmYTA0Njc1OGZkOTJjMjQ3MDAwOTZmYjg1NzQ1MjgxMGM4MTg4NiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMThjY2U5MDU3ZjgyNzE5NWQwODU2ZTI1YmVkZGZlNjE2NWM5ZTM2OWUyMWJhNjliM2ZkOWJkMDhkMjBiZDAxOSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMWEzZDkyYWJmMzUyYTE2YTQyNjZkODE5ZDZiNDRjOWFmOWNhMjRlOTkyNjNlYmE1MjEyMjhhNTMyZTE3MDA4NyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiODI3YjY0MTg4Y2E1Y2I5ZjkxNmJiZWU3N2Q1OTJiNTVmZjE4ZmQ3YzkwMjNkZjEwNDVlMGNjNzAwZmUzODc0MiJ9"
-        }
-      ]
-    },
-    {
-      "id": "claim_885ee67bb51643a7a595d07bf92be0c8",
-      "statement": "North Carolina wind-mitigation treatment is evidence-controlled: protective-device information must be verified before related treatment is applied, unsupported protection claims are referred, and conflicting security, fire-protection, or alarm information must be reconciled and documented.",
-      "evidence": [
-        {
-          "resource": "repo://guidelines/appetite/nc-homeowners.md#L663-L745",
-          "version": "repo-lines-v1:sha256:fce989872aaa89cfd57971d424ec1d2389260444ad515b61548a3fe5e1769712:eyJzZWxlY3RlZExpbmVDb3VudCI6ODMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjYzNDhlYTczZWYyOTgyMzUxZTUyMTlhZjg1M2U4OGYxYWEyZjZjNjBmOTE4YmRlNTU3MGU1NzJmNTdiZmFjZjEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImQxZGMxZGFlMDk3NDM4YjQ1OWVmNzFlNzliNzY4YzdjZTY4ZWUwMDk4OGNjMTI4YzZlZDQ3NGRmNGNlMjQzZGIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjkzMDgzMzRiZWJkOTBhZjM4N2FhNjdmYjAyNTY2MDRiNTBiYzk4ZTNhZGJlYThmNzMxMmY4ZDJlNzQxMTAwZjciLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjIxMmZiNjY2OWZhZmI4MjcwYjIxOTYwYWFjNjc3MWI5NjEzZGJlNmQ4YWEzZmY5Y2Y3ZTU4YjNkNTQ0OWU3M2IifQ"
-        },
-        {
-          "resource": "repo://manuals/underwriting/manual.md#L7637-L7643",
-          "version": "repo-lines-v1:sha256:81c23062e0093da16b2e77c8e45e5488e082b4f97dd826c522c1ea819a1782d3:eyJzZWxlY3RlZExpbmVDb3VudCI6NywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMzUzMzVmMTBjZTU5YzgyMzBlMmM5M2JlYzBiOTMxOWJlYzMxMTcyZDA1OGU1NWFhODlmMTVmMzhkMzljMDNhNiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNjdkMDUxM2ViMGQxOGM1NTZiMzM5ZjFkZTM1Y2QxZjk1ZDMyMzdhMjk2MjdmYWZhYjhiNThkNDkwOTdlYmFlNyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYWE5ZmJiYjBlNTg0ZTAzNTBjMzYwMWU5MWZiNzRmMmYyMzY5MDAzMDZkNzZjOTgyNTE2NzE3NTM5ZDhlZDBiMiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZGQ2ZWYwZjZjMjFhZTNmOGNmZjljZjI1YzlhZjE0ODUyNjdhYjAxOWE0MTZkZDQwN2Y5N2ZmNTI3NWY2NmI1YyJ9"
-        },
-        {
-          "resource": "repo://manuals/underwriting/manual.md#L8877-L8881",
-          "version": "repo-lines-v1:sha256:433687f9a9f2f6fa70870ce5a6367f9bb9deca0bf6af2d711cf71b6ff8300670:eyJzZWxlY3RlZExpbmVDb3VudCI6NSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYjE2MzhhZTU5ZGM4NDczNTYzODcwODcyMjNmMDdmNDdiNmNjNjZhZTI3MmIxOWE4NDQ2OTY5NDQ2YTI3MzQ1YyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNDUyNDY1ZWIzZjVlYzg3Y2MzYWNiYzYxNzk3MWRlOGExNDQ4N2FhYjY1ZDQ2Zjk5NGI0ODM4OGZlZWQzZjhmNiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYWVmNjQxMzJkMDljODI3Y2ViMTU5MDAwZmJjNjlmNTEyNzY5ZTA3MjJjYTg0MzViNWNhYmFkODMxOGU1MDBiOSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiOWZhNmZlOTZjNDkzNDk2NmM5MjkzNTUyNWViMTBjNzVjMmY0MTFmMGI0Y2JlOWM2YTY5NDg1MTU0YjdkNTE2MyJ9"
-        }
-      ]
-    },
-    {
-      "id": "claim_6777989fd1124159b51d276258c3ac34",
-      "statement": "General Manual Rule 310 adds mandatory underwriting holds separate from the North Carolina guide’s two-paid-property-claims-in-three-years referral: a reported loss at or above $100,000, an open or disputed claim, material application inconsistency, suspected misrepresentation, or unverifiable ownership requires referral and suspension of the affected underwriting action.",
-      "evidence": [
-        {
-          "resource": "repo://guidelines/appetite/nc-homeowners.md#L1077-L1127",
-          "version": "repo-lines-v1:sha256:8a2c8a6f5f2cbd4af1acb2917b71db137f32334bf3eb3f041e7331a5ea19c64c:eyJzZWxlY3RlZExpbmVDb3VudCI6NTEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImMxZTJlY2Y3MTFiNzYxOGExZDA1NTZiZDhmNTdkNWE0ZTkwYjBlOWQxZWNhYWQ0MGI1MDNmZTA2YzA5N2Q5NmMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijc3NTgwYTc3OGRkODNhMTExNzg0NTBlYWI1MzNjMTNhNzY4YTU5NjY2NzkxMjFmOTc2ODNhYzdiMzQzMzUwMDIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjQxZWJjZTBkYjk0Y2NiNGNlZGI5NmEyODA2ZTVkZmI2NzFlMzhlMTNkMDdlNTA4NjFkOTdlYTZhZTAwNGE3NmMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjExYTE4MjUyY2ExZTVhMWE4MjZmOTA5YjU4OWFhNDJmZDE5OGVhOWM4NzJmNGM4NzU3ZjNkNzVhMWNjYzlkMzUifQ"
-        },
-        {
-          "resource": "repo://manuals/underwriting/manual.md#L4413-L4431",
-          "version": "repo-lines-v1:sha256:82b017e44234532b55d4d4553392c45a5b35fbe47ea0963e29830a0b2c212d7d:eyJzZWxlY3RlZExpbmVDb3VudCI6MTksImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjFiYTAxNDM5M2FmMDE3ZmFkZmVkNGZmMzUxN2FjNWI2NjU3ODg1YzViYzVkOWZjYzM1ZDEwMGNhZTY2OGUzZTQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjEzNGVjYzE4MmRlOWNhNzcwMzlmMmNmOTI5OTJmMDZmNGNmZDk3Nzg3YWViYmQ0ZmYwNDQzNjIyZTQ3MGI0Y2UiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjdhZGQ1ZTFmM2VlZDk2NDhmNGY2NmZjODQyNTU4MDdiMzFlMTI2NzMyNDYzMjU5NDExM2E2YzM3NjAzYjM2ZmIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjY2OWUwNzJmNjE0NjM1ZWJjMzc5NzY3MzI1MzlhYjc2NDkwNjM0NWRhZjcxMTBiYzQxY2MwZTRkMzVhZDRmMDAifQ"
-        },
-        {
-          "resource": "repo://manuals/underwriting/manual.md#L4487-L4503",
-          "version": "repo-lines-v1:sha256:9c0d347609f2ea41343f2d78becc409373472426be82e1cf7cada973a43c510d:eyJzZWxlY3RlZExpbmVDb3VudCI6MTcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjYyZjE4N2VmZmMyZmM2NTFjMzlhNWU5NGU2N2YzYmMyYzZjNTgyMGJhNTBjNjMyZjk3ZjVjMjhiYWY2NWRkMjAiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjhhNDc4M2I4NWI1MTkwMWU0ZGIxMzcyMTk0Y2I0NWVjOWMwNGFjMWY0NmFlZWQwMDAxZmZiMDk4NzQ4ODc0YjQiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImFjMzkxMmEyNmQyNzAzYThjZjkzNDU0Mjg3NmNjNWU3ODgwNzQzMDkwMTY2ZDg2NzM5ZTQ4YzY1YTVmNWE4ZDYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImM4ZWFlMDkwMGFhZDQ2YjI0OTRhNWZmNThlZDQzZWM2Mjg4NDIyZmIwOWRkYTlmMGZkMTVjNWZmYjIzNWMwY2UifQ"
-        }
-      ]
-    },
-    {
-      "id": "claim_97d366da01c6467396a7beeb0866d953",
-      "statement": "Manual Rule 320 creates a no-clearance decline outcome for a known material condition that cannot be corrected before binding, including unresolved structural, foundation, roof, active-water, and plumbing conditions; a Rule 550 referral is not automatically a decline, but a Rule 320 condition cannot be cleared by a note or informal exception.",
-      "evidence": [
-        {
-          "resource": "repo://manuals/underwriting/manual.md#L21-L43",
-          "version": "repo-lines-v1:sha256:9018a70de2c0ab9c44552cbb7019b684a9c5c4824599f98e825faff3b5d59997:eyJzZWxlY3RlZExpbmVDb3VudCI6MjMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjViZmQyMWZkYTcwYmI1YzQ4YjE4OGI1ZWVjZDJlYzdhYjFmMjRlNjhmOThlNzM2MTE5ODk4YThhMmZjYjAzOTUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImFmNDlmZDY3Mzg4YzFjM2NmZmVkMDFjZDU4Zjc4Yzc3NDA4ZTIyMGQ1ZmMxZjgyMjQ2NWQ3ODc0MTVhNTEzNmMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjY4YjFhZWQ4YjE2MGFkYzlmNGZjZjhjYjc1NzcxOTI5ODBhYmUwMTQ2MzMxMWMxMDg2YzI2Nzk3YThiYmU5ZTkiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjI1Njk3Y2ZiYWI1NDU4OGQwMjliYWM3Mjg4ZDMxYTU2MjJhZjM5YjJmMWY3YjE0ODExMGUyNjU4MjY1YTRmZTYifQ"
-        },
-        {
-          "resource": "repo://manuals/underwriting/manual.md#L4763-L4805",
-          "version": "repo-lines-v1:sha256:7af2da2a307e59bad28ff85a20e490fd8255dd1c8906b729d23b07faf84207f3:eyJzZWxlY3RlZExpbmVDb3VudCI6NDMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImQ5YTRiNTVlYWQxYmYyNTc3NjYzMjVmZjJiNDViMWJlZjRjMjdlMjFjNmI0MmNhOTdiNTk2MDJmNjgxZmZmYmIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjgwNTFmMTExZWNiZjBiMDc0NWUxN2ZiOWU4ZTZkYjkzYzdmMmI3NzkwNjI1NzgyZmY1OTVkZDVjMTBiZGM2NTUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjAxYjkyNzE5NWM0MjYzODc4M2Q3YjA4YWU1ODAyNDAzZDgyZGIyNzY4NzhkZjQ0YjdjZDAxNjkxNmJhMTg3NzciLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImMyZDQ5ZWE1ZjI5Mzg1MmE0MDljNmUyYzJjMzAyNjZmZGYxNGZlMGJmMGMzZGM2YmYxMzk5NDIxNjQ2NTI4M2YifQ"
+          "resource": "repo://forms/HO/NC/HO-01-32/2018-05.md#L683-L685",
+          "version": "repo-lines-v1:sha256:ff504bcb88f9f73216d176ec93375b58a5306a248467f7eb73afe0182f64bde3:eyJzZWxlY3RlZExpbmVDb3VudCI6MywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMjk1NzlmZTk0M2M4YjFmZGQ0MjM0YTA1N2Q0YTgzYjI4ZmVjMTA2MjY1YjhiYTk4ZjE5NzQ0MzVlZDMwNmMwYyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiYmUyNmIyMDNjOWE1OGM1YjVkYzkzZDNjMjI4MmVjNTBmY2NkNDMxOWM0MjQxYjRjMDU3MGI0Zjc4ZTM3YmM3NCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZjdjNTFjNWJmMzI4ODUzYjEyZGM2OTFmM2I2MzRlYmUxZDJmNzk0MmMwOGFiMTk2YTY2YmMyY2Y2MDYyNTBhNiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMWI0OWE2MTY4OTEzZjA4YWU0ODBlZGIzOTZiZDczMzRlMTk2NjVlY2M1MzIzZWQ5ZTQ0ZDQxY2Q2YWE3MGE0NiJ9"
         }
       ]
     }
   ],
   "verification": {
-    "by": "openwiki/0.5.2",
-    "at": "2026-09-19T07:29:25.602Z"
+    "by": "openwiki/0.10.0",
+    "at": "2026-12-18T21:12:23.571Z"
   }
 }

@@ -1,27 +1,24 @@
 ---
 type: coverage
 title: Personal Property Limits and Scheduling
-description: Compares Coverage C limits, category sublimits, valuation rules, and edition changes across the supplied HO and DP-3 forms. Explains how business-property, scheduled-property, special-personal-property, card/forgery, and identity-fraud endorsements modify personal-property claim decisions without replacing the underlying form.
-tags: [Coverage C, personal property, special limits, business property, scheduled property, valuation, identity fraud]
+description: Maps Coverage C personal-property categories, form-line special limits, business-property restrictions, scheduled-property endorsements, increased limits, and loss valuation. Preserves the superseded HO 04 61 edition and identifies the edition for every cited limit or schedule rule.
+tags: [Coverage C, personal property, special limits, business property, scheduled property, homeowners insurance]
+verified:
+  - by: openwiki/0.10.0
+    at: 2026-12-18T21:12:23.571Z
 sources:
-  - id: openwiki-source-c531dafe936bf2c73c0f7189
-    resource: repo://forms/DP/MS/DP-3/2020-08.md
   - id: openwiki-source-d7e85cf3e721d2c3c6ee885c
     resource: repo://forms/DP/MS/DP-3/2026-01.md
   - id: openwiki-source-140687b379118f9f7520b12c
     resource: repo://forms/HO/MS/HO-04-12/2018-09.md
   - id: openwiki-source-cc338df9f298d0367fa0ce1a
     resource: repo://forms/HO/MS/HO-04-53/2013-06.md
-  - id: openwiki-source-f85056bbe235cf6a4fc2c4bd
-    resource: repo://forms/HO/MS/HO-04-55/2017-01.md
   - id: openwiki-source-9317c9df787e726c2de69887
     resource: repo://forms/HO/MS/HO-04-61/2012-02.md
   - id: openwiki-source-88c622c73b9f6c05a612e286
     resource: repo://forms/HO/MS/HO-04-61/2020-11.md
   - id: openwiki-source-9679ec1f8a738a9848624d0a
     resource: repo://forms/HO/MS/HO-04-65/2018-09.md
-  - id: openwiki-source-93641f89ccf305903a2b34b6
-    resource: repo://forms/HO/MS/HO-05-24/2018-09.md
   - id: openwiki-source-7176aead92778c93cb0441d2
     resource: repo://forms/HO/MS/HO-3/2024-03.md
   - id: openwiki-source-ea6397bf6ad5bac1c652ab3a
@@ -30,160 +27,107 @@ sources:
     resource: repo://forms/HO/MS/HO-5/2022-06.md
   - id: openwiki-source-9a3362ddf208da1fe1570617
     resource: repo://forms/HO/MS/HO-6/2023-02.md
-  - id: openwiki-source-4f6faf651be34a4d6948eebe
-    resource: repo://training/customer-faq-homeowners.md
-generated: { by: "openwiki/0.5.2", at: "2026-09-19T07:29:25.602Z" }
-verified:
-  - by: openwiki/0.5.2
-    at: 2026-09-19T07:29:25.602Z
+generated: { by: "openwiki/0.10.0", at: "2026-12-18T21:12:23.571Z" }
 ---
 
 # Personal Property Limits and Scheduling
 
-## Decision order
+Coverage C starts with the broad personal-property limit, then narrows payment through category limits, location and use restrictions, deductibles, and the valuation provisions that apply to the item. A schedule or an increased-limit endorsement changes only the property or limit it addresses; it does not make an excluded loss covered.
 
-Coverage C decisions are made in layers. First identify the policy line and edition. Then classify the property and cause of loss, apply the base Coverage C limit and any category sublimit, and only then apply an attached endorsement or schedule. A limit modification does not by itself restore excluded property or an excluded cause of loss; the endorsement must expressly restore coverage to do that.
+This page uses the editions in the source set. Dollar amounts and percentages below are transcribed from those forms and endorsements, not from a rating manual or a summary.
 
-```mermaid
-flowchart TD
-    A["Identify policy line and edition"] --> B["Classify property and cause of loss"]
-    B --> C{"Business property?"}
-    C -->|"Yes"| D["Apply base business limit or HO 04 12"]
-    C -->|"No"| E{"Scheduled item?"}
-    D --> E
-    E -->|"Yes"| F["Verify attached Schedule and item limit"]
-    E -->|"No"| G{"Special category?"}
-    F --> H["Check exclusions and scheduled conditions"]
-    G -->|"Yes"| I["Apply base or HO 04 65 special limit"]
-    G -->|"No"| J["Apply Coverage C limit"]
-    I --> K["Check exclusions and policy conditions"]
-    J --> K
-    K --> L["Apply applicable deductible and other insurance"]
-    H --> L
-```
+## How to read the limits
 
-*This flow shows how classification, scheduling, sublimits, deductibles, and exclusions interact; an available limit is not a coverage grant.*
+1. Establish that the item is covered personal property and that the cause of loss is covered.
+2. Identify the item's category and location or use. Business use, vehicle location, and property away from the residence premises can trigger separate restrictions.
+3. Apply the applicable special limit or endorsement limit. A special limit is a payment ceiling for the described category; it does not replace the overall Coverage C limit unless the endorsement says so.
+4. Apply the applicable valuation provision and deductible. The amount payable is the covered loss under that valuation basis, capped by the applicable limit.
 
-## Base Coverage C positions by form edition
+The forms generally aggregate a base special limit over the described category rather than multiplying it by the number of items, owners, or insureds. For example, the HO-3 (Edition 2024-03) says the money limit applies regardless of the number of items, owners, or locations, and its business-property limit applies whether the property is used by one person or another person ([HO-3 2024-03, C.22 and C.32](../../../forms/HO/MS/HO-3/2024-03.md#L261-L283)). HO 04 65 (Edition 2018-09) likewise applies each increased category limit to all property of that class in the occurrence, not separately to each item ([HO 04 65 2018-09, W.2-W.4](../../../forms/HO/MS/HO-04-65/2018-09.md#L156-L170)). Scheduled property is the important contrast: HO 04 61 (Edition 2020-11) applies the scheduled limit separately to each scheduled item and does not combine separate item limits ([HO 04 61 2020-11, W.2.1-W.2.5](../../../forms/HO/MS/HO-04-61/2020-11.md#L421-L445)).
 
-### HO-3 2024-03
+## Coverage C by form line
 
-**Line and edition:** HO-3 · Edition 2024-03.
+| Form and edition | Coverage C scope or base limit stated in the source | Property-location and use signal |
+| --- | --- | --- |
+| DP-3, Edition 2026-01 | Coverage C is **zero percent of the Coverage A limit** ([C.1](../../../forms/DP/MS/DP-3/2026-01.md#L410-L415)). | The form describes personal property at the residence premises, temporarily away, in storage, and in transit; business use is excluded from several personal-use provisions ([C.2-C.18](../../../forms/DP/MS/DP-3/2026-01.md#L416-L499)). |
+| HO-3, Edition 2024-03 | Coverage C is **50% of the Coverage A limit** ([C.3](../../../forms/HO/MS/HO-3/2024-03.md#L217-L226)). | Worldwide coverage is subject to the following provisions, exclusions, and special limits. |
+| HO-4, Edition 2021-10 | The supplied Coverage C section states the covered-property scope and limits but does not state a Coverage C percentage in C.1-C.3 ([C.1-C.3](../../../forms/HO/MS/HO-4/2021-10.md#L191-L205)). | Property is covered worldwide and temporarily away, subject to exclusions and limits. |
+| HO-5, Edition 2022-06 | Coverage C is **50% of the Coverage A limit** ([C.1-C.2](../../../forms/HO/MS/HO-5/2022-06.md#L256-L267)). | Worldwide coverage is subject to the applicable limits; the limit does not increase because property is at more than one premises. |
+| HO-6, Edition 2023-02 | C.1-C.10 describe Coverage C property and locations; the supplied section does not state a Coverage C percentage ([C.1-C.10](../../../forms/HO/MS/HO-6/2023-02.md#L195-L220)). | Unit, insured-location, and temporary-away rules are explicit; business use is covered only where Coverage C provides it. |
 
-HO-3 2024-03 covers personal property owned or used by an insured anywhere in the world. The Coverage C limit is **50% of Coverage A**. Property of a guest or residence employee can be covered at the residence premises at the insured’s request, but the employee-property coverage does not increase Coverage C. The property remains subject to the form's exclusions, limitations, and covered-cause requirements. [HO-3 2024-03 C.1–C.8](repo://forms/HO/MS/HO-3/2024-03.md#L219-L229)
+The DP-3 result is not a typo to be “corrected” by importing an HO percentage: the DP-3 edition itself states zero percent. Coverage C.58 still describes settlement as repair, replacement, or payment of value, subject to the Coverage C limit and other limitations ([DP-3 2026-01, C.55-C.58](../../../forms/DP/MS/DP-3/2026-01.md#L657-L693)).
 
-The base HO-3 special limits are: **$300** for money, bank notes, bullion, coins, medals, and precious metals; **$2,000** for theft of jewelry, watches, and precious stones; **$3,000** for theft of firearms and related equipment; **$1,500** for watercraft including trailers; **$3,000** for theft of silverware and similar plated ware; **$3,000** for business property on the residence premises; and **$1,500** for electronic apparatus in a motor vehicle. Each special limit is within, not additional to, Coverage C. [HO-3 2024-03 C.22–C.34](repo://forms/HO/MS/HO-3/2024-03.md#L261-L285)
+## Base special limits by current form edition
 
-The base HO-3 also provides separate additional-insurance coverage of **$1,500** for credit-card, fund-transfer-card, and forgery loss. The form requires compliance with the card issuer's conditions and excludes loss caused by dishonesty, voluntary transfer of the instrument, or failure to exercise reasonable care. This is not a Coverage C sublimit; it is separate Coverage E insurance. [HO-3 2024-03 E.14–E.15](repo://forms/HO/MS/HO-3/2024-03.md#L433-L435)
+These are the principal Coverage C category limits relevant to personal-property scheduling and increased limits. Each row carries its form edition because the amounts change across editions and form lines.
 
-### HO-4 2021-10
+| Form edition | Money / precious metals | Jewelry, watches, precious stones | Firearms | Watercraft including trailers | Silverware, goldware, pewterware | Business property on residence premises | Electronic apparatus in a motor vehicle |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| HO-3, 2024-03 | $300 | $2,000 for theft | $3,000 for theft | $1,500 | $3,000 for theft | $3,000 | $1,500 |
+| HO-4, 2021-10 | $250 | $2,000 for theft | $2,500 for theft | $1,500 | $2,500 for theft | $3,000 | $1,500 |
+| HO-5, 2022-06 | $300 | $3,000 for theft | $3,500 for theft | $2,000 | $5,000 for theft | $5,000 | $2,000 |
+| HO-6, 2023-02 | $250 | $2,000 for theft | $2,500 for theft | $1,500 | $2,500 for theft | $3,000 | $1,500 |
 
-**Line and edition:** HO-4 · Edition 2021-10.
+The amounts and triggers are stated in the source sections: HO-3 C.22-C.34 ([Edition 2024-03](../../../forms/HO/MS/HO-3/2024-03.md#L261-L285)), HO-4 C.19-C.25 ([Edition 2021-10](../../../forms/HO/MS/HO-4/2021-10.md#L231-L243)), HO-5 C.26-C.32 ([Edition 2022-06](../../../forms/HO/MS/HO-5/2022-06.md#L309-L321)), and HO-6 C.49-C.56 ([Edition 2023-02](../../../forms/HO/MS/HO-6/2023-02.md#L294-L308)). “For theft” is not interchangeable with “for every covered cause”: the form can impose a theft-only cap while leaving other covered causes subject to the broader Coverage C limit.
 
-HO-4 2021-10 covers an insured’s personal property at and away from the residence premises, including property temporarily removed when the cause is covered. The supplied Coverage C section does **not** state a Coverage C percentage or dollar amount; use the applicable limit shown by the policy and declarations rather than importing the HO-3 or HO-5 50% rule. Its C.26 provision covers business property while temporarily away from the residence premises, and C.27 addresses property used in a business subject to the applicable business-property limitation; do not describe the form as imposing a blanket away-from-premises business exclusion. [HO-4 2021-10 C.1–C.4](repo://forms/HO/MS/HO-4/2021-10.md#L198-L204) · [HO-4 2021-10 C.26–C.27](repo://forms/HO/MS/HO-4/2021-10.md#L245-L247)
+The DP-3, Edition 2026-01, Coverage C section supplied here describes money, jewelry, firearms, watercraft, silverware, business use, and electronic equipment, but does not state numeric special limits for those categories in C.1-C.58. Do not substitute an HO-3 or HO-5 amount for a DP-3 claim; verify the declarations or attached endorsement.
 
-Its stated special limits are **$1,500** for electronic apparatus in a motor vehicle, **$250** for money and precious metals, **$2,000** for theft of jewelry, watches, and precious stones, **$2,500** for theft of firearms, **$1,500** for watercraft including trailers, **$2,500** for theft of silverware, and **$3,000** for business property on the residence premises. The special limits are part of the applicable Coverage C limit. [HO-4 2021-10 C.19–C.25](repo://forms/HO/MS/HO-4/2021-10.md#L231-L243)
+## Business property and increased business limits
 
-HO-4 also provides separate additional-insurance coverage of **$1,000** for credit-card, fund-transfer-card, and forgery loss. The form requires compliance with issuer terms and excludes dishonest or fraudulent acts, business instruments, and voluntary parting through fraud or deception; this coverage is not a Coverage C sublimit. [HO-4 2021-10 E.36–E.38](repo://forms/HO/MS/HO-4/2021-10.md#L429-L433) · [HO-4 2021-10 voluntary-parting exclusion](repo://forms/HO/MS/HO-4/2021-10.md#L745-L745)
+Business property is a use-and-location issue as well as a category. The base forms cover some business property at the residence premises but cap it, and generally do not provide the same treatment for property away from the premises. HO-3 (Edition 2024-03) caps business property on the residence premises at $3,000 and says that business property away is not covered unless another provision applies ([C.32-C.33](../../../forms/HO/MS/HO-3/2024-03.md#L281-L285)). HO-4 (Edition 2021-10) similarly caps on-premises business property at $3,000 and limits the coverage to property at the residence premises ([C.24-C.27](../../../forms/HO/MS/HO-4/2021-10.md#L239-L247)). HO-5 (Edition 2022-06) uses a $5,000 on-premises cap ([C.31-C.35](../../../forms/HO/MS/HO-5/2022-06.md#L317-L329)); HO-6 (Edition 2023-02) uses a $3,000 on-premises cap and separately describes business property away from the residence premises as subject to its applicable limitation ([C.54-C.55](../../../forms/HO/MS/HO-6/2023-02.md#L302-L306)).
 
-### HO-5 2022-06
+### HO 04 12 — Increased Limits on Business Property, Edition 2018-09
 
-**Line and edition:** HO-5 · Edition 2022-06.
+HO 04 12 (Edition 2018-09) increases the most payable for business property on the residence premises to **$10,000**. The endorsement applies the limit to covered business property located on the residence premises, and retains the policy’s exclusions, conditions, and coverage requirements ([W.0 and W.1, Edition 2018-09](../../../forms/HO/MS/HO-04-12/2018-09.md#L2-L12), [W.1-W.2, limit section](../../../forms/HO/MS/HO-04-12/2018-09.md#L167-L181)). It does not create coverage for an otherwise excluded item or cause of loss.
 
-HO-5 2022-06 covers personal property anywhere in the world, including property of others in an insured’s care and certain guest, residence-employee, and student property. The Coverage C limit is **50% of Coverage A** and is not increased because covered property is located at more than one premises. [HO-5 2022-06 C.1–C.11](repo://forms/HO/MS/HO-5/2022-06.md#L259-L279)
+### HO 04 65 — Coverage C Increased Special Limits of Liability, Edition 2018-09
 
-The HO-5 special limits are: **$300** for money, bank notes, bullion, precious metals, and stored-value cards; **$3,000** for theft of jewelry, watches, and precious or semiprecious stones; **$3,500** for theft of firearms and related equipment; **$2,000** for watercraft including trailer and accessories; **$5,000** for theft of silverware, goldware, pewterware, platinumware, and plated articles; **$5,000** for business property on the residence premises; and **$2,000** for electronic apparatus in a motor vehicle. Acquired property remains subject to the Coverage C limit and special limits. [HO-5 2022-06 C.26–C.32](repo://forms/HO/MS/HO-5/2022-06.md#L309-L321)
+HO 04 65 (Edition 2018-09) replaces the base special limits for three categories when the property is otherwise covered under Coverage C:
 
-HO-5 separately provides **$2,500** of additional-insurance coverage for credit-card, fund-transfer-card, and forgery loss. The form excludes authorized use, business transactions, failure to follow the device agreement, and dishonest or criminal acts. [HO-5 2022-06 E.22–E.26](repo://forms/HO/MS/HO-5/2022-06.md#L469-L477)
+- **$5,000** for theft of jewelry, watches, and precious stones;
+- **$6,500** for theft of firearms; and
+- **$10,000** for theft of silverware.
 
-### HO-6 2023-02
+The endorsement applies each limit to the class involved in the same occurrence, regardless of the number of owners or claimants; it does not change exclusions or create Coverage C coverage ([W.2-W.5, Edition 2018-09](../../../forms/HO/MS/HO-04-65/2018-09.md#L156-L175)). The increased limit also does not change the valuation method or eliminate an applicable deductible ([W.15-W.16 and W.42-W.43](../../../forms/HO/MS/HO-04-65/2018-09.md#L184-L202)).
 
-**Line and edition:** HO-6 · Edition 2023-02.
+### HO 04 53 — Credit Card, Fund Transfer Card, Forgery Increased Limit, Edition 2013-06
 
-HO-6 2023-02 covers personal property at or away from the residence premises, including certain guest, residence-employee, student, and temporarily occupied-residence property. It states that acquired property is subject to the applicable Coverage C limit, but the supplied Coverage C section does **not** state a percentage or dollar amount for that limit. Use the applicable policy/declarations limit; do not import the HO-3 or HO-5 50% rule. [HO-6 2023-02 C.1–C.6](repo://forms/HO/MS/HO-6/2023-02.md#L198-L208)
+HO 04 53 (Edition 2013-06) is not a property-category endorsement, but it is relevant to the personal-property limit map because it increases the separate credit-card, fund-transfer-card, and forgery coverage to **$10,000**. The limit applies to the total covered loss under that coverage, regardless of the number of claims or persons, and related acts are treated together ([W.1-W.12, limit section](../../../forms/HO/MS/HO-04-53/2013-06.md#L175-L189)). Do not add this $10,000 to Coverage C or to a property claim; it is a separate financial-loss coverage.
 
-The HO-6 special limits are: **$250** for money, bank notes, bullion, gold other than goldware, silver other than silverware, platinum, coins, medals, and precious metals; **$2,000** for theft of jewelry, watches, and precious or semiprecious stones; **$2,500** for theft of firearms and related equipment; **$1,500** for watercraft including trailers and equipment; **$2,500** for theft of silverware and specified plated ware; **$3,000** for business property on the residence premises; and **$1,500** for electronic apparatus in a motor vehicle. Determine the covered loss and applicable special limit before subtracting the Section I deductible; the special limits do not increase Coverage C. [HO-6 2023-02 C.49–C.56](repo://forms/HO/MS/HO-6/2023-02.md#L294-L308) · [HO-6 2023-02 Section I deductible](repo://forms/HO/MS/HO-6/2023-02.md#L916-L918)
+## Scheduled personal property
 
-HO-6’s separate Section I Additional Coverage E protection for credit-card, fund-transfer-card, and forgery loss is **$1,000**. The form requires prompt notice, issuer compliance, and supporting evidence, and excludes entrusted-person use unless otherwise covered. [HO-6 2023-02 E.61–E.65](repo://forms/HO/MS/HO-6/2023-02.md#L486-L496)
+### HO 04 61, Edition 2020-11 — current source edition
 
-### DP-3 2020-08 and DP-3 2026-01
+HO 04 61 (Edition 2020-11) applies only to personal property described in the attached Schedule. The insured must have an ownership interest or legal responsibility at the time of loss, and the Schedule does not create coverage for property that is not owned by an insured or for an excluded loss ([W.0-W.1, Edition 2020-11](../../../forms/HO/MS/HO-04-61/2020-11.md#L2-L21), [W.1-W.6](../../../forms/HO/MS/HO-04-61/2020-11.md#L96-L119)). It covers scheduled property at or away from the residence, including while worn, used, stored, transported, displayed, or temporarily entrusted to another person; it separately lists theft, mysterious disappearance, breakage, and accidental damage as covered causes subject to exclusions ([W.5-W.10](../../../forms/HO/MS/HO-04-61/2020-11.md#L111-L131)).
 
-**Line and editions:** DP-3 · Editions 2020-08 and 2026-01.
+The Schedule is the control record:
 
-Both supplied DP-3 editions state a **zero-percent Coverage C limit**, so neither should be treated as an automatic HO-3 or HO-5 50%-of-Coverage-A form. DP-3 2020-08 covers personal property at the residence premises and temporarily away for personal purposes, while making business property subject to its business-property provisions; its C.2 limit is the most payable for all covered personal-property loss, subject to any more specific limit or other limitation. [DP-3 2020-08 C.1–C.3](repo://forms/DP/MS/DP-3/2020-08.md#L458-L475)
+- only the specifically described property is scheduled;
+- the declared amount is the limit for that item;
+- each scheduled item has its own limit, which does not combine with another item’s limit; and
+- the limit follows the item when its location changes, but a different location does not create another limit ([W.2.1-W.2.9, Edition 2020-11](../../../forms/HO/MS/HO-04-61/2020-11.md#L425-L457)).
 
-DP-3 2026-01 likewise states **zero percent of Coverage A** for Coverage C and covers property at the residence premises, with away-from-premises coverage only when otherwise provided by the policy. Its C provisions describe categories such as jewelry, precious stones, silverware, firearms, and collectibles, but the supplied C section does not state the HO-style dollar special limits listed above; do not import those HO limits into DP-3. [DP-3 2026-01 C.1–C.3](repo://forms/DP/MS/DP-3/2026-01.md#L410-L426) · [DP-3 2026-01 C.23–C.28](repo://forms/DP/MS/DP-3/2026-01.md#L522-L545)
+The 2020-11 edition applies a **$250 deductible** to covered scheduled-property loss ([W.3.1-W.3.6](../../../forms/HO/MS/HO-04-61/2020-11.md#L701-L717)). The applicable valuation condition is applied before the item limit; payment is the lesser of the covered loss and the scheduled limit, after applicable deductibles and other limitations ([W.2.7-W.2.9](../../../forms/HO/MS/HO-04-61/2020-11.md#L449-L457)).
 
-The DP-3 edition change also matters for deductibles: DP-3 2020-08 states a **$1,000 minimum Section I deductible**, while DP-3 2026-01 states that the applicable deductible may not be less than **$1,500**. Use the policy records and any applicable cause-specific deductible, not an HO deductible or a rating schedule. [DP-3 2020-08 S.13–S.14](repo://forms/DP/MS/DP-3/2020-08.md#L1840-L1845) · [DP-3 2026-01 S.22–S.26](repo://forms/DP/MS/DP-3/2026-01.md#L1796-L1815)
+### HO 04 61, Edition 2012-02 — superseded but preserved
 
-## Valuation and payment ordering
+HO 04 61 (Edition 2012-02) is **superseded by the 2020-11 edition for policies effective on or after 2020-11-01**, but it remains in force for policies written under the older edition. The source itself carries that status notice ([HO 04 61 2012-02, edition notice](../../../forms/HO/MS/HO-04-61/2012-02.md#L2-L8)).
 
-The form’s valuation definitions are not themselves a promise that every personal-property loss is paid at replacement cost. First establish covered property and cause of loss, then determine the valuation basis that applies, apply the special or scheduled limit, and apply the deductible as the form or endorsement directs. **Actual cash value (ACV)** generally reflects the property’s value at loss with depreciation, age, condition, and/or obsolescence considered; **replacement cost (RC)** is the reasonable cost to repair or replace with like kind and quality without depreciation, excluding betterment. The exact definition varies by line and edition: HO-3 2024-03, HO-4 2021-10, HO-5 2022-06, and HO-6 2023-02 each define ACV and RC, while DP-3 2020-08 and DP-3 2026-01 do the same. [HO-3 2024-03 DEF.1–DEF.2](repo://forms/HO/MS/HO-3/2024-03.md#L41-L47) · [HO-4 2021-10 DEF.1–DEF.2](repo://forms/HO/MS/HO-4/2021-10.md#L41-L45) · [HO-5 2022-06 DEF.1–DEF.2](repo://forms/HO/MS/HO-5/2022-06.md#L35-L45) · [HO-6 2023-02 DEF.1–DEF.2](repo://forms/HO/MS/HO-6/2023-02.md#L35-L40) · [DP-3 2020-08 DEF.1–DEF.2](repo://forms/DP/MS/DP-3/2020-08.md#L55-L72) · [DP-3 2026-01 DEF.1–DEF.2](repo://forms/DP/MS/DP-3/2026-01.md#L62-L76)
+Under the 2012-02 edition, the attached Schedule identifies the property and any applicable limit; property not shown in the Schedule is not scheduled, and a Schedule description controls over a conflicting endorsement description ([W.0](../../../forms/HO/MS/HO-04-61/2012-02.md#L12-L35)). The endorsement provides worldwide coverage for described covered property and uses a **$0 deductible** for scheduled personal property ([W.1-W.5](../../../forms/HO/MS/HO-04-61/2012-02.md#L41-L55), [W.3.1-W.3.3](../../../forms/HO/MS/HO-04-61/2012-02.md#L317-L329)).
 
-For claim support, HO-3 2024-03 requires the proof of loss to state ACV and the amount of loss for each claimed item; HO-4 2021-10, HO-5 2022-06, and HO-6 2023-02 likewise require inventories or proofs that identify value and amount of loss, with HO-4 and HO-5 expressly calling for ACV and replacement-cost information. DP-3 2020-08 and DP-3 2026-01 require an inventory showing quantity, description, ACV, and amount of loss. These documentation requirements support valuation; they do not establish coverage or enlarge a limit. [HO-3 2024-03 S.13–S.16](repo://forms/HO/MS/HO-3/2024-03.md#L737-L743) · [HO-4 2021-10 S.12–S.15](repo://forms/HO/MS/HO-4/2021-10.md#L801-L807) · [HO-5 2022-06 S.13–S.14](repo://forms/HO/MS/HO-5/2022-06.md#L925-L927) · [HO-6 2023-02 S.12–S.17](repo://forms/HO/MS/HO-6/2023-02.md#L878-L888) · [DP-3 2020-08 S.21–S.22](repo://forms/DP/MS/DP-3/2020-08.md#L1871-L1877) · [DP-3 2026-01 S.5–S.6](repo://forms/DP/MS/DP-3/2026-01.md#L1728-L1734)
+For valuation, the 2012-02 definitions state that Actual Cash Value is repair or replacement cost less physical deterioration and depreciation at the time of loss, while Replacement Cost is the cost to replace with like kind and quality without betterment or increased value ([definitions, Edition 2012-02](../../../forms/HO/MS/HO-04-61/2012-02.md#L975-L987)). This is a material edition difference: do not carry the 2020-11 $250 deductible or its wording back into a policy governed by 2012-02.
 
-## Endorsements that modify Coverage C decisions
+## Valuation and claim handling
 
-### HO 04 12 2018-09 — increased business-property limit
+A limit is not a valuation promise. The forms first require a covered loss, then apply the property’s valuation and settlement rules, then cap payment at the applicable Coverage C, special, business, or scheduled limit. DP-3 (Edition 2026-01) expressly allows settlement by paying repair or replacement cost or the value of the property, subject to the Coverage C limit and other limitations ([C.55-C.58](../../../forms/DP/MS/DP-3/2026-01.md#L657-L693)). HO 04 65 (Edition 2018-09) likewise says its increased limit does not change the valuation method ([W.15](../../../forms/HO/MS/HO-04-65/2018-09.md#L184-L187)).
 
-**Line and edition:** HO-3 · HO 04 12 · Edition 2018-09.
+For scheduled property, the 2020-11 edition uses the applicable valuation condition and permits repair, restoration, replacement, or payment, but never above the Schedule amount ([W.2.7 and W.1.33-W.1.34](../../../forms/HO/MS/HO-04-61/2020-11.md#L449-L457), [W.1.33-W.1.34](../../../forms/HO/MS/HO-04-61/2020-11.md#L230-L239)). The 2012-02 edition similarly permits payment under the applicable valuation provision and allows repair or replacement, while considering condition immediately before loss ([W.3.21 and W.3.9-W.3.12](../../../forms/HO/MS/HO-04-61/2012-02.md#L225-L263), [W.3.21](../../../forms/HO/MS/HO-04-61/2012-02.md#L355-L363)).
 
-HO 04 12 (2018-09) modifies business-property coverage. It defines business property as property used in a trade, profession, occupation, or other activity for economic gain and covers qualifying business property owned or used by an insured, including property temporarily removed from the residence premises, subject to the endorsement’s terms. The endorsement does not create coverage for an otherwise excluded property or cause of loss. [HO 04 12 W.0–W.1](repo://forms/HO/MS/HO-04-12/2018-09.md#L15-L39) · [HO 04 12 W.1.1–W.1.12](repo://forms/HO/MS/HO-04-12/2018-09.md#L57-L81)
+Practical evidence follows from these rules: retain schedules, receipts, appraisals, photographs, authenticity records, repair estimates, and ownership information. The 2020-11 scheduled-property form expressly requires evidence supporting identity, ownership, condition, and value ([W.1.41-W.1.45](../../../forms/HO/MS/HO-04-61/2020-11.md#L263-L280)). The relevant limit cannot be established merely by labeling an item “scheduled,” “business,” or “personal”; the form’s description, actual use, location, and applicable endorsement control.
 
-For business property on the **Residence Premises**, HO 04 12 sets a collective **$10,000** maximum for all business property. The amount is not increased by separate items, ownership, buildings, rooms, storage areas, or different business uses. The endorsement’s limit section does not state a separate dollar limit for property away from the residence premises; away-from-premises coverage remains subject to the endorsement and the underlying policy, including its theft and other limitations. [HO 04 12 W.2.1–W.2.9 and W.2.18–W.2.21](repo://forms/HO/MS/HO-04-12/2018-09.md#L171-L213) · [HO 04 12 W.1.3–W.1.5](repo://forms/HO/MS/HO-04-12/2018-09.md#L61-L69) · [HO 04 12 W.4.29–W.4.35](repo://forms/HO/MS/HO-04-12/2018-09.md#L385-L399)
+## Related pages
 
-The applicable policy deductible still applies to the total covered business-property loss from an occurrence. The endorsement gives no numeric deductible; it applies the policy’s applicable deductible before payment, including to covered emergency measures and whether the loss is settled at actual cash value or replacement cost. [HO 04 12 W.3.1–W.3.20](repo://forms/HO/MS/HO-04-12/2018-09.md#L269-L309)
-
-### HO 04 65 2018-09 — increased Coverage C special limits
-
-**Line and edition:** HO-3 · HO 04 65 · Edition 2018-09.
-
-HO 04 65 (2018-09) **modifies** only the Coverage C special limits it expressly increases. It first requires the loss and property to be covered, then replaces the otherwise applicable category special limit; it does not alter exclusions, the cause of loss, the valuation method, or the property interest required for coverage. [HO 04 65 W.1.1–W.1.15](repo://forms/HO/MS/HO-04-65/2018-09.md#L45-L75)
-
-The endorsement’s increased theft limits are **$5,000** for jewelry, watches, and precious stones; **$6,500** for firearms; and **$10,000** for silverware. Each limit is collective for covered loss in its category from the same occurrence, regardless of the number of items or insureds. The applicable policy deductible remains in force; the endorsement does not state a numeric deductible. [HO 04 65 W.2.1–W.2.9](repo://forms/HO/MS/HO-04-65/2018-09.md#L157-L177) · [HO 04 65 same-occurrence rule](repo://forms/HO/MS/HO-04-65/2018-09.md#L163-L165) · [HO 04 65 W.3 deductible](repo://forms/HO/MS/HO-04-65/2018-09.md#L211-L229)
-
-### HO 04 61 — scheduled personal property
-
-**Line and editions:** HO-3 · HO 04 61 · Editions 2012-02 and 2020-11.
-
-Scheduled-property coverage is item-specific, not a general increase to Coverage C. The attached Schedule identifies the property, description, and applicable limit; property not described is not scheduled, and similar property is not pulled into coverage by resemblance. Changes are effective only when made part of the Schedule by the insurer. [HO 04 61 2012-02 W.0](repo://forms/HO/MS/HO-04-61/2012-02.md#L13-L49) · [HO 04 61 2020-11 W.0 and Schedule changes](repo://forms/HO/MS/HO-04-61/2020-11.md#L84-L89) · [HO 04 61 2020-11 W.70](repo://forms/HO/MS/HO-04-61/2020-11.md#L386-L391)
-
-**2012-02 edition.** This edition is superseded by the 2020-11 edition for policies effective on or after November 1, 2020, but remains in force for policies written under it. It covers described scheduled property for direct physical loss anywhere in the world, including while worn, used, transported, stored, or temporarily in another person’s possession. It expressly covers theft, disappearance, accidental breakage, and accidental damage, subject to the endorsement’s exclusions. [HO 04 61 2012-02 preamble and W.1](repo://forms/HO/MS/HO-04-61/2012-02.md#L8-L9) · [HO 04 61 2012-02 W.1.1–W.1.12](repo://forms/HO/MS/HO-04-61/2012-02.md#L51-L75)
-
-The 2012-02 Schedule limit is the most payable for the scheduled item or group and is not additional insurance. The scheduled-property deductible is **$0**, so it produces no deductible reduction. [HO 04 61 2012-02 W.2.1–W.2.8](repo://forms/HO/MS/HO-04-61/2012-02.md#L209-L225) · [HO 04 61 2012-02 W.3.1–W.3.3](repo://forms/HO/MS/HO-04-61/2012-02.md#L315-L321)
-
-**2020-11 edition.** The current supplied edition requires an insured to have an ownership interest or legal responsibility and an insurable interest at the time of loss. It covers described property at or away from the residence, including while worn, used, stored, transported, displayed, or temporarily entrusted; it also covers theft, mysterious disappearance, breakage, and accidental damage when the endorsement’s requirements are met. Property acquired after the Schedule is issued is not covered unless the insurer agrees to add it. [HO 04 61 2020-11 W.0](repo://forms/HO/MS/HO-04-61/2020-11.md#L13-L53) · [HO 04 61 2020-11 W.1.1–W.1.10](repo://forms/HO/MS/HO-04-61/2020-11.md#L55-L75)
-
-The 2020-11 Schedule’s applicable limit is the maximum for the described property and does not increase because of repair cost, scarcity, sentimental value, location, possession by another person, or another recovery. Its limit applies separately to each scheduled item, and separate item limits are not combined. Its deductible is **$250**. The endorsement applies that deductible after determining covered loss and after applicable exclusions or limitations. The endorsement requires prompt notice of material changes in ownership, location, condition, or use, and additions or removals take effect only when recorded in the Schedule. [HO 04 61 2020-11 W.2.1–W.2.23](repo://forms/HO/MS/HO-04-61/2020-11.md#L213-L261) · [HO 04 61 2020-11 W.2.1–W.2.4](repo://forms/HO/MS/HO-04-61/2020-11.md#L423-L443) · [HO 04 61 2020-11 W.3.1–W.3.7](repo://forms/HO/MS/HO-04-61/2020-11.md#L695-L717) · [HO 04 61 2020-11 W.67–W.70](repo://forms/HO/MS/HO-04-61/2020-11.md#L374-L391)
-
-### HO 05 24 2018-09 — special personal property coverage
-
-**Line and edition:** HO-3 · HO 05 24 · Edition 2018-09.
-
-HO 05 24 (2018-09) **modifies** the peril treatment for eligible personal property: it covers direct physical loss caused by a peril not otherwise excluded or limited, while retaining policy exclusions and conditions. It is not scheduled-property coverage and does not give a blanket limit separate from the policy; the applicable Coverage C limit and deductible continue to govern unless the form expressly changes them. [HO 05 24 W.0](repo://forms/HO/MS/HO-05-24/2018-09.md#L13-L35) · [HO 05 24 W.1.1–W.1.16](repo://forms/HO/MS/HO-05-24/2018-09.md#L41-L73)
-
-This form keeps a **$2,500** theft limit for jewelry, watches, and precious stones. It excludes property held for sale, buildings and construction materials, most business property away from the residence premises except property an insured personally carries or uses, and other listed property categories. Its general limit is the applicable policy Coverage C limit; the form’s deductible section supplies no numeric amount and applies the policy deductible to each covered occurrence. [HO 05 24 W.1.17–W.1.28](repo://forms/HO/MS/HO-05-24/2018-09.md#L75-L97) · [HO 05 24 W.2.1–W.2.18](repo://forms/HO/MS/HO-05-24/2018-09.md#L141-L177) · [HO 05 24 W.3.1–W.3.10](repo://forms/HO/MS/HO-05-24/2018-09.md#L209-L229)
-
-### HO 04 53 2013-06 — credit card, fund transfer card, and forgery
-
-**Line and edition:** HO-3 · HO 04 53 · Edition 2013-06.
-
-HO 04 53 (2013-06) **modifies** the separate credit-card, fund-transfer-card, forgery, and counterfeit-money coverage. It covers direct financial loss from theft or unauthorized use of qualifying cards and access information, unauthorized transfers, forgery or alteration of checks and negotiable instruments, and good-faith acceptance of counterfeit paper currency, subject to its exclusions and recovery conditions. [HO 04 53 W.1.1–W.1.32](repo://forms/HO/MS/HO-04-53/2013-06.md#L57-L121)
-
-The endorsement limit is **$10,000** for all covered loss under that coverage, collectively for all insureds, cards, accounts, instruments, transactions, and related acts. It treats related theft, unauthorized use, forgery, alteration, or counterfeit-currency acts as one occurrence for the limit. The endorsement applies its deductible to each covered loss after covered loss is determined; it does not state a numeric deductible. [HO 04 53 W.2.1–W.2.6](repo://forms/HO/MS/HO-04-53/2013-06.md#L171-L183) · [HO 04 53 W.3.1–W.3.4](repo://forms/HO/MS/HO-04-53/2013-06.md#L273-L281)
-
-This endorsement does not turn Coverage C into card or forgery coverage. It excludes, among other things, insured or entrusted-person acts, business activity, voluntary parting after deceit, and loss reimbursed by an issuer or another source. [HO 04 53 W.1.40–W.1.52](repo://forms/HO/MS/HO-04-53/2013-06.md#L137-L161)
-
-### HO 04 55 2017-01 — identity-fraud expenses
-
-**Line and edition:** HO-3 · HO 04 55 · Edition 2017-01.
-
-HO 04 55 (2017-01) provides a separate identity-fraud-expense coverage, not reimbursement for the stolen money, property, securities, income, unauthorized charges, or debt itself. A covered expense must be reasonable, necessary, actually incurred by an insured, and directly caused by identity fraud; examples include reports, records, replacement identification, account restoration, fraud alerts, approved identity-restoration services, certain legal fees with prior consent, and lost wages supported by records. The event must occur during the policy period and the expense may be incurred afterward if the endorsement’s requirements are met. [HO 04 55 W.0](repo://forms/HO/MS/HO-04-55/2017-01.md#L13-L53) · [HO 04 55 W.1.1–W.1.32](repo://forms/HO/MS/HO-04-55/2017-01.md#L55-L119)
-
-The identity-fraud-expense limit is **$15,000**. The endorsement’s deductible section says the deductible applies to covered Identity Fraud Expense after other policy conditions, but it states no numeric deductible; use the deductible applicable under the policy. The insured must give prompt notice, preserve records, mitigate further expense, pursue available reimbursement, and obtain consent before seeking legal-fee or court-cost reimbursement. [HO 04 55 W.2.1–W.2.6](repo://forms/HO/MS/HO-04-55/2017-01.md#L213-L231) · [HO 04 55 W.3.1–W.3.8](repo://forms/HO/MS/HO-04-55/2017-01.md#L287-L303) · [HO 04 55 W.1.49–W.1.60](repo://forms/HO/MS/HO-04-55/2017-01.md#L153-L175)
-
-## Claim-handling controls
-
-For any personal-property claim, confirm the exact base-form edition, Coverage C limit shown in the policy, applicable category sublimit, attached endorsements, schedule description and limit, cause of loss, deductible, and other insurance before calculating payment. A special or scheduled limit caps covered loss; it does not establish that the property or peril is covered. The base forms require prompt notice, protection from further damage, retention or inspection of damaged property when reasonably possible, and records supporting ownership, condition, value, and loss. [HO-3 2024-03 S.4–S.8](repo://forms/HO/MS/HO-3/2024-03.md#L719-L727) · [HO-3 2024-03 S.14–S.18 and S.65–S.66](repo://forms/HO/MS/HO-3/2024-03.md#L809-L821) · [HO-3 2024-03 S.65–S.66](repo://forms/HO/MS/HO-3/2024-03.md#L915-L917) · [Customer FAQ L.2.13–L.2.18](repo://training/customer-faq-homeowners.md#L109-L131)
-
-Training reinforces the operational expectation to explain limits and deductibles without promising full payment, ask what happened and what property was damaged, preserve records, and refer an unclear or claim-specific question for review. It is guidance, not authority for a limit or deductible; the form edition and attached endorsement control the number. [Customer FAQ L.1.6–L.1.12](repo://training/customer-faq-homeowners.md#L25-L37) · [Customer FAQ L.2.6–L.2.8](repo://training/customer-faq-homeowners.md#L81-L91) · [Customer FAQ L.2.52–L.2.59](repo://training/customer-faq-homeowners.md#L265-L295)
+- [Coverage Parts A–D](../parts/property-a-d.md) — how Coverage C fits into the property coverages.
+- [HO-5](../forms/ho-5.md) — related form-line overview.
+- [Liability, specialty, and recovery](../../claims/manual/liability-specialty-and-recovery.md) — claim and recovery context.
+- [Rating inputs and adjustments](../../underwriting/rating/inputs-and-adjustments.md) — underwriting inputs that may affect coverage configuration.

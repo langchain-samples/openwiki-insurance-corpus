@@ -1,195 +1,132 @@
 ---
 type: underwriting-guidance
 title: Rating Inputs and Adjustments
-description: A rating workflow for complete property submissions, form and occupancy matching, valuation, deductibles, and evidence-backed protective-device, roof, wind, endorsement, and state adjustments. It keeps rating procedure separate from underwriting authority and contractual policy terms.
-tags: [underwriting, rating, rating-inputs, premium-adjustments, deductibles, property-risk]
+description: Explains the homeowners and dwelling rating workflow, the material property and coverage inputs that determine the rating basis, and the controls for deductibles, protection, roof, wind mitigation, endorsements, increased limits, and state exceptions. Use it as internal rating guidance, not as a statement of policy coverage.
+tags: [underwriting, rating, homeowners, deductibles, endorsements, state-exceptions]
+verified:
+  - by: openwiki/0.10.0
+    at: 2026-12-18T21:12:23.571Z
 sources:
-  - id: openwiki-source-38049e374f54d1eb9a15f4ef
-    resource: repo://bulletins/TX/b-2021-08-windstorm-deductibles.md
-  - id: openwiki-source-d7e85cf3e721d2c3c6ee885c
-    resource: repo://forms/DP/MS/DP-3/2026-01.md
+  - id: openwiki-source-6a71dbfe57881e21b8a0e5ea
+    resource: repo://forms/HO/MS/HO-04-90/2027-01.md
   - id: openwiki-source-a831e6cf8f75394917fb0dc8
     resource: repo://forms/HO/MS/HO-23-77/2022-07.md
-  - id: openwiki-source-7176aead92778c93cb0441d2
-    resource: repo://forms/HO/MS/HO-3/2024-03.md
-  - id: openwiki-source-1a7fd187295c6f9ef57d73cb
-    resource: repo://guidelines/appetite/ca-homeowners.md
+  - id: openwiki-source-e3f8eeadc60c530791e87a00
+    resource: repo://guidelines/authority/binding-authority.md
   - id: openwiki-source-add01ee6690ea277c5253419
     resource: repo://manuals/rating/manual.md
   - id: openwiki-source-2b86de67275893a8b33d953b
     resource: repo://manuals/underwriting/manual.md
-generated: { by: "openwiki/0.6.1", at: "2026-10-07T07:41:42.292Z" }
-verified:
-  - by: openwiki/0.5.2
-    at: 2026-09-19T07:29:25.602Z
+generated: { by: "openwiki/0.10.0", at: "2026-12-18T21:12:23.571Z" }
 ---
+
 # Rating Inputs and Adjustments
 
-## Scope and governing boundary
+This page describes how to build and validate a homeowners or dwelling rating result. It is internal underwriting guidance: it does not grant, remove, or interpret insurance coverage. The [rating manual](../../../manuals/rating/manual.md) controls the rating rules and current factors; the applicable policy, declarations, endorsements, and law control coverage. The rating manual itself says to hold incomplete submissions from final rating and to retain the source of each material input ([Part 1](../../../manuals/rating/manual.md#L9-L18)).
 
-This page describes the rating workflow and the non-table controls in the Homeowners and Dwelling Rating Manual. It intentionally does **not** reproduce territory, base-rate, factor, or endorsement-premium tables. Use the approved rating system for table lookups and retain the result in the rating file. [Rating Manual 1.A–1.D](repo://manuals/rating/manual.md#L15-L37)
-
-Keep three decisions separate:
-
-- **Rating:** classify the presented exposure, select the approved form and rating inputs, apply supported factors or adjustments, and calculate the premium.
-- **Underwriting:** decide whether the risk is acceptable, within delegated authority, or must be held or referred. The Personal Lines Underwriting Manual is internal carrier direction; it cannot be used to change coverage. [Underwriting Manual 100.A–100.F](repo://manuals/underwriting/manual.md#L15-L49)
-- **Contract:** the issued form, Declarations, attached endorsements, and applicable state amendatory wording determine the policy’s coverage, limits, exclusions, and contractual deductibles. A rating choice must produce an assembled policy that matches the selected form; it does not create coverage. [HO-3 2024-03 agreement](repo://forms/HO/MS/HO-3/2024-03.md#L13-L39) [DP-3 2026-01 agreement](repo://forms/DP/MS/DP-3/2026-01.md#L13-L39)
-
-A rating exception is not a coverage interpretation. If a requested input is unsupported, unavailable in the system, inconsistent with the package, or outside authority, hold the rating and refer it. Do not make an informal override to reach a preferred premium. [Rating Manual 1.AI–1.AK](repo://manuals/rating/manual.md#L219-L235) [Underwriting Manual 100.M–100.P](repo://manuals/underwriting/manual.md#L87-L109)
-
-## Rating control flow
+## Workflow at a glance
 
 ```mermaid
 flowchart TD
-    A["Receive complete submission"] --> B["Verify location occupancy use and property facts"]
-    B --> C["Select matching form and rating basis"]
-    C --> D["Establish valuation limit and deductibles"]
-    D --> E{"Inputs complete consistent and supported"}
-    E -->|"no"| F["Hold clarify or refer"]
-    F --> B
-    E -->|"yes"| G["Run approved rating system"]
-    G --> H["Review non table adjustments"]
-    H --> I{"Credit surcharge or exception supported"}
-    I -->|"no"| J["Remove adjustment or refer"]
-    J --> H
-    I -->|"yes"| K["Apply approved adjustment and endorsement charge"]
-    K --> L["Recalculate and review final premium"]
-    L --> M["Document basis approvals and effective rating"]
-    M --> N["Re rate after material change"]
+    A["Complete submission"] --> B["Verify location and occupancy"]
+    B --> C["Classify form property and construction"]
+    C --> D["Establish replacement cost and limits"]
+    D --> E["Assign territory base rating"]
+    E --> F["Apply deductible protection roof and mitigation treatment"]
+    F --> G["Rate endorsements and increased limits"]
+    G --> H["Apply state exceptions and authority checks"]
+    H --> I["Review document and release"]
+    H --> J["Refer unresolved or unsupported result"]
 ```
 
-*This flow shows the rating-input and adjustment path; underwriting authority and policy wording remain separate controls.*
+*This flow shows the controlled sequence from complete submission through final rating or referral.*
 
-## 1. Build and preserve a complete submission
+A change to a material input is not just a data edit. Recheck the dependent rating treatment: for example, the manual requires deductible eligibility to be revalidated when location, occupancy, construction, or protection information changes ([Part 6](../../../manuals/rating/manual.md#L4383-L4410)).
 
-Do not assign a final rating basis to an incomplete submission. Obtain the source of every material input and retain the submission image or intake record. At minimum, the rating file should support:
+## 1. Establish a reliable rating basis
 
-- named insured, risk location, mailing address when different, effective transaction, and policy state;
-- occupancy and use, including owner-occupied, tenant-occupied, seasonal, vacant, unoccupied, rental, incidental business, shared occupancy, or other nonstandard use;
-- construction class, dwelling age, renovations, additions, reconstruction status, and material building-system updates;
-- roof covering, roof age, current roof-system condition, and evidence of completed work;
-- replacement-cost inputs, Coverage A or applicable dwelling limit, requested coverage package, other structures, and relevant additional limits;
-- AOP, peril-specific, named-storm, or wind deductible selections;
-- protective devices, fire protection, catastrophe exposure, prior losses, open claims, unrepaired damage, and material changes; and
-- requested credits, discounts, endorsements, exceptions, referrals, approvals, state-specific inspections or notices, and the final system result.
+### Submission, location, and territory
 
-These are rating inputs or rating-file controls, not a list of automatic acceptance requirements. The rating manual requires the facts to be recorded, while underwriting decides whether unresolved facts require referral. State guides can add pre-bind evidence or authority gates without becoming rating factors. [Rating Manual 1.A–1.K](repo://manuals/rating/manual.md#L15-L79) [Rating Manual 1.P–1.X](repo://manuals/rating/manual.md#L105-L157) [Rating Manual 1.Z–1.AP](repo://manuals/rating/manual.md#L165-L265) [California Appetite Guide H.2.1–H.2.3](repo://guidelines/appetite/ca-homeowners.md#L304-L317) [Underwriting Manual Rule 510.5–510.6](repo://manuals/underwriting/manual.md#L6253-L6263)
+Start with a complete submission. Identify the insured location from reliable information, resolve conflicting addresses, and document any normalization used. The location drives the territory and can also affect catastrophe treatment, protection resources, deductible availability, and state-specific rules. Do not use a nearby territory as a convenience substitute. The rating manual requires the assigned territory to match the insured location and requires an explanation for any approved override ([Part 1](../../../manuals/rating/manual.md#L17-L36)).
 
-Before release, review manually entered fields, resolve conflicts that affect classification, valuation, eligibility, or premium, and perform a reasonableness check against the documented exposure. Record the facts available when the policy was bound or changed; document later corrections separately. A material change requires re-rating rather than silently replacing the original basis. [Rating Manual 1.AJ–1.AQ](repo://manuals/rating/manual.md#L225-L271)
+The base rating basis is the combination of the applicable product or form, territory, construction classification, and protection class. The manual's HO-3 base-rate instructions require the territory result to be supported by the risk location and require referral when territory remains uncertain; use the same discipline for other product lines rather than inferring a class from a preferred premium ([HO-3 base-rate instructions](../../../manuals/rating/manual.md#L265-L286)). Do not reproduce or manually interpolate the rate tables. Use the approved rating system and record the returned territory, classification, and base result.
 
-The underwriting manual adds the control boundary: use current, reliable, carrier-approved information; treat unsupported statements as unverified; record decisions contemporaneously; and refer missing or conflicting material information through authorized channels. This is an acceptance and audit control, not an additional rating factor. [Underwriting Manual 100.H–100.T](repo://manuals/underwriting/manual.md#L57-L133) [Underwriting Manual 100.V–100.Z](repo://manuals/underwriting/manual.md#L141-L169)
+### Occupancy, use, and form
 
-## 2. Classify occupancy, use, location, and form
+Classify the property before rating as owner occupied, tenant occupied, seasonal, vacant, or another supported occupancy. Separately verify the dwelling's use. Incidental business, short-term rental, room rental, shared occupancy, and other nonstandard uses can change both eligibility and the rating path. Refer a condition that cannot be placed in a defined class; do not select the most favorable class to complete a quote.
 
-### Occupancy and use
+Select the form from the property type, occupancy, and requested coverage. A form is not interchangeable merely because its rating result is attractive. In the HO-3 form, the residence premises is the location where the insured resides and the policy's Coverage A dwelling is tied to that described premises ([HO-3, agreement and Coverage A](../../../forms/HO/MS/HO-3/2024-03.md#L16-L28), [HO-3, Coverage A](../../../forms/HO/MS/HO-3/2024-03.md#L99-L107)). Those are coverage facts; rating uses them to identify the correct product and exposure, not to rewrite the policy.
 
-Classify occupancy before selecting a rating path. Owner occupancy, tenant occupancy, seasonal use, vacancy, unoccupancy, room rental, leased portions, short-term rental, and business activity are not interchangeable inputs. If the facts cannot be clearly classified, refer rather than selecting the most favorable category. [Rating Manual 1.B and 1.H](repo://manuals/rating/manual.md#L21-L25) [Rating Manual 1.AB–1.AD](repo://manuals/rating/manual.md#L177-L193)
+### Construction, age, roof, and protection
 
-Use is also a coverage-assembly checkpoint. For example, the HO-3 form defines the residence premises around the property where the insured resides and distinguishes business use in its definitions and Coverage A provisions; the DP-3 form describes a dwelling, other structures, and land used principally as a private residence. Those form statements explain why the selected form and rated occupancy must agree, but they do not replace the underwriting eligibility review. [HO-3 2024-03 definitions](repo://forms/HO/MS/HO-3/2024-03.md#L41-L67) [HO-3 2024-03 Coverage A](repo://forms/HO/MS/HO-3/2024-03.md#L97-L115) [DP-3 2026-01 definitions](repo://forms/DP/MS/DP-3/2026-01.md#L78-L109) [DP-3 2026-01 Coverage A](repo://forms/DP/MS/DP-3/2026-01.md#L154-L170)
+Classify construction from reliable underwriting information. Mixed, unknown, materially altered, or incompletely described construction requires referral. Record the source used when construction descriptions conflict. Consider dwelling age and substantial renovation, additions, or reconstruction when they affect classification or valuation; do not estimate a favorable factor from an incomplete description.
 
-### Location and construction
+Verify roof covering, roof construction, age, and current condition before applying roof treatment. Missing, lifted, curled, cracked, displaced, deteriorated, obscured, or unfinished roof conditions are referral signals, not opportunities to assume a completed replacement. Roof evidence must describe the rated dwelling, not a neighboring property or only an accessory structure. The rating manual's roof guidance requires current, property-specific evidence and no favorable treatment while material condition concerns remain unresolved ([roof guidance](../../../manuals/rating/manual.md#L5061-L5105)).
 
-Confirm the insured location before applying territory or protection treatment, use the territory returned for that location, and never substitute a nearby territory for convenience. Resolve conflicting addresses before rating. Construction must come from reliable underwriting information; mixed, unknown, or materially altered construction is a referral condition. [Rating Manual 1.C–1.E](repo://manuals/rating/manual.md#L27-L43)
+Verify fire protection information and the applicable protection class from location-specific sources. Protective-device credits are separate from protection class: both the device and its operation must be supported, and the credited protection must serve the rated location. Do not treat a generic alarm description, product label, yard sign, or device at another premises as sufficient evidence ([protective-device controls](../../../manuals/rating/manual.md#L4639-L4674)).
 
-Record address normalization, territory result, construction class, protection information, and any approved override. Location is an input to multiple adjustments, so a location correction can require revalidation of deductible, wind, catastrophe, protection, and state treatment. [Rating Manual 1.D, 1.V, and 1.X](repo://manuals/rating/manual.md#L33-L37) [Rating Manual 6.AG–6.AK](repo://manuals/rating/manual.md#L4383-L4409)
+## 2. Establish value, limits, and valuation treatment
 
-### Form selection and package match
+Use the approved carrier methodology to establish the dwelling replacement cost estimate. Consider the reported characteristics that drive reconstruction cost, including supported construction, size and features, attached structures, and material updates. Refer an estimate that conflicts with observed characteristics or lacks material inputs.
 
-Select the applicable form from property type, occupancy, and requested coverage; never select a form merely because it produces a preferred premium. The form identifier and edition are part of the rating record. The representative current forms identify HO-3 as a Homeowners 3 Special Form and DP-3 as a Dwelling Property 3 Special Form. [Rating Manual 1.I](repo://manuals/rating/manual.md#L63-L67) [HO-3 header](repo://forms/HO/MS/HO-3/2024-03.md#L2-L8) [DP-3 header](repo://forms/DP/MS/DP-3/2026-01.md#L2-L8)
+Compare the selected dwelling limit with the replacement cost estimate and document any material variance. The dwelling limit is both a valuation control and a rating input. Determine whether extended replacement cost treatment and the applicable coinsurance or insured-to-value threshold are available before issuing the rating result; do not assume that a limit selection creates that treatment. The rating manual specifically requires the replacement-cost basis to be established before rating in its state-exception controls ([valuation controls](../../../manuals/rating/manual.md#L69-L101), [state valuation controls](../../../manuals/rating/manual.md#L8279-L8297)).
 
-The selected rating basis must reconcile to the assembled policy. DP-3 describes a dwelling, other structures, and land used principally as a private residence, while HO-3’s Coverage A is tied to the dwelling at the residence premises and its residential use. The form is evidence for matching the rated product, not a substitute for an internal eligibility rule. [DP-3 2026-01 definitions and Coverage A](repo://forms/DP/MS/DP-3/2026-01.md#L87-L109) [DP-3 2026-01 Coverage A](repo://forms/DP/MS/DP-3/2026-01.md#L154-L170) [HO-3 2024-03 definitions and Coverage A](repo://forms/HO/MS/HO-3/2024-03.md#L55-L67) [HO-3 2024-03 Coverage A](repo://forms/HO/MS/HO-3/2024-03.md#L97-L115)
+Review detached and auxiliary structures separately. Their construction, use, condition, and roof may differ from the primary dwelling. Identify structures requiring separate rating consideration and document how the selected product and limits treat them. An increased limit or endorsement can change the rating basis, but it does not automatically change what the underlying policy covers.
 
-HO 23 77 is an endorsement, not a substitute for the base form. It changes the policy only for windstorm or hail loss and does not create coverage for property or loss that the base policy does not otherwise cover. Confirm that the endorsement is eligible, attached, and reflected in the Declarations or policy record before using its deductible treatment. [HO 23 77 preamble](repo://forms/HO/MS/HO-23-77/2022-07.md#L14-L20) [HO 23 77 scope](repo://forms/HO/MS/HO-23-77/2022-07.md#L44-L62) [HO 23 77 conflict rule](repo://forms/HO/MS/HO-23-77/2022-07.md#L76-L81)
+The HO-3 form illustrates the boundary: it defines the Coverage C limit as a percentage of Coverage A and states that a policy limit is the most payable for the applicable covered loss ([HO-3, limits](../../../forms/HO/MS/HO-3/2024-03.md#L19-L28), [HO-3, Coverage C](../../../forms/HO/MS/HO-3/2024-03.md#L219-L225)). Treat those provisions as coverage terms. Use the rating manual to calculate an approved rating adjustment for the selected limit; never infer coverage from a factor or use a factor to manufacture coverage.
 
-## 3. Establish valuation and limits
+## 3. Apply the base rating and controlled adjustments
 
-Use the approved carrier methodology to establish replacement cost. Compare the resulting estimate with the dwelling or Coverage A limit and refer a material unexplained difference. Record valuation inputs, estimate, limit, variance explanation, and any approval. [Rating Manual 1.J–1.K](repo://manuals/rating/manual.md#L69-L79)
+### Base rating
 
-Apply the coinsurance threshold for the selected valuation basis and refer uncertain valuation support. Consider detached structures separately when their construction, use, or exposure differs; identify the rating treatment for each material structure. Extended replacement-cost treatment is available only when the risk satisfies the required underwriting conditions, which must be established and documented before rating is released. [Rating Manual 1.N–1.P](repo://manuals/rating/manual.md#L93-L109)
+After the basis is verified, use the current approved rating workflow to obtain the base result for the selected product, territory, construction, and protection class. The manual organizes base rates by territory and related classifications, but this page intentionally omits the values. Do not substitute a neighboring territory, manually combine rows, or use a stale factor. If the system result conflicts with the documented facts, stop and resolve or refer the discrepancy.
 
-Valuation is not a promise of claim payment. The form controls contractual settlement and limits. For example, HO-3 states that replacement-cost settlement depends on an 80% insured-to-value threshold, while DP-3 states a Coverage A payment limit and separately treats roof surfacing under its applicable settlement provisions. Use the applicable edition and attached endorsements rather than importing a valuation rule from another product. [HO-3 2024-03 Coverage A](repo://forms/HO/MS/HO-3/2024-03.md#L97-L123) [DP-3 2026-01 Coverage A](repo://forms/DP/MS/DP-3/2026-01.md#L154-L170)
+### All-other-perils and peril-specific deductibles
 
-## 4. Select and validate deductibles
+Apply the deductible that belongs to the coverage package and transaction being rated. The rating manual sets a $500 minimum for the all-other-perils (AOP) deductible, rejects entries below that floor, and prohibits custom deductibles without underwriting authority ([Part 6](../../../manuals/rating/manual.md#L4169-L4221)). Use only options available in the rating system and confirm that the description, coded selection, risk location, and factor agree.
 
-The rating manual sets an internal AOP floor of **$500**. Reject an entry below that floor, use only options available in the rating system for the coverage package and location, and do not create a custom option without underwriting authority. Confirm the deductible before applying its factor; when it changes, recalculate and document the prior and final selections. [Rating Manual 6.A–6.J](repo://manuals/rating/manual.md#L4191-L4249) [Rating Manual 6.M–6.S](repo://manuals/rating/manual.md#L4263-L4303)
+A separate peril deductible controls when its terms apply. The manual requires a peril-specific deductible to be applied before the AOP deductible for that peril and prohibits using AOP treatment for a loss subject to the separate peril deductible ([deductible ordering](../../../manuals/rating/manual.md#L4305-L4381)). For wind or named-storm treatment, confirm that the related coverage and territory treatment exist, that the selected deductible is within approved parameters, and that the system supports the selection. Do not infer eligibility from coastal or property characteristics alone.
 
-Keep deductible types distinct. Apply a peril-specific deductible when it governs that peril rather than substituting the AOP deductible. Review named-storm minimums and the wind deductible ceiling through the approved system and applicable underwriting direction; the rating manual does not authorize inventing a value when the requested option is unsupported. A wind or named-storm selection can be unavailable even when the property has wind exposure. [Rating Manual 6.T–6.AD](repo://manuals/rating/manual.md#L4305-L4365)
+Recalculate after accepting a deductible change. Do not retain a factor from the previous selection, waive a deductible, backdate a change, or bind while eligibility is unresolved. When multiple requirements apply, use the most restrictive applicable requirement unless an authorized underwriting decision directs otherwise. See [wind and hail deductibles](../../coverage/perils/wind-hail-deductibles.md) for the separate peril-focused explanation.
 
-The $500 rating floor is not a universal contractual deductible. The assembled form, Declarations, endorsements, and state wording must be checked independently. The current representative texts state at least **$1,000** for HO-3 and at least **$1,500** for DP-3. HO 23 77 separately sets a **2% minimum and 10% maximum** windstorm-or-hail percentage, calculated against the Coverage A limit shown in the Declarations. These provisions demonstrate why one rating floor or percentage cannot be generalized across products or states. [HO-3 2024-03 conditions](repo://forms/HO/MS/HO-3/2024-03.md#L769-L779) [DP-3 2026-01 conditions](repo://forms/DP/MS/DP-3/2026-01.md#L1796-L1807) [HO 23 77 deductible](repo://forms/HO/MS/HO-23-77/2022-07.md#L644-L665)
+### Protection credits
 
-Do not let a mitigation credit change deductible treatment. The rating manual requires wind percentage deductible minimum review separately from wind-mitigation eligibility. HO 23 77 also applies the percentage to windstorm or hail loss and states that the endorsement does not create otherwise-uncovered property or loss. A deductible change must not be used to offset another rating characteristic or create an unauthorized exception. [Rating Manual 9.W](repo://manuals/rating/manual.md#L5521-L5525) [HO 23 77 coverage and deductible](repo://forms/HO/MS/HO-23-77/2022-07.md#L83-L117) [HO 23 77 multi-cause treatment](repo://forms/HO/MS/HO-23-77/2022-07.md#L678-L686)
+Protection credits require risk-specific evidence that the device is installed, operational, properly linked to the insured location, and eligible for the particular protection function. Verify monitoring when monitoring is required; do not equate burglary, fire, water, carbon-monoxide, convenience, or smart-home equipment without evidence that it performs the credited function.
 
-## 5. Protective-device credits
+The rating manual's general protective-device section identifies a 15% central-station discount and requires validation before applying it ([Part 7](../../../manuals/rating/manual.md#L4637-L4650)). State exception pages may prescribe a different credit or additional verification, so apply the state rule after determining the state and before finalizing the result. Remove or suspend a credit when the device is disabled, removed, disconnected, impaired, or no longer supported by current evidence.
 
-Protective-device credits require current, risk-specific, verifiable evidence. The central-station discount is **15%** only after qualifying evidence is validated. Confirm that the device serves the insured location and the rated structure, is installed and operational, is active for the reported occupancy, and is not removed, bypassed, disconnected, impaired, or subject to an unresolved service interruption. [Rating Manual 7.A–7.I](repo://manuals/rating/manual.md#L4649-L4681) [Rating Manual 7.O–7.R](repo://manuals/rating/manual.md#L4703-L4717) [Rating Manual 7.AJ–7.AL](repo://manuals/rating/manual.md#L4787-L4797)
+### Roof and wind mitigation
 
-For monitored protection, identify the monitoring arrangement and provider, match the protected address, and confirm that the communication path transmits signals. The presence of alarm hardware, a brand name, a generic certificate, or an applicant assertion is not enough. Evidence must identify the hazard-specific function; fire, burglary, water detection, and automatic shutoff are separate functions and must not be inferred from one another. [Rating Manual 7.J–7.N](repo://manuals/rating/manual.md#L4683-L4701) [Rating Manual 7.T–7.Z](repo://manuals/rating/manual.md#L4723-L4749)
+Roof treatment is based on verified roof characteristics and condition, not on a general renovation statement. Confirm that evidence covers the primary rated roof, that replacement work is complete, and that the roof remains free of material unresolved damage. A roof-age or condition rule can be an eligibility or valuation issue rather than a favorable rating credit.
 
-Do not stack overlapping credits unless the rating logic permits it. Verify separate devices for separate functions, resolve conflicts with inspection information, and remove or suspend a credit when present protection is no longer supported. Store the evidence, reviewer action, and final system entry in the rating file. [Rating Manual 7.AM–7.AQ](repo://manuals/rating/manual.md#L4799-L4817) [Rating Manual 7.CA–7.CI](repo://manuals/rating/manual.md#L4959-L4991)
+Wind mitigation treatment is likewise feature-specific. Verify the protected opening or other mitigation feature, the relevant construction, installation and completion status, and the scope of the protection. Do not credit storm shutters, impact-resistant openings, roof work, or other features merely because a submission says “wind resistant.” The manual requires the evidence to identify the actual feature and to match the rated construction; incomplete installation receives no credit ([wind mitigation evidence](../../../manuals/rating/manual.md#L5395-L5415), [mitigation completion and matching](../../../manuals/rating/manual.md#L5551-L5563)).
 
-## 6. Roof credits and surcharges
+## 4. Rate endorsements and increased limits without confusing them with coverage
 
-The generic rating rule allows a **20% new-roof premium credit** only when evidence supports completed replacement. Verify the covering type, confirm that the work applies to the insured dwelling rather than an outbuilding, and do not treat a proposal, estimate, contract, product label, localized patch, cleaning, or cosmetic work as completed replacement. [Rating Manual 8.1–8.9](repo://manuals/rating/manual.md#L4997-L5049) [Rating Manual 8.21–8.27](repo://manuals/rating/manual.md#L5117-L5157)
+Endorsement selection follows the exposure and the requested, eligible change to the base policy. Confirm that the endorsement description, option, limit, risk characteristics, and rating basis match the approved rating entry. The rating manual's endorsement instructions require using the applicable premium basis and applying a limit-based factor to the premium developed before that adjustment ([endorsement rating instructions](../../../manuals/rating/manual.md#L5869-L5895)). Do not copy a charge from another option, location, state, or transaction.
 
-Evaluate the roof as a system: covering, edges, penetrations, valleys, drainage, flashing, fasteners, deck, additions, and areas hidden by equipment or obstructions. Apply a surcharge only for a confirmed material condition that increases roof exposure; examples requiring review include leakage, staining, missing or displaced covering, structural irregularity, unrepaired storm damage, temporary coverings, impaired drainage, and deteriorated components. Do not remove a surcharge until evidence shows that the condition causing it has been corrected. [Rating Manual 8.6–8.7](repo://manuals/rating/manual.md#L5027-L5037) [Rating Manual 8.11–8.19](repo://manuals/rating/manual.md#L5057-L5109) [Rating Manual 8.24–8.29](repo://manuals/rating/manual.md#L5135-L5169)
+Examples include water-backup treatment, windstorm or hail percentage deductibles, roof settlement treatment, and increased limits. The form source explains why the coverage boundary matters: HO 04 90 is an endorsement that supplies only the stated water-backup or sump-discharge treatment and has its own limit of liability ([HO 04 90](../../../forms/HO/MS/HO-04-90/2027-01.md#L16-L31), [HO 04 90 limit](../../../forms/HO/MS/HO-04-90/2027-01.md#L253-L271)). HO 23 77 changes the policy only for windstorm or hail loss and applies its percentage deductible to otherwise covered loss; it does not increase the underlying limit or create coverage for excluded property ([HO 23 77](../../../forms/HO/MS/HO-23-77/2022-07.md#L15-L24), [HO 23 77 deductible boundary](../../../forms/HO/MS/HO-23-77/2022-07.md#L30-L48)). Use these forms to identify the coverage change, but use the rating manual for the charge or factor.
 
-Resolve differences among inspection findings, satellite imagery, applicant statements, contractor records, photographs, and current observations. Evidence must be attributable to the insured address and current enough to describe the risk being rated. A roof-age valuation or actual-cash-value schedule issue is distinct from a roof condition credit or surcharge; do not describe one as the other. [Rating Manual 8.10, 8.16, and 8.30–8.33](repo://manuals/rating/manual.md#L5051-L5055) [Rating Manual 8.30–8.33](repo://manuals/rating/manual.md#L5171-L5191) [Rating Manual 8.43–8.45](repo://manuals/rating/manual.md#L5249-L5265)
+For increased limits, select the approved coverage and limit combination first. The manual requires the listed factor to be applied only to the rating basis shown, prohibits interpolation or combining listed factors, and requires referral when no listed factor applies ([increased-limits instructions](../../../manuals/rating/manual.md#L7170-L7185)). An increased-limit factor is not permission to invent a limit, combine coverages, or claim that a policy limit is higher than the declarations or endorsement provides.
 
-## 7. Windstorm mitigation adjustments
+## 5. Apply state exceptions before release
 
-The generic windstorm rule allows a **35% opening-protection credit** only when carrier requirements and complete evidence are satisfied. Verify every material opening relevant to the credit, including exterior doors, windows, glazed garage-door areas, skylights or other roof openings when applicable. Protection must serve the rated structure, be installed rather than merely stored or planned, cover the full opening, remain serviceable and accessible, and be attributable to the rated address. [Rating Manual 9.A–9.G](repo://manuals/rating/manual.md#L5389-L5429) [Rating Manual 9.K–9.R](repo://manuals/rating/manual.md#L5449-L5495)
+State exception pages are part of the rating workflow, not optional commentary. After identifying the state and risk location, check the applicable state page for eligibility, limits, roof, wind, protection, deductible, valuation, and documentation requirements. A state rule can narrow an otherwise available treatment, require a different credit, or require referral rather than a discretionary surcharge or credit.
 
-For removable shutters or panels, verify the complete compatible system, required attachment hardware, matching to the opening, and ability to deploy. Ordinary glazing, decorative shutters, interior barriers, incomplete panels, damaged devices, generic renovation descriptions, or vague contractor statements do not establish mitigation eligibility. [Rating Manual 9.H–9.L](repo://manuals/rating/manual.md#L5431-L5459) [Rating Manual 9.S–9.V](repo://manuals/rating/manual.md#L5497-L5519) [Rating Manual 9.AB–9.AI](repo://manuals/rating/manual.md#L5551-L5595)
+The rating manual's state section requires verification of the named insured, location, occupancy, construction, use, territory, wind exposure, roof, protection, coverage-specific deductibles, and replacement-cost basis ([state exception controls](../../../manuals/rating/manual.md#L8129-L8209)). The underwriting manual organizes additional state-specific rules, including separate Florida and Texas sections ([Florida state exceptions](../../../manuals/underwriting/manual.md#L5825-L5840), [Texas state exceptions](../../../manuals/underwriting/manual.md#L6227-L6243)). These examples are not a substitute for checking the current page for the actual state.
 
-Review current photographs, inspections, repair records, and opening alterations for consistency. Do not carry a prior credit automatically to replacement or altered openings. The deductible review remains independent: mitigation evidence cannot lower, replace, or waive an applicable wind percentage deductible. [Rating Manual 9.O–9.P](repo://manuals/rating/manual.md#L5473-L5483) [Rating Manual 9.T and 9.AG–9.AH](repo://manuals/rating/manual.md#L5503-L5507) [Rating Manual 9.W](repo://manuals/rating/manual.md#L5521-L5525)
+Do not carry a credit or deductible across states based on a prior policy record. For example, the rating manual's general central-station treatment and a state exception's central-station treatment may differ. Apply the state-specific rule supported by the current evidence, then document the state, rule, evidence, and resulting treatment. Resolve state conflicts before issuance; refer unresolved exceptions.
 
-## 8. Endorsement premiums without reproducing the table
+## 6. Final review, referral, and recordkeeping
 
-Use the approved endorsement-premium table to select the charge for each eligible endorsement, but do not select a charge from a similar description or a preferred premium outcome. Match the endorsement name and option, risk characteristics, rating basis, and premium basis. The table contains both flat and per-limit-basis entries; apply a per-limit factor to the premium developed before that adjustment when the row requires it. Record the endorsement, option, basis, selected charge, and any underwriting review. [Rating Manual 10.A–10.B](repo://manuals/rating/manual.md#L5869-L5885)
+Before releasing a quote, renewal, endorsement, or policy change:
 
-Endorsement rating is downstream of form and eligibility selection. Confirm that the requested endorsement is actually eligible and attached to the matching policy package; do not use a charge-table row to create or interpret coverage. The internal underwriting manual requires authority and documented referral for nonstandard attachment or deductible treatment, while the attached endorsement and base form control the resulting contract. [Underwriting Manual 100.C–100.E](repo://manuals/underwriting/manual.md#L27-L43) [Underwriting Manual 100.M–100.Z](repo://manuals/underwriting/manual.md#L87-L169)
+1. Confirm that every material input has a source: location, state, occupancy and use, form, construction, age, roof, protection, replacement cost, limits, deductibles, mitigation, and requested endorsements.
+2. Confirm that the rating-system selections agree with the documented facts and that changed inputs triggered dependent revalidation.
+3. Confirm that the base treatment, each factor, endorsement charge, and limit adjustment was applied in the permitted order and only once.
+4. Confirm state exception treatment and binding authority. The binding-authority guide permits binding only when the risk fits the available authority and requires referral when material facts fall outside the expected profile ([binding authority](../../../guidelines/authority/binding-authority.md#L1-L20)).
+5. Record referrals, approvals, overrides, missing evidence, and corrections. Do not rely on an undocumented verbal assumption or use a free-text note as the sole support for a coded rating selection.
 
-After changing an endorsement option, limit, deductible, form, or other rating input, remove obsolete entries and recalculate the premium. The final rating record and issued policy must agree; a charge retained from an earlier transaction is not evidence that the new selection is valid. [Rating Manual 1.AJ–1.AQ](repo://manuals/rating/manual.md#L225-L271) [Rating Manual 6.R and 6.BD–6.BF](repo://manuals/rating/manual.md#L4293-L4297) [Rating Manual 6.BD–6.BF](repo://manuals/rating/manual.md#L4515-L4535)
+Refer rather than guess when the territory, occupancy, construction, roof, valuation, protection, deductible, endorsement eligibility, increased-limit factor, or state rule cannot be validated. The objective is a reproducible rating decision that matches the submitted risk and approved rating logic—not a convenient premium result.
 
-## 9. State exceptions and operational handoff
-
-Part 12 of the rating manual supplies state-exception instructions that can change the generic adjustment path. Apply the exception for the applicable state and transaction; do not universalize an exception value. Examples in the exception material include a **45% opening-protection credit** instead of the generic 35%, a **10% new-roof discount** instead of the generic 20%, and a **10% central-station discount** instead of the generic 15%. The applicable state instruction must be verified before the rating result is finalized. [Rating Manual 12.H–12.Y](repo://manuals/rating/manual.md#L8185-L8259)
-
-State exceptions can also impose separate checks or deductible treatment. The exception material requires confirmation of earthquake coverage before setting the earth-movement deductible and states a **15% earth-movement deductible when earthquake coverage applies**; it also calls for location, wind exposure, valuation, protection, roof, catastrophe, and condition review. Treat those entries as state-specific rating or underwriting controls, not as universal form terms. [Rating Manual 12.AA–12.AH](repo://manuals/rating/manual.md#L8261-L8291) [Rating Manual 12.CA–12.CX](repo://manuals/rating/manual.md#L8469-L8563)
-
-### State underwriting gates that affect rating release
-
-These are acceptance and authority gates, not additional rating factors. In California, the appetite guide permits binding only for Coverage A from **$300,000 through $2,000,000** and protection class no higher than **7**; it requires an acceptable roof inspection before binding at roof age **20 years or greater**, and a wind-mitigation inspection when Coverage A exceeds **$1,000,000**. The California underwriting rule separately limits line-underwriter authority to $1,000,000, caps issued Coverage A at $2,000,000, and requires a 100% insured-to-value review for replacement-cost settlement. Hold or refer when the required inspection, address, condition, or authority evidence is missing; do not turn these gates into a rating credit or table factor. [California Appetite Guide H.1.2–H.1.4](repo://guidelines/appetite/ca-homeowners.md#L90-L106) [California Appetite Guide H.2.1–H.2.5](repo://guidelines/appetite/ca-homeowners.md#L304-L327) [California Appetite Guide H.3.1–H.3.7](repo://guidelines/appetite/ca-homeowners.md#L512-L543) [Underwriting Manual Rule 520.A–520.D](repo://manuals/underwriting/manual.md#L6579-L6601)
-
-Texas uses a different underwriting gate: verify the Texas risk address before quoting or binding, match occupancy to actual use, refer conflicting ownership or occupancy, and obtain a roof inspection before binding at roof age **15 years or greater**. Texas Coverage A up to **$800,000** is within line-underwriter authority; requests above that and through **$1,200,000** require senior referral, and amounts above $1,200,000 must be declined or referred. These limits control authority and evidence handling; they do not replace the rating system or create coverage. [Underwriting Manual Rule 510.1–510.10](repo://manuals/underwriting/manual.md#L6229-L6287) [Underwriting Manual Rule 510.5–510.6](repo://manuals/underwriting/manual.md#L6253-L6263)
-
-Texas also requires separate windstorm and hail deductible administration: identify the applicable deductible in the policy and related communications, use the territory before applying the applicable cap, and reconcile declarations, endorsements, applications, and policy materials. The bulletin sets a named-storm minimum of **1%**, a hurricane maximum of **5%**, and a seacoast-territory windstorm maximum of **10%**. A windstorm deductible increase requires written notice at least **30 days** before it takes effect, and a named-storm period continues for **72 hours** after the designation ends. These are state disclosure, policy-administration, and claims controls; rating must still use the approved option and the issued policy terms. [Texas Bulletin B.1.3–B.1.8](repo://bulletins/TX/b-2021-08-windstorm-deductibles.md#L19-L29) [Texas Bulletin B.2.2–B.2.6](repo://bulletins/TX/b-2021-08-windstorm-deductibles.md#L51-L59) [Texas Bulletin B.3.12–B.3.23](repo://bulletins/TX/b-2021-08-windstorm-deductibles.md#L159-L181)
-
-A state exception does not eliminate the need to read the issued state amendatory form, declarations, and endorsements. Policy assembly selects the governing edition and applicable state attachment; internal underwriting controls still govern authority and referral. If a state exception, system result, form, and submission conflict, hold the transaction and resolve the conflict through the authorized channel. [Rating Manual 12.A–12.I](repo://manuals/rating/manual.md#L8155-L8191) [Underwriting Manual 100.P–100.Y](repo://manuals/underwriting/manual.md#L105-L163)
-
-## 10. Final file standard and failure handling
-
-Before releasing a quote, binding coverage, or processing a change, the file should allow another reviewer to reconstruct:
-
-1. the submission and effective transaction;
-2. the occupancy, use, location, construction, form, and edition selected;
-3. the valuation estimate, limit, coinsurance basis, and deductible selections;
-4. every credit, surcharge, endorsement charge, or state exception applied;
-5. the evidence supporting each adjustment;
-6. every conflict, referral, authority decision, condition, and exception; and
-7. the final rating-system output and reasonableness review.
-
-For each evidence-backed adjustment, preserve the evidence date or current-status indicator, the reviewer action, and the effective transaction. Preserve state notices and delivery records when a state control has a time requirement; for Texas, a windstorm deductible increase notice is a separate 30-day policy-administration control, not a substitute for rating-system validation. California roof and wind-mitigation inspections, and Texas roof inspections, must remain identifiable in the underwriting record before the transaction is released. [Texas Bulletin B.3.12–B.3.14](repo://bulletins/TX/b-2021-08-windstorm-deductibles.md#L159-L163) [California Appetite Guide H.2.31](repo://guidelines/appetite/ca-homeowners.md#L450-L454) [Underwriting Manual Rule 510.5](repo://manuals/underwriting/manual.md#L6253-L6257)
-
-Hold or refer when material facts are missing, contradictory, stale, not risk-specific, or outside the approved system. Do not cure an evidence gap with an estimate or a free-text note. If a protective device is disabled, roof work is incomplete, wind protection is partial, a deductible is unresolved, or the selected form no longer matches the exposure, remove the unsupported treatment or re-rate after authorized resolution. [Rating Manual 1.A, 1.AO–1.AQ](repo://manuals/rating/manual.md#L15-L19) [Rating Manual 7.AK–7.AL](repo://manuals/rating/manual.md#L4791-L4797) [Rating Manual 8.9–8.10](repo://manuals/rating/manual.md#L5045-L5055) [Rating Manual 9.D and 9.P](repo://manuals/rating/manual.md#L5407-L5411) [Rating Manual 6.P–6.S](repo://manuals/rating/manual.md#L4281-L4303)
-
-The final review is a rating-control checkpoint, not a coverage opinion. Internal manuals constrain acceptance and pricing operations, while the issued policy package controls contractual coverage. Preserve that boundary in producer and insured communications and route coverage questions to the appropriate policy or claims authority. [Rating Manual 1.AN](repo://manuals/rating/manual.md#L249-L253) [Underwriting Manual 100.B–100.D](repo://manuals/underwriting/manual.md#L21-L37)
-
-## Related operational boundaries
-
-<!-- openwiki: broken internal link [/openwiki/policy-assembly/editions-and-state-attachments.md] link "/openwiki/policy-assembly/editions-and-state-attachments.md" is root-absolute, which no real consumer resolves against the repository root (not a coding agent reading the page, not GitHub's Markdown renderer, not a local viewer); use a path relative to this file instead. Fix the href or restore the target, then delete this comment. -->
-- [Editions, endorsements, and state attachments](/openwiki/policy-assembly/editions-and-state-attachments.md) — select the governing issued edition, verify attachment, and apply state contract overlays before treating a rating result as part of the policy package.
-<!-- openwiki: broken internal link [/openwiki/underwriting/manual/eligibility-and-product-lines.md] link "/openwiki/underwriting/manual/eligibility-and-product-lines.md" is root-absolute, which no real consumer resolves against the repository root (not a coding agent reading the page, not GitHub's Markdown renderer, not a local viewer); use a path relative to this file instead. Fix the href or restore the target, then delete this comment. -->
-- [Manual eligibility by product line](/openwiki/underwriting/manual/eligibility-and-product-lines.md) — apply acceptance, referral, delegated-authority, and product-line controls separately from rating inputs.
-<!-- openwiki: broken internal link [/openwiki/underwriting/manual/property-and-water-risk.md] link "/openwiki/underwriting/manual/property-and-water-risk.md" is root-absolute, which no real consumer resolves against the repository root (not a coding agent reading the page, not GitHub's Markdown renderer, not a local viewer); use a path relative to this file instead. Fix the href or restore the target, then delete this comment. -->
-- [Manual property, roof, and water risk controls](/openwiki/underwriting/manual/property-and-water-risk.md) — handle underwriting evidence, condition holds, and referrals without converting those controls into coverage terms.
+For product eligibility and form selection context, see [Eligibility and Product Lines](../manual/eligibility-and-product-lines.md). For endorsement and deductible handling, see [Endorsements and Deductibles](../manual/endorsements-and-deductibles.md). For state-specific handling, see [State Exceptions](../manual/state-exceptions.md).

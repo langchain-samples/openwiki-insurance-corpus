@@ -1,198 +1,175 @@
 ---
 type: claims-guidance
-title: Water Loss Handling
-description: End-to-end operational workflow for water-loss claim intake, source tracing, mitigation, evidence, coverage consultation, valuation, payment, recovery, and closure. It keeps handling controls separate from the policy, endorsement, settlement terms, and applicable state requirements that govern coverage.
-tags: [claims, water-loss, mitigation, causation, evidence, coverage-consultation, settlement]
+title: Water Loss Claim Handling
+description: Operational guidance for handling a residential water-loss claim from notice and mitigation through source identification, sudden-versus-gradual analysis, backup and microbial classification, scope, payment, and referral. Coverage conclusions must be traced to the applicable base form and attached endorsements.
+tags: [claims, water-loss, mitigation, coverage-analysis, property-damage]
 verified:
-  - by: openwiki/0.5.2
-    at: 2026-09-19T07:29:25.602Z
+  - by: openwiki/0.10.0
+    at: 2026-12-18T21:12:23.571Z
 sources:
-  - id: openwiki-source-6f2e8c6b93df2e40df6addd5
-    resource: repo://bulletins/IL/idoi-2017-10-water-backup-disclosure.md
-  - id: openwiki-source-0ac4f0d1fc1220eee9804cfe
-    resource: repo://forms/DP/MS/DP-04-95/2021-05.md
-  - id: openwiki-source-d7e85cf3e721d2c3c6ee885c
-    resource: repo://forms/DP/MS/DP-3/2026-01.md
-  - id: openwiki-source-0de2907066d0f023c5c2e68b
-    resource: repo://forms/HO/MS/HO-04-81/2018-09.md
+  - id: openwiki-source-af35759075f03e69c4b0c838
+    resource: repo://forms/HO/MS/HO-04-27/2016-05.md
   - id: openwiki-source-6a71dbfe57881e21b8a0e5ea
     resource: repo://forms/HO/MS/HO-04-90/2027-01.md
   - id: openwiki-source-7176aead92778c93cb0441d2
     resource: repo://forms/HO/MS/HO-3/2024-03.md
-  - id: openwiki-source-826017f9c17ff1c446a5e4f6
-    resource: repo://guidelines/claims/mold-claim-handling.md
   - id: openwiki-source-fe5cf28f9b15285dd496cba1
     resource: repo://guidelines/claims/water-loss-handling.md
   - id: openwiki-source-77e27410bda4d59c2b779d5e
     resource: repo://manuals/claims/manual.md
-  - id: openwiki-source-98a0b702206aa7ec38174d58
-    resource: repo://training/water-losses-101.md
-generated: { by: "openwiki/0.5.2", at: "2026-09-19T07:29:25.602Z" }
+generated: { by: "openwiki/0.10.0", at: "2026-12-18T21:12:23.571Z" }
 ---
-# Water Loss Handling
 
-## Purpose and governing boundary
+# Water Loss Claim Handling
 
-This page is internal claim-handling guidance. It organizes work from notice through closure; it does not create, expand, restrict, or waive coverage. The attached policy, declarations, exact endorsement edition, and applicable law control the result. The Property Claims Handling Manual likewise controls internal role and authority practices without altering coverage ([Water Loss Claim Handling Guidance H.0.1–H.0.2](repo://guidelines/claims/water-loss-handling.md#L13-L23); [Manual 1.A and 1.F–1.G](repo://manuals/claims/manual.md#L15-L19); [Manual 1.F–1.G](repo://manuals/claims/manual.md#L45-L55)).
+## Purpose and governing rule
 
-Keep these decisions distinct in the file:
+This page is operational guidance, not contract language. It does not create, expand, restrict, or waive coverage. The applicable policy, declarations, policy period, base form, and attached endorsements control the result. Use the [Property Claims Handling Manual](../../../manuals/claims/manual.md) for handling direction, and use the applicable [HO-3 Special Form](../../../forms/HO/MS/HO-3/2024-03.md), [HO 04 27 Limited Water Damage Coverage](../../../forms/HO/MS/HO-04-27/2016-05.md), and [HO 04 90 Water Backup and Sump Discharge or Overflow](../../../forms/HO/MS/HO-04-90/2027-01.md) wording for coverage.
 
-1. **Source and causation:** where the water began, how it traveled, when it occurred, and what caused it.
-2. **Resulting damage and mitigation:** what property was physically damaged, what emergency work was reasonable, and what is source repair, maintenance, improvement, or unrelated work.
-3. **Coverage consultation:** which policy, endorsement, exclusion, condition, limit, deductible, settlement term, and state control apply.
-4. **Scope and valuation:** what supported covered work costs under the applicable valuation basis.
-5. **Payment, recovery, and closure:** who is paid, what remains disputed, what recovery rights are preserved, and whether material work remains open.
+The central discipline is to keep three questions separate:
 
-An inspection, estimate, mitigation authorization, reserve, reservation of rights, or partial payment is not acceptance of the whole claim. An estimate measures claimed work; it does not decide coverage ([Manual 1.I–1.J](repo://manuals/claims/manual.md#L63-L73); [Water guidance H.6.7 and H.7.3–H.7.8](repo://guidelines/claims/water-loss-handling.md#L487-L505); [HO-3 2024-03 S.23–S.24](repo://forms/HO/MS/HO-3/2024-03.md#L757-L761)).
+1. **What caused the water and how did it enter?**
+2. **What resulting physical damage did that water cause?**
+3. **What reasonable mitigation was necessary to protect property or prevent additional covered damage?**
 
-## Handling lifecycle
+Do not treat the presence of water, a contractor estimate, a microbial finding, or a failed component as a coverage conclusion by itself. The HO-3 agreement covers direct physical loss to covered property caused by a covered peril, while its exclusions address, among other things, flood and surface water, backup absent applicable endorsement, repeated seepage or leakage, and fungi, wet rot, dry rot, or bacteria. See [HO-3 exclusions](../../../forms/HO/MS/HO-3/2024-03.md#L581-L637). An endorsement can change that result only to the extent its terms apply.
+
+## End-to-end workflow
 
 ```mermaid
 flowchart TD
-    notice["Notice received"] --> intake["Open file verify parties and acknowledge"]
-    intake --> protect["Give safe protection and mitigation direction"]
-    protect --> preserve["Preserve evidence and inspect before destructive work"]
-    preserve --> trace["Trace source path duration and affected property"]
-    trace --> issue{"Material causation coverage or authority issue remains"}
-    issue -->|"yes"| refer["Obtain focused review or escalate"]
-    issue -->|"no"| consult["Consult exact policy and endorsement"]
-    refer --> consult
-    consult --> scope["Separate covered damage mitigation and excluded work"]
-    scope --> value["Apply valuation limits deductibles and other insurance"]
-    value --> decision["Document and communicate the decision"]
-    decision --> pay["Pay supported undisputed amount or explain limitation"]
-    pay --> recover["Preserve recovery and complete outstanding actions"]
-    recover --> close{"Material issues resolved"}
-    close -->|"no"| preserve
-    close -->|"yes"| done["Close and retain the claim record"]
+    A["Notice received"] --> B["Open file and verify policy, location, date, form, and endorsements"]
+    B --> C["Make safe, stop water, mitigate, preserve evidence"]
+    C --> D["Inspect source, entry path, timing, affected property, and water condition"]
+    D --> E{"Classify cause and coverage path"}
+    E --> F["Internal accidental discharge: analyze base form and attached water endorsement"]
+    E --> G["Sewer, drain, or sump: analyze water-backup endorsement"]
+    E --> H["Outside water, seepage, deterioration, or uncertain cause: exclusions and referral review"]
+    F --> I["Separate source component from resulting damage and mitigation"]
+    G --> I
+    H --> I
+    I --> J["Review microbial, contamination, safety, and occupancy issues"]
+    J --> K["Build supported scope and value covered damage"]
+    K --> L["Apply deductible, limit, sublimit, and authority"]
+    L --> M{"Resolved within evidence and authority?"}
+    M --> N["Explain decision, pay or deny, document, and close"]
+    M --> O["Refer for technical, coverage, legal, recovery, or authority review"]
 ```
 
-*Figure 1. Operational water-loss lifecycle grounded in the water-loss guidance, Property Claims Handling Manual Chapters 1–3, applicable policy forms, and state claim controls; it is not a coverage decision tree.*
+*This flow shows the handling sequence and the points at which cause, scope, coverage, and authority can send a claim to referral.*
 
-## 1. Intake, notice, and immediate protection
+## 1. Notice, intake, and immediate protection
 
-### Open, verify, and acknowledge
+At first notice:
 
-Open a distinct claim file when a report may involve covered property, mitigation, or a coverage question. Record the reporter, reported source, loss location, affected property, discovery date, policy and party information, and facts that remain unverified. Make prompt contact, explain the handler’s role and requested information, and document the method, recipient, and next action ([Water guidance H.6.1–H.6.3 and H.6.49–H.6.50](repo://guidelines/claims/water-loss-handling.md#L481-L485); [Manual 1.B–1.E](repo://manuals/claims/manual.md#L21-L49); [Manual 1.C–1.D](repo://manuals/claims/manual.md#L27-L37)).
+- Open the claim file and record the reported date of loss, discovery date, location, insured and claimant, source as reported, affected property, occupancy, and what remains unverified. Verify that the policy under review was in force for the reported event and identify the base form and every potentially applicable endorsement.
+- Acknowledge the report, explain the next steps, and request only information reasonably related to cause, extent, ownership, value, mitigation, and the coverage question. Do not promise coverage based on the initial description.
+- Address safety first. Active water, electrical exposure, sewage, structural instability, contaminated materials, or unsafe occupancy requires qualified handling and may require restricted access. Do not direct occupants or claim personnel to perform unsafe work.
+- Tell the insured to stop or reduce the water when safe, protect covered property, and preserve damaged components and records. The manual directs prompt mitigation and requires mitigation to begin within three days after discovery when covered water affects insured property; record the discovery circumstances and any reason for delay. See [manual, Chapter 3](../../../manuals/claims/manual.md#L709-L743).
+- Photograph and document conditions before demolition when feasible. If emergency work prevents a complete pre-demolition inspection, preserve representative samples, photographs, failed parts, invoices, and vendor reports.
 
-Use the notice rule in the contract actually in force; do not turn one endorsement’s deadline into a universal rule. Examples in this source set are:
+Mitigation is not an admission of coverage. Authorize or consider only reasonable emergency work related to preventing further damage, and distinguish it from permanent repair, maintenance, renovation, or an upgrade.
 
-- **HO 04 90 (2027-01):** notice within 30 days after discovery under its W.5 condition ([HO 04 90 W.5.1](repo://forms/HO/MS/HO-04-90/2027-01.md#L791-L795)).
-- **DP 04 95 (2021-05):** reporting within 30 days after the loss under its W.5 condition ([DP 04 95 W.5](repo://forms/DP/MS/DP-04-95/2021-05.md#L347-L359)).
-- **HO-3 2024-03:** prompt notice stating known facts, damaged property, and location; the cited base condition does not state a 30-day period ([HO-3 P.51](repo://forms/HO/MS/HO-3/2024-03.md#L567-L575)).
+## 2. Establish the source, pathway, and duration
 
-Give safe instructions to protect property, retain damaged materials when practical, and describe emergency work already performed. Internal handling guidance requires reasonable mitigation to begin within three days after discovery; that is an operational control, not a coverage grant or replacement for a contract duty ([Water guidance H.6.8–H.6.10](repo://guidelines/claims/water-loss-handling.md#L495-L499); [Manual 3.A and 3.C](repo://manuals/claims/manual.md#L709-L727)). Do not direct unsafe entry or work; sewage, contamination, unsafe occupancy, structural instability, and other hazards require appropriate qualified review ([Manual 3.R–3.S](repo://manuals/claims/manual.md#L813-L823); [Manual 3.BK](repo://manuals/claims/manual.md#L1083-L1087)).
+Use a fact sequence rather than a label supplied by a caller or contractor:
 
-### Reservations and information requests
+1. **Origin:** Where did the water begin? Inspect accessible plumbing, supply lines, appliance connections, fixtures, roof components, drains, sewers, sump equipment, and exterior conditions as relevant.
+2. **Pathway:** Did water escape from inside the residence premises, back up through a sewer or drain, discharge or overflow from a sump, enter through a roof or other opening, travel over land, or come from below the surface?
+3. **Timing:** When did the event occur, when was it discovered, what was observed immediately before and after discovery, and is there evidence of prior leakage, recurring backup, staining, corrosion, or progressive deterioration?
+4. **Impact:** Which building assemblies and contents were contacted, and what physical damage resulted? Inspect adjacent rooms, cavities, flooring, cabinetry, insulation, and connected assemblies rather than only the first visible stain.
 
-If known facts may limit or preclude coverage but a final position is not supportable, use approved reservation language within ten days after identifying those facts. State the known facts, potentially applicable policy wording, and investigation still needed; a reservation is not a denial or acceptance ([Water guidance H.6.4–H.6.6](repo://guidelines/claims/water-loss-handling.md#L487-L493)). Request only information reasonably related to cause, damage, ownership, mitigation, valuation, coverage, or another material claim issue ([Manual 1.M](repo://manuals/claims/manual.md#L87-L91); [Water guidance H.6.27–H.6.30](repo://guidelines/claims/water-loss-handling.md#L533-L539)).
+The manual specifically requires source identification before a coverage position, inspection before demolition when possible, separation of internal discharge from surface water, seepage, and overflow, and referral when duration is uncertain, leakage repeated, or deterioration progressive. See [manual, Chapter 3](../../../manuals/claims/manual.md#L743-L803).
 
-## 2. Establish source, path, duration, and damage connection
+### Sudden versus gradual
 
-Investigate physical facts before adopting an insured, vendor, or contractor label. Establish:
+Under the HO-3 definitions and exclusions, an accidental event can be sudden and unintended, but repeated seepage, leakage, gradual damage, deterioration, and maintenance conditions require separate analysis. Unexpected discovery does not make a long-standing condition sudden. Compare the insured's chronology with moisture patterns, corrosion, staining, repair history, vendor observations, and retained components.
 
-- **Source:** plumbing, appliance, fixture, heating or cooling system, sprinkler, roof opening, drain, sewer, sump, surface water, groundwater, condensation, or another source.
-- **Path:** where water first appeared and how it traveled through fixtures, drains, walls, floors, cavities, adjacent rooms, and connected assemblies. The wettest or most visible area is not necessarily the origin.
-- **Duration and recurrence:** discovery date, sudden or gradual development, repeated leakage, seepage, prior repairs, staining, corrosion, decay, odor, moisture records, occupancy, weather, and witness accounts.
-- **Cause-to-damage connection:** direct physical damage from the event, damage to the failed source component, resulting damage, pre-existing or recurring damage, maintenance, betterment, and delayed or avoidable additional damage.
+The applicable endorsement may change this analysis. HO 04 27 describes covered water damage as accidental discharge or overflow and requires a sudden, unintended appliance discharge in its appliance provision; it excludes constant or repeated seepage or leakage and wear, deterioration, and mechanical breakdown. See [HO 04 27 coverage and exclusions](../../../forms/HO/MS/HO-04-27/2016-05.md#L40-L80). By contrast, HO 04 90 expressly covers qualifying water backup and sump discharge or overflow occurring suddenly **or gradually**, provided the event causes direct physical loss during the policy period. See [HO 04 90 coverage](../../../forms/HO/MS/HO-04-90/2027-01.md#L63-L113).
 
-The manual requires source identification before a coverage position, inspection before demolition when conditions permit, qualified findings when the source is uncertain, and referral for uncertain duration, repeated leakage, or progressive deterioration ([Manual 3.B–3.H](repo://manuals/claims/manual.md#L717-L757); [Manual 3.I](repo://manuals/claims/manual.md#L759-L763)). A prior loss is an investigation lead, not proof that current damage is excluded; compare location, source, chronology, repairs, and pre-loss condition and document what cannot be allocated ([Water guidance H.5.1–H.5.8](repo://guidelines/claims/water-loss-handling.md#L395-L409)).
+If the evidence cannot establish duration or the physical evidence conflicts with the reported account, keep the description neutral and refer for additional investigation before a final coverage position.
 
-For backup and sump allegations, confirm whether water emerged through a sewer or drain, from a sump system, or from another route. Inspect drains, cleanouts, the sump, pump, alarm, discharge path, power condition, blockage, backflow device, and external drainage as facts require. Standing water near a drain or sump does not establish backup. The manual specifically requires the handler to classify the system, inspect sump arrangements, and refer uncertain backflow-device conditions ([Manual 3.J–3.M](repo://manuals/claims/manual.md#L765-L787)).
+## 3. Analyze source damage separately from resulting damage
 
-For roof or exterior entry, distinguish a covered event that created an opening from long-term deterioration, defective maintenance, surface water, flood, groundwater, or water entering through an existing opening. Interior staining alone does not establish a covered entry path ([Manual 3.N](repo://manuals/claims/manual.md#L789-L793); [HO-3 P.38](repo://forms/HO/MS/HO-3/2024-03.md#L541-L545)).
+Build the file and estimate in separate categories:
 
-## 3. Evidence preservation and mitigation control
+| Category | Handling question |
+| --- | --- |
+| **Source or failed component** | What part released, backed up, or failed? Is repair or replacement of that part covered by the applicable wording, or is it excluded as wear, deterioration, corrosion, or mechanical breakdown? |
+| **Resulting direct physical damage** | What covered property was physically damaged by the covered water, and can the damage be tied to the established pathway and period? |
+| **Mitigation** | What drying, extraction, stabilization, temporary protection, removal, or access work was reasonable and necessary to prevent further covered damage? |
+| **Unrelated condition** | Which work addresses prior staining, rot, deterioration, faulty construction, maintenance, elective remodeling, redesign, betterment, or an unverified condition? |
 
-Preserve the evidence needed to answer cause, duration, scope, valuation, coverage, and recovery questions:
+For HO 04 27, breaking, cracking, burning, bulging, or freezing of a listed system or appliance can include the cost to repair the portion from which water escaped, but the endorsement does not cover wear, tear, deterioration, or mechanical breakdown. Resulting damage and the failed part therefore cannot be combined into one unsupported scope. See [HO 04 27 coverage](../../../forms/HO/MS/HO-04-27/2016-05.md#L49-L80).
 
-- notice, chronology, statements, occupancy, access limits, prior-loss history, and attempted contacts;
-- photographs or recordings showing source, context, water lines, migration, affected assemblies, contents, exterior conditions, and pre-demolition condition;
-- failed pipes, hoses, valves, pumps, appliances, fittings, removed materials, samples, plumber or engineer findings, and service records when material;
-- moisture readings, drying and mitigation logs, equipment records, itemized invoices, estimates, work orders, receipts, and proof of payment; and
-- ownership, mortgagee or lienholder, other-insurance, salvage, and potentially responsible-party information.
+For HO 04 90, coverage is for direct physical loss caused by water backup or sump discharge or overflow. The endorsement covers resulting damage from covered water, but does not cover repair or replacement of equipment solely because it failed, wore out, corroded, deteriorated, or became defective. See [HO 04 90 causation limits](../../../forms/HO/MS/HO-04-90/2027-01.md#L175-L237).
 
-Protect the inspection opportunity and do not authorize disposal or permanent destructive work before reasonable review unless immediate protection, safety, or legal requirements make it necessary. Record what was unavailable, altered, removed, or discarded and why ([Manual 1.K–1.M](repo://manuals/claims/manual.md#L75-L91); [Manual 3.E](repo://manuals/claims/manual.md#L735-L739); [Manual 3.AA–3.AB](repo://manuals/claims/manual.md#L867-L877)).
+Do not infer that the entire system, appliance, roof, room, or property must be replaced because one part failed or because a contractor proposes a broad renovation. Inspect and price only the supported covered damage, necessary access, and reasonable mitigation.
 
-Keep emergency stabilization, extraction, drying, containment, cleaning, temporary protection, access, permanent repair, replacement, and remediation as separate estimate categories. Review each charge for necessity, reasonableness, affected area, relation to the reported event, authorized scope, and support. Verify moisture conditions before reconstruction and do not approve an upgrade, elective remodeling, or unrelated maintenance ([Manual 3.V–3.Z](repo://manuals/claims/manual.md#L837-L865); [Manual 3.AZ–3.BA](repo://manuals/claims/manual.md#L1017-L1027); [Water guidance H.7.25–H.7.29](repo://guidelines/claims/water-loss-handling.md#L639-L649)). Mitigation approval is not approval of permanent work or the full claim.
+## 4. Backup, sump, and outside-water classification
 
-## 4. Coverage consultation: use the exact policy assembly
+The HO-3 form excludes water backing up through sewers, drains, or sump systems unless a water-backup endorsement applies. It also excludes flood, surface water, water below the surface, and related waterborne material. See [HO-3 water exclusions](../../../forms/HO/MS/HO-3/2024-03.md#L587-L597).
 
-Before a coverage position, record the line, form edition, declarations, loss date, attached endorsements, relevant definitions, grants, exclusions, conditions, deductible, limit, and settlement terms. Apply the base form and acting endorsement together; a limit cannot create coverage that the base form excludes.
+When backup or sump discharge is alleged:
 
-| Reported mechanism | Consultation control |
-|---|---|
-| Accidental plumbing or appliance discharge | Under HO-3 2024-03, accidental discharge or overflow may cause direct physical loss, but continuous or repeated seepage is excluded and the system or appliance from which water escaped is not covered. Separate the source component from resulting property damage ([HO-3 P.29–P.33](repo://forms/HO/MS/HO-3/2024-03.md#L523-L533)). |
-| Sewer or drain backup or sump overflow under HO-3 | HO-3 2024-03 excludes sewer, drain, and sump pathways unless the applicable water-backup endorsement is attached. Verify attachment; do not rely on the base form’s reference to a limit ([HO-3 X.7–X.11](repo://forms/HO/MS/HO-3/2024-03.md#L593-L601)). |
-| HO 04 90 (2027-01) attached | The endorsement covers direct physical loss from defined Water Backup or Sump Discharge or Overflow, including resulting damage and reasonable protective measures. It expressly permits sudden or gradual events, but retains exclusions for flood, surface water, repeated leakage, maintenance, defective equipment, and other stated causes ([HO 04 90 W.1](repo://forms/HO/MS/HO-04-90/2027-01.md#L62-L117); [HO 04 90 W.2 exclusions](repo://forms/HO/MS/HO-04-90/2027-01.md#L254-L321)). |
-| DP-3 2026-01 with DP 04 95 attached | DP-3 excludes sewer or drain backup and sump overflow unless DP 04 95 is attached and separately limits loss subject to a backup-and-sump-overflow limit. DP 04 95 supplies the grant and retains its own exclusions and duties ([DP-3 X.6–X.7](repo://forms/DP/MS/DP-3/2026-01.md#L1459-L1466); [DP 04 95 W.1](repo://forms/DP/MS/DP-04-95/2021-05.md#L41-L81)). |
-| Flood, surface water, groundwater, opening, or external runoff | Trace the actual entry path. Do not relabel external water as backup merely because it reached a drain or sump; apply the exact form and endorsement exclusions. DP-3, for example, separately excludes below-ground water and flood or surface water ([DP-3 X.4–X.5](repo://forms/DP/MS/DP-3/2026-01.md#L1451-L1457)). |
+- Establish whether water actually backed up through a sewer or drain, or discharged or overflowed from a sump, sump pump, or related equipment. Water in a basement or the existence of a sump system is not enough.
+- Inspect the equipment, power supply, discharge route, blockage, obstruction, and backflow-prevention device. Determine whether the evidence instead shows surface water, groundwater, roof or exterior drainage, or a plumbing fixture overflow.
+- Under HO 04 90, water backup includes water backing up through a sewer or drain and may originate away from the residence premises. Sump discharge or overflow must originate from equipment on the residence premises. The endorsement covers resulting direct physical loss and qualifying waterborne material, and permits sudden or gradual qualifying events.
+- Do not pay repair or replacement of a failed pump or system merely because it failed, or corrective work intended only to prevent a future loss, unless the applicable wording independently provides coverage.
+- Apply the endorsement's limit and deductible only after determining that the loss qualifies. The 2027-01 HO 04 90 endorsement states a $10,000 maximum for covered water-backup or sump loss and a $1,000 water-backup deductible; do not substitute these figures for another edition or another attached endorsement. See [HO 04 90 limit and deductible](../../../forms/HO/MS/HO-04-90/2027-01.md#L254-L270) and [deductible](../../../forms/HO/MS/HO-04-90/2027-01.md#L391-L425).
 
-### Fungi, wet rot, dry rot, and bacteria
+HO 04 27 contains a different water-backup and sump-overflow limit of $2,500. Treat that as endorsement-specific and verify which endorsement and edition are attached before applying any limit. See [HO 04 27 limits](../../../forms/HO/MS/HO-04-27/2016-05.md#L88-L119).
 
-Inspect concealed, organic, and absorbent materials when water exposure makes fungi, wet rot, dry rot, or bacteria possible, but treat growth, odor, staining, or a health complaint as evidence to investigate rather than proof of covered microbial damage ([Manual 3.T–3.U](repo://manuals/claims/manual.md#L825-L835); [Mold Claim Handling](repo://guidelines/claims/mold-claim-handling.md#L82-L101)). Separate the original water event, resulting physical damage, testing, removal, access, remediation, pre-existing condition, and preventive or routine work.
+## 5. Microbial, contamination, and health review
 
-HO-3 2024-03 excludes fungi, wet rot, dry rot, and bacteria except as provided by the attached HO 04 81 endorsement; the microbial remediation limit does not itself create coverage ([HO-3 X.28–X.29](repo://forms/HO/MS/HO-3/2024-03.md#L633-L637)). When HO 04 81 is attached, its grant requires a covered cause to first cause direct physical loss and the fungi to result from that loss. It may cover reasonable necessary removal, access, repair-related tear-out, remediation, and post-removal testing, subject to its exclusions and aggregate limit; it does not cover pre-existing, repeated-seepage, preventive, routine, or otherwise excluded work ([HO 04 81 W.0–W.1](repo://forms/HO/MS/HO-04-81/2018-09.md#L13-L91)). Refer microbial, contamination, health, habitability, or unsafe-occupancy issues rather than deciding them from a vendor label.
+Inspect for fungi, wet or dry rot, bacteria, and other microbial conditions when water affects concealed, organic, or absorbent materials. Visible growth is not the only relevant indicator; moisture history, material condition, odor, water quality, and remediation findings also matter. The manual directs referral for sewage, suspected contamination, or unsafe occupancy and directs a separate microbial review when concealed or absorbent materials are affected. See [manual, Chapter 3](../../../manuals/claims/manual.md#L815-L845).
 
-## 5. Scope, valuation, settlement, and payment
+Separate:
 
-Build the scope in distinct categories:
+- physical damage from the initial covered water event;
+- microbial damage or treatment caused by a covered event; and
+- preexisting rot, staining, deterioration, contamination, or microbial growth unrelated to the reported event.
 
-1. covered direct physical damage to covered property;
-2. reasonable emergency protection, drying, extraction, cleaning, and access tied to that damage;
-3. failed-source repair or replacement, which may be excluded or separately limited;
-4. pre-existing, recurring, deterioration, maintenance, code, betterment, matching, improvement, and unrelated work;
-5. contents, ownership, cleaning, restoration, replacement, and any derivative loss-of-use issue; and
-6. deductible, sublimit, aggregate-limit consumption, other insurance, salvage, payees, mortgagee or lienholder interests, and recovery.
+The base HO-3 form excludes fungi, wet rot, dry rot, bacteria, mold, mildew, moisture, dampness, condensation, humidity, and repeated seepage, subject to any attached limited fungi endorsement. A microbial remediation limit does not itself create coverage. See [HO-3 microbial exclusions](../../../forms/HO/MS/HO-3/2024-03.md#L631-L637).
 
-Apply valuation, limits, and deductibles only after the covered portion and supported scope are established. Current examples are not interchangeable:
+If HO 04 27 applies, it provides a $5,000 maximum for otherwise covered loss caused by fungi, wet or dry rot, or bacteria and includes covered property requiring testing, monitoring, removal, or treatment because of such damage. The limit does not cover otherwise excluded loss or unrelated services. See [HO 04 27 microbial limit](../../../forms/HO/MS/HO-04-27/2016-05.md#L108-L119). Do not authorize testing or remediation as covered merely because a vendor recommends it; connect the service to covered damage and the applicable endorsement.
 
-- **HO 04 90 (2027-01):** $10,000 aggregate maximum for water backup or sump discharge or overflow; reasonable protection and water-removal expenses fall within the limit; the $1,000 deductible applies to each covered loss after covered damage is determined and is not allocated separately among property categories from the same backup ([HO 04 90 W.2](repo://forms/HO/MS/HO-04-90/2027-01.md#L254-L316); [HO 04 90 W.3](repo://forms/HO/MS/HO-04-90/2027-01.md#L391-L435)).
-- **DP 04 95 (2021-05):** $5,000 aggregate limit for Water Backup and Sump Overflow, reduced by payment, and a $1,000 deductible applied to covered loss after applicable limitations and exclusions ([DP 04 95 W.2](repo://forms/DP/MS/DP-04-95/2021-05.md#L113-L127); [DP 04 95 W.3](repo://forms/DP/MS/DP-04-95/2021-05.md#L179-L199)).
-- **HO-3 2024-03:** its base Section I deductible must not be less than $1,000 unless modified by endorsement, but that minimum does not create backup coverage. Its dwelling replacement-cost treatment remains subject to the applicable settlement conditions ([HO-3 S.29–S.35](repo://forms/HO/MS/HO-3/2024-03.md#L765-L783)).
+## 6. Scope and valuation
 
-Use the settlement provision for the property and form at issue. Do not infer replacement-cost entitlement from an estimate; document repairability, replacement feasibility, pre-loss condition, depreciation where applicable, and any completion or documentation condition. The manual requires credible scope and pricing, separation of observed from unverified damage, and consideration of repairability, betterment, depreciation, salvage, and prior damage ([Manual 1.S–1.U](repo://manuals/claims/manual.md#L123-L139); [Manual 20.K–20.O](repo://manuals/claims/manual.md#L6691-L6719)).
+Inspect and document the full migration path, affected assemblies, contents, ownership, pre-loss condition, moisture readings, drying completion, and repairability. For each line item, identify whether it is observed, reported, inferred, or supported by a specialist. Ask for a reasonable scope that describes the damaged property and work needed; challenge generalized renovation estimates and supplements that lack new evidence.
 
-Before payment, confirm authority, coverage position, valuation, deductible, limit consumption, prior payments, payee and interested-party information, other insurance, salvage, and recovery documentation. Use approved payment methods and do not split transactions to avoid authority limits. Issue a supported undisputed covered amount without waiting for an unrelated disputed item; explain a limitation or denial in writing using the applicable policy language and known facts ([Manual 1.Q–1.Z](repo://manuals/claims/manual.md#L111-L169); [Manual 12.36–12.47](repo://manuals/claims/manual.md#L4093-L4139); [Water guidance H.6.40–H.6.45](repo://guidelines/claims/water-loss-handling.md#L559-L569)). Under HO-3 2024-03, covered loss is payable within 60 days after agreement, final judgment, or filing of an appraisal award; appraisal determines amount of loss, not coverage or policy interpretation ([HO-3 S.35 and S.42–S.47](repo://forms/HO/MS/HO-3/2024-03.md#L781-L805)).
+Evaluate whether materials can be dried, cleaned, restored, repaired, or must be removed and replaced. Do not replace sound materials solely because they are stained, because matching is preferred, or because a contractor's estimate uses a whole-room or whole-system solution. Exclude betterment, redesign, elective upgrades, ordinary maintenance, and preexisting damage unless an applicable provision independently covers the item.
 
-## 6. Authority, escalation, and recovery
+Keep emergency extraction, drying, temporary protection, and necessary access separate from permanent reconstruction. Review mitigation invoices for the affected area, equipment use, duration, materials, and relation to the established water event. Reinspect or obtain drying verification before closing the property-damage portion when the evidence does not establish that concealed materials are acceptably dry.
 
-Refer before commitment when:
+Evaluate building damage and personal property separately. For contents, establish ownership or insurable interest, pre-loss condition, direct physical damage, and whether cleaning or restoration is reasonable before replacement. Preserve failed components and damaged property where they may establish cause or support recovery.
 
-- claimed, incurred, or reasonably anticipated exposure exceeds **$25,000**; referral must not wait for final value;
-- source, duration, water path, evidence, competing estimates, exclusion, limitation, endorsement, condition, or valuation remains materially unresolved;
-- hidden damage, extensive access, structural instability, sewage, contamination, microbial conditions, unsafe occupancy, or specialized testing or remediation is involved;
-- shared property, landlord or tenant interests, an association, contractor, neighbor, utility, another insurer, or another responsible party may affect payment or recovery;
-- altered documents, duplicate or unsupported invoices, suspected misrepresentation or fraud, representation, litigation, unfair-handling allegations, formal disputes, unusual releases, or compromise terms require controlled review; or
-- the proposed investigation expense, mitigation, settlement, payment, waiver, or release exceeds assigned authority.
+## 7. Payment, communication, and referral
 
-The water guidance sets the $25,000 referral threshold and requires referral for unresolved causation, prior-loss, scope, responsibility, contamination, fraud, representation, litigation, recovery, and unusual compromise issues ([Water guidance H.5.9–H.5.36](repo://guidelines/claims/water-loss-handling.md#L411-L465); [Water guidance H.7.4–H.7.5 and H.7.17–H.7.48](repo://guidelines/claims/water-loss-handling.md#L597-L599)). The manual separately requires referral above $25,000 before settlement or payment, prohibits dividing activity to evade authority, and distinguishes reserve authority from settlement authority ([Manual 1.V–1.W](repo://manuals/claims/manual.md#L141-L151); [Water guidance H.7.41–H.7.44](repo://guidelines/claims/water-loss-handling.md#L671-L679)).
+Use this order for the payment recommendation:
 
-A referral does not stop claim progress. Document the issue, facts, evidence preserved, requested decision, direction received, and responsible handler; continue communication, mitigation, investigation, and file documentation unless responsibility is reassigned. Preserve failed components, records, photographs, and responsible-party information. Do not release a responsible party or impair subrogation, contribution, salvage, or other recovery rights without approval ([Manual 1.AC–1.AD](repo://manuals/claims/manual.md#L183-L193); [Manual 3.AA–3.AB](repo://manuals/claims/manual.md#L867-L877)). Record fraud indicators neutrally and use the approved review process; do not accuse a party in routine communications ([Manual 1.AB](repo://manuals/claims/manual.md#L177-L181); [Water guidance H.7.39–H.7.40](repo://guidelines/claims/water-loss-handling.md#L667-L669)).
+1. Verify the policy, date, coverage form, attached endorsement, covered property, cause, and any applicable exclusion.
+2. Determine the supported covered scope, including reasonable mitigation, while separating source damage, resulting damage, microbial work, and unrelated work.
+3. Apply the applicable valuation method, deductible, limit, sublimit, depreciation or replacement-cost rule, and any other policy restriction. A limit or deductible does not create coverage.
+4. Confirm that the amount is supported by inspection, estimates, invoices, photographs, moisture records, and ownership or condition evidence.
+5. Check payees and interests, prior payments, recovery rights, and delegated authority before issuing funds.
 
-## 7. Illinois state-control overlay
+The manual requires referral before committing to settlement or payment when the evaluated amount exceeds $25,000, and approval for any payment exceeding assigned authority. It also requires clear explanations for payment, partial payment, or denial and review of reservation or denial communications. See [manual authority and payment controls](../../../manuals/claims/manual.md#L139-L177). Handle an undisputed covered portion only when the file supports it and doing so does not compromise the unresolved issue.
 
-For an Illinois water-backup claim, treat IDOI-2017-10 as a claims and disclosure control, not a coverage grant. For claims received on or after the bulletin’s effective date, the insurer must acknowledge promptly, identify the responsible handler, investigate reasonably before denial or limitation, request only material information, and evaluate the actual policy and endorsements rather than a generic water-damage description ([IDOI-2017-10 B.4.1–B.4.5](repo://bulletins/IL/idoi-2017-10-water-backup-disclosure.md#L189-L201)).
+Refer rather than guess when any of the following remains material:
 
-A denial, limitation, exclusion, condition, deductible, or valuation reduction requires a written explanation identifying the relied-on policy language and its application to known facts. The insurer must pay an undisputed covered portion unless barred by policy or law, consider reasonable mitigation, explain valuation and deductible treatment, provide understandable communications, maintain claim records, and provide a reasonable reconsideration process for material new information ([IDOI-2017-10 B.4.6–B.4.18](repo://bulletins/IL/idoi-2017-10-water-backup-disclosure.md#L201-L225)). These controls do not override the contract or import the bulletin’s disclosure figures into every policy.
+- source, entry path, duration, backup classification, or policy-period timing is uncertain;
+- evidence conflicts, the insured's account changes, or a contractor's scope exceeds observed damage;
+- sewage, contamination, microbial growth, unsafe occupancy, structural instability, or specialized contents require qualified handling;
+- coverage ambiguity, a reservation or denial, code-related work, occupancy condition, fraud indicator, or significant dispute requires supervisory, legal, engineering, or specialist review;
+- a responsible third party, failed product, contractor, utility, or other recovery source may exist; preserve the component and recovery rights; or
+- the amount exceeds delegated authority or the claim is catastrophic or affects multiple locations.
 
-At transaction level, the Illinois disclosure must distinguish backup from flood, surface water, seepage, and other water damage; identify sewer, drain, and sump treatment, limits, deductibles, exclusions, and conditions; and remain consistent with the filed policy and endorsement. Preserve the version delivered and any selection or rejection. The bulletin’s stated disclosure amount is not a universal contract limit ([IDOI-2017-10 B.1–B.3](repo://bulletins/IL/idoi-2017-10-water-backup-disclosure.md#L13-L77); [IDOI-2017-10 B.5](repo://bulletins/IL/idoi-2017-10-water-backup-disclosure.md#L231-L249)).
+Before closure, the file should explain the established source and duration, the base-form and endorsement provisions applied, the distinction between source damage, resulting damage, mitigation, microbial work, and excluded conditions, the scope and payment calculation, communications issued, and any referral or recovery action. Reassess the position when new evidence materially changes cause, duration, or scope; do not let an earlier estimate or preliminary coverage statement control a later, better-supported analysis.
 
-## 8. Closure and reopening
+## Related guidance
 
-Do not close merely because visible surfaces are dry, mitigation is complete, or a vendor invoice is paid. Before closure, the file must show the classified source and duration, inspection and evidence limitations, mitigation and scope review, exact policy and endorsement consultation, coverage decision, valuation, limit and deductible treatment, payment or denial, communications, authority approvals, recovery status, retained-evidence disposition, and remaining issues. The manual requires material coverage, payment, recovery, and complaint issues to be resolved before closure and requires reopening when new material information affects the claim ([Manual 1.AT–1.AU](repo://manuals/claims/manual.md#L285-L295); [Manual 3.BH–3.BI](repo://manuals/claims/manual.md#L1065-L1075)).
-
-Preserve claim notes, photographs, estimates, correspondence, recordings, and payment records. Reopen when credible new information may affect source, causation, scope, coverage, damages, payment, or recovery rights ([Water guidance H.6.43–H.6.54](repo://guidelines/claims/water-loss-handling.md#L565-L587); [Manual 12.42–12.45](repo://manuals/claims/manual.md#L4117-L4131)).
-
-## Source map
-
-- [Water Loss Claim Handling Guidance](repo://guidelines/claims/water-loss-handling.md)
-- [Property Claims Handling Manual](repo://manuals/claims/manual.md)
-- [Water Losses 101](repo://training/water-losses-101.md)
-- [HO-3 2024-03](repo://forms/HO/MS/HO-3/2024-03.md)
-- [HO 04 90 Water Backup and Sump Discharge or Overflow 2027-01](repo://forms/HO/MS/HO-04-90/2027-01.md)
-- [DP-3 2026-01](repo://forms/DP/MS/DP-3/2026-01.md)
-- [DP 04 95 Water Backup 2021-05](repo://forms/DP/MS/DP-04-95/2021-05.md)
-- [HO 04 81 Limited Fungi 2018-09](repo://forms/HO/MS/HO-04-81/2018-09.md)
-- [Mold Claim Handling](repo://guidelines/claims/mold-claim-handling.md)
-- [Illinois water-backup disclosure bulletin](repo://bulletins/IL/idoi-2017-10-water-backup-disclosure.md)
+- [Intake, investigation, and mitigation](../manual/intake-investigation-and-mitigation.md)
+- [Fungi and bacteria](../../coverage/perils/fungi-and-bacteria.md)
+- [Water backup](../../coverage/perils/water-backup.md)
+- [Water damage](../../coverage/perils/water-damage.md)

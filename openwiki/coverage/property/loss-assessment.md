@@ -1,195 +1,146 @@
 ---
 type: coverage
-title: Loss Assessment Coverage
-description: Contract-oriented guidance for condominium loss assessments under HO 04 35 and the HO-6 base forms. Separates association responsibility, unit-owner property, covered cause, and the owner's assessment obligation while preserving edition, state-overlay, limit, deductible, and attachment rules.
-tags: [loss assessment, homeowners, HO-6, endorsements, association coverage, policy editions]
+title: Loss Assessment
+description: Explains HO 04 35 loss-assessment coverage for association charges, including covered property loss, liability, master-policy deductibles, limits, deductibles, exclusions, and the 2014-04 versus 2023-02 editions.
+tags: [loss assessment, condominium, association, HO 04 35, master policy, deductible]
 verified:
-  - by: openwiki/0.5.2
-    at: 2026-09-19T07:29:25.602Z
+  - by: openwiki/0.10.0
+    at: 2026-12-18T21:12:23.571Z
 sources:
-  - id: openwiki-source-e727eafd0d05d9605e658315
-    resource: repo://forms/HO/CA/HO-01-04/2021-06.md
-  - id: openwiki-source-822f35c9e6943f4967e8b585
-    resource: repo://forms/HO/CO/HO-01-05/2022-10.md
-  - id: openwiki-source-a8c95d71a2a2351aaf8e360c
-    resource: repo://forms/HO/FL/HO-01-09/2023-07.md
-  - id: openwiki-source-0af9506b894fd5b634b6ea44
-    resource: repo://forms/HO/IL/HO-01-12/2015-02.md
-  - id: openwiki-source-1fa05a0fd929d1f05f011dff
-    resource: repo://forms/HO/LA/HO-01-17/2020-09.md
   - id: openwiki-source-e5342e2c1fb1ab6c2adceea1
     resource: repo://forms/HO/MS/HO-04-35/2014-04.md
   - id: openwiki-source-ca7a750da91cc1e96f01bfb9
     resource: repo://forms/HO/MS/HO-04-35/2023-02.md
-  - id: openwiki-source-7176aead92778c93cb0441d2
-    resource: repo://forms/HO/MS/HO-3/2024-03.md
-  - id: openwiki-source-f3cb52e7b5948c2336ee1642
-    resource: repo://forms/HO/MS/HO-6/2014-04.md
   - id: openwiki-source-9a3362ddf208da1fe1570617
     resource: repo://forms/HO/MS/HO-6/2023-02.md
-  - id: openwiki-source-a18ccaad3bb970c7f28bf589
-    resource: repo://forms/HO/NC/HO-01-32/2018-05.md
-  - id: openwiki-source-ff7de1315ac46ce4dd65d251
-    resource: repo://forms/HO/TX/HO-01-45/2022-01.md
   - id: openwiki-source-77e27410bda4d59c2b779d5e
     resource: repo://manuals/claims/manual.md
-  - id: openwiki-source-a2e29346a4e06351234756af
-    resource: repo://memoranda/HO-6-2023-02.md
-  - id: openwiki-source-2cf1b29512817bd0bdda6254
-    resource: repo://training/condo-master-policy-gap.md
-  - id: openwiki-source-4f6faf651be34a4d6948eebe
-    resource: repo://training/customer-faq-homeowners.md
-  - id: openwiki-source-a6e7a7f52df2ed58605a3898
-    resource: repo://training/guidance-versus-contract.md
-generated: { by: "openwiki/0.5.2", at: "2026-09-19T07:29:25.602Z" }
+generated: { by: "openwiki/0.10.0", at: "2026-12-18T21:12:23.571Z" }
 ---
-# Loss Assessment Coverage
 
-## Scope and governing document
+# Loss Assessment
 
-**HO 04 35 is an attached endorsement, not a standalone policy.** It modifies the policy only while attached. A conflicting endorsement provision controls, while nonconflicting policy terms, conditions, and exclusions continue to apply. The supplied editions are identified as **HO-6** endorsements: 2014-04 is superseded by 2023-02 for policies effective on or after **2023-02-01**, while 2014-04 remains applicable to policies written under it. Apply the form and endorsement actually attached to the policy and in force at the time of loss; do not backdate the later wording. [2014-04 attachment, line, and supersession](repo://forms/HO/MS/HO-04-35/2014-04.md#L1-L9) [2014-04 precedence and unchanged terms](repo://forms/HO/MS/HO-04-35/2014-04.md#L13-L33) [HO-6 2014-04 base assessment provisions](repo://forms/HO/MS/HO-6/2014-04.md#L595-L601) [2023-02 attachment, line, and effective date](repo://forms/HO/MS/HO-04-35/2023-02.md#L1-L7) [2023-02 precedence and unchanged terms](repo://forms/HO/MS/HO-04-35/2023-02.md#L13-L39) [HO-6 2023-02 base assessment provisions](repo://forms/HO/MS/HO-6/2023-02.md#L448-L456)
+Loss-assessment coverage addresses a charge that an association passes to an owner or tenant because of a covered loss or covered association liability. It is not general protection for every association invoice. The claim still turns on the issued form, the policy's covered-cause and liability provisions, the property or legal interest involved, and the part of the charge legally allocated to the insured.
 
-- **HO 04 35 (2014-04):** when attached to the applicable policy, its maximum Loss Assessment Coverage limit is **$10,000**. [2014-04 limit](repo://forms/HO/MS/HO-04-35/2014-04.md#L135-L151)
-- **HO 04 35 (2023-02):** when attached to the applicable policy, its maximum is **$25,000**. The 2023-02 form is effective 2023-02-01, and payments reduce what remains available for later payment. [2023-02 limit](repo://forms/HO/MS/HO-04-35/2023-02.md#L141-L163)
+This page describes the HO 04 35 endorsement. For the surrounding HO-6 policy structure, see [HO-6 coverage](../forms/ho-6.md), [Property coverages A–D](../parts/property-a-d.md), and the [claims manual](../../claims/manual/liability-specialty-and-recovery.md). The association's declaration, bylaws, meeting records, master policy, and assessment notice are evidence used to establish the charge and allocation; they do not expand the insurance contract.
 
-## Four separate questions in a condominium gap
+## Edition and attachment control
 
-An association's assessment is not covered merely because the association issued a notice or because a master policy responded to damage. The condominium declaration, master policy, unit-owner policy, and assessment records may assign different responsibility for the same item. The training material is useful for recognizing that gap: it directs the reviewer to identify who owns the damaged property, who must repair it, which policy insures it, and whether a deductible or assessment creates a separate owner obligation. It is operational guidance, not a coverage grant. [Condominium gap learning objectives](repo://training/condo-master-policy-gap.md#L15-L39) [Condominium document-review guidance](repo://training/condo-master-policy-gap.md#L61-L71) [Condominium quick-reference warning](repo://training/condo-master-policy-gap.md#L755-L761)
+| Edition | Policy timing and status | Key limit and structure |
+| --- | --- | --- |
+| **HO 04 35 2014-04** | The form identifies itself as superseded by the 2023-02 edition for policies effective on or after February 1, 2023. It remains in force for policies written under the earlier edition. | The most payable for covered assessments is **$10,000**. The wording separately describes covered property loss and covered liability claims, and includes a master-policy deductible only when the association's property insurance applies to the covered loss. |
+| **HO 04 35 2023-02** | Current edition in the supplied form set for policies effective on or after February 1, 2023, when attached to the policy. | The most payable for loss assessment is **$25,000**, subject to the endorsement terms. The wording expressly addresses collective property, a master-policy deductible, association property-damage liability, allocation, and the limit for all covered assessments arising from one occurrence. |
 
-Keep these questions separate:
+The applicable edition is the one attached to the issued policy and applicable under its effective terms—not the newest form found in a reference library. The 2023-02 endorsement says it becomes part of the policy only when attached, that conflicting policy wording yields to the endorsement, and that nonconflicting policy provisions continue to apply ([2023-02 preamble](../../../forms/HO/MS/HO-04-35/2023-02.md#L10-L45)). The supersession statement and $10,000 limit appear in the 2014-04 form ([2014-04 attachment and limit](../../../forms/HO/MS/HO-04-35/2014-04.md#L1-L9), [2014-04 limit](../../../forms/HO/MS/HO-04-35/2014-04.md#L137-L149)); the current $25,000 limit appears in the 2023-02 limit section ([2023-02 limit](../../../forms/HO/MS/HO-04-35/2023-02.md#L285-L305)).
 
-1. **Association responsibility:** What do the declaration, governing documents, and master policy make the association own, insure, maintain, or repair? That question does not by itself establish the unit owner's HO-6 coverage. [Condominium responsibility guidance](repo://training/condo-master-policy-gap.md#L117-L139) [HO-6 2023-02 Coverage A boundary](repo://forms/HO/MS/HO-6/2023-02.md#L78-L120)
-2. **Unit-owner property:** Is the damaged item property owned by the association or collectively owned, or is it owned solely by the unit owner? Under 2023-02 HO 04 35, loss to property that is not Collective Property, including property owned solely by the insured, is excluded; the 2014-04 endorsement likewise limits the covered loss to association property and excludes loss to property outside the association's responsibility. [2014-04 covered property and property boundary](repo://forms/HO/MS/HO-04-35/2014-04.md#L43-L55) [2014-04 property exclusion](repo://forms/HO/MS/HO-04-35/2014-04.md#L111-L121) [2023-02 Collective Property and deductible route](repo://forms/HO/MS/HO-04-35/2023-02.md#L83-L105) [2023-02 property exclusion](repo://forms/HO/MS/HO-04-35/2023-02.md#L133-L139)
-3. **Covered cause or liability:** Is there covered direct physical loss to the relevant association or collective property, or a covered association liability event? The assessment label cannot substitute for the cause-of-loss and exclusion analysis. [2014-04 covered loss and liability routes](repo://forms/HO/MS/HO-04-35/2014-04.md#L45-L67) [2023-02 covered loss and liability routes](repo://forms/HO/MS/HO-04-35/2023-02.md#L70-L127) [2023-02 property and cause exclusions](repo://forms/HO/MS/HO-04-35/2023-02.md#L335-L355) [2023-02 remaining exclusions](repo://forms/HO/MS/HO-04-35/2023-02.md#L545-L610)
-4. **Assessment obligation:** Is the charge legally authorized, enforceable against this insured as an owner or tenant, and properly allocated to that insured? A demand, anticipated charge, voluntary contribution, or charge for another member does not satisfy the applicable form's obligation and allocation rules. [2014-04 authority, actual loss, and allocation](repo://forms/HO/MS/HO-04-35/2014-04.md#L55-L67) [2014-04 authority and ownership records](repo://forms/HO/MS/HO-04-35/2014-04.md#L487-L517) [2023-02 legal charge, allocation, and ownership interest](repo://forms/HO/MS/HO-04-35/2023-02.md#L43-L73) [2023-02 written notice and legal-obligation requirements](repo://forms/HO/MS/HO-04-35/2023-02.md#L301-L314) [2023-02 legal-obligation and deductible provisions](repo://forms/HO/MS/HO-04-35/2023-02.md#L468-L476)
+The unendorsed 2023-02 HO-6 form separately lists a $2,000 loss-assessment Additional Coverage and a covered association deductible ([HO-6 Additional Coverages](../../../forms/HO/MS/HO-6/2023-02.md#L364-L465)). Do not add that amount to an HO 04 35 limit without checking the actual policy and attachment. The endorsement modifies the policy and controls conflicting wording; the issued documents determine which provision applies.
+
+## What must be true
+
+A covered assessment generally requires all of these elements:
+
+1. **A charge against the insured.** The assessment must be legally imposed on the insured in the insured's capacity as an owner or tenant, and the insured must have the relevant ownership or tenancy interest. A voluntary contribution, a charge allocated to someone else, or an obligation that is not enforceable against the insured is not enough.
+2. **An authorized association.** The charge must come from an association with authority to assess members under the applicable governing authority. The assessment must be properly imposed and supported by notice and allocation records.
+3. **A covered underlying event.** The charge must arise from direct physical loss to collective or association property caused by a covered cause of loss, or from covered liability for property damage for which the association is legally responsible. The 2023-02 edition defines collective property as property owned collectively or property for which the association is responsible by agreement or governing instrument.
+4. **A covered interest and allocation.** The insurer evaluates only the portion properly allocated to the insured. It does not pay a share allocated to another owner, tenant, mortgagee, or other person, nor a charge for property used or owned solely by the insured where the edition excludes that interest.
+5. **A charge connected to the loss.** The association must have actually imposed the assessment because of the covered loss or liability. A projected loss, ordinary budget item, or fund contribution does not become covered merely because it is called an assessment.
+
+The 2023-02 insuring provisions state these requirements through the definitions of Loss Assessment, Association, Direct Physical Loss, Collective Property, Covered Cause of Loss, and Master Policy, and through the coverage and allocation provisions ([2023-02 coverage provided](../../../forms/HO/MS/HO-04-35/2023-02.md#L65-L155)). The 2014-04 edition similarly requires an authorized association, an actual association loss or liability, a covered cause, and an amount properly chargeable to the insured ([2014-04 coverage provided](../../../forms/HO/MS/HO-04-35/2014-04.md#L35-L67)).
+
+## Covered assessment categories
+
+### Direct loss to common or collective property
+
+The central property case is damage to property owned collectively by association members or maintained for their common use. Under 2023-02, the direct physical loss must be accidental physical loss of or physical damage to tangible property, and the cause must be one for which coverage would apply if the collective property were owned by the insured. The underlying cause remains subject to policy exclusions. The 2014-04 edition uses the equivalent concepts of direct loss, property owned collectively, and a peril insured against.
+
+This is distinct from damage to the insured's unit. Unit improvements, fixtures, and other property may be addressed under the HO-6's own property coverages when the insured owns them or is responsible for them under governing documents; the association-assessment endorsement instead analyzes the association charge and the collectively held or association-responsibility interest. The HO-6 illustrates that distinction by tying Coverage A property to ownership or responsibility under governing documents ([HO-6 Coverage A](../../../forms/HO/MS/HO-6/2023-02.md#L81-L105)).
+
+### A master-policy deductible charged to the insured
+
+The 2023-02 edition expressly covers the insured's share of a deductible applicable to a master policy insuring collective property, but only when:
+
+- the master-policy deductible relates to direct physical loss;
+- the loss is caused by a covered cause of loss; and
+- the association actually charges that deductible to the insured.
+
+A master policy is insurance maintained by or for the association for collective property or for the members' benefit. The fact that the association's master policy has a deductible does not by itself make every unit-owner charge covered. The cause, common-property interest, legal allocation, and the endorsement's deductible and limit still apply ([2023-02 master-policy provisions](../../../forms/HO/MS/HO-04-35/2023-02.md#L70-L110)). The 2014-04 edition also covers an association deductible, but its wording requires the association's property insurance to apply to the covered loss ([2014-04 deductible provision](../../../forms/HO/MS/HO-04-35/2014-04.md#L59-L65)).
+
+### Association property-damage liability
+
+Both editions recognize an assessment arising from association liability, subject to edition-specific wording. The 2014-04 edition covers the insured's share of an assessment resulting from a liability claim against an association when the association is legally liable for bodily injury or property damage and the claim arises from an occurrence to which liability coverage applies. The 2023-02 edition's main coverage provisions describe association liability for property damage, including a judgment, settlement, or expense for property damage for which the association is legally responsible.
+
+That is liability analysis, not a shortcut around the property-loss requirement. A charge based only on a contractual undertaking, indemnity, rule violation, fine, or the insured's own conduct does not become covered merely because the association labels it a liability assessment. Compare the edition-specific provisions before applying the older liability wording to a 2023-02 policy ([2014-04 liability coverage](../../../forms/HO/MS/HO-04-35/2014-04.md#L45-L67), [2023-02 liability coverage](../../../forms/HO/MS/HO-04-35/2023-02.md#L105-L155)).
+
+## How the association and master policy interact
+
+The association is the source of the legal charge; it is not the final authority on the insured's coverage. Review the association's governing authority and assessment records to establish:
+
+- who owns, controls, or maintains the damaged property;
+- what loss or liability occurred and when;
+- whether the association's master policy covers the event and what deductible or unpaid amount remains;
+- how the association calculated and allocated the insured's share; and
+- whether the charge includes unrelated maintenance, upgrades, reserves, legal costs, interest, or other amounts.
+
+The insurer independently determines whether the underlying loss is covered. Under 2023-02, the insurer applies the policy provisions governing the property, cause, and circumstances and is not bound by a determination made by the association or another insurer ([2023-02 coverage determination](../../../forms/HO/MS/HO-04-35/2023-02.md#L330-L350)). The endorsement also reduces payment by amounts recovered or recoverable from another insurer, responsible person, organization, or source, to the extent legally available ([2023-02 other recovery](../../../forms/HO/MS/HO-04-35/2023-02.md#L375-L395)). This prevents the assessment coverage from becoming duplicate recovery for a loss already paid by the master policy or another source.
+
+Payment may be made to the insured, the association, or another legally entitled payee. Payment to the association satisfies the insurer's obligation to the extent paid; it does not automatically release the insured from the uncovered part of the assessment or from the deductible ([2023-02 payment and allocation](../../../forms/HO/MS/HO-04-35/2023-02.md#L140-L155), [2023-02 payment condition](../../../forms/HO/MS/HO-04-35/2023-02.md#L345-L360)).
 
 ```mermaid
 flowchart TD
-    A[Association charges insured] --> B{Valid authority and legal obligation}
-    B -->|No| X[Not covered]
-    B -->|Yes| C{Covered property loss or covered liability}
-    C -->|No| X
-    C -->|Yes| D{Cause and property survive exclusions}
-    D -->|No| X
-    D -->|Yes| E[Separate covered and uncovered amounts]
-    E --> F[Apply applicable deductible]
-    F --> G[Apply edition limit and other insurance]
-    G --> H[Pay covered allocated share]
+    start["Assessment notice received"] --> authority["Association has legal authority and charge is enforceable"]
+    authority -->|"No"| decline["Not covered as loss assessment"]
+    authority -->|"Yes"| event["Covered property loss or covered association liability"]
+    event -->|"No"| decline
+    event -->|"Yes"| cause["Cause and property survive policy exclusions"]
+    cause -->|"No"| decline
+    cause -->|"Yes"| share["Determine insured share and other insurance"]
+    share --> limits["Apply policy limits and recoveries"]
+    limits --> deductible["Apply deductible to covered portion"]
+    deductible --> payment["Pay remaining covered amount up to edition limit"]
 ```
 
-*Caption: This assessment flow separates authority and obligation from property responsibility, covered cause, exclusions, allocation, deductible, limit, and recovery.* [2014-04 coverage and payment rules](repo://forms/HO/MS/HO-04-35/2014-04.md#L35-L101) [2023-02 coverage and payment rules](repo://forms/HO/MS/HO-04-35/2023-02.md#L41-L139)
+*This decision flow summarizes the coverage sequence stated in HO 04 35; it does not replace the issued policy or the facts of a claim.*
 
-The condominium training reinforces the investigation sequence but cannot change the contract. Use it to identify missing facts and request records; use the attached HO 04 35 and base form to decide coverage. [Guidance and contract distinction](repo://training/guidance-versus-contract.md#L15-L23) [Guidance cannot change the contract](repo://training/guidance-versus-contract.md#L73-L103) [Assessment-limit guidance](repo://training/guidance-versus-contract.md#L685-L691)
+## Deductible assessments and payment calculation
 
-## Edition comparison
+The deductible is applied to the **covered** assessment, not to the entire invoice. The practical sequence is:
 
-| Issue | HO 04 35 (2014-04) | HO 04 35 (2023-02) |
-|---|---|---|
-| Assessment trigger | An assessment charged during the policy period may arise from covered direct physical loss to association property or from an association liability claim arising from an occurrence to which liability coverage applies. | A Loss Assessment must arise from a covered cause of loss or covered liability. The property route is Direct Physical Loss to Collective Property; the liability route is Property Damage for which the Association is legally liable and that results from an applicable Occurrence. |
-| Association deductible | Covers the insured's share of an association deductible when it results from a covered loss and the association's property insurance applies. | Expressly covers an assessment for a Deductible under a Master Policy insuring Collective Property when the covered loss causes the deductible and the Association charges it to the insured. |
-| Limit | **$10,000** maximum; payments reduce the remaining amount, and the limit does not increase for multiple insureds, claims, or interests. | **$25,000** maximum; payment reduces the amount available for later payment and the limit does not increase for multiple insureds, claims, assessments, members, or Associations. |
-| Deductible | The applicable policy deductible applies to a covered assessment, once for an assessment arising from the same covered loss or liability claim. | The applicable policy deductible is applied only to the covered Loss Assessment amount, before payment; the endorsement states no numeric deductible. |
-| Allocation and recovery | Pays no more than the insured's covered share and reduces payment for amounts recovered or recoverable elsewhere. | Pays no more than the portion properly allocated to the insured and reduces payment for legally available recovery. |
+1. establish that the assessment is legally imposed and connected to the insured's interest;
+2. separate covered loss or covered liability from maintenance, excluded causes, improvements, operating expenses, and other uncovered components;
+3. apply property, occurrence, assessment, and other-insurance limits and subtract legally available recoveries;
+4. apply the applicable policy deductible to the remaining covered assessment; and
+5. pay only the amount remaining, subject to the applicable HO 04 35 limit and all conditions.
 
-The comparison table is a summary of the exact provisions, not a substitute for the attached endorsement. [2014-04 coverage and payment](repo://forms/HO/MS/HO-04-35/2014-04.md#L35-L101) [2014-04 limit](repo://forms/HO/MS/HO-04-35/2014-04.md#L135-L151) [2014-04 deductible](repo://forms/HO/MS/HO-04-35/2014-04.md#L193-L231) [2023-02 coverage and payment](repo://forms/HO/MS/HO-04-35/2023-02.md#L41-L139) [2023-02 limit](repo://forms/HO/MS/HO-04-35/2023-02.md#L141-L163) [2023-02 deductible](repo://forms/HO/MS/HO-04-35/2023-02.md#L408-L457)
+Under 2023-02, the insured bears the deductible; the insurer determines the covered amount first, applies exclusions and limitations before the deductible, and pays only the amount remaining. An excluded or over-limit amount does not satisfy or reduce the deductible ([2023-02 deductible](../../../forms/HO/MS/HO-04-35/2023-02.md#L405-L440)). The current wording also requires the insured to establish the legally imposed amount and covered cause; a voluntary payment does not create a covered assessment ([2023-02 deductible conditions](../../../forms/HO/MS/HO-04-35/2023-02.md#L460-L480)).
 
-## What each HO 04 35 edition covers
+The 2014-04 edition likewise applies the deductible only to the covered portion and requires the insured to provide information permitting that allocation. It says the deductible is not applied to an assessment that does not result from covered loss ([2014-04 deductible](../../../forms/HO/MS/HO-04-35/2014-04.md#L181-L199)). Do not combine unrelated assessments to avoid the applicable deductible, and do not treat the association's act of paying or collecting the charge as changing the insured's deductible obligation.
 
-### 2014-04
+## Exclusions and common noncovered charges
 
-The 2014-04 endorsement covers the insured's allocated share of an assessment imposed by an authorized association. It has two routes: covered direct physical loss to property owned, controlled, or maintained by the association, and an association liability claim arising from an occurrence during the policy period. It also covers an association deductible when the deductible results from a covered loss and the association's property insurance applies. The association's loss may be covered even if the association has no insurance, but the underlying cause must still be covered. [2014-04 W.1-W.16](repo://forms/HO/MS/HO-04-35/2014-04.md#L35-L67)
+The form's exclusions are extensive. The most important categories are:
 
-The assessment must be based on an actual loss, expense, obligation, or liability; it cannot be projected or speculative. The association must have authority to impose it, determine the amount chargeable to the insured, and allocate the insured's share. Mixed covered and uncovered charges are separated, and payment is limited to the covered portion and the insured's share. [2014-04 authority and actual-loss requirements](repo://forms/HO/MS/HO-04-35/2014-04.md#L55-L67) [2014-04 allocation and recovery](repo://forms/HO/MS/HO-04-35/2014-04.md#L87-L101)
+- **Ordinary association expenses:** routine maintenance, upkeep, deferred maintenance, ordinary repairs or replacement, operating expenses, administrative costs, reserve or contingency funding, and assessments that would have been made without a covered physical loss.
+- **Improvements and betterments:** upgrades, modernization, expansion, increased value, or work that repairs more than the covered physical damage. A code or ordinance charge is not covered merely because the assessment follows a covered event; check any separate policy provision for covered ordinance-or-law costs.
+- **Excluded or nonphysical loss causes:** flood or surface water, earth movement, sewer or sump backup, water below the surface, freezing or pressure, power or utility interruption, defective design or construction, settling, deterioration, corrosion, fungi or microbial matter, infestation, pollutants, and other causes excluded by the policy.
+- **Charges that are not covered loss:** fines, penalties, sanctions, late or interest charges, collection or administrative expenses, diminution in value, loss of market or investment value, lost income, and economic or contractual loss without covered physical damage or covered liability.
+- **Conduct and legal exclusions:** intentional, fraudulent, dishonest, criminal, or malicious acts; violation of law or association rules; voluntary contributions; contractual or warranty obligations; and amounts not legally chargeable to the insured.
+- **Timing and property-interest limits:** loss before the insured's ownership or tenancy interest, assessments imposed before the covered loss, charges after the interest ends unless tied to a covered loss during the interest, property not collectively owned or under association responsibility, and property used exclusively by the insured where the applicable edition excludes it.
 
-### 2023-02
+The 2023-02 edition expressly preserves the policy's other exclusions and then lists these assessment-specific exclusions ([2023-02 preamble](../../../forms/HO/MS/HO-04-35/2023-02.md#L20-L35), [2023-02 exclusions](../../../forms/HO/MS/HO-04-35/2023-02.md#L175-L235), [2023-02 remaining exclusions](../../../forms/HO/MS/HO-04-35/2023-02.md#L550-L690)). The 2014-04 edition has materially similar exclusions, including maintenance, defective work, association insolvency or noncollection, and elected uninsured or underinsured amounts ([2014-04 exclusions](../../../forms/HO/MS/HO-04-35/2014-04.md#L91-L129)).
 
-The 2023-02 endorsement covers a Loss Assessment legally charged to an owner or tenant. Its property route requires accidental Direct Physical Loss to Collective Property caused by a Covered Cause of Loss. It expressly covers an assessment for a Deductible under an Association Master Policy when that deductible is charged to the insured. Its liability route covers the insured's share of an assessment for Property Damage for which the Association is legally liable, including an assessment arising from a judgment, settlement, or expense, when the damage results from an applicable Occurrence. [2023-02 W.1-W.14](repo://forms/HO/MS/HO-04-35/2023-02.md#L70-L139)
+## Claim handling checklist
 
-The form pays only the amount properly allocated to the insured and requires a lawful, enforceable assessment. An anticipated or speculative charge is not enough: the assessment must be imposed against the insured, and the insured must provide written notice as soon as practicable and, unless otherwise agreed, before payment. Mixed charges must be separately identified so the covered property-loss portion can be determined. [2023-02 legal obligation and allocation](repo://forms/HO/MS/HO-04-35/2023-02.md#L71-L77) [2023-02 limit and allocation provisions](repo://forms/HO/MS/HO-04-35/2023-02.md#L141-L177) [2023-02 written-notice and supporting-record provisions](repo://forms/HO/MS/HO-04-35/2023-02.md#L301-L314) [2023-02 legal-obligation and deductible provisions](repo://forms/HO/MS/HO-04-35/2023-02.md#L468-L476)
+When an assessment is reported, obtain and document:
 
-## Condominium master-policy gaps
+- the issued policy, declarations, HO 04 35 attachment, edition, and effective dates;
+- the written assessment, demand, invoice, or legal paper;
+- the association's authority and governing documents supporting the charge;
+- the master policy, deductible application, claim determination, payments, and any remaining unpaid covered loss;
+- records identifying the damaged property, cause, date, repair scope, and whether the property is collective/common or solely assigned to a unit;
+- the allocation method and the amount legally charged to this insured;
+- any other insurance, recovery, settlement, or contribution; and
+- the insured's ownership or tenancy interest and compliance with notice, cooperation, preservation, consent, and proof requirements.
 
-A master policy can respond to association or collective property while leaving a unit owner with a separate financial obligation. The training identifies the practical gap: the damaged property, repair responsibility, unit improvements, personal property, master-policy deductible, and owner assessment are related but not interchangeable questions. Review the declaration, bylaws, master policy, unit-owner policy, and written assessment together; do not infer a result from the word “master” or from the location of the damage. [Condominium gap concepts](repo://training/condo-master-policy-gap.md#L61-L95) [Condominium deductible and assessment concepts](repo://training/condo-master-policy-gap.md#L141-L179) [Condominium quick reference](repo://training/condo-master-policy-gap.md#L755-L761)
+The insured must give prompt notice, send the assessment and supporting records, preserve evidence, cooperate with the investigation, and avoid voluntarily paying, settling, assuming an obligation, or impairing recovery rights without consent when the action could affect the claim. The 2023-02 form expressly requires records of the assessment, governing instruments, repair proposals, and evidence of cause and amount, and permits inspection and examination under oath ([2023-02 duties](../../../forms/HO/MS/HO-04-35/2023-02.md#L215-L275)). The claims manual likewise instructs claim staff to confirm the applicable loss-assessment limit and document the assessment's basis, purpose, damaged property interest, and supporting facts ([claims handling guidance](../../../manuals/claims/manual.md#L4871-L4875)).
 
-For a 2023-02 HO 04 35 review, a master-policy deductible is potentially within the endorsement only when it is charged to the insured by the Association and the underlying Direct Physical Loss to Collective Property was caused by a Covered Cause of Loss. The endorsement does not cover a deductible for property outside Collective Property, an excluded cause, or a charge that is not legally imposed on the insured. [2023-02 Master Policy deductible route](repo://forms/HO/MS/HO-04-35/2023-02.md#L83-L105) [2023-02 property and deductible exclusions](repo://forms/HO/MS/HO-04-35/2023-02.md#L133-L153) [2023-02 written notice and legal-obligation requirements](repo://forms/HO/MS/HO-04-35/2023-02.md#L301-L314) [2023-02 legal-obligation and deductible provisions](repo://forms/HO/MS/HO-04-35/2023-02.md#L468-L476)
-
-For 2014-04, the association deductible route is narrower in wording: the deductible must result from a covered loss and the association's property insurance must apply. The endorsement also excludes an assessment attributable to an association's deductible or retained amount when the loss is not covered. [2014-04 association deductible grant](repo://forms/HO/MS/HO-04-35/2014-04.md#L61-L67) [2014-04 deductible and excluded-loss provisions](repo://forms/HO/MS/HO-04-35/2014-04.md#L193-L231) [2014-04 deductible exclusion](repo://forms/HO/MS/HO-04-35/2014-04.md#L235-L251)
-
-Do not collapse the master-policy damage and the owner's assessment into one claim. Establish: (a) what the association owns or is responsible to insure; (b) what property is solely the unit owner's; (c) what cause or liability route is covered; and (d) what amount the governing documents legally allocate to this insured. The training's purpose is to expose those missing questions, while the HO 04 35 wording controls the result. [Condominium investigation objectives](repo://training/condo-master-policy-gap.md#L15-L39) [Condominium assessment review](repo://training/condo-master-policy-gap.md#L914-L924) [2014-04 records and allocation](repo://forms/HO/MS/HO-04-35/2014-04.md#L487-L517) [2023-02 records and allocation](repo://forms/HO/MS/HO-04-35/2023-02.md#L367-L419)
-
-## Triggers, timing, proof, and payment controls
-
-For both editions, the contract trigger is the assessment in addition to the underlying covered loss or liability—not merely visible damage or an association's internal decision to repair. The association must have authority, the charge must be enforceable against the insured, the insured's ownership or tenancy interest must support the charge, and the covered portion must be allocated to that insured. [2014-04 coverage and special requirements](repo://forms/HO/MS/HO-04-35/2014-04.md#L35-L67) [2014-04 special requirements](repo://forms/HO/MS/HO-04-35/2014-04.md#L487-L517) [2023-02 coverage and special requirements](repo://forms/HO/MS/HO-04-35/2023-02.md#L41-L77) [2023-02 conditions](repo://forms/HO/MS/HO-04-35/2023-02.md#L367-L419)
-
-Both editions require prompt notice and supporting records. The 2014-04 form calls for evidence of the assessment's authority, basis, amount, allocation, ownership interest, damaged property, and the association's written explanation. The 2023-02 form requires notices, demands, assessment statements, governing instruments, repair proposals, records establishing the legal basis and allocation, and evidence of the covered loss or liability. It also requires notice when the assessment is revised, withdrawn, reduced, increased, or reallocated. [2014-04 notice and proof](repo://forms/HO/MS/HO-04-35/2014-04.md#L71-L81) [2014-04 records and special requirements](repo://forms/HO/MS/HO-04-35/2014-04.md#L487-L517) [2023-02 notice and proof](repo://forms/HO/MS/HO-04-35/2023-02.md#L215-L245) [2023-02 written notice and supporting records](repo://forms/HO/MS/HO-04-35/2023-02.md#L301-L314) [2023-02 conditions and revisions](repo://forms/HO/MS/HO-04-35/2023-02.md#L791-L876)
-
-The insured must protect property from further damage when relevant, cooperate with investigation and settlement, preserve physical and documentary evidence, protect recovery rights, and avoid voluntary payment, assumption of obligation, or expense without the consent required by the applicable edition. These are contract duties; meeting them does not establish that the assessment is covered. [2014-04 conditions](repo://forms/HO/MS/HO-04-35/2014-04.md#L355-L399) [2023-02 conditions](repo://forms/HO/MS/HO-04-35/2023-02.md#L367-L419)
-
-## Deductible, limit, allocation, and recovery calculation
-
-Neither HO 04 35 edition states a numeric deductible. Under 2014-04, the applicable policy deductible applies to the covered assessment, is borne by the insured, and applies once to an assessment arising from the same covered loss or liability claim. Under 2023-02, the deductible is applied after identifying the covered amount but before payment, only to the covered Loss Assessment; it is not applied to uncovered charges and is applied to a revised assessment when the charge changes. [2014-04 deductible](repo://forms/HO/MS/HO-04-35/2014-04.md#L193-L231) [2023-02 deductible](repo://forms/HO/MS/HO-04-35/2023-02.md#L408-L457)
-
-A practical calculation is: **covered assessment allocated to the insured − applicable policy deductible = payable amount, limited by the edition's remaining Loss Assessment Coverage limit and reduced by legally available recovery**. Do not deduct from an excluded or otherwise nonpayable charge. Do not treat the association's master-policy deductible as automatically equal to the unit owner's HO 04 35 deductible: under 2023-02, the master-policy deductible can be the assessed loss component, while the applicable policy deductible is applied separately to the covered assessment. [2023-02 master-policy deductible](repo://forms/HO/MS/HO-04-35/2023-02.md#L57-L61) [2023-02 deductible](repo://forms/HO/MS/HO-04-35/2023-02.md#L408-L457)
-
-Payment may be made to the Association, the insured, or another legally entitled person, but payment is limited to the covered allocated share and does not create a duty to pay later or duplicate assessments. The forms reduce payment for available recovery and preserve recovery or subrogation rights. [2014-04 payment and recovery](repo://forms/HO/MS/HO-04-35/2014-04.md#L87-L101) [2014-04 limit and recovery](repo://forms/HO/MS/HO-04-35/2014-04.md#L135-L189) [2023-02 payment and recovery](repo://forms/HO/MS/HO-04-35/2023-02.md#L121-L139) [2023-02 limit and recovery](repo://forms/HO/MS/HO-04-35/2023-02.md#L141-L201)
-
-## Exclusions and preserved base-form boundaries
-
-Both editions exclude assessments for ordinary maintenance, improvement or betterment, wear or deterioration, defective design or workmanship, intentional or criminal conduct, fines or penalties, contractual-only obligations, and losses or charges outside the endorsement's covered property and cause-of-loss boundaries. The 2014-04 edition expressly retains exclusions for flood and surface water, earth movement, ordinance or law, pollutants, fungi and microbial matter, repeated seepage, sewer or drain backup, association insurance failure, reserves, and operating or administrative shortfalls. [2014-04 coverage exclusions](repo://forms/HO/MS/HO-04-35/2014-04.md#L103-L121) [2014-04 remaining exclusions](repo://forms/HO/MS/HO-04-35/2014-04.md#L235-L353)
-
-The 2023-02 edition expressly excludes flood and surface water, earth movement, sewer or sump backup, below-ground water, freezing-related loss, utility failure, defective construction or maintenance, settling and structural movement, pollutants, microbial matter, animals, war, nuclear hazard, governmental action, collapse except as otherwise covered, ordinance or law, business and commercial use, land loss, repeated leakage, reserves, operating expenses, upgrades, association insurance failure, contractual obligations, governance disputes, fines, interest, and other listed causes. [2023-02 initial exclusions](repo://forms/HO/MS/HO-04-35/2023-02.md#L133-L180) [2023-02 remaining exclusions](repo://forms/HO/MS/HO-04-35/2023-02.md#L545-L707) [2023-02 further exclusions](repo://forms/HO/MS/HO-04-35/2023-02.md#L731-L789)
-
-**HO 04 35 (2014-04) and HO 04 35 (2023-02) preserve** applicable policy exclusions and unchanged policy provisions unless the endorsement expressly changes them. Read the acting endorsement with the corresponding HO-6 assessment provisions rather than importing a rule from another edition. [2014-04 preserved provisions](repo://forms/HO/MS/HO-04-35/2014-04.md#L13-L33) [HO-6 2014-04 assessment provisions](repo://forms/HO/MS/HO-6/2014-04.md#L595-L601) [2023-02 preserved provisions](repo://forms/HO/MS/HO-04-35/2023-02.md#L13-L39) [HO-6 2023-02 assessment provisions](repo://forms/HO/MS/HO-6/2023-02.md#L448-L456)
-
-## HO-6 base-form interaction
-
-### HO-6 2014-04
-
-The HO-6 2014-04 base form's **Section I Additional Coverages** provides **$1,000** for a loss assessment arising from covered loss to property owned collectively by association members. It requires the assessment to result from a covered loss, excludes maintenance, construction, or improvement assessments, and separately provides up to $500 of approved defense costs for a covered assessment claim. [HO-6 2014-04 Section I assessment](repo://forms/HO/MS/HO-6/2014-04.md#L595-L601)
-
-The same base form also contains a **separate Section II assessment coverage** for an assessment arising from a covered claim or covered direct physical loss, including an assessment arising from covered bodily injury or property damage for which the insured would be legally liable without the association. That Section II wording excludes an association deductible or retained amount and other uncovered loss. Do not treat the $1,000 Section I limit as the entire 2014-04 base-policy assessment treatment. [HO-6 2014-04 Section II assessment](repo://forms/HO/MS/HO-6/2014-04.md#L1463-L1487)
-
-**HO 04 35 (2014-04) modifies** the base assessment treatment and, when attached, its controlling provisions replace the base **$1,000** Section I limit with the endorsement's **$10,000** limit for the covered scope stated in the endorsement. Do not use the base $1,000 amount without first checking whether the endorsement is attached and which coverage part applies. [2014-04 endorsement precedence](repo://forms/HO/MS/HO-04-35/2014-04.md#L13-L33) [2014-04 endorsement coverage and limit](repo://forms/HO/MS/HO-04-35/2014-04.md#L35-L69) [HO-6 2014-04 Section I assessment](repo://forms/HO/MS/HO-6/2014-04.md#L595-L601) [HO-6 2014-04 Section II assessment](repo://forms/HO/MS/HO-6/2014-04.md#L1463-L1487)
-
-### HO-6 2023-02
-
-The HO-6 2023-02 base form's **Section I Additional Coverages** provides **$2,000** for an assessment arising from covered loss to property owned collectively by unit owners and separately covers an association deductible assessed for covered damage when allocated under the governing documents. Its **Section II** separately addresses a loss assessment arising from covered property damage for which an insured is liable, but applies its own exclusions and conditions. The base provisions require prompt notice and supporting records and exclude maintenance, excluded causes, conduct-based charges, fines, and interest. [HO-6 2023-02 E.44-E.46](repo://forms/HO/MS/HO-6/2023-02.md#L448-L456) [HO-6 2023-02 Section II assessment](repo://forms/HO/MS/HO-6/2023-02.md#L1268-L1294)
-
-**HO 04 35 (2023-02) modifies** the base assessment scope and replaces the base **$2,000** Section I limit with **$25,000** for the endorsement's covered Collective Property, master-policy-deductible, and association-liability routes when attached. The endorsement preserves other HO-6 terms and exclusions unless they conflict; the base Section I and Section II assessment provisions remain the comparison points for that modification. [2023-02 endorsement precedence](repo://forms/HO/MS/HO-04-35/2023-02.md#L13-L39) [2023-02 endorsement coverage](repo://forms/HO/MS/HO-04-35/2023-02.md#L66-L139) [2023-02 endorsement limit](repo://forms/HO/MS/HO-04-35/2023-02.md#L283-L304) [HO-6 2023-02 Section I assessment provisions](repo://forms/HO/MS/HO-6/2023-02.md#L448-L456) [HO-6 2023-02 Section II assessment provisions](repo://forms/HO/MS/HO-6/2023-02.md#L1268-L1294)
-
-**HO 04 35 (2023-02) is the acting endorsement;** the HO-6 2023-02 filing memorandum is explanatory context, not contract wording. The memorandum explains the revised base loss-assessment limit as $2,000 and describes clarification of assessment conditions, but the operative HO-6 provisions and attached endorsement determine coverage, attachment, and payment. Do not use the memorandum to create coverage or to replace the form text. [HO 04 35 attachment and precedence](repo://forms/HO/MS/HO-04-35/2023-02.md#L14-L35) [HO-6 2023-02 memorandum summary](repo://memoranda/HO-6-2023-02.md#L13-L75) [HO-6 2023-02 memorandum assessment rationale](repo://memoranda/HO-6-2023-02.md#L145-L165) [HO-6 2023-02 operative assessment provisions](repo://forms/HO/MS/HO-6/2023-02.md#L448-L456)
-
-HO 04 35 assessment coverage is not ordinary Section II Coverage E. Coverage E pays an insured's covered damages for bodily injury or property damage caused by an occurrence and provides a defense for a covered suit; HO 04 35 pays an association assessment charged to the insured. The endorsement may defend an action brought against the insured concerning an assessment, but it does not create a duty to defend the Association itself. [HO-6 2014-04 Coverage E](repo://forms/HO/MS/HO-6/2014-04.md#L1189-L1199) [HO-6 2023-02 Coverage E](repo://forms/HO/MS/HO-6/2023-02.md#L1016-L1028) [HO 04 35 2023-02 assessment defense boundary](repo://forms/HO/MS/HO-04-35/2023-02.md#L367-L380)
-
-## HO-3 comparison and state overlays
-
-The supplied HO-3 2024-03 base form is a comparison only; the supplied HO 04 35 metadata identifies that endorsement as HO-6. The HO-3 base form provides **$2,000** for an assessment arising from direct physical loss to collectively owned corporation or association property caused by a covered cause of loss. The applicable Section I deductible applies to covered loss unless modified by an endorsement. Its separate ordinary Coverage E grant pays legally owed bodily-injury or property-damage damages and provides a defense for a covered claim or suit; that liability grant is not itself the Section I assessment grant. [HO-3 assessment provision](repo://forms/HO/MS/HO-3/2024-03.md#L433-L441) [HO-3 deductible conditions](repo://forms/HO/MS/HO-3/2024-03.md#L769-L779) [HO-3 Coverage E](repo://forms/HO/MS/HO-3/2024-03.md#L933-L939) [HO 04 35 HO-6 line metadata](repo://forms/HO/MS/HO-04-35/2023-02.md#L1-L7)
-
-State amendatory forms in the supplied corpus are separate **HO-3** documents, not HO-6 versions of HO 04 35. They may change assessment terminology, a state-specific limit field, or documentation requirements, but the label alone does not supply an HO 04 35 dollar limit. Apply a state form only as its text modifies the assembled policy, and verify any conflict with the attached endorsement and applicable law. [Policy-assembly authority model](repo://openwiki/policy-assembly/editions-and-state-attachments.md#L36-L47) [Policy-assembly selection procedure](repo://openwiki/policy-assembly/editions-and-state-attachments.md#L75-L81)
-
-Examples of the state-specific wording are:
-
-- **Florida HO 01 09 (2023-07):** the “loss assessment additional coverage limit” applies as stated in the policy and does not itself alter loss-assessment conditions. [Florida form identity and line](repo://forms/HO/FL/HO-01-09/2023-07.md#L1-L9) [Florida assessment provision](repo://forms/HO/FL/HO-01-09/2023-07.md#L695-L703)
-- **California HO 01 04 (2021-06):** the “special assessment limit” applies to covered assessments the insured is legally obligated to pay and requires assessment documents. [California form identity and line](repo://forms/HO/CA/HO-01-04/2021-06.md#L1-L9) [California assessment provision](repo://forms/HO/CA/HO-01-04/2021-06.md#L749-L757)
-- **Texas HO 01 45 (2022-01):** the “special assessment limit” is limited to a covered assessment arising from a covered loss and requires supporting information. [Texas form identity and line](repo://forms/HO/TX/HO-01-45/2022-01.md#L1-L9) [Texas assessment provision](repo://forms/HO/TX/HO-01-45/2022-01.md#L719-L727)
-- **Illinois HO 01 12 (2015-02):** the “special assessment limit” applies only to a covered assessment imposed on an insured and requires supporting records. [Illinois form identity and line](repo://forms/HO/IL/HO-01-12/2015-02.md#L1-L9) [Illinois assessment provision](repo://forms/HO/IL/HO-01-12/2015-02.md#L675-L687)
-- **Louisiana HO 01 17 (2020-09):** the “association assessment limit” applies when the assessment results from a covered cause of loss and requires documentation. [Louisiana form identity and line](repo://forms/HO/LA/HO-01-17/2020-09.md#L1-L9) [Louisiana assessment provision](repo://forms/HO/LA/HO-01-17/2020-09.md#L733-L745)
-- **North Carolina HO 01 32 (2018-05):** the “special assessment limit” applies to covered assessments imposed on an insured and requires records showing the assessment and obligation to pay. [North Carolina form identity and line](repo://forms/HO/NC/HO-01-32/2018-05.md#L1-L9) [North Carolina assessment provision](repo://forms/HO/NC/HO-01-32/2018-05.md#L733-L745)
-- **Colorado HO 01 05 (2022-10):** the “association assessment limit” applies to a covered assessment imposed by an association and requires documents supporting the assessment and responsibility. [Colorado form identity and line](repo://forms/HO/CO/HO-01-05/2022-10.md#L1-L9) [Colorado assessment provision](repo://forms/HO/CO/HO-01-05/2022-10.md#L771-L783)
-
-## Claims workflow boundary
-
-The Property Claims Handling Manual is an internal handling control: it directs investigation and authority activity but does not alter coverage or create an obligation. It requires the reviewer to apply policy terms to verified facts, keep coverage analysis separate from damage evaluation, and treat investigation as nonacceptance of coverage. [Claims manual purpose and authority](repo://manuals/claims/manual.md#L13-L19) [Claims manual policy review and coverage boundary](repo://manuals/claims/manual.md#L45-L73)
-
-For an association demand, the manual's entrypoint is the demand itself, not an assumption that the master policy or assessment label answers coverage. Before discussing payment, confirm the stated basis and purpose of the assessment and the damaged property interest; then confirm the loss-assessment additional-coverage limit and any acting endorsement amount. Document the demand, evidence connecting or disconnecting it from the reported loss, and the coverage position. These handling controls organize the file but do not replace the attached HO 04 35, HO-6 base form, declarations, or applicable state wording. [Assessment review and documentation](repo://manuals/claims/manual.md#L4865-L4869) [Limit and endorsement confirmation](repo://manuals/claims/manual.md#L4871-L4881) [HO 04 35 attachment and precedence](repo://forms/HO/MS/HO-04-35/2023-02.md#L14-L35)
-
-## Claim-handling checklist
-
-1. **Assemble the contract:** identify the HO-6 edition, state, declarations, attached HO 04 35 edition, and any state amendatory form. Confirm attachment before applying endorsement wording. [2014-04 attachment](repo://forms/HO/MS/HO-04-35/2014-04.md#L13-L33) [2023-02 attachment](repo://forms/HO/MS/HO-04-35/2023-02.md#L13-L39)
-2. **Establish association responsibility:** obtain the declaration, bylaws or governing instruments, master policy, association explanation, repair scope, and any master-policy deductible notice. Identify the property the association owns, collectively owns, insures, or must repair. [2014-04 association property and authority](repo://forms/HO/MS/HO-04-35/2014-04.md#L39-L57) [2023-02 Collective Property and Association](repo://forms/HO/MS/HO-04-35/2023-02.md#L78-L105)
-3. **Establish unit-owner responsibility:** identify the insured's ownership or tenancy interest, unit-owned property, improvements, and the amount legally allocated to this insured. Keep the association's repair obligation separate from the owner's assessment obligation. [2014-04 insured interest and allocation](repo://forms/HO/MS/HO-04-35/2014-04.md#L39-L55) [2023-02 owner or tenant interest and allocation](repo://forms/HO/MS/HO-04-35/2023-02.md#L43-L73)
-4. **Establish the covered route:** document the event, policy period, direct physical loss or liability, affected property, covered cause or occurrence, and every implicated exclusion. Separate covered loss, maintenance, betterment, reserves, operating expenses, fines, interest, and other nonpayable charges. [2014-04 triggers and exclusions](repo://forms/HO/MS/HO-04-35/2014-04.md#L45-L67) [2023-02 triggers and exclusions](repo://forms/HO/MS/HO-04-35/2023-02.md#L49-L107)
-5. **Calculate:** determine the covered allocated share, apply the applicable policy deductible under the governing HO 04 35 edition, then apply the remaining edition limit and legally available recovery. Do not import a training number or another edition's limit. [2014-04 limit and deductible](repo://forms/HO/MS/HO-04-35/2014-04.md#L135-L151) [2014-04 deductible](repo://forms/HO/MS/HO-04-35/2014-04.md#L193-L231) [2023-02 limit and deductible](repo://forms/HO/MS/HO-04-35/2023-02.md#L141-L163) [2023-02 deductible](repo://forms/HO/MS/HO-04-35/2023-02.md#L408-L457)
-6. **Preserve and communicate:** report promptly, provide assessment and allocation records, preserve damaged property and recovery rights, cooperate with inspection and investigation, and avoid unauthorized voluntary payment, assumption, or settlement. [2014-04 duties and records](repo://forms/HO/MS/HO-04-35/2014-04.md#L355-L399) [2023-02 duties and records](repo://forms/HO/MS/HO-04-35/2023-02.md#L367-L419)
-
-The customer FAQ's operational warning is consistent with this workflow: an association assessment is not automatically covered, and the reason for the assessment and property or loss involved must be identified before discussing payment. [Customer FAQ on association assessments](repo://training/customer-faq-homeowners.md#L729-L735)
+Do not promise payment based only on an association demand or a master-policy deductible. Confirm the form edition, attachment, covered underlying event, legal allocation, exclusions, other insurance, deductible, and remaining limit before communicating a payment position.

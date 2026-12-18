@@ -1,152 +1,110 @@
 ---
 type: coverage
-title: Fungi and Bacteria
-description: Explains how the HO-3 and HO-4 base forms, the HO 04 81, HO 04 27, and DP 04 95 endorsements, North Carolina disclosure rules, and claims-handling guidance treat fungi, wet rot, dry rot, bacteria, and microbial remediation.
-tags: [property-coverage, fungi, mold, rot, bacteria, remediation, North-Carolina]
+title: Fungi, Wet or Dry Rot, and Bacteria
+description: Explains the base-form exclusion for microbial loss, the limited coverage expressly restored by HO 04 81, its causation, remediation, aggregate limit, conditions, and exclusions, and North Carolina’s disclosure overlay.
+tags: [fungi, mold, wet rot, dry rot, bacteria, remediation, homeowners insurance, North Carolina]
+verified:
+  - by: openwiki/0.10.0
+    at: 2026-12-18T21:12:23.571Z
 sources:
   - id: openwiki-source-f746f2b2238c7adabef58c79
     resource: repo://bulletins/NC/ncdoi-2018-03-fungi-disclosure.md
-  - id: openwiki-source-0ac4f0d1fc1220eee9804cfe
-    resource: repo://forms/DP/MS/DP-04-95/2021-05.md
-  - id: openwiki-source-af35759075f03e69c4b0c838
-    resource: repo://forms/HO/MS/HO-04-27/2016-05.md
   - id: openwiki-source-0de2907066d0f023c5c2e68b
     resource: repo://forms/HO/MS/HO-04-81/2018-09.md
   - id: openwiki-source-7176aead92778c93cb0441d2
     resource: repo://forms/HO/MS/HO-3/2024-03.md
-  - id: openwiki-source-ea6397bf6ad5bac1c652ab3a
-    resource: repo://forms/HO/MS/HO-4/2021-10.md
-  - id: openwiki-source-826017f9c17ff1c446a5e4f6
-    resource: repo://guidelines/claims/mold-claim-handling.md
+  - id: openwiki-source-25d651d4a45fc0fd8ab047e2
+    resource: repo://forms/HO/MS/HO-5/2022-06.md
+  - id: openwiki-source-9a3362ddf208da1fe1570617
+    resource: repo://forms/HO/MS/HO-6/2023-02.md
   - id: openwiki-source-77e27410bda4d59c2b779d5e
     resource: repo://manuals/claims/manual.md
-generated: { by: "openwiki/0.6.1", at: "2026-10-07T07:41:42.292Z" }
-verified:
-  - by: openwiki/0.5.2
-    at: 2026-09-19T07:29:25.602Z
+generated: { by: "openwiki/0.10.0", at: "2026-12-18T21:12:23.571Z" }
 ---
-# Fungi and Bacteria
 
-## Read the policy assembly in order
+# Fungi, Wet or Dry Rot, and Bacteria
 
-A fungi-related claim is a composed contract question, not a generic “mold limit.” Identify the policy form and edition in force on the date of loss, then identify every attached endorsement and applicable state form. Read the declarations, definitions, exclusions, conditions, deductibles, and limits together; an endorsement changes the base form only to the extent its wording does so.
+Fungi-related loss is not a standalone covered peril under the homeowners base forms discussed here. The base forms exclude loss caused by fungi, wet rot, dry rot, and/or bacteria, while allowing the exclusion to operate subject to a limited fungi endorsement. The endorsement must therefore be read with the applicable base form: it restores only the coverage it expressly states and does not make an otherwise excluded water, construction, maintenance, pollution, or preexisting-condition loss payable.
 
-The practical sequence is:
+## Base-form rule
 
-```mermaid
-flowchart TD
-    A["Start with the policy form"] --> B{"Base exclusion applies"}
-    B -->|"no"| C["Apply the other policy terms"]
-    B -->|"yes"| D{"Applicable endorsement attached"}
-    D -->|"no"| E["No write back under that endorsement"]
-    D -->|"yes"| F{"Covered cause caused direct loss first"}
-    F -->|"no"| E
-    F -->|"yes"| G{"Endorsement exclusion applies"}
-    G -->|"yes"| E
-    G -->|"no"| H["Pay only expressly covered costs"]
-    H --> I["Apply deductible and aggregate limit"]
-```
+The base-form exclusion is the starting point for analysis:
 
-*This flow summarizes the HO 04 81 composition rules; it is not a policy, an endorsement, or a state-specific coverage determination.*
+| Form | Base-form treatment |
+| --- | --- |
+| [HO-3, Edition 2024-03](../../../forms/HO/MS/HO-3/2024-03.md) | Excludes loss caused by fungi, wet rot, dry rot, or bacteria, except as provided by a limited fungi endorsement. The form also states that a microbial-remediation limit does not create coverage for loss excluded by the exclusion. |
+| [HO-5, Edition 2022-06](../../../forms/HO/MS/HO-5/2022-06.md) | Excludes loss caused by fungi as defined in the form, except as provided by a limited fungi endorsement; it separately excludes bacteria and says that testing, monitoring, cleanup, removal, containment, treatment, detoxification, neutralization, or assessment costs are not covered unless applicable coverage is provided. The applicable repository source is `forms/HO/MS/HO-5/2022-06.md`. |
+| [HO-6, Edition 2023-02](../../../forms/HO/MS/HO-6/2023-02.md) | Excludes loss caused by fungi, wet rot, dry rot, or bacteria, except as provided by the limited fungi endorsement, and separately applies its fungi-and-bacteria aggregate limitation. |
 
-## HO 04 81 writes back narrowly to the HO-3 exclusion
+The base exclusion and [HO 04 81 Limited Fungi, Wet or Dry Rot, or Bacteria Coverage (Edition 2018-09)](../../../forms/HO/MS/HO-04-81/2018-09.md) must be cited and applied together. A reference to the endorsement alone is not a basis to skip the base exclusion, and a reference to the exclusion alone is incomplete when the endorsement is part of the policy.
 
-**HO 04 81 Limited Fungi, Wet or Dry Rot, or Bacteria Coverage, edition 2018-09 (line HO-3),** is an endorsement. It says, “This ‘endorsement’ modifies the insurance provided by your ‘policy’,” that the policy’s “terms, limitations, exclusions, and conditions” continue unless changed, and, “This endorsement does not expand coverage beyond its express terms” (**W.0**). It therefore must be read with the **HO-3 Homeowners 3 — Special Form, edition 2024-03**, not used as a free-standing mold policy.
+## What HO 04 81 actually covers
 
-The endorsement’s coverage trigger is sequential. It defines fungi to include “fungi, wet or dry rot, or bacteria” and their products or byproducts; requires a covered cause to cause direct physical loss to covered property; requires the fungi to result from that loss; and requires the covered cause to occur first (**W.1 W.1–W.6**). Its operative exception is: “We cover loss caused by fungi only when the requirements of this coverage are met. We do not cover loss caused by fungi that does not result from a covered cause of loss” (**W.1 W.6**).
+HO 04 81 defines “fungi” for the endorsement to mean fungi, wet or dry rot, or bacteria, including forms or substances produced by them. Its coverage is a narrow causal chain:
 
-The HO-3 base form then supplies the exclusion that the endorsement can modify only on its own terms:
+1. A **covered cause of loss** must first cause direct physical loss to covered property.
+2. The fungi, wet or dry rot, or bacteria must result from that direct physical loss.
+3. The resulting microbial direct physical loss is covered only as provided by the endorsement and subject to the policy’s other terms, exclusions, conditions, and limitations.
 
-> **X.28:** “We do not cover loss caused by ‘fungi,’ wet rot, dry rot, or bacteria.”
->
-> **X.29:** “We do not cover loss caused by fungi, wet rot, dry rot, or bacteria, except as provided by a limited fungi endorsement.” The same provision adds: “The ‘microbial remediation limit’ does not create coverage for loss excluded by this provision.”
+The endorsement does not cover microbial loss merely because fungi or bacteria are present, visible, suspected, or discovered after a water event. It expressly excludes fungi loss arising from constant or repeated seepage, leakage, discharge, or overflow of water or steam, including from plumbing, heating, air-conditioning, sprinkler systems, or household appliances. It also excludes fungi loss arising from flood. Preexisting fungi, wet or dry rot, bacteria, deterioration, and decay remain excluded, as do loss from wear, deterioration, neglect, inadequate maintenance, defective work, pollutants, and other listed exclusions.
 
-Those provisions are an exception/write-back relationship, not blanket fungi coverage. The endorsement does not override a separate exclusion unless it expressly changes it, and the form and endorsement must both be attached and applicable.
+### Express coverage restored by the endorsement
 
-### HO 04 81 covered work and remediation boundary
+When the causal requirements are met, the endorsement provides actual coverage for:
 
-When its trigger is satisfied, HO 04 81 covers only expressly described costs: direct physical loss to covered property; reasonable and necessary removal of fungi; building tear-out and replacement needed to access fungi; tear-out and replacement needed to repair covered property damaged by fungi; post-work air or property testing when there is reason to believe fungi remain; and reasonable and necessary remediation related to covered direct physical loss (**W.1 W.10–W.16**).
+- direct physical loss to covered property caused by the covered microbial condition;
+- reasonable and necessary removal of fungi from covered property;
+- tear-out and replacement of building parts needed to access covered fungi;
+- tear-out, repair, replacement, or restoration needed to repair covered microbial damage;
+- reasonable and necessary air or property testing after covered removal, repair, replacement, restoration, or remediation, when there is reason to believe fungi remain; and
+- reasonable and necessary **remediation**, meaning measures to remove, contain, treat, clean, dispose of, or otherwise address fungi, including measures needed to restore covered property after covered fungi damage.
 
-“Remediation” means measures “to remove, contain, treat, clean, dispose of, or otherwise address fungi.” That broad work description is not a grant by itself: remediation is covered only when reasonable and necessary for fungi for which the endorsement provides coverage and related to covered direct physical loss (**W.1 W.15–W.16**).
+These are write-backs only to the extent that the endorsement actually restores coverage for the described work. They do not write back preventive maintenance, routine cleaning, monitoring without covered direct physical loss, testing of people, medical or bodily-injury expenses, replacement of undamaged property merely because contamination is suspected, improvements or upgrades, governmental fines, or work unrelated to covered physical loss. The endorsement also does not restore coverage for property that is not covered property.
 
-The endorsement excludes fungi arising from constant or repeated seepage or leakage, constant or repeated discharge or overflow, or flood (**W.1 W.7–W.9**). It also excludes preexisting fungi, wet or dry rot, bacteria, deterioration, decay, wear, neglect, inadequate maintenance, and defective work (**W.1 W.24–W.29**).
+## Aggregate limit
 
-It further states exact remediation boundaries:
+The endorsement’s limit of liability is **$10,000** for the total of all covered loss involving fungi, wet or dry rot, or bacteria. It is not an additional amount of insurance. The same aggregate applies regardless of the number of claims, insureds, items of property, locations, or contributing causes. It includes covered property damage and related covered expenses, including covered removal, access, repair, replacement, restoration, remediation, and testing.
 
-- no monitoring when no covered direct physical loss has occurred, preventive maintenance, routine cleaning, or periodic inspection (**W.1 W.22**);
-- no testing, investigation, removal, treatment, cleanup, or disposal expense except as provided and necessary because of covered direct physical loss (**W.1 W.23**);
-- no replacement of undamaged property solely because fungi are present or suspected, and no improvement, upgrade, redesign, or alteration beyond reasonable repair, replacement, restoration, or remediation of covered property (**W.1 W.33–W.34**);
-- no work on property that is not covered property (**W.1 W.41**); and
-- no loss otherwise excluded by the policy and no cost or expense not expressly covered by the endorsement (**W.4 W.66–W.67**).
+Payments for covered direct physical loss and covered related expenses reduce the remaining aggregate. Payment does not restore previously used capacity, and no new limit arises because the loss is discovered later, continues, affects separate locations, involves both real and personal property, or is presented through separate claims. The underlying loss must still be covered before an expense is payable, and the endorsement’s limit does not convert an excluded cause into a covered cause.
 
-Bodily injury, sickness, disease, health-related testing or treatment, diminished value, stigma, governmental fines, regulatory-compliance costs, and testing people for exposure are also outside this property write-back (**W.1 W.30–W.32**). Separate property repair, health, code, maintenance, and betterment requests before evaluating them under the endorsement.
+## Conditions and claim documentation
 
-### HO 04 81 limit, deductible, and claim duties
+The endorsement imposes conditions in addition to the ordinary policy duties. In particular, an insured must:
 
-For HO 04 81 edition 2018-09, the most payable for “fungi, wet or dry rot, or bacteria” is **$10,000**, and it is the total for all covered loss involving those conditions regardless of the number of claims, insureds, or items of property; it is not additional insurance (**W.2 W.1–W.2**). The same aggregate applies to covered property at separate locations and to personal and real property that otherwise qualifies (**W.2 W.5–W.6**). It includes covered property damage and related covered access, removal, treatment, testing, cleaning, repair, replacement, restoration, and protective costs (**W.2 W.3–W.22**). Payments reduce the remaining amount and do not restore it; the endorsement does not cover loss after exhaustion (**W.1 W.51–W.52**). Apply the applicable policy deductible to covered loss; the deductible does not enlarge the aggregate (**W.2 W.24; W.3 W.1–W.2**).
+- give prompt notice and, under the endorsement’s conditions, report the loss within 30 days, identifying the property, condition, location, and known circumstances;
+- use reasonable means to protect covered property from further damage and take reasonable measures to control continuing moisture or contamination;
+- preserve affected property and evidence for a reasonable inspection, unless disposal is necessary to protect people or property;
+- permit inspection, sampling, testing, and access to affected areas;
+- cooperate with investigation, examination under oath, proof-of-loss requests, and reasonable requests for records;
+- retain and provide photographs, reports, estimates, invoices, receipts, contracts, test results, repair records, and remediation records; and
+- notify the insurer before nonemergency remediation when circumstances reasonably permit, while documenting emergency measures taken to protect property.
 
-The endorsement requires prompt notice and says, “An insured must report the loss within thirty days.” Notice must identify the insured, affected property, location, reported condition, and known circumstances (**W.5 W.1–W.5**). The insured must protect property, make reasonable protective repairs, retain damaged property and evidence when reasonably possible, permit inspection and testing, cooperate, and provide records, photographs, invoices, estimates, reports, samples, and remediation information (**W.5 W.6–W.22; W.5 W.29–W.38**). Compliance preserves the investigation; it does not create coverage or increase the aggregate (**W.5 W.1**).
+The endorsement makes compliance with its conditions a prerequisite to payment to the extent permitted by applicable law. Inspection, investigation, or partial payment does not waive a condition. The claims manual complements these contractual duties by directing the handler to open a fungi exposure review, identify the moisture source and chronology, distinguish direct damage from cleaning/testing/mitigation/preventive work, and avoid deciding that fungi are covered or excluded before completing the cause-of-loss review. See [mold claim handling](../../claims/guidelines/mold-claim-handling.md).
 
-## Other attached endorsements do not create the same write-back
+## Practical coverage sequence
 
-### DP 04 95 comes before the DP-3 water-backup provision
+For a reported mold or microbial condition, apply the provisions in this order:
 
-**DP 04 95 Water Backup — Dwelling Property, edition 2021-05 (line DP-3),** modifies the policy only for water backup and sump overflow. It covers direct physical loss from water backing up through a sewer or drain or overflowing from a sump or related equipment (**W.0; W.1 W.1**). Its exact microbial exclusion is:
+1. Identify and document the condition; do not classify it solely from the insured’s description.
+2. Identify the moisture or other reported source and determine whether it was sudden, repeated, ongoing, a flood, preexisting, or unknown.
+3. Determine whether a covered cause first caused direct physical loss to covered property.
+4. Separate damage caused by that covered cause from subsequent fungi, wet or dry rot, or bacteria damage.
+5. Apply HO 04 81’s express coverage, exclusions, conditions, and $10,000 aggregate to the covered microbial portion and its related expenses.
+6. Allocate invoices between covered direct damage and noncovered investigation, maintenance, prevention, improvement, or unrelated work; then explain any limitation or partial denial in terms of the applicable policy language.
 
-> **W.1 W.16:** “We do not cover loss caused by mold, fungus, wet rot, dry rot, bacteria, or virus. We also do not cover loss consisting of remediation, removal, testing, monitoring, or treatment of those conditions.”
+The presence of mold does not establish coverage or exclusion by itself. This analysis should be coordinated with the policy’s treatment of water damage; see [water damage](water-damage.md) and the related [mold claim-handling guidance](../../claims/guidelines/mold-claim-handling.md).
 
-The endorsement’s **W.2 W.2** says, “The most we will pay for ‘Water Backup and Sump Overflow’ is five thousand dollars.” That is a water-backup limit, not a fungi write-back or fungi limit. Read with **W.1 W.16**, it does not create fungi coverage. The endorsement also leaves unchanged any condition, exclusion, or limitation it does not expressly modify (**W.1 W.35**).
+## North Carolina disclosure overlay
 
-### HO 04 27 comes before the HO-4 base provision
+[North Carolina Bulletin NCDOI-2018-03](../../../bulletins/NC/ncdoi-2018-03-fungi-disclosure.md) is a **state-overlay disclosure requirement**, not a replacement for the policy’s coverage analysis. For an admitted insurer writing property insurance in North Carolina when the policy contains a fungi, wet or dry rot, or bacteria limitation, the bulletin requires a clear, conspicuous, understandable written disclosure that identifies the limitation and its material conditions. The disclosure must remain consistent across policy, endorsement, application, renewal, summary, and claim communications, and must not imply broader coverage.
 
-**HO 04 27 Limited Water Damage Coverage, edition 2016-05 (line HO-4),** covers specified sudden accidental water or steam discharge, overflow, and listed system or appliance events (**W.1 W.1–W.8**). It expressly excludes: “We do not cover loss caused by condensation, humidity, or vapor. We do not cover loss caused by the presence, growth, proliferation, spread, or any activity of fungi, wet rot, dry rot, or bacteria” (**W.1 W.15**).
+The bulletin’s required disclosure statement says: **“The most we will pay is $5,000 (five thousand dollars).”** It also requires notice for applicable new, renewal, amended, or replacement coverage and requires the insurer to retain compliance records. The bulletin expressly says it does not require the insurer to provide fungi coverage and does not alter the coverage contract. Accordingly, the bulletin’s $5,000 statement must be handled as the North Carolina disclosure overlay and reconciled with the applicable filed policy and endorsement; it should not be silently substituted for, or used to expand, the contract’s coverage terms.
 
-Its **W.2 W.11** says, “The most we will pay for loss caused by fungi, wet or dry rot, or bacteria is five thousand dollars,” but immediately limits that amount to covered loss and says, “We do not pay for loss caused by fungi, wet or dry rot, or bacteria when the loss is otherwise excluded.” Its W.1 exclusion controls the scope; the $5,000 wording cannot be read alone as a fungi coverage grant. The endorsement also says coverage is subject to applicable exclusions and does not change provisions except where it says so (**W.0 W.5–W.6; W.0 W.10–W.13**).
+For North Carolina claims, the bulletin additionally requires a reasonable investigation before applying a fungi limitation, consideration of whether a covered cause produced the condition, distinction between fungi damage and other covered damage, and a clear written explanation identifying the policy language and factual basis for a limitation or partial denial. The handler must not deny or limit solely because fungi are alleged or observed.
 
-The **HO-4 Homeowners 4 — Contents Broad Form, edition 2021-10**, contains its own resulting-loss and fungi provisions. P.53 says:
+## Source notes
 
-> “We do not cover loss caused by mold, fungus, wet rot, dry rot, or bacteria. We do cover direct physical loss caused by a covered peril that results from mold, fungus, wet rot, dry rot, or bacteria.”
-
-X.32 separately says:
-
-> “We do not cover loss caused by ‘fungi’, wet rot, dry rot, or bacteria except as provided by a limited fungi endorsement.” This exclusion applies “whether the fungi, wet rot, dry rot, or bacteria are visible or concealed.”
-
-P.53 and X.32 must be read together with any actually attached endorsement and the rest of the policy. Do not import HO 04 81’s $10,000 aggregate, HO 04 27’s water terms, or DP 04 95’s $5,000 water-backup limit into HO-4 without the applicable contract wording.
-
-## Resulting-loss wording is edition-specific
-
-The **HO-3 2024-03** form’s P.19 says, “We do not cover loss caused by smog, rust, corrosion, mold, wet rot, dry rot, decay, deterioration, or contamination. We cover ensuing direct physical loss caused by a peril that is not otherwise excluded.” Its X.28–X.29 fungi provisions are quoted above. The **HO-4 2021-10** form’s P.53 and X.32 are also quoted above. These provisions should not be collapsed into a generalized rule that water, a covered peril, visible mold, or a remediation limit automatically establishes fungi coverage.
-
-## Claims handling is an operational layer, not a coverage grant
-
-<!-- openwiki: broken internal link [/openwiki/claims/guidelines/mold-claim-handling.md] link "/openwiki/claims/guidelines/mold-claim-handling.md" is root-absolute, which no real consumer resolves against the repository root (not a coding agent reading the page, not GitHub's Markdown renderer, not a local viewer); use a path relative to this file instead. Fix the href or restore the target, then delete this comment. -->
-The [Mold Claim Handling Guidance](/openwiki/claims/guidelines/mold-claim-handling.md) is internal operational material, not part of a policy contract. The Property Claims Handling Manual likewise directs internal handling and authority; it does not alter coverage or create obligations. Policy language, attached endorsements, applicable state forms, and applicable law remain the sources of contractual coverage.
-
-The handling workflow should:
-
-1. identify fungi or mold when the report indicates moisture, water intrusion, concealed damage, odor, staining, or growth, and distinguish direct physical loss from fungi-related damage (**guidance H.0.3–H.0.10**);
-2. acknowledge the report, ask when and how the moisture condition developed, advise reasonable protection from further damage, and separate emergency extraction, drying, containment, and debris handling from permanent repair or replacement (**guidance H.6.1–H.6.7**);
-3. collect source, timing, inspection, photographs, invoices, repair, remediation, and estimate evidence; preserve samples and removed materials when relevant; and use qualified experts when source, extent, contamination, or repair method cannot be reliably determined (**guidance H.6.8–H.6.18**);
-4. keep the coverage determination open while cause and policy provisions are evaluated, make targeted information requests, apply the policy deductible only after identifying covered payment, and explain a limitation or denial using the applicable policy language and material facts (**guidance H.6.23–H.6.35**); and
-5. stay within assigned authority. Inspection, mitigation, vendor assignment, testing, remediation approval, or payment does not itself establish coverage; unusual, disputed, technically complex, or authority-limited matters require referral (**guidance H.7.1–H.7.28; manual 1.F–1.J**).
-
-These practices preserve the evidence needed to compare competing provisions. They do not decide whether a cause, resulting loss, remediation expense, or limit applies.
-
-## North Carolina disclosure and claims overlay
-
-The **NCDOI-2018-03 North Carolina bulletin** is a regulatory layer, not a contract grant. It applies to an admitted insurer writing property insurance in North Carolina when a policy contains a limitation applicable to fungi, wet or dry rot, or bacteria. The bulletin requires a clear, prominent, understandable, policy-consistent disclosure and says the notice must identify the limitation, affected coverage, material conditions, and material exclusions (**B.1; B.2.1–B.2.8; B.3.2–B.3.13**). The required amount statement is exact: **“The most we will pay is $5,000 (five thousand dollars)”** (**B.2.10**).
-
-The notice must be available before an applicant accepts new coverage, supplied at renewal when the limitation materially differs, and supplied when a policy change or endorsement adds or changes the limitation (**B.3.15–B.3.18**). The insurer must retain the notice and delivery records, maintain controls matching the notice to the policy and endorsements, and remains responsible when an agent or producer delivers it (**B.3.19–B.3.26**). A disclosure cannot create, waive, or alter coverage (**B.3.12–B.3.13**).
-
-For an alleged fungi loss, the bulletin requires fact review and reasonable investigation rather than an automatic denial. The insurer must evaluate whether a covered cause produced the condition, distinguish fungi damage from other covered damage, provide a clear written explanation for a limitation or partial denial, and preserve the claim-file basis (**B.4.1–B.4.20**). Those are regulatory handling and communication requirements; the applicable policy and attached endorsements determine the contractual result.
-
-## Related coverage context
-
-<!-- openwiki: broken internal link [/openwiki/coverage/perils/water-damage.md] link "/openwiki/coverage/perils/water-damage.md" is root-absolute, which no real consumer resolves against the repository root (not a coding agent reading the page, not GitHub's Markdown renderer, not a local viewer); use a path relative to this file instead. Fix the href or restore the target, then delete this comment. -->
-- [Water damage and related perils](/openwiki/coverage/perils/water-damage.md) — use for the initiating water cause and water exclusions.
-<!-- openwiki: broken internal link [/openwiki/coverage/forms/ho-3.md] link "/openwiki/coverage/forms/ho-3.md" is root-absolute, which no real consumer resolves against the repository root (not a coding agent reading the page, not GitHub's Markdown renderer, not a local viewer); use a path relative to this file instead. Fix the href or restore the target, then delete this comment. -->
-- [HO-3 form](/openwiki/coverage/forms/ho-3.md) — use for the base-form provisions and edition context.
-<!-- openwiki: broken internal link [/openwiki/claims/guidelines/water-loss-handling.md] link "/openwiki/claims/guidelines/water-loss-handling.md" is root-absolute, which no real consumer resolves against the repository root (not a coding agent reading the page, not GitHub's Markdown renderer, not a local viewer); use a path relative to this file instead. Fix the href or restore the target, then delete this comment. -->
-- [Water loss claim handling](/openwiki/claims/guidelines/water-loss-handling.md) — use for operational water-loss investigation and mitigation.
-<!-- openwiki: broken internal link [/openwiki/state-overlays/north-carolina.md] link "/openwiki/state-overlays/north-carolina.md" is root-absolute, which no real consumer resolves against the repository root (not a coding agent reading the page, not GitHub's Markdown renderer, not a local viewer); use a path relative to this file instead. Fix the href or restore the target, then delete this comment. -->
-- [North Carolina state overlay](/openwiki/state-overlays/north-carolina.md) — use for state-specific implementation context.
+- Base exclusions: [HO-3 2024-03](../../../forms/HO/MS/HO-3/2024-03.md), [HO-5 2022-06](../../../forms/HO/MS/HO-5/2022-06.md), and [HO-6 2023-02](../../../forms/HO/MS/HO-6/2023-02.md).
+- Limited coverage, exclusions, remediation, conditions, aggregate, and settlement: [HO 04 81 2018-09](../../../forms/HO/MS/HO-04-81/2018-09.md).
+- North Carolina disclosure and claim-communication overlay: [NCDOI-2018-03](../../../bulletins/NC/ncdoi-2018-03-fungi-disclosure.md).
+- Operational handling cross-reference: [claims manual, Chapter 9](../../../manuals/claims/manual.md).

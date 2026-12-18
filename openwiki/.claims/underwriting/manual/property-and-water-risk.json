@@ -1,360 +1,204 @@
 {
   "schemaVersion": 1,
-  "pageVersion": "sha256:381edf5e587ca669c362e98a3dfafaa249646f8e85ffb38a108cbcb0a0615c99",
+  "pageVersion": "sha256:6d40b7bf7dd7210c18f0446db7a4e8df9b270f77439da61275db7b8006248d8b",
   "claims": [
     {
-      "id": "claim_de419dbd33c74222a34f226586882a93",
-      "statement": "Rules 200, 210, and 220 are internal pre-bind and renewal underwriting controls for property risk selection, referral, holds, conditions, and documentation; they do not alter coverage, which remains governed by the applicable carrier-issued form, declarations, and attached endorsements.",
+      "id": "claim_db5553c100854111a34d4c065c1f85b4",
+      "statement": "Rule 200 requires complete construction information before an underwriting position, classifies the dwelling by predominant exterior wall construction rather than conflicting listing language, and requires the source and discrepancies to be documented.",
       "evidence": [
         {
-          "resource": "repo://manuals/underwriting/manual.md#L1963-L1969",
-          "version": "repo-lines-v1:sha256:2e0122679122038e204f96efe83da9e52fc804f4d50e622deaa06d059ad7a47c:eyJzZWxlY3RlZExpbmVDb3VudCI6NywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZmJiZjNlNjI5MTQ2MTEwYzZmMTQ0NGVkODYzY2QxZTI3ZmIwY2UzZmM3ZTc4Y2RhNzE1MzJlMjNhMzQxYTc3YSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiYWVlZmQ0OTE4N2Q1N2NjMTMxZGY3ZGVkZjExMGU2ODQ3YWQwYTkyNjE3NDU3ODE3ODAyNWJmYWM5YWZhNWQzOCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiOTdlMzBmMDA4YzZhNDI3YzQxZjJlM2UxMDZhMmEyMzg1ZjFkZDkwZTIwNTU3YWM1M2U3NzhmZmQzYWQyOGIzOSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiYWUwMWU4NjAyZGI0ODNjZTZmMjViYzI5Zjk0ZTM5ZDFjY2U5ZWY5MzljYzkzM2MwN2Q5OTdjNzA1Y2JkYzQ0MyJ9"
-        },
-        {
-          "resource": "repo://manuals/underwriting/manual.md#L2205-L2209",
-          "version": "repo-lines-v1:sha256:60bbaffc51fcefd9eab1ced08267d13503ba02cf426d8c2a8d131629857d9f94:eyJzZWxlY3RlZExpbmVDb3VudCI6NSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMDVhNjdmNWE4NDc2ZWYwZTBiYTlkMWYxNzljODc0YzgyMGI5NzEyZTMxZWI5NWUxMWYxNDQ0ZTE0ZDg3OGM5YSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNDdmNDFjN2JjN2YzNGY3OGUxMmMwOTViZTNhY2VhMWU5ZDJjOTUwZWYzZWQzZjc2YzhiNGIzNWY1NWFkZTUxYiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZDMzNWVjNTExZmMwNWMyMGI0ZTFjMDcxM2MzOGEzZjdlZTkwNjBmYjc2ZWY0YjFjZjdlNDVjZDJjZDczNTZmZCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMzIyNTI0OGRiNjM1NzRiZWM4NDE4YWExZDJkYWYxNjM1YjRmMTJjMWI4YmU0MzI3ZjFkYTVjZmVhNjZlODZjZiJ9"
-        },
-        {
-          "resource": "repo://manuals/underwriting/manual.md#L2597-L2601",
-          "version": "repo-lines-v1:sha256:ae2938c99faf84d2a45d85ff48dc59438e94d15a3836c194a5a0b20715c2b914:eyJzZWxlY3RlZExpbmVDb3VudCI6NSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNjAxMDIxMDgyNTNjMWIzMTE5ODcwMWQ1YzEzNzIwNzg2MmM3YjIzNjYxMmJiZTVlZjJkMmVkYzQ5MDAyYTdiMSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZjk0YWI5OGY4ZTdlNTU5YjhjZjRmOTcyNTJiYzQ4OGJiNTE2M2EyOGRiYWFjZGQ5ZjM0NWVlZWFmZDAzOTk3OCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMDA3MTc4NGVmZDIzNzEzNDIxYzJlZDhiMGY3NWYyZWU5ZTRkOWRkZDI1YWRkYWY2MDdhYWIyOTMwOWE0MDA3NSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZjUxOTM2MjYxMmYyMmIyMDBmNzM5MTE1Yzc2YTUyZWNlYzRiMjc5ZDMzOGY5ODZlMWRkYTNhNjBiYmU3ZGE2ZSJ9"
-        },
-        {
-          "resource": "repo://manuals/underwriting/manual.md#L27-L43",
-          "version": "repo-lines-v1:sha256:ca4e2f6baa649d35dcc06f2bd8209b62f365bc6ede77117e003657a5176cf685:eyJzZWxlY3RlZExpbmVDb3VudCI6MTcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImI1NDJlMGI4MDk2YmVmMDdmODlmM2ZhMzMwZDE0ODI5NDFjYzJhZjI0NDU0ZWY3NWUyNTllZDU1OTU3NzM5YTEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImFmNDlmZDY3Mzg4YzFjM2NmZmVkMDFjZDU4Zjc4Yzc3NDA4ZTIyMGQ1ZmMxZjgyMjQ2NWQ3ODc0MTVhNTEzNmMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjdhYzdjNTBjOTcwMzg2NWQ4NjgxODMxNjBkMmIyZDA5OTNlZmFhODZlYzYwNWY0MzM4YjFmYzAyZWIyMDE4NTMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjI1Njk3Y2ZiYWI1NDU4OGQwMjliYWM3Mjg4ZDMxYTU2MjJhZjM5YjJmMWY3YjE0ODExMGUyNjU4MjY1YTRmZTYifQ"
-        },
-        {
-          "resource": "repo://manuals/underwriting/manual.md#L2965-L2969",
-          "version": "repo-lines-v1:sha256:fcb725aef5e6ecfc9585331f99822df1227900cb2c20ffefc8a210d5efca3acd:eyJzZWxlY3RlZExpbmVDb3VudCI6NSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYTc0NWIyY2M4MGEzNThiMDhmNjZkNTAwMTEwZGQ4MjhmN2Q1MDFiYTIzMzM3NDJlYmU1N2VjZGExMWM1OTEyNiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNGQ4MTk5OWM3ZDg4NmRhYzYyMWMxMmVmMzk0M2I2MmI3MTViMDk0MGExYTQ5MDdiNzA5OTgxZjRjNzlhZWYwOCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNzU1MjQ4ZWRkODlmMDRjYzA3NjlkZGMwYWM2NGZhMTkzNjUwYWE0ODBlMmIzZmUyNDc2ZTlhNDQ0MjY0NzljZiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiN2U0YTZhZDA3NDBhZjZjMTBiMGYwY2QzNGQ0N2RjZjM3NWNkMDI5ZDc0MzZmZmQ2MTYyMTQ5Y2U3ZmRlYTA1YyJ9"
+          "resource": "repo://manuals/underwriting/manual.md#L1965-L1978",
+          "version": "repo-lines-v1:sha256:4b06bf06cb01c939bb38af727ed272d184f1dabf8544e4e1bb7d358c02a72e85:eyJzZWxlY3RlZExpbmVDb3VudCI6MTQsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImE2MDFjZWFjZGZlY2Y2NjVkMmNlZGU3NTQ0Y2I4NjA4OWZhOTZmNGRlOGQ3ZTQwNWY5MjliMTkwZjU2Y2NkMzMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImVkNzU5NThiZDdhZDRkNTZjMzdhMGU1ZmIwZjBkNWEzNjJiNTdiZTA3OGE0YzAxNDdlMWY5ZWI3MTZjYjQ1ZjIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6Ijc1MjgzMzQ3NWQzYzBhY2JhYzY4MzhiNDBiYmFiMTFhZjExZjE2NjhlZTczOTliMzA3Y2FmYzA0NjgwNzM2YmYifQ"
         }
       ]
     },
     {
-      "id": "claim_6652157f7a31491a8f5539091524d4ba",
-      "statement": "Rule 200 requires construction information to be complete and classified by predominant exterior-wall construction, requires reliable protection-class verification, and refers unsupported construction, access, fire-water, and response information before final underwriting action.",
+      "id": "claim_47753b0960f444bba493f1cda45f082a",
+      "statement": "Rule 200 requires reliable protection-class support and refers unsupported protection class, limited or obstructed fire access, uncertain emergency routes, uncertain fire-department capability, or uncertain dependable fire-suppression water supply.",
       "evidence": [
         {
-          "resource": "repo://manuals/underwriting/manual.md#L1965-L1975",
-          "version": "repo-lines-v1:sha256:62d80dc27fa5a8e52065347be5f7fa8a4f33ea684dec13edd96030fa20e2aae8:eyJzZWxlY3RlZExpbmVDb3VudCI6MTEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImE2MDFjZWFjZGZlY2Y2NjVkMmNlZGU3NTQ0Y2I4NjA4OWZhOTZmNGRlOGQ3ZTQwNWY5MjliMTkwZjU2Y2NkMzMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjNhNzA0MjE4NjBiNjllNDBmYzg0YTJmZDEzOWYzNDJmY2IxMGEwZTYxYzgzYzEyZTk2ZGQxYzEzNzdiNDI4MjUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImVkNzU5NThiZDdhZDRkNTZjMzdhMGU1ZmIwZjBkNWEzNjJiNTdiZTA3OGE0YzAxNDdlMWY5ZWI3MTZjYjQ1ZjIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjNjYmIyYWZlYmRiMDNiNTBhNDEwMzM1ZDUyZWVlZTYwZGFhNWZiNWQ4NjdkYmY4NjQ2YzAxMDBlNGI3NjhmM2IifQ"
-        },
-        {
-          "resource": "repo://manuals/underwriting/manual.md#L2121-L2143",
-          "version": "repo-lines-v1:sha256:9986f1e3e836a455f0fb6c836fa375dc981b9fc96022d89cbc006630657b247e:eyJzZWxlY3RlZExpbmVDb3VudCI6MjMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImU1NzQ5ZTFiYTY1NDY3MTQxMzNhOTBkZmJiYmNhNjNhYmU5NzEwNWE0MjkxZjM1YzNjMDRkMTJjN2VhMTVhZGYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjcyZmQ3MzRjOGQ3ODAyOGRlODIwNzZiOThlN2QxODcwZDZjZTQzY2Q0MDc4N2Y4NDZhZjMxNjUxMzQzMjhkNzYiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjZjNTQ1NDg4NWViYjhkNmFjYjJhZGU4MWY3OThkM2VjYzkwZDA1YTM0NmFiNGU0ZGIwOWQ0N2I4YTI0MjE0ZGMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImIzOTFjMjdmMDgzZmUyZjZiNzliMmMxOTg3NzhiNzI1MDE5MzQ0NjFmMzlkYmJmZGJjYWFiNDk0ZWEyYTc5YmMifQ"
-        },
-        {
-          "resource": "repo://manuals/underwriting/manual.md#L2205-L2209",
-          "version": "repo-lines-v1:sha256:60bbaffc51fcefd9eab1ced08267d13503ba02cf426d8c2a8d131629857d9f94:eyJzZWxlY3RlZExpbmVDb3VudCI6NSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMDVhNjdmNWE4NDc2ZWYwZTBiYTlkMWYxNzljODc0YzgyMGI5NzEyZTMxZWI5NWUxMWYxNDQ0ZTE0ZDg3OGM5YSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNDdmNDFjN2JjN2YzNGY3OGUxMmMwOTViZTNhY2VhMWU5ZDJjOTUwZWYzZWQzZjc2YzhiNGIzNWY1NWFkZTUxYiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZDMzNWVjNTExZmMwNWMyMGI0ZTFjMDcxM2MzOGEzZjdlZTkwNjBmYjc2ZWY0YjFjZjdlNDVjZDJjZDczNTZmZCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMzIyNTI0OGRiNjM1NzRiZWM4NDE4YWExZDJkYWYxNjM1YjRmMTJjMWI4YmU0MzI3ZjFkYTVjZmVhNjZlODZjZiJ9"
+          "resource": "repo://manuals/underwriting/manual.md#L2081-L2121",
+          "version": "repo-lines-v1:sha256:9a7a0a81ae28fa257c33913ae4a6abf92c073149c4edafc03cfc79545b7771e2:eyJzZWxlY3RlZExpbmVDb3VudCI6NDEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQ3ODdiMzEzNzg2YzgzYjU5ZjFkNzUzNDA3ZWMyOWNlODYwZTZjMjQyMTQ1NDVlNzI5Y2Y4NTY2NDg3M2E4ZTQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImU1NzQ5ZTFiYTY1NDY3MTQxMzNhOTBkZmJiYmNhNjNhYmU5NzEwNWE0MjkxZjM1YzNjMDRkMTJjN2VhMTVhZGYiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjMzYjYxNjc1NTZkODgwNGFjZjlhNGUwZDUyNzhiOTE0YjgzYzkzYWU1ZWU0MzQyOGM4OWQ2ZWFiMDdkYTVlMWQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjM5M2Y5NGFkMDY2OTkzZDMwNzMyZDU0YWFlOTVlNzAyMzYxNThiYWVmMTNkZjc5NDU2MzMzZTk5YmY0ZDg1YTQifQ"
         }
       ]
     },
     {
-      "id": "claim_f16eb9673d8a40c5b2a89ee32158cfb2",
-      "statement": "Rule 200 requires a wind mitigation inspection before final underwriting action when Coverage A exceeds $750,000 and requires review of material roof, attachment, and opening-protection information when wind exposure is material.",
+      "id": "claim_f26597db836f4b58b910ef6b56f30c41",
+      "statement": "Rule 200 requires a wind mitigation inspection before final underwriting action when Coverage A exceeds $750,000 and does not permit a hurricane mitigation discount based solely on applicant representation.",
       "evidence": [
         {
-          "resource": "repo://manuals/underwriting/manual.md#L1995-L2017",
-          "version": "repo-lines-v1:sha256:54741c49ad7efb872d4416c2496448161e34e17b99004669b292882de6426a4b:eyJzZWxlY3RlZExpbmVDb3VudCI6MjMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijk5NTdmMTY4NmMzNDQ2YjQwODlkNmQxM2M0MTZkZDQ4OTJjNzBlMzI4NjA5ZWY0MjRmODlhNDczMmFjYjA5YmMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImNiNGQ2NmYzOWE2MzBjMTYyODhhZWFhNmYzZDU1NWY5MDhkMmQ2NzFiZjRlMGMyODc2MWQwMmFkZjUzZDg5MjAiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImE5NWZmNjhmZWM3NDMwMTFhNzg5N2M5OTQ2MDk4MDdkNTc1YTdjZjIyMjJiNGQ4MGU4ZGZlYjc5YzM1ZDUwNzMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjE0MjcwZWY5NTA1MzViMTczZGY0MjYxM2U5ZTFjYzVlODk0ZTQxNWY3OGZjNzNiMWU4M2Y4MmE0ZTc5NjUzN2EifQ"
+          "resource": "repo://manuals/underwriting/manual.md#L1979-L2009",
+          "version": "repo-lines-v1:sha256:0c5ad8935557ae5ae504329053e9144054a91188cc944ef5cc7d03f1e1ba5b19:eyJzZWxlY3RlZExpbmVDb3VudCI6MzEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjYwMjM0MDFmNWRhYjFmNzcwMjg5YjhiMGVmNjUyNTI4MTcwYzY4NjIxZTMwMjI0ZTQwOGEzMzcxYWNlMTE0ZjMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjBjYTU2NzliMjY2YTg4ZGZiMDRhMzZhYmMzZmM1NjkxNGRmNDQ0YjZhZDU2NjY3MGI2YzBkNjkwZjc2NzVmMDgiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjNjYmIyYWZlYmRiMDNiNTBhNDEwMzM1ZDUyZWVlZTYwZGFhNWZiNWQ4NjdkYmY4NjQ2YzAxMDBlNGI3NjhmM2IiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjQwYWUxNmJiZmQzYTUwMzlkMGFhMDczNmE3YzhhZmVkMDJjYThkODc0MzQyYjRhZWNiN2VmNWZmNDZmNTgyMTUifQ"
         }
       ]
     },
     {
-      "id": "claim_7f3ca35001a34c768f9eb974d8fa44d9",
-      "statement": "Rule 210 requires roof inspection findings before binding at roof age 15 years or greater and holds binding authority until acceptable condition is supported; it requires decline at roof age 25 years or greater without discretionary override.",
+      "id": "claim_661560d30d6e4d50a1d2f127e298b306",
+      "statement": "Rule 200 treats foundation movement, raised-foundation deterioration, recurring below-grade water entry, nonstandard or unfinished construction, and drainage conditions suggesting recurring water accumulation as referral or evaluation conditions.",
       "evidence": [
         {
-          "resource": "repo://manuals/underwriting/manual.md#L2211-L2223",
-          "version": "repo-lines-v1:sha256:34d26cdcca1b2835806012b866e0d9023896e1d279ac00c16464d90ebe530806:eyJzZWxlY3RlZExpbmVDb3VudCI6MTMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjIxM2YwYjY0NTI1NzRlNmJmYTliNjkxOGIwMTQ0Y2YwZjk2NTUyNjIwZDI0NjZjZmQ3YTVhMTBiNGZjYjkzYmMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjI3Y2VjYzVhY2UxNzU0ODhiYzM5YjQwM2I2OTkxYzRlNzE1YWIzZWEzNmVjODExMGI5NDM1ZTgzNWY3MDBiMjQiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjQ1MWNhY2M3NjAyYzNjYzQ2MWI0MmNmN2Y3OGI5NGM5YTA0ZDZjYzJlM2MxNjQ1ZDJkMjc4Y2I4MWYyZTQ0MTIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImU1ZWQ3ODBiNDEyNWEyZDIwNWZhNzM5ZmI4ZDMyZDUxZjZlZDY5ZWRhM2Q5NjgyYjcwZmRjYjllMzkwNjFkMTkifQ"
+          "resource": "repo://manuals/underwriting/manual.md#L2011-L2029",
+          "version": "repo-lines-v1:sha256:b14bbe4c490c99f760e0819ced2ba3d5f98fea96f97358f88c395fab752df49f:eyJzZWxlY3RlZExpbmVDb3VudCI6MTksImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjU0YWQyNGNiMjkzYmQwMWJiNWZkZmE0NjA4NWIxNDIxMDU1M2EyMzI5YzQ0OGUyNzRkNjdjZmRjODBkOGI0MjkiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjZmYjFjNzYxYzk0NWU0Zjg1MDFjNDI0MGY4M2ZiZDg4Y2RmOTNjZDJiODZkZTgwY2JlM2JlZDE4Yjg1ODdkM2YiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjYyZTdkNGRjOTczNjU0ZmNlYWUzODg5OTg5MWNkMWVkOWJjNGZjZmNlMGU4OTdkYzExZDg4ZDUxNTQ5YTZjMmMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjQ1YzZkMjM0YzM0NGFhOTg5NjI1YjI5ZmFlOGE3YjkwNWM4NjY2YzIwMGM2YmUzZDQxZmU3MjRjYzM3MzRmODcifQ"
+        },
+        {
+          "resource": "repo://manuals/underwriting/manual.md#L2031-L2061",
+          "version": "repo-lines-v1:sha256:070dad1fb4fd214b36f8fd6e77238f859e0efbe9aea0e55c1e3e0352fd0b2b1b:eyJzZWxlY3RlZExpbmVDb3VudCI6MzEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjM1MjkyMjhlMjM3MzMwYWU1YTY1NjFkZDE4MDdiNzRmZmQzMjI1NDdiYjdjOGZlNjgwM2QxZDdmZjMyNTNmMTkiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjI2Y2ZlN2Q4NjU4YzQ2OTc0ZjdlMGYxYWZiZWIxMTBlN2ExMDBjYThkZjk2NmIwYzlmZTY3MDhjNTkyOWE0NjciLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImFiZWJkZTZmYjA2ZWNiODdmOGFmZjA2NjAwM2VmMmVkZTU0NTkxMDVhOGE1ZjEyZDIxYTY0NTg2M2E3NWE2MjMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjEwMWFmZDc0MDk2YWIzNzllMTQ0MjY2Njc5MGM0ODI1ZWM2NzA1M2QwNDg4ODIwZWY0ZjY2YzU5YzQzZTZhODcifQ"
+        },
+        {
+          "resource": "repo://manuals/underwriting/manual.md#L2187-L2197",
+          "version": "repo-lines-v1:sha256:20bf6e864858e078ae07dc756d94b819d1a51bf51bf69df691089b7ca68f6922:eyJzZWxlY3RlZExpbmVDb3VudCI6MTEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjgyOWMwMzc4ZWU5OTM0MjA3ZjQ4NDc3MDc0YTM4NzZhZjRmNDRmZDZiYmQ1NTI3NGQxMmUzNGVhNWUyYmI3MzMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjFkYTIzMzQzN2JmNmU4OTJhOGU4MjA1MjMxNWMxNTk3MzVjNzFlNmMyNzlkN2I4YWQxYjU2YjE0ZWIyNmY4MGUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImFlN2VkYjVjYTNjMGJkOGU1MzQ2ZDU3OGEwM2JhZjhjZWQ4NDdkYTFjMjgzZmI0NWY5YjQ2Y2U0ZmQzNzE5NzMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImI4Mjg5ZWJkNTcwMmU3OTQ2NzIyY2Y5ODQyZmUyZTRiYWUyYzNiYjJjZDYyZTU4NmJiYmE0YjU5NzdmNTU2MDgifQ"
         }
       ]
     },
     {
-      "id": "claim_e24f2f8e479f4f889e8658d90698f019",
-      "statement": "Rule 210 requires reliable evidence for roof age and replacement scope and refers deteriorated, damaged, leaking, inadequately repaired, materially worn, inaccessible, or otherwise unverified roof conditions; required corrections must be completed and documented before binding when necessary.",
+      "id": "claim_f22eaa29da8e4b97995f928a86be8a4f",
+      "statement": "Rule 210 requires roof inspection findings before binding at roof age 15 years or older and declines risks at roof age 25 years or older without discretionary override; uncertain roof age must be referred and replacement must be supported by reliable evidence.",
       "evidence": [
         {
-          "resource": "repo://manuals/underwriting/manual.md#L2225-L2235",
-          "version": "repo-lines-v1:sha256:50670b64cabc4a010a7264ebd1e2d156303e5c5b3833ed01792449ddcc7be7a2:eyJzZWxlY3RlZExpbmVDb3VudCI6MTEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjA2ZTkxZWQ2OGY3ZTMyNjM2ZDY0MjAzMTkyNDk5MWJiM2I1MDkxZGYxMWI1M2Q3NGEyNzU2OGY4MGM1NmQwMzYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImVlNGVlNTIwZDliMWI3OTZkZGM1MWEyZWRiZmEyYTNmNDBkZWIwOTVkOTY3NzJmOWViMGI0YWIzNWY0MDVjZjQiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjM3ZDc0NDk5NGUzMWNmMzJiYmZmMGMzZDRhZmQwMDFjMTQ2ZjJkNjE4YzRjMWEwMzExYmI4OGUyZDQxYzQ1NWQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImM1OWJmMDM0OTViMThiNGE3OTI5NWQ3YzlkMTdjMzI1ZDdhMDNlODUyMWU3Zjg3ODE4NWM0MzQ4OWM0NzQxNmUifQ"
-        },
-        {
-          "resource": "repo://manuals/underwriting/manual.md#L2237-L2319",
-          "version": "repo-lines-v1:sha256:ba3215420c422883041528a3c810501cd218b9d23dde9c6be95c581ef9b92445:eyJzZWxlY3RlZExpbmVDb3VudCI6ODMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjlkZjljYzgzNDM5OWRlM2ExM2ZlODJlOTI3YTAwMzAzNWExMDgxM2M1OTU1ZmFmNjE2ZTYyODQxZDhjNGYxZWMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjdlNGMwNDUxN2MwNDQxZmEyM2UyMGU2NjBmMGJkZjIzYmIzYWYxMDZmMjg1MTIzZDU4YzU5MDZjYTUyOTdhZjUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjZiNDk0MzAyYzg4NTcxMjgxMDA4ZWZlMzM0ZmQzNTVlODk4Njc1NWE1NDAyMzAzNWY1YmNiZjkzN2UyM2VhNWIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImJiZmI0NzExZGY0MGRiYWU5ZTQwY2UwMTBiODgxY2U2OTBmMDBkMTBlN2E0YjFkYjkzZGU2ZWNiMjJmODI4ZWEifQ"
-        },
-        {
-          "resource": "repo://manuals/underwriting/manual.md#L2549-L2565",
-          "version": "repo-lines-v1:sha256:af1a2396ab33080ecdfd0ffb14a4b38ed5138aa9896b8c91f563bf9b7ff7c940:eyJzZWxlY3RlZExpbmVDb3VudCI6MTcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImVhMTBlMTk5MjRkNWE2M2VlZTQzMzFlZDBhOGJlZDU0M2Y4NDVhYjIyZDFjMDE3Nzk0OWYyMDNmYjg2NDZjNzUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjVjZGM3NTc2MDRlMDEwOWY2YzEzNTBhNjliZTk4NjZjYjA4MjkzMTg4ZTJlMWNkMGMyYmJkNTgyZmMwZTI2MjciLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjE1Yzc5Y2IxMjhhNWY3NGUwN2MwYjY4NzQxNTBhNjMxMTgxMjM4ZGZmN2EyNGU3YTYxYmVhZDZjZjVjNGMwZTQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6Ijg1MGFjMGY2ZTMwZDQyZDIzNzcyNDY1MzJjOTNlMjI5YWFiYzA4OWQ5ZWUyOTNmOTE2MjE3NGQwNGQ3YTc1ZGQifQ"
-        },
-        {
-          "resource": "repo://manuals/underwriting/manual.md#L2585-L2601",
-          "version": "repo-lines-v1:sha256:449ee401b22e1d5a044b3c94cfa05087f682931986281aa2eb86b78856d7de3c:eyJzZWxlY3RlZExpbmVDb3VudCI6MTcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjM2NmM3OTdmZGUzMGVkMWJlYzFkNTU1YjNkNTk1N2I5MGMzNTBhYjcwMzYyZGMyNWZjMzdmOWQ4NzZlOGVkNTMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImY5NGFiOThmOGU3ZTU1OWI4Y2Y0Zjk3MjUyYmM0ODhiYjUxNjNhMjhkYmFhY2RkOWYzNDVlZWVhZmQwMzk5NzgiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjEzYTNhM2FjMGQyNTBlZTFhNjVjMmVmODc5NGU2NWJkZTRkMzU5YmQ3YWM5NmQ4NDY0MWE5YjU4N2MyZjZkMjEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImY1MTkzNjI2MTJmMjJiMjAwZjczOTExNWM3NmE1MmVjZWM0YjI3OWQzMzhmOTg2ZTFkZGEzYTYwYmJlN2RhNmUifQ"
+          "resource": "repo://manuals/underwriting/manual.md#L2213-L2240",
+          "version": "repo-lines-v1:sha256:c72662929796747f18e8c938fc9440de88bda8fdc39ff06d4e08759c078b44df:eyJzZWxlY3RlZExpbmVDb3VudCI6MjgsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjI0ZWQyZDg0YzEzM2QzMTNjOWNiODAyNjg0NGMzZmY0Mjc5OTk0MGU3YzczMjE2YjRiYmI3MjZjZmY0MDYxMGMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjMyMjUyNDhkYjYzNTc0YmVjODQxOGFhMWQyZGFmMTYzNWI0ZjEyYzFiOGJlNDMyN2YxZGE1Y2ZlYTY2ZTg2Y2YiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjYzN2Q1OTZjNTk3Y2U2ZDAzYjE4ZWQxNjQwNzA5ZGFjNzM1MGZmNDc4NGIxMTUwNzY5NTExOWI1ZmJmMDAwNGYifQ"
         }
       ]
     },
     {
-      "id": "claim_a45960aed8314f05a8e508ca4cfdf76e",
-      "statement": "Rule 220 requires identification of water sources and prior water damage and requires referral of active leakage, moisture staining, mold evidence, wet materials, or unresolved water entry; binding may not proceed while the Rule 220.C condition remains unresolved.",
+      "id": "claim_8d2b1e135c6f4238a1bcab090e067a9f",
+      "statement": "Rule 210 requires referral or evaluation for deteriorated, damaged, leaking, temporarily repaired, poorly drained, structurally distorted, moisture-damaged, or otherwise unverified roof conditions, including defects at flashing, penetrations, vents, and seals.",
       "evidence": [
         {
-          "resource": "repo://manuals/underwriting/manual.md#L2605-L2621",
-          "version": "repo-lines-v1:sha256:699547f443f2df13317f2a07254063c8157c6c5e0560693abd1730fed10a989a:eyJzZWxlY3RlZExpbmVDb3VudCI6MTcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjcyNTMyNTAyMjA3ZjEyMWRhMWViZTRlMDU0YWZjMDhjMzNmMTNlY2ZlODIyNTVkN2FiMzZmY2JjZGY0MTI5MWQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjI1Y2ZkZGZkYzQ5MmYwYWU1Y2Q1NjM3ZGQ5N2I2YWQ4YThjM2VjZWUyYjRiZGFlMjBlZTRkMGI0ZGRmYmE2N2UiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImY1MTkzNjI2MTJmMjJiMjAwZjczOTExNWM3NmE1MmVjZWM0YjI3OWQzMzhmOTg2ZTFkZGEzYTYwYmJlN2RhNmUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjFkZTIwODkyYjczNTJhODQzMzA4Yjc2M2Q5NGQ2OWU1YzkxM2IyNTc2MmUwMTk4NjgyZmM0ZjJjZDY2MjgzNTYifQ"
+          "resource": "repo://manuals/underwriting/manual.md#L2241-L2311",
+          "version": "repo-lines-v1:sha256:845fc22a50d9c0f81000c7c37db13da5110e4f1fd96d07b9b4a6911558dd828c:eyJzZWxlY3RlZExpbmVDb3VudCI6NzEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImNkYzgyY2UwZDM3NWJjMzAxNzkzNzA2OGVmNjIxOWZmMzQ5ZjFjYTc4NTI5ZmViNjcwNGJmYzBiNWRmM2I4NmQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjkwOWE2NTEzNzA0NjI5ZjExZjFhOGJlZDNiNTU3OWNiYzNmYTVmYTYzMDY3ZjZjN2VkZDRmNTA1NzBlYmZjZTMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjI1OWI0MjJiZjFjNGQyNGNkOWEwZDIyNTQyMGE4MDA2YWM3MzliZjg2YzZkZGVlYjAyMWY3NDk1OWMzYTFjZWQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjUwNzYzY2E4MmY5MTFkMDJiNjZjZTBmNTU5MjMzMWM0ZTg1OTkwOTllYmEzMmNmOTc4N2Y1NzVhMTg4YTAzMjQifQ"
         }
       ]
     },
     {
-      "id": "claim_ac0b1427363342ec9faf1e804dc0689b",
-      "statement": "Rule 220 routes plumbing, appliance, water-heater, freeze, vacancy, drainage, sump, sewer, septic, check-valve, and recurring-water-loss conditions to evidence review, corrective action, or referral when the source or repair status is unresolved.",
+      "id": "claim_fff6b049753b4a8086fc5dfd80bb27c1",
+      "statement": "Rule 210 requires roof material identification and material-specific review, treats mixed or conflicting materials and overlays as unresolved without adequate evidence, and requires review of roof-mounted equipment, complex drainage, low-slope, flat, and obscured roof areas.",
       "evidence": [
         {
-          "resource": "repo://manuals/underwriting/manual.md#L2647-L2699",
-          "version": "repo-lines-v1:sha256:92792dc0644280ffab56c2b4a943d8ff32f0ed2707a0531d5b25a7aaf7cf26bf:eyJzZWxlY3RlZExpbmVDb3VudCI6NTMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjRjMjk0ZmFmZTU2YjNjODY1MGI0MjAzNTc4ZjM5MGMxN2ZiZDI0NDVjMGUwYWY0OGZlOTExMmY2ZDEwODQ4OWYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjVlM2M3MDM0ZDIxNjAxNGMzZjg3YjBlOGU2ZTBkNmJlZDgyMjljODUxZDI1MmM3NGZmY2I0OWZhMGZlNWQ1ZGYiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImNiNTJhMTE5MTRlYzFhNTc1YmQyMTZiMjdkMjdiMzE2M2Y4Nzc4NzI1YTU3NzZiNGRmNTc4YzNjYjEzNDU2YWIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjVlNmQ1ZDJmMTQ0ZjEyYTRmOGI1YWM0NzE4YzYzMjRiNWM3MDQ3ZWUzNDY5ZjYwY2Y4MzA4YjE5OTI5NTQxZmEifQ"
+          "resource": "repo://manuals/underwriting/manual.md#L2331-L2371",
+          "version": "repo-lines-v1:sha256:423a36ce33c5a0c721014318371d1d74c14bbb95f2d2d6d47c506492a8e17391:eyJzZWxlY3RlZExpbmVDb3VudCI6NDEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImQyYzAxNjczOWVlMTkyZjQ5ODkxYmZkYjJjZGZhMDFhNTIxMzliOWUwNjI0YjA5NzNmZmJmN2Y3ODNjNzk1YWYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjcwZDIwYmMyMzE3MjFjNDFlN2MzYTliMjAwMDNkODdiNWQ2M2U0YjNmYTFjYjA0YWU1MGNmMGU3YzA3YTJiYmMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImQxMjQ0MDdiNDZhNzcyNmQ4YjBhNzY3NDg4NzEzNzhiZDQ2MGQwZGY3MDJiZGEwNTRjOTE0ZDFiNWEzN2M2YTkiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6Ijg4YTczOTk4ZTRlNjRmNzJkOWMzY2YxOWM0ZjgzZDBiMjJhYzAyNzExZWQwNTQ1MzNiZDhlY2QzM2JkNTM1YzkifQ"
         },
         {
-          "resource": "repo://manuals/underwriting/manual.md#L2719-L2783",
-          "version": "repo-lines-v1:sha256:d4c3655d2169c6454b1518fb06f143a33415acbcff7725e32b51e7963f009862:eyJzZWxlY3RlZExpbmVDb3VudCI6NjUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjcyYmI2OWJlOGUwM2Y5NDIwZWU2MWVjNzM0YjBiNDk3MTM3OWUyYTNmNTNjYzQzMTVmZGUyNzc3YjIzNGM3OTEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjY4YWI3ODk0M2E1NzI0ZDRlNWZhMTJhMDcyNGQ5OThmMWFkNzJiN2I5ODNlYjI3NTE0MjJlNzc1NmIxMzIyYzgiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImM2NWM2NWE3MTViMzlkYmI3MDMwYzc2MTEwYzkzNWNjYTg3MzFkZTc5ZTA0MzNiMDk1Y2YzZmEyYzgxYjBlNWUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjRkMzQyMzI2ODk4MDM4MWZmYTI2MzIzMTViMDk1MGJhZDI5MzdhYjI3ZDg5MGQxNDIwM2JlMDQyOWE2NzZhNDgifQ"
+          "resource": "repo://manuals/underwriting/manual.md#L2401-L2457",
+          "version": "repo-lines-v1:sha256:18e4afb42aecb597e9af3c4c6521b43a654cab8c4cbdad8fec7aa1ada8b66ef9:eyJzZWxlY3RlZExpbmVDb3VudCI6NTcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImY0ZTU1Yjg0ZmJkZWU1OWFiMDE0MzAxYjUwNzNjMTk3NDNiZTE1MGFiZGU2ZGYwMDdjMzExNzQ2ODU4NTcxMDgiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImFhNTYwMWMyZWY1NmIwYTBiZGVmNTE5MjFjZDk0ZWFiMzg3YzRhMTFiOTY3YWMzNTYyYTRiODk3ZTE4M2ZhZmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjVhNWExOWY5MDRjZTMyM2FkMTIxYjUwZTRiOWZkMWViOTc4MWEzMzU2MDBhNWU1MWI2MmVkZmZjMDc1YjhhZWYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjM5Zjc3NTU3MjdlMDFiOGJhNDZjMDgyY2JkYzQ5NzEwZTM3MTQ5MjY0MTIzYmNkMTIyNmVkMWVkYzYxNjI2ZjUifQ"
         },
         {
-          "resource": "repo://manuals/underwriting/manual.md#L2791-L2837",
-          "version": "repo-lines-v1:sha256:ccb812fa94e48925de83500e3d389ec8ae5f6e0c0405dd778ea4d4ae137913e2:eyJzZWxlY3RlZExpbmVDb3VudCI6NDcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImY3N2QwNGZlMWJiZmI3ODJkZDNkMTk4YzJhZDA5MTdjMzVhZGRjZDNmNzhkYjVjYjA1NDdjNDI1ZDllY2M0MWIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjU4ODBiOTQyYTVjYzY4ZDBkMzM2ZjNkM2U3ZDZmZjQ4ODdmMzM2NDQxODRmMmJjZjg3N2M0MTM0ZDU3ZTA4ODYiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjI3NWQ0MTU0ZTliYWY4ZmQ2ZTRmYzU0MzBjYmM0MmNmZjk3NjM5ZDBiMTBkZDhkYjMyMzA0ZDgzYTc1ZjhlNjYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImNmMzQ4Y2ZlNzYxMzc4ZmU4YTYxNGNhYmMyOTUyOTkxNjkxZjYxNmNlNjVhOTc0NjY4MmJkNGQyNjdlMzY5MTIifQ"
-        },
-        {
-          "resource": "repo://manuals/underwriting/manual.md#L2839-L2903",
-          "version": "repo-lines-v1:sha256:8f6b20c99f5234664a7e15efe61d6aec50b2e6660783823e5e40673b2d534576:eyJzZWxlY3RlZExpbmVDb3VudCI6NjUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImFjMjgyM2ZmYzZlNGVmNjU3N2IyOTA0Y2ZmOGY2MzU1NGMzMjFjMjcyNWYxNzk1OTUyYWY3NmQ1MmI0NDUxM2EiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImQzNjA3ZTdmNjEwYzFmYTYyZjliODE3ZDE5ZWE0ODA5ZDIxMjc1NzkxNjA1ZWYzMDU1YjZkNWU2YzVlYzkwOTQiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjI4Mjk5ZTIyYWE4YTliZWVhNTVhOWYwYTFhZGYxMjBiNzM2YmEzNzMxOGVkMzRjMDg0ZmRlYWE1MjhhMjE2MDkiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImU3YzY3NmEwOWUxZjVjODUyYmFkNDNiNTRmZWRhZGQ2MzRiZjY4ZmI2MDkxNmQ0NTQxYWE0MmE4MjgwMDc2MzIifQ"
+          "resource": "repo://manuals/underwriting/manual.md#L2527-L2581",
+          "version": "repo-lines-v1:sha256:5add13457c57ae79a02549a7ffd1e994507050f3ae72e428fe0dd70a7cee9a5c:eyJzZWxlY3RlZExpbmVDb3VudCI6NTUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImQ2NmQxMjczNmNhZjkxNTg5NzJhZjYxMjBjZGQ1ZGVlYWUzODYwY2EzZTNkZTkyNmZhZDkzZDQ5YzNjODEyZmQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjBiNmVkYzhhZmZlM2FiNWVjMjhjYmZlZjY0YzU1ZjNhZGMwZDQ3MzRiMzQzMDRkZTM2MDJkNmYwYWY0YjVmMmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjRlODhjNWUzMjJhZGJlNjk3ZDViMzA1YjA1YWZlMjFjYmE4NjQ0YmU2ZGQ0NmQ3ZTNlOGQzMDJkMTk0YzU3NjQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjEzYTNhM2FjMGQyNTBlZTFhNjVjMmVmODc5NGU2NWJkZTRkMzU5YmQ3YWM5NmQ4NDY0MWE5YjU4N2MyZjZkMjEifQ"
         }
       ]
     },
     {
-      "id": "claim_e5a0fc91e0ca41d0a13f208056b81128",
-      "statement": "Rule 220 requires referral for a requested water-backup limit above $25,000 and requires the backup deductible to be available for and approved by underwriting, with authorized approval before alteration; when attached, the water-backup endorsement controls the contractual limit and deductible. HO 04 90 (2027-01) states a $10,000 limit of liability and a $1,000 deductible for each covered water-backup loss.",
+      "id": "claim_7b6f890c667e4ba688be91faa23c7f19",
+      "statement": "State appetite guides can impose different roof thresholds from the national manual: the California guide requires an acceptable inspection at 20 years or greater and addresses active leakage before binding, while the Florida guide requires inspection at 15 years or greater and does not bind at 20 years or greater.",
       "evidence": [
         {
-          "resource": "repo://forms/HO/MS/HO-04-90/2027-01.md#L16-L36",
-          "version": "repo-lines-v1:sha256:e9c46d92b57b8b32be59cff3b3fe5e6b1958c9ca870b6b7d5be9f196a86e8bd1:eyJzZWxlY3RlZExpbmVDb3VudCI6MjEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImI5MTY3OGViZDg4YTUzN2FlNDZhNTdmZTQzMjRlM2I5Y2JiOGRiNmI4YzE5NjVjYzRiYmRhNjQwMTBhZDkxOGQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjI0Y2E0ZDgwYTkyYmE4ODdmZTAwZmVhYjVjYmVjZWVjZDBlMGQxOTAxOGM4OWQzMDU3YjQyOTlmMGI5OWYzZTgiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImZlMmJkMWZkMmJlYTI2ZmQ3ZmJjODA3YmE0MTZkNzA2YmZlYjhmMTQxMzcyZTQyZmViNzY3MTY1ZWNhN2Q3MjYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjM0OGM2NTg5ODQ1NDczYjc5YmVhMmQ1MmRiMWI5MjlhNGFmOTZmOGIzNWY2YmU2ZGE1NTYxNDQxZTk4ZmNjZjUifQ"
+          "resource": "repo://guidelines/appetite/ca-homeowners.md#L306-L325",
+          "version": "repo-lines-v1:sha256:66354b25c0b5c7ee82c7137b1bb25db93b39b872fdd511d274dc7132753782f6:eyJzZWxlY3RlZExpbmVDb3VudCI6MjAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjE1MTkwMDZmOWZjZjFiM2YwZDFlNjNjYTAzMzBmODQyMzAzNGNjMTFmYjE4YWQ0ZDE0MWMzNDUxNDgyM2JiNTciLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjI0N2Q3ZDFlYTZlNWY2MWRhMzAzOWJhMjY1Y2ZlOGY1ZTE4MDk5N2UwZmY0NTNjMjg3YzE1MTdhOWI1M2U5M2YiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImQzYjg0OWI0MTQyYWQwZjdjZjI3ZmUzMDhhNGFjMDFhMjgxZDA2NDg4N2RhNTI4MmQ4NzEyNzJmZDkxNzcwYzciLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjBhMzYyNjc0ZGQwMGNmMTAzZTYwZjllMzBjZjcxMDNiOTI1ZjBmOTk3ZGQzNjc5MGI3Mzk4OGFjMzgxNzM2MGYifQ"
         },
         {
-          "resource": "repo://forms/HO/MS/HO-04-90/2027-01.md#L256-L276",
-          "version": "repo-lines-v1:sha256:5ddebef5fb95be52c180055c2d1af01b9e8715d6481fa4edce144d5c8acb434d:eyJzZWxlY3RlZExpbmVDb3VudCI6MjEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImJlMDBlYTBiZWM5YzYzYjkzODhmZWU4YjhlNmZmMmI3MTE5ZjRjNDI5NGUzNjdhNzMzYjg5OTYzZDU2YmI0NzYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjA0Y2ZhNWNiOWU5YTA1ODhmODk5NjM4Y2Y4YTUwNWU2ZDdlMjU3YmRjY2Y5NDFhN2MwMDVlMmM3NGRlYTA3NjAiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImYyODc2NGM1M2QzMzFlY2IwMjM2NzY1NTAwY2MwODg4YTI1NmVmZTYwNWYxMjlmNDNkZDE0ZjFlYTk5Y2MyZjkiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImJlMDhiOTVjYmQ0YmZmMDI0NGVlMTU1MTY0OGJkODE1ZDI5MGE0ZDUwZTY1NDBhMjg3YTk5OGY2ZTZlNjU1MTgifQ"
-        },
-        {
-          "resource": "repo://forms/HO/MS/HO-04-90/2027-01.md#L391-L412",
-          "version": "repo-lines-v1:sha256:e94e8403938d55ea8b26eef232f5c080a34e48ac56c6e95b0da4ab1f12e748e2:eyJzZWxlY3RlZExpbmVDb3VudCI6MjIsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImI1NDVkNTk0YjRlNmRkODdiNjc0YmMxNjZiNjAzODZiOTQxM2Y1NTEzNTUwYzIzNTU0MTM3MDM5ZTVlZjhlOGQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImUyNjQ0NzAwOTUzM2RlY2MwOTViYTlkMzMwM2UxMzg3MDNlYjc4MzhkYWY1NTUwMTU1ZTY1ZDcxZmZlMGVmNjgiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImI1YTJjZWM3MTdiNDM1YmExYjI4NDZiNGNmNzkzMzE4YzE3NzdhM2FhZTRlNTFhMDk0OGE4YTVlNDAzZWQ5NTgiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjRhZGU2MWI0NWNlYjg4ZmVjMjY1YTExZTBjOWE5MmE1YjI3YjE3YjRiZTBjNWIzODg1ZDMzZWYyOWY2NWYxMTkifQ"
-        },
-        {
-          "resource": "repo://manuals/underwriting/manual.md#L2731-L2747",
-          "version": "repo-lines-v1:sha256:d7d4b8ec8fab03a102af79a2defc7d50dcce3dbdef66667d0f3091b3eb4f4ada:eyJzZWxlY3RlZExpbmVDb3VudCI6MTcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImYzMjMyODIwNjFhMGI1NGFhNTJmODc5ZWI3NWU4NWViMmFiMDg2NTlkOWM1MGZjNjRmNjNiYTViODNkNDEzY2UiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImQ1OGY3NGMzOTdhMzBiNDA3MWQwZjhkNzVkZWM4NzEzOTczYzkwMTZjNTRiYjMyY2M0YzQ1YjNlYTAxZjg4NWUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjYwNGY1ZThkOWQ4YzIzNzg2NmJmNzg4MzQyOGY4MTFhYTc0MzUwZDA2Njg4ZjZlYTM4ZDZjMWQ0MGU4MDRkNTMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImMzZjk4OTQ2OTEzMjc4NDAzYTEyZTYzYWYyYmYyMDlkY2E3YjE3NTgyMjQ3MmI3YThmY2FiNmZjNTk1Zjc1YzgifQ"
+          "resource": "repo://guidelines/appetite/fl-homeowners.md#L414-L425",
+          "version": "repo-lines-v1:sha256:b8bab70f10ba2f8e8e6ead11ed62aec52138e53acd29f6904167368bce2728de:eyJzZWxlY3RlZExpbmVDb3VudCI6MTIsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImZkYzhjNzFkYmUyMjQ0MDM5YzQ3ODExODMxYzBlNDg2NTEzOGEwNGE1MDg4MzlmNzZlYWNkZGEzOWZhOWYwZTUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjJmZmZmZGIxNjgwNWZkMDMyY2FlOWI5Njc4ZjkxMjFlOWNjZjQ0NTA3YzQwMzk5NzQwM2YyY2RiZjQ3OGJjZWUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6Ijk2Nzk2YmY4MDUxZTUwYjI5YTA1ZDNlNGY2MWEzZGIwYjM5ZjY2ZjY4ZDg4Njk5M2I0MTE2MzhlMmZkZmJjMDgiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImQ1MmMwNTRjZTlhYjdiODI2Y2QwNWZlMDQyYTE2MzNiMzEzMzQ5NzY5ZTc4YTBjZjlkMmI0ZDJiYWVjOWVmYTQifQ"
         }
       ]
     },
     {
-      "id": "claim_266bb646eaa74866964768ce01789e5e",
-      "statement": "Rule 210's roof-age thresholds constrain underwriting eligibility rather than claim settlement; when attached and applicable, HO 23 74 2025-05 separately applies actual-cash-value treatment to covered roof surfacing at Roof Age 12 years or greater using reliable age evidence.",
+      "id": "claim_7d9fdf64adde46d9b0cf3d9a18b0aae9",
+      "statement": "Rule 220 requires identification of all material water sources and referral of unresolved entry, unexplained prior water damage, active leakage, moisture staining, mold evidence, or wet building materials; prior water-loss patterns must be explained with cause and corrective action.",
       "evidence": [
         {
-          "resource": "repo://forms/HO/MS/HO-23-74/2025-05.md#L16-L23",
-          "version": "repo-lines-v1:sha256:02a0e50adcd1900ae502964314daa77fb5832b29178ea31dd0e9fdac606c0060:eyJzZWxlY3RlZExpbmVDb3VudCI6OCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNzI3NTMxMzU3MWYzMmEwNjFhMTU1ZGUwZTA1NDliYTlkN2NhODU1MzIxZWFiYzk3NDViMDU5ZDNmNWIwN2FlNCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMmNlM2VmZWQzOGE5ODViZWI2YTdmZDM0NDVmYjNkMzg4NTYzYWNmYTJmZGE4YzQ1NmVkMzE2MjAzMzg5Y2M1NiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNjg3MjY4MDI4MWNhNTJmNjExYTE1N2I2OGUxZDI1YTBlZmRkZTU4ZmQyNTlmYjQ5Y2E0MGYxNmY2YzI2ZGQzZCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiM2JhY2FiOGMzMjYyMzg5NDU2NjM5YzJkYWNmNTNhNWYyYTc2NGQ1OTg2NGVhOWFhNDM5MzFlZTg0NTcyMmQ5ZiJ9"
-        },
-        {
-          "resource": "repo://forms/HO/MS/HO-23-74/2025-05.md#L90-L114",
-          "version": "repo-lines-v1:sha256:f5281fd5523f130662072d1b181cb06e397ab6ca651f458b3329e5f028b6bfc8:eyJzZWxlY3RlZExpbmVDb3VudCI6MjUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjFhZDlkOWI2M2E0Yzc3NWM5MWVlMDBmYmUwMzE3NGZmNGMxYmE4NzRlMzBmNDcyNmNiMjkwOTVhMWM3YmIzM2YiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjlkOTliZTIxNDVlMzFlNTQ1YTgxYzNkMjk3ZmI5MmViNjM0ZWI5YWU3MmJlZjNiZTBlNjMzZTBkYWJhZGMxZTUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjljZGVhZjkwYWRjZTAxM2VjMTlhMDQ1ZTRiZWE2ZGVkYTA5Zjc0YWQwNjgyNDhhZTlmZWRmMTFlMDQ5NTkyYmYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImI4NjcyNjY3NGNkMDNjNDhiNGVlNDQ0M2I4YmZjMDRmODE0NGQxNjIzYWMxNGUwNTcwZGUwYjQyMWUyODQ5ZDkifQ"
-        },
-        {
-          "resource": "repo://manuals/underwriting/manual.md#L2213-L2235",
-          "version": "repo-lines-v1:sha256:ae13d7ac86784b80d461d72c3bef5feb39e080db6111d698223fe2e7b8d8b1e5:eyJzZWxlY3RlZExpbmVDb3VudCI6MjMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjI0ZWQyZDg0YzEzM2QzMTNjOWNiODAyNjg0NGMzZmY0Mjc5OTk0MGU3YzczMjE2YjRiYmI3MjZjZmY0MDYxMGMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImVlNGVlNTIwZDliMWI3OTZkZGM1MWEyZWRiZmEyYTNmNDBkZWIwOTVkOTY3NzJmOWViMGI0YWIzNWY0MDVjZjQiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjMyMjUyNDhkYjYzNTc0YmVjODQxOGFhMWQyZGFmMTYzNWI0ZjEyYzFiOGJlNDMyN2YxZGE1Y2ZlYTY2ZTg2Y2YiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImM1OWJmMDM0OTViMThiNGE3OTI5NWQ3YzlkMTdjMzI1ZDdhMDNlODUyMWU3Zjg3ODE4NWM0MzQ4OWM0NzQxNmUifQ"
+          "resource": "repo://manuals/underwriting/manual.md#L2607-L2621",
+          "version": "repo-lines-v1:sha256:00c6f3c10ef7ee6c5ade2a321c0971f349ccc4653f8fadbaab90a1c8d9f7908e:eyJzZWxlY3RlZExpbmVDb3VudCI6MTUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjVmNzY0MDcwZWU5MmQzNTI2N2M0M2YzOTc1ZTI3ZmQyOGE5NzcyOGRkMWU1NzdmMjY0MjMwZmUyMjE2NjUxNzEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjI1Y2ZkZGZkYzQ5MmYwYWU1Y2Q1NjM3ZGQ5N2I2YWQ4YThjM2VjZWUyYjRiZGFlMjBlZTRkMGI0ZGRmYmE2N2UiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImM1NzE4NTYyNDk0ZjI4ODgzNzcyZWUwMDgxMGNmM2RlYTAwZTk3YTVmMjU1ZmQ4ZjM5Mjk4M2Y4NzgxNzI1NDMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjFkZTIwODkyYjczNTJhODQzMzA4Yjc2M2Q5NGQ2OWU1YzkxM2IyNTc2MmUwMTk4NjgyZmM0ZjJjZDY2MjgzNTYifQ"
         }
       ]
     },
     {
-      "id": "claim_b7a7861dc7274e5daca0eb7958f5d6a9",
-      "statement": "When Rule 220 water-exposure information is insufficient, the Manual prohibits binding until the missing information is obtained or authorized direction is recorded and requires a clear note of the condition, evidence, referral activity, and final action.",
+      "id": "claim_e27dd1539c614c1abe9471c7e4290107",
+      "statement": "Rule 220 requires evaluation or referral of below-grade water history, crawlspace moisture, sump discharge arrangements, adverse grading, roof runoff toward the foundation, below-grade openings, and incomplete or temporary mitigation work.",
       "evidence": [
         {
-          "resource": "repo://manuals/underwriting/manual.md#L2959-L2969",
-          "version": "repo-lines-v1:sha256:dbd866ed5af2bc5e6a615d26ca2779f5c1ce744abf74116fd69bc17f5bd077c1:eyJzZWxlY3RlZExpbmVDb3VudCI6MTEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjlmNzFjMjZlNmI4ZmY2ZDc3YWI3MjExYmIzMDJjMWNkZjEzOWUwNzJhNDhlNGVkZjMzM2I2MTdkYWNjMjY1NGIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjRkODE5OTljN2Q4ODZkYWM2MjFjMTJlZjM5NDNiNjJiNzE1YjA5NDBhMWE0OTA3YjcwOTk4MWY0Yzc5YWVmMDgiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImI1MTM5YjhjMzYzMjI0ZDI4ZDBlZjkzNzAwMzhlMDQyN2MwNDFmODM4YjYyNTRkMDQzYmE1ZmYxNjg5ODAyNWYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjdlNGE2YWQwNzQwYWY2YzEwYjBmMGNkMzRkNDdkY2YzNzVjZDAyOWQ3NDM2ZmZkNjE2MjE0OWNlN2ZkZWEwNWMifQ"
+          "resource": "repo://manuals/underwriting/manual.md#L2623-L2645",
+          "version": "repo-lines-v1:sha256:21e60dd8dfe27d2a903fba4088a09683e8dd6da3af7baa1b4d2469503c7ddbab:eyJzZWxlY3RlZExpbmVDb3VudCI6MjMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjA4ZDc1Zjc0NjdlMzI3NmE3MzE4OGViZjU5MGVmZGU4MGYyNmRlMjFiZDdmZjRhNjBkODNiYjFjZWY0MjhhMWUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImE1MDU3NTQ1NDgyOGUzMzIxNjIxNjIxNGE5YTAxMmJlOGQzZDI3MDc4NGM0YmM4ZGYxMDkyYmU0YTZhYWU3ZTIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImQ1MjViMGMxOGM1NmE4ZWUwODdiZTg3MTU3N2FjYTU2MDY5NGNkYmZkN2FmYWZkOWJhMjMyOTdkYTg3MzVmODMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjdmM2FlMGU4ODVmOGMzNzc5YmJjMjg3YmQzMmNhOTg3YWIyZTUyZTcwYzFjZTEzMTZkNDYwMDRkZTY0YWZmOTEifQ"
+        },
+        {
+          "resource": "repo://manuals/underwriting/manual.md#L2783-L2807",
+          "version": "repo-lines-v1:sha256:c330ee3fbf33b21f51ac60eae5fc8e27af8942a725916c7c655993cb2dc2475d:eyJzZWxlY3RlZExpbmVDb3VudCI6MjUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjY4YWI3ODk0M2E1NzI0ZDRlNWZhMTJhMDcyNGQ5OThmMWFkNzJiN2I5ODNlYjI3NTE0MjJlNzc1NmIxMzIyYzgiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjVhYzJmOTAxOTJhYzc4OThjYzQ1YmIyNDA2OTZlMDliZTg5MGFhZDVjOTIyYzdlOTAyZDFhYzViMjAyZDk5OTkiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImZiYjMzZmE5ZDg4OThiMWJjODZiMTk3NTg3MzcyMTAxYjY2M2EzMDZiNDQzNzMzNDI2NDgzNmEzMWI2ZjRiZWEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUyOGUwYzliZjY5YzMxY2QzODRlODg1MDhmY2JhMGY5YjFkMzc4NmE0YTBjNTk3NDhkNjQyN2M2NGYwYmE1MjEifQ"
+        },
+        {
+          "resource": "repo://manuals/underwriting/manual.md#L2901-L2909",
+          "version": "repo-lines-v1:sha256:df42bf2b880cdf8ea8db9cde0409101f477bd3091c9dd96d90c3485cee8c7915:eyJzZWxlY3RlZExpbmVDb3VudCI6OSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiOGVhODg3MmE4YTI4NTE2N2UyNDQ5OTZmMjRmMjFlMTRjMjQ0NzU1NTNhOWMxZGVmNjk2NTdlYWVlZjc4MTBmOSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNjMwNWJhYzIxODQ4ZTAzN2FhYWQzNTgzNzU2MzcwMDdmZTdiZjA5ZDFjNGMyYjg4OGIwOWM1NzlmZTc1MjM3YSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMGZlYWY4ZWZkMGJhY2ZlMzg5MjgyNTUzNWI1ZTU4YmVlM2RiNzAwZTk2NzllMjE0YWYwYWVjYzAxNTgyMmQ4NSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNzY5Y2VjZmM3ZTU5NDFkNTI1ZjNlMWQxZjVhNDRiNzljMjRkYTcwZDI0M2E5NGEzYjI4NDJhZTNiNmZlYmM4MiJ9"
         }
       ]
     },
     {
-      "id": "claim_02cddb819a114efe8f2ac879c5829372",
-      "statement": "Rule 100 makes inspection currency and referral records part of the general underwriting lifecycle by treating an inspection report as current for 12 months after receipt, requiring resolution of material inspection concerns before final action, and requiring authorized approval conditions to be recorded.",
+      "id": "claim_c45aa3023f7b4c219e0536fde36e8a39",
+      "statement": "Rule 220 requires plumbing-material and connection review after prior repairs or water losses, referral for deteriorated or incompatible components, review of water heaters and water-using appliances, accessible shutoffs, and reliable freeze or vacancy water-management practices.",
       "evidence": [
         {
-          "resource": "repo://manuals/underwriting/manual.md#L141-L163",
-          "version": "repo-lines-v1:sha256:f857233758748c3f642c184c0a432fa0e53b6e4ba9039e42285b78ed47aa2895:eyJzZWxlY3RlZExpbmVDb3VudCI6MjMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjMyZDc1N2ZlZTFmYmY1OTM2ZTMyOWMzMWEyMGRkOWYwMzlhZjNkOTdhYjkwZmI3OThlNDc2ZWJmN2FlNTQxZjciLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImRiN2Y4OWI0M2Q2Nzg4Mjg1MjFjMDNjZDcxNzI5NThkZTM1M2NjZTlhNDYzN2E5N2FhOWU1ODhkMmY3MmVlYzciLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjBjMzc3NjExZWRjN2QyODlmOGZkZjY1ZGQ4OTA3ODAzZjZkNjNiMGM3ZDdiNzk4YzgyYTQ0ZjhkYTAwMDE0NGYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImQ5YWEyM2MxYzAxNjM5MmE2YTllMDVlMGRhYmJmZDlkNTE0MDJlZDU3ZDEwZTAwYmYzYTJlNWYxMjNmOWVkMGMifQ"
-        },
-        {
-          "resource": "repo://manuals/underwriting/manual.md#L225-L241",
-          "version": "repo-lines-v1:sha256:23567e7e5da5be07ba36d330d1a9f3f04376885fefc12eb09aa3f9d0ffb4dcf6:eyJzZWxlY3RlZExpbmVDb3VudCI6MTcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjVlZmFiMzllZjNjYjU4Yjg1MWZlMDRjZDk5YzdmMWY3MTMzZjY2M2UzYTAwYmQ3NTY1ZGVkZDQwZGQ0YzQ4M2YiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImJiYTY0N2M5ZGY4ZDc2MGQ0MmE4ZTFiNTQ5NTBkMWRhNmVhMzgyMzlhMmQ3MDUyYWFhNTYwYjIwOWFjZDdlZjciLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImRmYmY3MzRjZGZjYWJiZjc0ZTY0Njc4YzVlNjU3MTNhYzE0ZWUwYTllYWE0M2ViMmUxYzYyMjQyYjQwNTZmY2UiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjQ0YzBlNjExMjY5MmIzMTVkMmQxOWZiZjAyYjVjYWVmNGRmYWE1MDI0NWY1MmNjNDQyM2FjM2FlYzFkODRiNzIifQ"
+          "resource": "repo://manuals/underwriting/manual.md#L2647-L2701",
+          "version": "repo-lines-v1:sha256:a7fa0a7c723362b94c818019651aaa1f1a881aef451a026908971bc13a5a4d8c:eyJzZWxlY3RlZExpbmVDb3VudCI6NTUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjRjMjk0ZmFmZTU2YjNjODY1MGI0MjAzNTc4ZjM5MGMxN2ZiZDI0NDVjMGUwYWY0OGZlOTExMmY2ZDEwODQ4OWYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjE3MGMwMjY5ZjVmOTI0ZDNkYTZjMDhlYTc4MzYzYzY4OTAwMGY2Y2QxZDI5YTJiMDZiOWFkZWQzMDVjNmI1ZDYiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImNiNTJhMTE5MTRlYzFhNTc1YmQyMTZiMjdkMjdiMzE2M2Y4Nzc4NzI1YTU3NzZiNGRmNTc4YzNjYjEzNDU2YWIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUyODRjNzRlZTk3ZDg2ZTBiMjY4NzBmZTU5ZGI0ZWQxODk0MTgwMjgwYWJjOGE5MGVjYmQ0ZWZkYzIwZDdlNTkifQ"
         }
       ]
     },
     {
-      "id": "claim_a247f5280c9e4dee858034c1e3ded1b8",
-      "statement": "Rules 310 and 320 overlay the detailed property controls: Rule 310 mandates referral with a binding or processing hold for open or disputed claims, vacancy or unoccupancy, ongoing renovation, structural or roof damage, recurring water intrusion, unresolved plumbing leakage, sewer or drain backup, and suspected mold, fungi, or rot; Rule 320 requires decline when a known materially loss-increasing condition cannot be corrected before binding, including unresolved roof damage or leakage, active water intrusion, unrepaired plumbing failure, and unresolved active mold, fungal growth, rot, or moisture damage.",
+      "id": "claim_a7a7c789205f4493afb360c88a609e17",
+      "statement": "Rule 220 treats leak detection as a possible duration-control measure rather than a substitute for correcting defects, and requires additional review for active water service in unoccupied dwellings and uncertain water management in vacant structures.",
       "evidence": [
         {
-          "resource": "repo://manuals/underwriting/manual.md#L4421-L4431",
-          "version": "repo-lines-v1:sha256:58d12d31a4ac645f5a1446ad38bd9ee8658b4e7124941e57e82548a9afb51af1:eyJzZWxlY3RlZExpbmVDb3VudCI6MTEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjVjNjFkZjU1Nzc3YjY1YWUxNTBhOThlMjYyZTY2MDk5OWIxYTkwNTFmNTJmMmY4ZTUxNmRiMWZjZmIyNmMxYzAiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjEzNGVjYzE4MmRlOWNhNzcwMzlmMmNmOTI5OTJmMDZmNGNmZDk3Nzg3YWViYmQ0ZmYwNDQzNjIyZTQ3MGI0Y2UiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImNhN2M1YmVhYmVlMDE0MGY5NGEzZDM4ZTlkYTg2ODY2MGEzZGMzZjVjYzViZjZhMGFkYzk3ODJmZTY3MzZhODUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjY2OWUwNzJmNjE0NjM1ZWJjMzc5NzY3MzI1MzlhYjc2NDkwNjM0NWRhZjcxMTBiYzQxY2MwZTRkMzVhZDRmMDAifQ"
+          "resource": "repo://manuals/underwriting/manual.md#L2813-L2827",
+          "version": "repo-lines-v1:sha256:089edb7e258b068552c23dd01034791dd3d04a14afa6bfec402417cd7a9e9ae0:eyJzZWxlY3RlZExpbmVDb3VudCI6MTUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjFhZTc0YjNiZGRiM2VhODM2MGE1ZmMxNzJmODdiNWQ0OWNjMjU5NDM0OTk0MDNjYzY0MjY3NTNlNDQ2MjZjOWIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjFlNzg5ZjM1YzczMzFjYmQ4ODRkZWNhOWQ2ZDg0ZjU5MzlhYTIzMTZjNjA1NmU1ODBjNWQzY2NlMGY2MGY3NjEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6Ijc1Y2ZkM2QxNjExMjNlNjUxZGY4MmMyZDk5ZDliM2NlYmQ1ZjdmN2Q2NjdmMDkxZTIwOGY1ODNkMTFmMDk3Y2YiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImZjY2Q1Yjc3NTNlNDQ5ZDhjNDE5MWEwNTEyZWQ4ODdmY2RkOGI4YWRhNmFhZGZiYTdkMTUxOWM1ZGI5ZDUwOGMifQ"
         },
         {
-          "resource": "repo://manuals/underwriting/manual.md#L4535-L4587",
-          "version": "repo-lines-v1:sha256:e836f3516c883b5f8ec7de6559b42c648f231be0d87fc073a7adf18c61dc3aca:eyJzZWxlY3RlZExpbmVDb3VudCI6NTMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAyMGU5NmZmMTUzODg2YTRiYThkZmVhN2NmNDNkNTM1MDNmYzI1ZjhhYjRhNDVkYTU3YmNkMGI0MWQ2ODBkNzYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjlkYzcwY2E4ODk0ZThmOGY0ZjI3MzdjZGJkNjM1Y2JmYTAwNTcxZmFkYWEyZDU4ZmY1ZWRiMThlODcyMzc5NjUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6Ijk5YzkzMWM0ZDA3Y2YzNzkwMDYzZWM5NmEwZjY3OWM4ZTc2ZmQwYmRmMzYyNzRhMjAxYzgxOTBhNDZmMmY2NzQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImYyYmUzYTBkMzc3MTUxODEwZjk5YWFkMWZkMTJiYzhlMDY1ZjE2ZGQyZjZlNzBkY2QwNDg1ZmVlZDJkZDVjOWMifQ"
-        },
-        {
-          "resource": "repo://manuals/underwriting/manual.md#L4765-L4805",
-          "version": "repo-lines-v1:sha256:3303122608ab837777fed3520ec0c22c2ea06a4f7b563acf940cbeb836ff7b9d:eyJzZWxlY3RlZExpbmVDb3VudCI6NDEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjMwOGYxMDllZGJjZGFmM2I2YmQxMzliNTBkMTE0MGNmMDZkYTE2MmRhM2UwMWZkYTQ3YTVmZDMxMTgxODAzNzMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjgwNTFmMTExZWNiZjBiMDc0NWUxN2ZiOWU4ZTZkYjkzYzdmMmI3NzkwNjI1NzgyZmY1OTVkZDVjMTBiZGM2NTUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImNhMGE1MWY3YzBlZDRjODI1Y2IxMmQyZmU2NDJhYjQ2MGU5NTNhZjU4MWFiYzk2NzU5NDJlMjQzMDgyZDY2MWMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImMyZDQ5ZWE1ZjI5Mzg1MmE0MDljNmUyYzJjMzAyNjZmZGYxNGZlMGJmMGMzZGM2YmYxMzk5NDIxNjQ2NTI4M2YifQ"
-        },
-        {
-          "resource": "repo://manuals/underwriting/manual.md#L4849-L4853",
-          "version": "repo-lines-v1:sha256:d40341dee641edd9d1aeb3aac2f6557e9e735186453af576322a7b05fc361337:eyJzZWxlY3RlZExpbmVDb3VudCI6NSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMTlhOWQ0ZGY2YWRhYjI4ZjNlN2I0NWYyMWMzYTAyZDU5NGJhNTM0NzYwZjIxYzg0NzFjMDgyNmY3NmEwNDM1OSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNzU3NWI1YjQ1ZjcxNjczMWVlMDc4Y2ZlNzI2MmFlMTVlMmViOTkzNWEyZTM0ODdhNmU0NGY0NmVlNGExZWQ3OCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNmFmZGFlZTA4ODAxN2ExZDgyNzg1YWRmNTZhZTIwM2I1OWM5ODU1NjZmNjAyYzA5YmJiM2I5MTQ2MGI2YzNmOSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNTE4YzdlNjUxZjZjNGFkYmNkZGQwMThmNmY0M2M0N2U0ZTViMDc1MWE3YzI4ZTA0MGNlNDJmODQyNzY2Yjg1YiJ9"
+          "resource": "repo://manuals/underwriting/manual.md#L2929-L2935",
+          "version": "repo-lines-v1:sha256:b84e480995f465d4df2ce90e33e768955c6245c16409625486f9f5d1efb91d7d:eyJzZWxlY3RlZExpbmVDb3VudCI6NywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiOGVkZTE5YmU4M2ViYmUxY2I1ZWExMjAwY2FkZWM2MWQ3MDc1NzRmYTI5M2E4YTlmYjZlNDNlN2VlOGQ0OWJmZCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNzFmZmY1MzMyMThkZTk5MDIxNzVkOGI5NjYwNjQyMzQzNmE0YmRlOGVlMjA3YzdkNTU1M2E3MDcxZWE3NWE0OSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYmYxN2M2ODkxYzQ0NmJjOTBjMTA0MTBjYWFmN2MwNDdmNjE5YjQxMzEwNmE2NDczMmU5NTNjNzUyOTliN2E0YiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMDdmYzhjODFhMjVlZTI2ZWU0M2QwNjg0OGRhODlhNmQ3OGY3MzMzY2E2YmI0ZGE2ODIyNGIzM2ExN2U5ZmVmMSJ9"
         }
       ]
     },
     {
-      "id": "claim_ccc2b8e926d0467fb88f99362dfd4fad",
-      "statement": "Rule 240.S requires review of prior claims involving mold, fungi, bacteria, rot, or moisture and referral when the moisture source is unresolved or remediation is incomplete; the fungi-and-bacteria aggregate does not determine underwriting eligibility.",
+      "id": "claim_da92a8a81b1d42fea215ddb846779d8e",
+      "statement": "Rule 220 requires referral of reported sewer backup, drain backup, or sump overflow for source and mitigation details, refers requested water-backup limits above $25,000 for authorized approval, and requires evaluation of check valves and private sewer, septic, lateral, and drainage systems.",
       "evidence": [
         {
-          "resource": "repo://manuals/underwriting/manual.md#L3431-L3439",
-          "version": "repo-lines-v1:sha256:e25db5d4fac24b1d1695079dfab4db8b7ef03d93ddb085a9b8ce89c8eb4cd833:eyJzZWxlY3RlZExpbmVDb3VudCI6OSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiOGVhNzBlMGZkZGU4ZTdmN2U1OTRjZWU1N2Y4Y2NlY2I3OTFiNjNhMDMwNTA1ZjA5NzM3Yjg4OTEyN2RkOTYyNyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiOWFhYWY0M2UzMjU4ZGE4ZTI3Mjc0YzZjMTgwOTQ3ZTJjMzI5ZWEwMGNkMzJjZWQ1NTA0YjMxNWRlM2E0NjFlZiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMWI3YzQ0Y2E1YTllOTE1YzYyZGY2YTk0MGFjZGVkMzU1MDgzNmFlNTFhZWQ1OTk3MjdhNzJkYzE3NDBiYTQ5ZiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiOWE1NjgyNDFmZDhjMzIwYjIzOTNjN2I3MTNjNDQzMTQ3ZDg4NTFjYTQ2N2ViYTMzYTkxZTc3OWM2NjcxNzhjYSJ9"
+          "resource": "repo://manuals/underwriting/manual.md#L2721-L2781",
+          "version": "repo-lines-v1:sha256:31a62f3f170c1a080db5f690e401b10a55c8eefc60eb71874f0b4dfb589dd944:eyJzZWxlY3RlZExpbmVDb3VudCI6NjEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImJhYjNhMDc1NWYwNWFjNWZiNWExNjM0NDdiOTM5NGE3OWM3NjY4MTA4Mjg1NjZjNGM4YWMxYTRhMmMwNTllZGYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImM2NzZmODUwYmQxMGI5MDAzNDY5MDExZDQ1NGU3Mjc5NTE1MzgzN2ZmNGZhNzkxYmIxMTExYTk1N2IzYjU2MzYiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImQ5ZDU4ZTU5OGYzNjc3NTQxMWU3NjRjNWI2N2ViNWY2OGZkY2EwZGRmYjZmY2UzYjcxMWI2OGNjODY3MWE4YWYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImM2OWU1ZTBlN2YyOGVhNTNiN2YwZGVmODc3NTQ4OGE5OTUzNDYxNWYzOWU4NTg0YjI2MWU0MTA1OWEzOWM3NDUifQ"
         }
       ]
     },
     {
-      "id": "claim_c54016bde3d544db8c207503a887fec3",
-      "statement": "HO 04 90 (2027-01) separately excludes loss caused by mold, fungus, wet rot, dry rot, bacteria, virus, or other microorganisms even when the condition results from water backup or sump discharge, and addresses odor, staining, contamination, testing, monitoring, assessment, and remediation only as its wording allows.",
+      "id": "claim_a4741f32ae8b498a911e2a1d598089e2",
+      "statement": "The manual treats inspection reports as current for 12 months after receipt, requires review and resolution of material inspection concerns before final underwriting action, preserves the received inspection information, and requires inspection or referral when available information cannot establish condition or conflicts with the application.",
       "evidence": [
         {
-          "resource": "repo://forms/HO/MS/HO-04-90/2027-01.md#L600-L608",
-          "version": "repo-lines-v1:sha256:370d87194365a5bd7fbdd13302589da0049bf123f40ed227961d0373742c6b9d:eyJzZWxlY3RlZExpbmVDb3VudCI6OSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMDE3ODAzNWUxY2I5NjJkNTUxMzQwYjY5NGMzNTI4ZDFhMmJjZGM0ZDA1Y2RlZTkzYmZkM2RhMjgzM2I3NmNkYyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNGFhMjhhZTA3MjI1Y2IyNmYzNWNlYjVlZGEyMDYxMDkxNjJiMGNkNTk0YWE5MmVlY2JmMjZmYjYyMTlmZGY2MyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMDUyZTI3ZjJhOWY5NDg2ZjAwNzM2ZjE1ZDAzMmI1YTczMGJmNTUwNWUxN2E2Njc0MGVjNGY1YmY3MWJmZmIxNyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNzY4ZDc3MGQzNThhOTJhODM2NDNkNzQyNTVkNTVhYjJmYTgwZjAyYzhmMjBlZGJmODhlN2FiOWNiYTgwOTBjYyJ9"
+          "resource": "repo://manuals/underwriting/manual.md#L1915-L1919",
+          "version": "repo-lines-v1:sha256:42c7a1201ebf68c107c12522667266bcafde9630c756633f90823920c2baba03:eyJzZWxlY3RlZExpbmVDb3VudCI6NSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMDQ4YmYwMTE3Y2M2MjQwMjI2Zjc5ZTg3NzdhOTM5NTE1ZDcxODE2OTQxZGFiOWZmY2JiNGJmZTAwNWQyZmM3MyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiODg1ODlmY2YzYmJlNmUxMjNlZGY5YzRhMmViZTljNTRjNjYzNjFjNDUzMDdjYzU5MzBlMGM2MmY1NTJkNWQxYiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYjVkMzYzODQ4NmNhYmRjZDY0YmFjNzJjNzQyYjEwNWY1ZjYxMzU5MDExYWYyNTVmOGJiNmU4NWNmODVkZTk4ZSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNTlkYWQ0ZDNhNDMzNjUzMTRmOWFmMGY2ZGIyY2EyNmUyMDM5ODJkYTBjOTBkZWIyN2IyYjFlZWZhMzAyZTI0YyJ9"
+        },
+        {
+          "resource": "repo://manuals/underwriting/manual.md#L225-L249",
+          "version": "repo-lines-v1:sha256:832c8fcb13a9d2456312b4c9a680617fbd8fff3bae632d31f5a7f6d49dce8ae7:eyJzZWxlY3RlZExpbmVDb3VudCI6MjUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjVlZmFiMzllZjNjYjU4Yjg1MWZlMDRjZDk5YzdmMWY3MTMzZjY2M2UzYTAwYmQ3NTY1ZGVkZDQwZGQ0YzQ4M2YiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjBhYjNiZjAxN2MzZmE1MzBjYTdhMDFkZDVmMzQyNjc4OWViZTY1NjA3ZTlkNmZmMGJiNmEzMGI3NDIyOWZjNWYiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImRmYmY3MzRjZGZjYWJiZjc0ZTY0Njc4YzVlNjU3MTNhYzE0ZWUwYTllYWE0M2ViMmUxYzYyMjQyYjQwNTZmY2UiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjMwYjNkYjE4ZGZkYTk1YjM4ZTkzOTkwNzJiYjc0YjFkMWNjMzVkZWY2NGE3YTY2NTA4ODhmODBkYzE2YjEyMmIifQ"
         }
       ]
     },
     {
-      "id": "claim_a4b874fdbbbf45bfaf2c0d17b8885f73",
-      "statement": "The 2024-03 HO-3 and 2026-01 DP-3 base forms separately define exclusions for flood, surface water, below-ground water, and sewer, drain, or sump backup, while also distinguishing repeated leakage from sudden or accidental plumbing discharge; Rule 220 source and flood controls therefore support underwriting eligibility but do not decide coverage for a reported loss.",
+      "id": "claim_503ce11bb6654916bfcdc8729e512c9b",
+      "statement": "HO-04-90 contractual coverage is distinct from underwriting appetite: the 2027-01 form defines Water Backup and Sump Discharge or Overflow and covers specified direct physical loss, while separately excluding or limiting flood, unbacked-up surface water, seepage, ordinary fixture or appliance overflow, exterior drainage discharge, maintenance-related sump loss, and defective equipment replacement.",
       "evidence": [
         {
-          "resource": "repo://forms/DP/MS/DP-3/2026-01.md#L1274-L1286",
-          "version": "repo-lines-v1:sha256:23eee2b63c8081fa8f93387e071685a6a1f16cf1390a8cf9f53d6fc77b63bc12:eyJzZWxlY3RlZExpbmVDb3VudCI6MTMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQ2NjcwNjE5Njk2NWM1MjIzZDMwZjNkMmNmNzdiNmMyN2JmNWJlYzRmNjNmYzY0NGY2MjUyZTkxOGNjMzdiMmIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjRiM2FiYWUzMjUzMzdlMjM2NDM4MmNiMzQ3NWJiNWIwNDlmMjY3MjA0NTA2Yzc1YmFkNDljODFhOWU5MWUwYzIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImIyN2EzZDkxZTczZjI2OTVkMWU2YjAwOGM2MTk3YmNmZTFlMTA1MjQ5OWM2YTIyYjAyZWVmY2M5ZDQ0OWJhMjQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImY5ODA2YjU3ZDE2NzU0MjUxMDkwMzNhYTk3ODVkM2E4MDgxZDk2Y2NiMDFmMzcyODQ4OGJlNGJmYWM2ODFjNWIifQ"
+          "resource": "repo://forms/HO/MS/HO-04-90/2027-01.md#L113-L164",
+          "version": "repo-lines-v1:sha256:8df63ae8280a81152977245b61fa193a3162ef513d0c7b001de07cc360e577c2:eyJzZWxlY3RlZExpbmVDb3VudCI6NTIsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjgyMjlmYWE4NTgzYTU2ZmFkYWU0OTRlMjY0OGQ1YzQ3MDFmZjgzZWIzNzhlMTVkNTdhZDk4NTA2NWU0MDI3NWYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjMxYTk2NDA4Njc5ODNhYjk2OWQ4YjJmNzAzZWY5NDM4NzQxNTAxNTQ5YWE4ZGQ0ODJlZGU0OGU1ZmZiODg3YTQiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjMxZDUxZWNiZmZhMzZkZGRlZWM4ODc5MTc3MjA4Njk0MjUwYzI2Yjk1N2Q1MGE5ZWEyYjM5OThkMzYxYTJhYjMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjJkMTRhNTQ3Njc4YmVjMWE2ZDM2NmJhZWVlOTY2ODMwYjJiNTJkZjcwMWUzODY5MTJkZjI0YTc1ZmYyMWU4ZWMifQ"
         },
         {
-          "resource": "repo://forms/DP/MS/DP-3/2026-01.md#L1342-L1353",
-          "version": "repo-lines-v1:sha256:29134166cf3d005eaa542a9eeea83bc90e3df562580b17e458e7b65569457301:eyJzZWxlY3RlZExpbmVDb3VudCI6MTIsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImU3MmMwZWMwYmE5YzgwOGE1MTI1NjEzMzU1MmExMTU2ODRjYmNlOGM4MzRmM2I0ZGVlODNjNTliN2RiMTFkYTYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjhjMGQyYzY1MzI2MjU5NjBkMWMzNjA3NDM4Yzg1MDJlNTBjNTg4NWI4ZWI4M2YwNGYxYTcwYWNjMjc4YTg1NzUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImE0MWYyOGVjMGI5ZWRmNzMyM2VmNTExM2Q4YzhkOTM5OTQxMGIzMzYyNTZjNzRhZjBkZGYyNzIwYzFmNDRhYzQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjVhZTAxMmVmOTdhYzk3ODgwNmY1NWNmNGNiNzg2YzkzZWU5ZTQ1OTAyYmFiMjYyMmM1NGM3MDViMmFjZTQ1NGIifQ"
+          "resource": "repo://forms/HO/MS/HO-04-90/2027-01.md#L175-L204",
+          "version": "repo-lines-v1:sha256:bea6e16c8b54edbbfae2589d63fdd7b4b3203e6ca6936b77dae54338fdf6c1c2:eyJzZWxlY3RlZExpbmVDb3VudCI6MzAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImNiMDYyNThhNDg1Yjg1ZDMwMTA0Y2VjNTk1NGE5MmViMjk5ZGQ0MDVjMjU3OGQ5YjFiNTQ2YmM4ZDY0OTU1NGEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImU4OWZkOWRkY2MzMmEyMmRhMDljNjY1MmIyYjcwZjdkNTExNDg0NGI0YWYwMDYzNzY3MmJlZDdlM2UwM2U1YWEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjljZjc4NmY4NmQ4OGFmZTcyZjQyM2FjN2JiNWZjNzcxNjg2Mzc3NDQ5YjBkYzBkZmNjYjMzNDMxZjI5ODg0ZWEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjUzM2ExMWUyYWYxYTEwNDc1MWJlYjc1MzY3OWRhOTQ5NTY3NmY4ODZjZjliNWU3YWI1NzVmYTdkMjE1MWVkZmYifQ"
         },
         {
-          "resource": "repo://forms/DP/MS/DP-3/2026-01.md#L1379-L1386",
-          "version": "repo-lines-v1:sha256:bd68388f56a51052cb2236d8644b6bf5d3e1811cb6f1f5c16b8fe0a344d49a08:eyJzZWxlY3RlZExpbmVDb3VudCI6OCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYmVlOWZkNDBkNzM2YmFkNjU1ODBmM2ZlZmE1YjBjYWNhZTI1NmU0ZDU1MjBkYjFhOGMzMDVmNGE4ZTFmZDAzYyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNzYwN2I0ODJhZTUyNjZlYTcwYzA0ZGZmMTEwNjUwYTE4Mjk4NTc0MWQ1MTBlNGY3OGIxMjcyYjhhNjg5OGY4NyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYjE5ZDBkYzhjMzEwMWM1N2JhOTVkMTI3M2VlNzg3OWRmZmY0ZGFjOTQzZmFmZTg5ZTY4NGY1NjVhMzkxMjFiNiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiYTBiMjczZGE2YjBjNDdiOWNlOTFlZjBiMzZlN2Q0ZmM3ODllMDRhYTMwNmM5NDkzZWIyZDUzZmNlNzIwNWFiMCJ9"
-        },
-        {
-          "resource": "repo://forms/HO/MS/HO-3/2024-03.md#L481-L492",
-          "version": "repo-lines-v1:sha256:f765a7b00574c10fb98cefbf5069782a3773bb9f3a16dc35e4478d7aebf36f37:eyJzZWxlY3RlZExpbmVDb3VudCI6MTIsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImNjNTk0ODEzZWMwYjQ3OTFhZmQ1YmE2MmQyNzQ4NWRjOGE2ZDlkYjFiNzdlZWI2MGI4MGJlODBmODEwZjU2MDkiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjcyMzMzM2E0ZmVmM2JmNjA3ZGE2ZjJiNGZkOTg5MzA2OTgxMzVhNDg3YjI1NWU2ODdjZjk4NDk1NWY4NGVmMGYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjVjMGExNzYyNDJkMTI4NmFhMTJmZTg5MDA2OWJjNzZkYzI2ZDYyNWM5NmE5OWZmYTBiZDUwMGNmYmY1MjQ3N2IifQ"
-        },
-        {
-          "resource": "repo://forms/HO/MS/HO-3/2024-03.md#L525-L543",
-          "version": "repo-lines-v1:sha256:e5fea664234f87f3ba4f6037dddf736c62321a683efedc7bdd4e850a2f5aca07:eyJzZWxlY3RlZExpbmVDb3VudCI6MTksImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQ4NzQyZmY1MmM0NzkxMzYzZjdkYzY1MzIyODQ0MGM3MmM0YmVhNmY1YWUxNDM4MGNiODAwN2NlZWY1ZWNlY2UiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjNjNzI2NTZjMjIxMWE4ZGI4Y2RkODdlY2JmMDAxNTUzYjRhOGEwMjhmMDIyYzQxZmEwYmY3ZGY2NGJmMTAyNmUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImU1YmY4NTQ5ODRjNTVmOGI1NTNkYTlhMGMyYmJhZjk0ZGQ0MmYyYTdjZTliNmRkMWQ1MDNjYjQ0YzI0NGZjNmUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjcyYjg1NzhlMGY4NjRmODk5NTQ1ZGMyMWZmYTNmMGM4YTZlYmQzNGIxYzUwZTY0MWJmNzJiNmJkNmM1YzBiYjEifQ"
-        },
-        {
-          "resource": "repo://manuals/underwriting/manual.md#L2893-L2903",
-          "version": "repo-lines-v1:sha256:dcba57cf5007407d9f59982e05e58758cff89ab8871e42e363788cd68c38df81:eyJzZWxlY3RlZExpbmVDb3VudCI6MTEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImFmNDgwMzMwNmVkZGZmMzJjNzE4NTg4MTQ1Y2VlNDUyNGZlNTNjMWI3ZTU5ODA1ZjQ0ZWYyNGM5MmI0ZTA2Y2IiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImQzNjA3ZTdmNjEwYzFmYTYyZjliODE3ZDE5ZWE0ODA5ZDIxMjc1NzkxNjA1ZWYzMDU1YjZkNWU2YzVlYzkwOTQiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjRkOGU5ZTZlNzBjMmU3YjhjZWYwNGNkMzBhNDRkYjdmMmQxMjc3YjBiOWZmOTJhY2EyYzdmNzdjNmU4YmNhMjIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImU3YzY3NmEwOWUxZjVjODUyYmFkNDNiNTRmZWRhZGQ2MzRiZjY4ZmI2MDkxNmQ0NTQxYWE0MmE4MjgwMDc2MzIifQ"
-        }
-      ]
-    },
-    {
-      "id": "claim_9f76e7409aff4152b772ad7505fb5a36",
-      "statement": "Manual Rule 110 requires reasonable market-value support for the dwelling limit, applies the 80% condition when valuation support is incomplete, and refers higher Coverage A limits for valuation, construction, and exposure review; these valuation controls are separate from roof inspection and age controls.",
-      "evidence": [
-        {
-          "resource": "repo://manuals/underwriting/manual.md#L2213-L2223",
-          "version": "repo-lines-v1:sha256:f0144254bbfcc5525cf9dea83bdbdb8e93b7c2f96b323d1919bd946b963d8893:eyJzZWxlY3RlZExpbmVDb3VudCI6MTEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjI0ZWQyZDg0YzEzM2QzMTNjOWNiODAyNjg0NGMzZmY0Mjc5OTk0MGU3YzczMjE2YjRiYmI3MjZjZmY0MDYxMGMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjI3Y2VjYzVhY2UxNzU0ODhiYzM5YjQwM2I2OTkxYzRlNzE1YWIzZWEzNmVjODExMGI5NDM1ZTgzNWY3MDBiMjQiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjMyMjUyNDhkYjYzNTc0YmVjODQxOGFhMWQyZGFmMTYzNWI0ZjEyYzFiOGJlNDMyN2YxZGE1Y2ZlYTY2ZTg2Y2YiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImU1ZWQ3ODBiNDEyNWEyZDIwNWZhNzM5ZmI4ZDMyZDUxZjZlZDY5ZWRhM2Q5NjgyYjcwZmRjYjllMzkwNjFkMTkifQ"
-        },
-        {
-          "resource": "repo://manuals/underwriting/manual.md#L323-L327",
-          "version": "repo-lines-v1:sha256:c4e33375ff12d39130af18bdb856c270618191689d18e088ed0f427202e0e00a:eyJzZWxlY3RlZExpbmVDb3VudCI6NSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYmQzNzM3MjA0M2UyYTc0ODk4YTMyODhkMGEwNzBkYmE2YzY5NWFiNGJjNWM1YWU2Yjk4YmU1MTBjMjM5ZmY2ZiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNzU0NzM5ZTZjOWJjYjY5ZjQ1NzI2ZmE3MmQ4Yjg4ODNiYzMxOTQzMWE4ODhiYjE5ZjM3NmZlZjY0ODgwZDliZiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZTdhNTJhNWRkOTllYWViZWUyZjRjNjFkNDUyOTg1MDZlNWY3MWJkMDNmYTkyYmU4ZjJhMGU4NDAzNTE0YjQ1MCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiOGVlODVlMWJhZjlkNTUwM2QxYzg3ZTdkMjg5MDQ2NGVmY2U4ZGI0NGI4N2FlNzM0ZDBlNDg5YzYyZTkwYTRhOSJ9"
-        },
-        {
-          "resource": "repo://manuals/underwriting/manual.md#L683-L693",
-          "version": "repo-lines-v1:sha256:f839a0641f4fbb2b7dd79a58344f4f21fd56296ffb93fbb8a863a0d1fae56d36:eyJzZWxlY3RlZExpbmVDb3VudCI6MTEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImZlODZmNGQ5MjIzYmU5ODQ3Y2E4M2RiOGVlNDUwM2UxNGRkOTMzYjAyMmI0YjY2MGZiNGU1ZTVkNzdjMmQxMDIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjUzNjQ0NmU3ZGE2Yjk3NTYzNjc4YzE2ZTQzYmYyMDMxMmQ1ODM4ODczYjExYmE3NjQzZGU4MWRiYjQzNTliNDUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImI4MjQxNzM3NmFhYjU3NDRlODMyMmI4ZTc5YjJkNTUyMjdkNWM3YTlhMThmOTE4MzM4ZjlmNmQyMDQxZDk1ODIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImJjYWE2M2Q4ZmViYmZiZDMzZDdlZjU4MDliMDNiZTY5NzFjNDhiYzU2YTE2MTMzODEwMGRjYWMwOGNhMDlkNzgifQ"
-        }
-      ]
-    },
-    {
-      "id": "claim_1e08c24d53934831bf7a4eec2b7eb849",
-      "statement": "Florida homeowners appetite rules require a roof inspection before binding at roof age 15 years or greater, prohibit binding at 20 years or greater, and separately apply an actual-cash-value roof schedule at 15 years or greater.",
-      "evidence": [
-        {
-          "resource": "repo://guidelines/appetite/fl-homeowners.md#L404-L432",
-          "version": "repo-lines-v1:sha256:48d3b0c0ba55a4ff0ddf89503db04be6f598d3b97c7b63f716912cfa6f7ac749:eyJzZWxlY3RlZExpbmVDb3VudCI6MjksImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImFmMzBkZjk5MjM5ZDRkNGM5ZjAxZjIwYzFhMTdkOTZlYjc1YjE3MmNiM2YyZmEzMDA2YzQxYjJlNjU5NWMyYzUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImE1YzNkZTc5NmYxNGExM2EzZGM3MGMzYjU1MmI5M2RlZWZjNTQ1NzM4ZWM2YTE3N2NiNGFhNmJjMTg2ODQ4ZDUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6Ijc4Y2FmMGQxNDQ3NmUwNmY5YzFiODc2ZDFiMzFjNTA4N2QzYTJkY2NlODM5ZWRiMmNkNGFiNGJhZDU4Njk5ZDEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjkyZWQyYzBjMmE3Zjg0NmNlM2JlMTM4Yjc3MWNkYTg5NWYwZWFiMmFlZDBjZmZjYTViNGZlMTM4MTgyZmNkYTAifQ"
-        },
-        {
-          "resource": "repo://guidelines/appetite/fl-homeowners.md#L511-L535",
-          "version": "repo-lines-v1:sha256:d756b1e5e4c03a0c3107bc29e18d4aeb950d7b3404ebfc158014758950313b9f:eyJzZWxlY3RlZExpbmVDb3VudCI6MjUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImVkYzdlZGM2NzY4MzY1ZDlhZmExNTEzZGFlYzVmODk1MGY1M2UxYjVlMDEzM2Y5M2NhMWRkMTk5OTk4NjhkNDEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImNhMjI3OWU2NThhNTkxNzg2Y2VkMzdiOGYwMTczMDI3NTY2NTU0ZTY0NTFjMzc4NmU0MmQyYmVkMGI3YWZmZTMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImFiZWMxNDQyMjNiYWIzM2E1ZTc1ZjBiNjE3ZWY3M2FkNzQ1YTVhYzg2NWYzNDA0MGNlM2RlZDgxZGMyYmVjMWIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjMwYWYzMjhjN2FhYWEzMDFhMjY3Njc0Nzc3NTVkNjI0YzUyYWMxOTFhZTE2ZWEwYTc0ODM4OWQxOWY0OGU4MmEifQ"
-        }
-      ]
-    },
-    {
-      "id": "claim_5d4aa95f1e974051b159d150e814f609",
-      "statement": "Florida homeowners appetite rules require referral for a requested water-backup limit above $10,000, require a clear water-source description, and distinguish sewer or sump backup from flood, storm surge, and tidal water.",
-      "evidence": [
-        {
-          "resource": "repo://guidelines/appetite/fl-homeowners.md#L765-L779",
-          "version": "repo-lines-v1:sha256:2ac29d82b56815ca14ad13286b790cb27087278c2733308b095c8623db17a3e8:eyJzZWxlY3RlZExpbmVDb3VudCI6MTUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImIxYWQyM2FiNzU4NGVhYTIwZDQyNmNhNWMzMWM4MzAwMzliZGIyOGZhZTVmNTkyZmJlODMzOWFmM2VjNGFmYWEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjdiY2EyZTcyYzE2Y2FkYmI4NzZjY2M1MGU3NmRiOTVlYjYzMmY0N2NmZjhlOTdlNWVhN2I4NWQ1M2MyZmE3YjUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImU5ZDVmMWFkMmM3OWIzNTk0ZDdjOWYzZGJlNDkzOGZkMDI3YjRmOGI5NDc3OTRiOGFmODhhM2NlZGFkNmNiNDYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjBmNjY4NzI2OWI1Mjg1ZWUyNGZhYjlhYTgyZTg2MTBkZWFlOWQ5MTI4MjBjODRhZDNmMmYyNTI2N2M1ZWExNTYifQ"
-        },
-        {
-          "resource": "repo://guidelines/appetite/fl-homeowners.md#L845-L851",
-          "version": "repo-lines-v1:sha256:6a2b962b3f9f415326738bd6d663cda85944a6a809597203f8c5869ca3bdbccd:eyJzZWxlY3RlZExpbmVDb3VudCI6NywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNGFiMDFhNzhiZDA4ZjM0NzI1Mjc5MmM0YzAzYTJkZWRiMDBjY2M4OTdlYjg5MjVlOWY2YmY4YmU5OTVhZWQwNyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZGIyNjhjZjBiOTUyNzFhNmIwNzU3YTVhZTQ4N2Q0NmFmOGZmMDgxYWM5MGI1MjIyYjZhOTY1ZmVmMzE3N2ZhYiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiOWNiOWY0ZDhjMzUyN2UxOGY3MTZjOTM0ZDc5YjM5YTM0MDA0ODRlZWIwYWYzODkxOTk4MDU1MGIwOGRlZDFjMyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMGYyNDVjYTFiYzYyNWYyZTAwNjk0YzRlODUwNDEwM2QxYmQ1OGEzMTkwZDNhNzA2ZDkyZmZkODZmN2Q3YmJmZiJ9"
-        },
-        {
-          "resource": "repo://manuals/underwriting/manual.md#L2731-L2747",
-          "version": "repo-lines-v1:sha256:d7d4b8ec8fab03a102af79a2defc7d50dcce3dbdef66667d0f3091b3eb4f4ada:eyJzZWxlY3RlZExpbmVDb3VudCI6MTcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImYzMjMyODIwNjFhMGI1NGFhNTJmODc5ZWI3NWU4NWViMmFiMDg2NTlkOWM1MGZjNjRmNjNiYTViODNkNDEzY2UiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImQ1OGY3NGMzOTdhMzBiNDA3MWQwZjhkNzVkZWM4NzEzOTczYzkwMTZjNTRiYjMyY2M0YzQ1YjNlYTAxZjg4NWUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjYwNGY1ZThkOWQ4YzIzNzg2NmJmNzg4MzQyOGY4MTFhYTc0MzUwZDA2Njg4ZjZlYTM4ZDZjMWQ0MGU4MDRkNTMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImMzZjk4OTQ2OTEzMjc4NDAzYTEyZTYzYWYyYmYyMDlkY2E3YjE3NTgyMjQ3MmI3YThmY2FiNmZjNTk1Zjc1YzgifQ"
-        }
-      ]
-    },
-    {
-      "id": "claim_1cd5bc3e2ca84abab9da23a33d1f787c",
-      "statement": "Texas homeowners appetite rules confirm roof inspection before binding at 15 years, no binding at or above 25 years, and a wind-mitigation inspection when Coverage A exceeds $500,000; the Texas product trigger is stricter than the general Manual Rule 200.F threshold above $750,000.",
-      "evidence": [
-        {
-          "resource": "repo://guidelines/appetite/tx-homeowners.md#L153-L169",
-          "version": "repo-lines-v1:sha256:77a4cfa7ddf2ada6aa133d0b63c4f31a7d031474b032433c93fe45cbe7df4127:eyJzZWxlY3RlZExpbmVDb3VudCI6MTcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImFmMzBkZjk5MjM5ZDRkNGM5ZjAxZjIwYzFhMTdkOTZlYjc1YjE3MmNiM2YyZmEzMDA2YzQxYjJlNjU5NWMyYzUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjIzMmM4OTQ5OTg3OTFhOWQzYThmNDNlM2U5NmFkMDQyZjE0YWVlNzM4MTc5ZWQ0NzQ3MWY2MDQxOTRiZmY4OWEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjA0OTMwNzJmMmRmMGY0Zjg2NGI0MzUyNDk2YjBmYTM3NjgzMWQ4NWQ4ZWZhZjVkMDAyZmVmODM1MjZiYzczOTkiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjY0YjBkYjlhMjk4MDJjOTgzNDcwOGMwZjI2YjdkM2UxNDBkYmRiMDM0ODVhZmQ1MWNiYWExYmM5NjUyZTA1ODQifQ"
-        },
-        {
-          "resource": "repo://guidelines/appetite/tx-homeowners.md#L275-L285",
-          "version": "repo-lines-v1:sha256:9cbeb91f61e8d1c390299744f436c42c6eefb2f7cdd7e344cef4e6793d4f8254:eyJzZWxlY3RlZExpbmVDb3VudCI6MTEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImM1MjYwNGVlMDEyMThjNGUwZTMwNDBlNjFjYzM0NGVhNzdiYTJiYjc4Njk5MTM0NjRjN2ViYTcxODcwMjcyYWYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImVhMDMzNGNiOTk0ODZjMjQwZGM4YjBiYjA1OGQ3Nzc1MjNiZGVjNzJmYmNmZWRkNGRlMWUxMWUzYTQ5Y2IzOWUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImI2ZjMwYTNiZDZkM2Y2N2ZhOGMwMGE5YzA0OWQxMTcxMGIwYWVmYjg4MWMwOTIwNzM4ZjVmYzZjMDU3ZTlmM2IiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjllNTYxNjdlMTgxOTUyZTQxZWU2NDg5ODM0ZDRhZDg0YzQyZDYyMmJiYzk2OTMzMzBmZGQwZTFhNjdjMjUwMGMifQ"
-        },
-        {
-          "resource": "repo://manuals/underwriting/manual.md#L1995-L2017",
-          "version": "repo-lines-v1:sha256:54741c49ad7efb872d4416c2496448161e34e17b99004669b292882de6426a4b:eyJzZWxlY3RlZExpbmVDb3VudCI6MjMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijk5NTdmMTY4NmMzNDQ2YjQwODlkNmQxM2M0MTZkZDQ4OTJjNzBlMzI4NjA5ZWY0MjRmODlhNDczMmFjYjA5YmMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImNiNGQ2NmYzOWE2MzBjMTYyODhhZWFhNmYzZDU1NWY5MDhkMmQ2NzFiZjRlMGMyODc2MWQwMmFkZjUzZDg5MjAiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImE5NWZmNjhmZWM3NDMwMTFhNzg5N2M5OTQ2MDk4MDdkNTc1YTdjZjIyMjJiNGQ4MGU4ZGZlYjc5YzM1ZDUwNzMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjE0MjcwZWY5NTA1MzViMTczZGY0MjYxM2U5ZTFjYzVlODk0ZTQxNWY3OGZjNzNiMWU4M2Y4MmE0ZTc5NjUzN2EifQ"
-        }
-      ]
-    },
-    {
-      "id": "claim_2a46d1f99610402993ac0ef3a3552425",
-      "statement": "Texas Bulletin B-2021-08 requires separate windstorm and hail deductibles to be stated and consistently disclosed before binding and at renewal, limits named-storm deductibles to at least 1%, hurricane deductibles to no more than 5%, and seacoast wind deductibles to no more than 10%, and prohibits applying a deductible outside the issued policy and supported loss facts.",
-      "evidence": [
-        {
-          "resource": "repo://bulletins/TX/b-2021-08-windstorm-deductibles.md#L139-L171",
-          "version": "repo-lines-v1:sha256:3866b9730a19a2286121ae30cf1077405381ef395a17b17fec2bc772063964fc:eyJzZWxlY3RlZExpbmVDb3VudCI6MzMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImZhYWQyNTk2ZGU4NjQ1MWFmODk3MmEwNmQ5MGE3NjE2MDQ5ZWFlZGU1NjU1ZWY3NmU4NDExNmJiMWZjZTU4ZTMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjZjMjUwMGExOWZiMDVmOTA5NGJlYzRmZmQzMjZkZjc0OGUzMDhkMmI0ZDI5OGJmOGUwZmVjMjFmMGMyYWE3OWUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImM3NjI3ZGQyNDIzMjJlMTljZTBiYzBjOTQwMWRlZGMzZTkyM2JhNWUwZTI4ZjQyMGE2NWY3MDJlZDM1ZjcwOWMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImQ0ZmIyMDJmODViNzI3OWYyNzkwZTcyNTU3YjkxOTE1MTEyMGM1ZDBkY2VjZjFmOGQxNjFkNGI1NDExYmZmNWQifQ"
-        },
-        {
-          "resource": "repo://bulletins/TX/b-2021-08-windstorm-deductibles.md#L19-L43",
-          "version": "repo-lines-v1:sha256:62106ba8e67460082556fd5202d00ee4180bfd6f7e135a2b7c8e26f4fcfc4198:eyJzZWxlY3RlZExpbmVDb3VudCI6MjUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImViM2UxMzZjMzgwM2U0YjYyYTgyZWM4YTVkMTAwODlkMzkyNDdhMmVmZTY3Y2UwOTEyNzUyOTU4NjZiMzk3ZWIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijk1MjdhODZmNmZiNzQ0NGU4ZDA4M2EyZjExMDgxNTAyZGU1MjY0Zjc1ZDllNjU0MmVhMGE2YWI2NTAwMzA0YWEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImI5OWExZWJjOGE4NDJmODM0MmVmZjBkNTVhMzkyNDEzNzhjODZlNTUxOGE2ZDU3MzRiMzllYmNmOTBkYjczYTUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjNkYTY4Njg4NGUwYTM4ZTM2N2VkMjk5ZTQ1Mjc2MDM3ODE2ZWY0NDE4ZDcyMGNjOGY2NDQ5MjIzYzYyYTI4YzMifQ"
-        },
-        {
-          "resource": "repo://bulletins/TX/b-2021-08-windstorm-deductibles.md#L49-L71",
-          "version": "repo-lines-v1:sha256:363386e221840a61ed4ee4f909e595f8608db27e8bcc57568be483aa61073e5c:eyJzZWxlY3RlZExpbmVDb3VudCI6MjMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImVhOWYwYWY2NmRmOWRhNDhlNTQ2ZDcyMDcyMWUwNzEwODM4NGU5ZTQwZGQyNWNiOWRjNmMyMzZjZTdlZDA5NDgiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImRiYmNiMDc2NGEzYmM5NDc0MWY3ODIzYzlkMDY3Njc5ZTk1ODUwYTQ1NDQ3YTBhMzdmZTdjOWU0M2QxNGI2ZDEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjJlZDdhYTE2Y2U0ZDhkNzFhZjc5NzY0M2EyMDdkZjEwZGRiNjc2ZTRkMGUxYTQ3MjQ2N2E3YTkzYjkyODhiNjQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjU3MDdkMzI5ODBiMDUyNDA4MWFlNTMwMGE4OTlhZDczZGJhYTA1YjNmZmE1OTc3OTM4NDU3ZjY3OGRjNjFmMWQifQ"
-        }
-      ]
-    },
-    {
-      "id": "claim_c6f80c7eb6b74aef99009ae860a60523",
-      "statement": "The 2026-01 DP-3 states that the roof age at which its actual-cash-value roof schedule applies does not determine whether a peril is covered; coverage remains governed by cause of direct physical loss and the policy provisions.",
-      "evidence": [
-        {
-          "resource": "repo://forms/DP/MS/DP-3/2026-01.md#L1426-L1432",
-          "version": "repo-lines-v1:sha256:38523748c16f344685ae6d96d3e0a3a88a6db8086ce6ad27ae45fcad34c86f8f:eyJzZWxlY3RlZExpbmVDb3VudCI6NywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiN2MyZjAyNWFjODhkYjYzYWYwZTViZDZhN2RmNDI5MmUzY2ZhYzQ0MjRmY2FlYmVlOGFiNjAwOTQ3NGEzNGU4MiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiM2JhZWQ1YWVhNTlmMWZhZDRhMWY5NGJmOTgyNmJmYTRiYTkzZDg0NWVjZDhkNGY1Mjc0OGYwZTI2ODI2NWIwMiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMWQ1YzBlNGU5YzkwZWM3YjQzNzM1NTI0ZjkwYTIzOTcxNjZlM2YyOGVkZDZhNDIxNGU1ZDBkNjNlZTVjNjAyOCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZjZiZGIxNGM0ODAwNDc1YzlkOWU4NWYyNDgxYzEwMjUyOGI1ZGU2OGU0N2MyMjE2YmI5MTE5MGJiZDdlOTFlMSJ9"
+          "resource": "repo://forms/HO/MS/HO-04-90/2027-01.md#L64-L105",
+          "version": "repo-lines-v1:sha256:230a3599f6f7f0acfc9ad3c5022de2fbe987d70206d047bb32205dafe5a96b15:eyJzZWxlY3RlZExpbmVDb3VudCI6NDIsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImQ5MmE3YjE4YTQ5YmI3N2YxNGExY2IwM2Q0OGRhMmJmNWM1MWFkNTQwYTY0MzA2MjNjOGJiZTI1MmQyN2U5YTgiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAyMzhlZGJhYTRiZDY5NTllODZhMjg5YTE4NmRlOTAzZGQ3MGFlNmEyMTY4MWMwOTJlNDRhZDJkYjcxYzI0NzYiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjljZGVhZjkwYWRjZTAxM2VjMTlhMDQ1ZTRiZWE2ZGVkYTA5Zjc0YWQwNjgyNDhhZTlmZWRmMTFlMDQ5NTkyYmYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6Ijc2NzMwOGI5M2MzYWJjZDdjYTZlMDViZWUwZGJkMzBhODZiMTAwYzQxMmQ4NGE4Mjc3MTM0MTZmMDE4ZWY0OWYifQ"
         }
       ]
     }
   ],
   "verification": {
-    "by": "openwiki/0.5.2",
-    "at": "2026-09-19T07:29:25.602Z"
+    "by": "openwiki/0.10.0",
+    "at": "2026-12-18T16:58:07.486Z"
   }
 }

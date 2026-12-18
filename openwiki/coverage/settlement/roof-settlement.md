@@ -1,133 +1,132 @@
 ---
 type: coverage
-title: Roof Settlement
-description: Reconciles roof cause, covered damage, matching, repair or replacement, actual-cash-value schedules, and age and condition evidence across applicable HO forms and HO 23 74 editions. Separates contract settlement from state disclosure duties, underwriting controls, and filing memoranda.
-tags: [roof-settlement, actual-cash-value, replacement-cost, homeowners, claims]
+title: Roof Surfacing Settlement
+description: Contract guide to replacement-cost and actual-cash-value treatment for covered roof surfacing loss. Explains the controlling form or endorsement edition, age threshold, depreciation, evidence, scope separation, deductible handling, and the principal 2018-to-2025 edition changes.
+tags: [coverage, roof surfacing, actual cash value, replacement cost, depreciation, claims]
+verified:
+  - by: openwiki/0.10.0
+    at: 2026-12-18T16:58:07.486Z
 sources:
-  - id: openwiki-source-662caafdca8e6cd719c848e2
-    resource: repo://bulletins/CO/doi-2022-08-roof-settlement.md
-  - id: openwiki-source-bd188977e852f2ea442dcec3
-    resource: repo://bulletins/FL/oir-2019-11-roof-age.md
-  - id: openwiki-source-3e56fc05a722b22e22786e30
-    resource: repo://bulletins/FL/oir-2023-04-roof-age-nonrenewal.md
   - id: openwiki-source-a7812317f4b735061e88f5bb
     resource: repo://forms/HO/MS/HO-23-74/2018-09.md
   - id: openwiki-source-5802aac0ff04777c19a4717f
     resource: repo://forms/HO/MS/HO-23-74/2025-05.md
-  - id: openwiki-source-a831e6cf8f75394917fb0dc8
-    resource: repo://forms/HO/MS/HO-23-77/2022-07.md
   - id: openwiki-source-7176aead92778c93cb0441d2
     resource: repo://forms/HO/MS/HO-3/2024-03.md
-  - id: openwiki-source-ea6397bf6ad5bac1c652ab3a
-    resource: repo://forms/HO/MS/HO-4/2021-10.md
-  - id: openwiki-source-25d651d4a45fc0fd8ab047e2
-    resource: repo://forms/HO/MS/HO-5/2022-06.md
   - id: openwiki-source-98996e9748507677077d5997
     resource: repo://guidelines/claims/roof-claim-handling.md
-  - id: openwiki-source-77e27410bda4d59c2b779d5e
-    resource: repo://manuals/claims/manual.md
-  - id: openwiki-source-2b86de67275893a8b33d953b
-    resource: repo://manuals/underwriting/manual.md
-  - id: openwiki-source-d3cc221b966da1c2185d5b2f
-    resource: repo://memoranda/HO-04-90-2027-01.md
-generated: { by: "openwiki/0.5.2", at: "2026-09-19T07:29:25.602Z" }
-verified:
-  - by: openwiki/0.5.2
-    at: 2026-09-19T07:29:25.602Z
+generated: { by: "openwiki/0.10.0", at: "2026-12-18T16:58:07.486Z" }
 ---
-# Roof Settlement
 
-## The controlling sequence
+# Roof Surfacing Settlement
 
-Handle a roof claim in this order: **coverage and cause, damaged scope, valuation, then deductible and limits**. An age threshold or an ACV schedule answers a valuation question; it does not establish that a loss is covered.
+## Controlling contract and status
 
-```mermaid
-flowchart TD
-    start["Report roof loss"] --> policy["Identify policy period, applicable HO form, and endorsements"]
-    policy --> coverage["Establish covered direct physical loss and covered cause"]
-    coverage -->|"Not established"| investigate["Document facts, request support, or escalate"]
-    coverage -->|"Established"| scope["Separate damaged roof property from prior condition and exclusions"]
-    scope -->|"Evidence inadequate"| expert["Obtain safe inspection, reinspection, or qualified opinion"]
-    expert --> scope
-    scope --> estimate["Build supported repair or replacement scope by component"]
-    estimate --> valuation["Apply the exact form edition and settlement method"]
-    valuation --> payment["Apply deductible, limits, and other payment restrictions"]
-    payment --> communicate["Explain, document, pay undisputed amounts, or escalate"]
-```
+This page is a **coverage** guide. The controlling contract is the policy form and endorsements attached to the policy for the date of loss—not the internal handling guidance. The [Roof Claim Handling Guidance](../../claims/guidelines/roof-claim-handling.md) expressly says that it is “not part of any insurance contract” and that the policy form, endorsements, declarations, and applicable law control. Use the guidance for investigation workflow and file documentation; use the contract for the settlement obligation.
 
-*This flow shows the operational order for deciding coverage, scope, valuation, and payment; it does not turn an investigation result into coverage.*
+For the current seeded editions, apply this hierarchy:
 
-The base HO-3 grant requires direct physical loss to covered property caused by a covered peril. For wind or hail roof claims under HO-3 2024-03, cosmetic alteration that does not impair water shedding is excluded, while direct physical loss that impairs that function may be covered; the schedule trigger age does not itself establish coverage. [HO-3 2024-03, AGR.3](repo://forms/HO/MS/HO-3/2024-03.md#L15-L20) [HO-3 2024-03, P.40–P.41](repo://forms/HO/MS/HO-3/2024-03.md#L631-L639)
+1. **Attached HO 23 74, Edition 2025-05 controls roof surfacing settlement.** The endorsement says it applies to a covered loss involving roof surfacing, and that if it conflicts with the policy, “this endorsement controls with respect to roof surfacing.” It is the controlling roof-specific edition for policies effective on or after 2025-05-01 when attached.
+2. **Without that endorsement, use the base form’s dwelling settlement provision.** HO-3 Edition 2024-03 A.10 provides replacement-cost settlement for covered dwelling damage when the dwelling meets the 80% insured-to-value threshold; A.13 says roof surfacing follows the basis applicable to the dwelling unless the roof schedule endorsement is attached. DP-3 Edition 2026-01 A.1 similarly limits Coverage A to the amount necessary to repair or replace covered property, while A.2 states that roof surfacing is settled on an actual-cash-value basis and applies that basis only to roof surfacing. Confirm the actual declarations, form, and endorsements because the seeded DP-3 text points to the 2025-05 HO 23 74 edition.
+3. **For older policies, use the edition attached to that policy.** HO 23 74 Edition 2018-09 is marked superseded by the 2025-05 edition for policies effective on or after 2025-05-01, but remains in force for policies written under it. The 2018 edition therefore is not interchangeable with the 2025 edition.
 
-After coverage and cause, identify the physically damaged property. Separate storm-created or otherwise covered damage from pre-existing damage, wear, deterioration, defective installation, faulty maintenance, repeated leakage, cosmetic condition, and unrelated upgrades. Interior staining is evidence to investigate, not proof that a covered roof opening caused it. Then construct a supported scope before selecting ACV or replacement cost. This is the same separation required by the roof-claim guidance and claims manual. [Roof Claim Handling Guidance, H.0.1–H.0.9](repo://guidelines/claims/roof-claim-handling.md#L13-L31) [Claims Manual, Chapter 4, 4.12–4.25](repo://manuals/claims/manual.md#L1199-L1281)
+> **Modifies relationship:** HO 23 74 changes the base-form dwelling settlement rule for the roof-surfacing component. The base form supplies the ordinary dwelling settlement basis (for example, HO-3 2024-03 A.10 and A.13); the attached endorsement acts on that basis and substitutes its roof-specific actual-cash-value rules when the endorsement applies. It does not broaden the underlying cause-of-loss grant or create coverage for an otherwise excluded loss.
 
-## Which terms control
+Sources: [HO 23 74 2025-05](../../../forms/HO/MS/HO-23-74/2025-05.md) §§ W.0, W.1; [HO-3 2024-03](../../../forms/HO/MS/HO-3/2024-03.md) §§ A.10, A.13; [DP-3 2026-01](../../../forms/DP/MS/DP-3/2026-01.md) §§ A.1–A.2; [HO 23 74 2018-09](../../../forms/HO/MS/HO-23-74/2018-09.md) preamble.
 
-Identify the policy period, the HO-3 edition, the attached HO 23 74 edition, declarations, deductibles, exclusions, and any other applicable endorsement. Select the attached edition by the policy's effective scope, not by the date the claim is adjusted. HO 23 74 2018-09 is effective 2018-09-01 and states that 2025-05 supersedes it for policies effective on or after May 1, 2025; the 2018-09 edition remains in force for policies written under it. HO 23 74 2025-05 is effective 2025-05-01. [HO 23 74 2018-09, metadata and supersession](repo://forms/HO/MS/HO-23-74/2018-09.md#L1-L9) [HO 23 74 2025-05, metadata](repo://forms/HO/MS/HO-23-74/2025-05.md#L1-L8)
+## Core rule: identify the roof-surfacing loss before valuing it
 
-Without an ACV roof-schedule endorsement, HO-3 2024-03 applies the dwelling's replacement-cost basis to covered roof surfacing when the dwelling meets the form's 80% insured-to-value threshold, subject to the base form's conditions and limits. The base form also excludes replacement of undamaged property solely because like-kind materials are unavailable. [HO-3 2024-03, A.10–A.13](repo://forms/HO/MS/HO-3/2024-03.md#L117-L123) [HO-3 2024-03, A.23–A.25](repo://forms/HO/MS/HO-3/2024-03.md#L143-L147)
+Settlement applies only after establishing a covered direct physical loss. Under HO 23 74 2025-05 W.1, the endorsement provides settlement for “`Roof Surfacing` damaged by a `Covered Loss`.” W.2 defines roof surfacing as **“the exterior material applied to a roof to shed water and protect the structure beneath it”** and includes associated materials necessary to install the damaged surfacing in a workmanlike manner. The endorsement is a valuation and settlement modification; it is not an independent grant of peril coverage.
 
-HO 23 74 **modifies** that base-form roof-surfacing settlement basis when it is attached: the endorsement acts on the base form's roof settlement provision and changes valuation to ACV for the covered roof surfacing described by the endorsement. It does not broaden the covered peril or override other applicable exclusions, conditions, limits, or deductibles. [HO-3 2024-03, A.13](repo://forms/HO/MS/HO-3/2024-03.md#L123-L123) [HO 23 74 2018-09, W.0](repo://forms/HO/MS/HO-23-74/2018-09.md#L13-L27) [HO 23 74 2025-05, W.0](repo://forms/HO/MS/HO-23-74/2025-05.md#L15-L27) [HO 23 74 2025-05, W.0 remainder](repo://forms/HO/MS/HO-23-74/2025-05.md#L61-L66)
+The file should therefore distinguish:
 
-### Base-form applicability matrix
+- the reported cause and whether it is a covered peril;
+- direct physical damage to the roof surfacing;
+- pre-loss wear, deterioration, maintenance, defect, or prior damage; and
+- resulting damage to other property, such as interior finishes or contents, which may be governed by a different coverage and settlement rule.
 
-The form edition controls what property is insured before an endorsement changes settlement. The following relationships prevent a roof-schedule rule from being applied to the wrong form:
+The 2025 endorsement separately allows roof surfacing to be adjusted from other damaged property when separate evaluation is reasonably possible (W.21). A roof estimate should not silently turn a roof-surfacing valuation rule into a rule for the whole dwelling.
 
-| Form | Roof-relevant base treatment | Relationship to HO 23 74 |
-| --- | --- | --- |
-| **HO-3 2024-03** | Coverage A covers the dwelling; covered dwelling damage uses replacement cost when the 80% insured-to-value threshold is met. A.13 expressly sends roof surfacing to the dwelling basis unless an ACV roof-schedule endorsement is attached. | HO 23 74 **modifies** the HO-3 roof-surfacing settlement provision when attached; use the attached edition and its effective scope. [HO-3 A.10–A.13](repo://forms/HO/MS/HO-3/2024-03.md#L117-L123) |
-| **HO-5 2022-06** | The form covers the dwelling and expressly covers roof direct physical loss, but excludes cosmetic wind or hail damage that does not impair water shedding. Its dwelling loss settlement uses replacement cost when the 80% threshold is met. | Do not import an HO-3 endorsement automatically. Confirm that the declarations and attached endorsement authorize HO 23 74 for this policy before applying its schedule. [HO-5 A.1–A.11 and A.25](repo://forms/HO/MS/HO-5/2022-06.md#L107-L129) [HO-5 P.37–P.41](repo://forms/HO/MS/HO-5/2022-06.md#L541-L549) [HO-5 A.36–A.37](repo://forms/HO/MS/HO-5/2022-06.md#L177-L183) |
-| **HO-4 2021-10** | Coverage A is expressly not provided, so the form does not insure the tenant's dwelling roof as Coverage A. Its exclusions still distinguish an excluded settling cause from ensuing direct physical loss, and P.68 says ACV roof age and the insured-to-value threshold do not determine whether a peril is covered. | There is no basis in this HO-4 edition alone to apply a dwelling-roof schedule. Verify separately any covered tenant interest, other applicable coverage, and any specifically attached endorsement. [HO-4 A.1–A.5](repo://forms/HO/MS/HO-4/2021-10.md#L71-L85) [HO-4 P.55 and P.68–P.70](repo://forms/HO/MS/HO-4/2021-10.md#L611-L643) |
+## Age threshold and settlement basis
 
-The HO 23 74 source identifies its line as **HO-3**, and its attachment language says it changes the policy only as stated in the endorsement. Thus the explicit contract relationship documented here is **HO 23 74 modifies HO-3**, not “all homeowners forms.” A similar roof reference in HO-4 or HO-5 is not an endorsement attachment, a coverage grant, or permission to transplant the HO-3 schedule. [HO 23 74 2018-09, metadata and W.0](repo://forms/HO/MS/HO-23-74/2018-09.md#L1-L27) [HO 23 74 2025-05, metadata and W.0](repo://forms/HO/MS/HO-23-74/2025-05.md#L1-L27)
+### 2025-05 endorsement
 
-The **HO-04-90 2027-01 filing memorandum** is a memorandum about wording revisions, not an operative homeowners form or a roof endorsement. It describes changes intended to clarify coverage order, repair versus replacement, valuation terminology, and claim conditions; it does not supply a new roof settlement method. Use the filed policy and attached endorsement for settlement, and use the memorandum only to understand the filing's explanatory context. [HO-04-90 memorandum, metadata](repo://memoranda/HO-04-90-2027-01.md#L1-L6) [HO-04-90 memorandum, M.1.1–M.1.21](repo://memoranda/HO-04-90-2027-01.md#L13-L55) [HO-04-90 memorandum, M.4.71–M.4.72](repo://memoranda/HO-04-90-2027-01.md#L519-L521)
+Under HO 23 74 2025-05 W.4, **“When the Roof Age is twelve years or greater, we will settle a Covered Loss to Roof Surfacing on an Actual Cash Value basis.”** The provision applies whether or not the insured repairs or replaces the damaged roof surfacing. W.5 defines Roof Age as the age of the **damaged roof surfacing at the time of loss**, and permits age to be determined from installation records, permits, invoices, inspections, photographs, statements, or other reliable evidence.
 
-## Replacement cost and ACV
+The threshold is component-specific. W.6 requires age to be based on the portion that sustained direct physical damage; replacement of a limited area does not establish the age of roof surfacing outside that area unless the evidence shows one installation. Do not use the age of the building, the underlying roof deck, or an unrelated roof section as a substitute for the damaged surfacing’s age.
 
-Replacement cost is the reasonable cost to repair or replace damaged property with like kind and quality, without depreciation. ACV is the value at the time of loss after the applicable depreciation and condition adjustments. Under an HO 23 74 schedule, the insurer may settle covered roof surfacing at ACV whether or not the insured repairs or replaces it; payment does not become replacement cost merely because work is completed. [HO-3 2024-03, DEF.1–DEF.2](repo://forms/HO/MS/HO-3/2024-03.md#L41-L48) [HO 23 74 2018-09, W.1.1–W.1.10](repo://forms/HO/MS/HO-23-74/2018-09.md#L45-L67) [HO 23 74 2025-05, W.1.3–W.1.10](repo://forms/HO/MS/HO-23-74/2025-05.md#L98-L133)
+“Actual Cash Value” is defined in W.3 as the value of damaged property at the time of loss **“after deduction for depreciation, condition, age, and obsolescence.”** W.19 caps payment at actual cash value, the applicable limit, and deductible. The endorsement does not require the roof to be repaired or replaced before determining the loss (W.18).
 
-### HO 23 74 2018-09
+### 2018-09 endorsement
 
-* **Trigger and age evidence:** ACV treatment applies when roof surfacing has reached **15 years of age at the time of loss**. Determine age from reliable evidence; if reliable evidence does not establish it, the endorsement permits use of available condition, construction, material, and roof-history information. [HO 23 74 2018-09, W.1.1–W.1.2 and W.1.16–W.1.18](repo://forms/HO/MS/HO-23-74/2018-09.md#L45-L55) [HO 23 74 2018-09, W.1.16–W.1.18](repo://forms/HO/MS/HO-23-74/2018-09.md#L75-L81)
-* **Composition shingles:** For composition shingle roof surfacing subject to the applicable age classification, the payable percentage is **25%**. The deductible is applied after the payable amount is determined. This is not a universal percentage for every roof material or every state. [HO 23 74 2018-09, W.3.1–W.3.5](repo://forms/HO/MS/HO-23-74/2018-09.md#L235-L241)
-* **Labor:** The endorsement permits depreciation of labor when labor is necessary to repair or replace roof surfacing. Depreciation must be reasonable and consistent with the damaged property's condition, and it cannot reduce payment for damage caused solely by the covered loss. [HO 23 74 2018-09, W.1.3–W.1.8](repo://forms/HO/MS/HO-23-74/2018-09.md#L49-L61)
+The older HO 23 74 2018-09 edition uses a different threshold. W.2 states: **“The actual cash value loss settlement described in this section applies when the roof surfacing has reached fifteen years of age at the time of loss.”** W.3 defines actual cash value as the amount required to repair or replace with like kind and quality, less depreciation; W.4 says the carrier will pay actual cash value and **“will not pay replacement cost for roof surfacing to which this section applies.”**
 
-### HO 23 74 2025-05
+Thus, twelve years is the threshold for the 2025-05 edition, while fifteen years is the threshold in the 2018-09 edition. Select the threshold from the attached contract edition and date of loss; do not merge the two editions.
 
-* **Trigger and age evidence:** ACV treatment applies when **Roof Age is 12 years or greater**. Roof Age is the age of the damaged roof surfacing at loss. Use installation records, permits, invoices, inspections, photographs, statements, or other reliable evidence. A limited-area replacement does not establish the age of surrounding surfacing unless evidence shows one installation. [HO 23 74 2025-05, W.1.4–W.1.8](repo://forms/HO/MS/HO-23-74/2025-05.md#L103-L114)
-* **Composition shingles and the unresolved floor:** For composition shingle subject to an age-based adjustment, W.3 states a **20% payable percentage**, applied before the deductible. Separately, W.4 says covered roof-surfacing payment will not be less than **30% of applicable replacement cost**. The form also repeats malformed floor language in W.1.35–W.1.37. Treat these as an apparent internal drafting conflict: do not choose 20% or 30% by assumption; preserve the issue and obtain controlling legal, filing, compliance, or state-specific direction. [HO 23 74 2025-05, W.1.35–W.1.37](repo://forms/HO/MS/HO-23-74/2025-05.md#L236-L246) [HO 23 74 2025-05, W.3.3–W.3.5](repo://forms/HO/MS/HO-23-74/2025-05.md#L578-L586) [HO 23 74 2025-05, W.4.1–W.4.4](repo://forms/HO/MS/HO-23-74/2025-05.md#L718-L735)
-* **Labor:** Do not depreciate labor unless the law applicable to the loss permits it. If permitted, labor depreciation must be reasonable and consistent with the damaged property's condition. [HO 23 74 2025-05, W.1.38–W.1.39](repo://forms/HO/MS/HO-23-74/2025-05.md#L248-L254)
+## Depreciation and the payable amount
 
-The calculation should show the supported covered scope first, the applicable material and labor basis, the edition-specific adjustment, the unresolved floor issue if relevant, and then the deductible and limits. Training material is an operational aid for separating surfacing, labor, debris, permits, code work, and unrelated scope; it is not a substitute for the form. [Roof Claims and the ACV Schedule, L.2.16–L.2.27](repo://training/roof-claims-and-the-schedule.md#L121-L167) [Roof Claims and the ACV Schedule, L.2.33–L.2.40](repo://training/roof-claims-and-the-schedule.md#L189-L219)
+For the 2025-05 edition, depreciation is not an automatic percentage detached from the evidence. W.8 directs consideration of material type, condition, maintenance, wear, weathering, useful life, expected performance, prior repairs, prior damage, and known defects. W.9 defines depreciation as a reduction resulting from **“age, wear, deterioration, condition, obsolescence, or expected useful life”** and limits it to what reasonably reflects the condition immediately before the loss. W.10 permits revision if later reliable information establishes a different age, condition, or value.
 
-## Components, scope, and matching
+Apply the valuation in this order:
 
-Roof surfacing is the exterior material forming the weather-resistant covering. Decking, underlayment, flashing, fasteners, vents, drainage, framing, skylights, mounted equipment, and interior finishes require their own coverage and scope analysis. The 2025 endorsement addresses related flashing, underlayment, fasteners, vents, and components when they are covered, damaged by the covered loss, and necessary to complete covered repairs; that treatment does not make every roof-system component scheduled roof surfacing. [HO 23 74 2025-05, W.1.2 and W.1.40–W.1.42](repo://forms/HO/MS/HO-23-74/2025-05.md#L94-L96) [HO 23 74 2025-05, W.1.40–W.1.42](repo://forms/HO/MS/HO-23-74/2025-05.md#L256-L267)
+1. Establish the covered direct physical damage and the reasonable cost to repair or replace that damaged surfacing with like kind and quality.
+2. Decide whether repair is reasonably possible. The 2025 endorsement pays the reasonable repair cost when repair is possible and the reasonable replacement cost when repair is not reasonably possible (W.11–W.12).
+3. Determine supported depreciation for the damaged surfacing, including labor when the applicable edition permits it and the evidence supports it.
+4. Determine actual cash value, subject to the applicable limit and deductible.
+5. Keep improvements, upgrades, betterment, unrelated maintenance, and uncovered conditions outside the covered amount.
 
-Replacement is not automatic because a contractor recommends it, materials look different, or the roof is old. Evaluate whether the damaged material can be repaired without impairing function, whether replacement is necessary, and whether proposed tear-off, access, disposal, code work, or adjoining-area work is tied to covered physical damage. Claims guidance directs the reviewer to distinguish directly damaged materials from undamaged materials claimed for access, matching, or appearance. [Roof Claim Handling Guidance, H.1.17–H.1.20](repo://guidelines/claims/roof-claim-handling.md#L81-L87) [Claims Manual, Chapter 4, 4.21–4.22](repo://manuals/claims/manual.md#L1253-L1263)
+The 2018 edition states the same essential distinction but expressly says depreciation may differ among materials, components, and roof areas (W.6), and that it may be applied to labor when labor is necessary to repair or replace roof surfacing (W.7). It also says no reduction is made for depreciation attributable solely to the covered loss (W.8). Those 2018 provisions remain relevant only when that edition controls.
 
-Matching is therefore a **scope question before it is a valuation question**. The base form does not pay for undamaged property solely because like-kind material is unavailable. The 2025 endorsement allows matching only to the extent needed to repair direct physical damage with like-kind-and-quality materials, and appearance difference alone does not make undamaged surfacing payable. [HO-3 2024-03, A.23–A.25](repo://forms/HO/MS/HO-3/2024-03.md#L143-L147) [HO 23 74 2025-05, W.1.24–W.1.26](repo://forms/HO/MS/HO-23-74/2025-05.md#L189-L200)
+## Repair, replacement, and scope separation
 
-Age, wear, deterioration, installation defects, maintenance, repeated leakage, defective flashing or underlayment, excluded water, settling, and cosmetic condition must not be reclassified as covered damage merely because they appear during a covered event. Conversely, an aged roof is not automatically a denial: investigate whether a covered peril caused separate direct physical loss and pay only the supported covered portion. [HO 23 74 2025-05, W.4.1–W.4.14 and W.4.22–W.4.28](repo://forms/HO/MS/HO-23-74/2025-05.md#L718-L778) [HO 23 74 2025-05, W.4.49–W.4.53](repo://forms/HO/MS/HO-23-74/2025-05.md#L976-L994) [Roof Claim Handling Guidance, H.2.21–H.2.29](repo://guidelines/claims/roof-claim-handling.md#L183-L199)
+Repair is not automatically converted to replacement by an insured’s preference. Under 2025-05 W.12, repair or replacement depends on the physical condition of the roof surfacing; material availability and customary competent-contractor practice may be considered, but **“a preference for replacement”** is not proof that repair is unreasonable.
 
-## Deductibles, investigation, and payment controls
+The payable scope is limited as follows:
 
-Apply the applicable deductible only after determining covered loss and the edition-specific roof adjustment. The 2018-09 form applies the deductible after the payable amount; the 2025-05 form applies the roof-surfacing adjustment before the deductible and applies the deductible only to covered loss. A deductible cannot create coverage for excluded, pre-existing, or undamaged property. [HO 23 74 2018-09, W.3.1–W.3.8](repo://forms/HO/MS/HO-23-74/2018-09.md#L235-L249) [HO 23 74 2025-05, W.3.1–W.3.12](repo://forms/HO/MS/HO-23-74/2025-05.md#L568-L608)
+- **Damaged surfacing:** Pay reasonable repair or replacement necessary for covered direct physical damage, less supported depreciation under the applicable ACV rule.
+- **Undamaged surfacing:** Do not replace undamaged surfacing solely for uniform appearance or because matching material is unavailable (W.24–W.26 and W.21). Work on undamaged areas may be included only when necessary to complete repair of covered damaged property, or when that property has its own covered damage.
+- **Detachment and reset:** The 2025 endorsement includes reasonable costs to detach and reset undamaged property when necessary to repair damaged roof surfacing (W.23). This is a scope item, not a reason to replace undamaged surfacing.
+- **Matching:** Matching materials are payable only to the extent required to repair direct physical damage using like kind and quality (W.24). Appearance difference alone does not establish that undamaged surfacing must be replaced (W.25).
+- **Other property:** Evaluate interior damage, contents, attached features, and other building components under their own applicable coverage and settlement provisions. The roof endorsement may be adjusted separately and does not increase the limit for other property.
+- **Betterment:** The endorsement does not pay for increased value, improvements, upgrades, or betterments (W.14). A selected material of greater quality or value is the insured’s additional cost.
+- **Code work:** The 2025 endorsement includes reasonable costs required by applicable building requirements only when those costs are covered under the policy and the insured establishes that the requirement applies to the covered repair (W.27–W.28). Review [Ordinance or Law](../conditions/ordinance-law.md) separately; a contractor’s assertion alone does not establish that coverage.
 
-If HO 23 77 is attached, verify its windstorm-or-hail percentage deductible separately. It applies to a covered wind or hail loss, determines the percentage deductible from the applicable limit, and does not create otherwise unavailable coverage. [HO 23 77 2022-07, W.0 and W.1.1–W.1.10](repo://forms/HO/MS/HO-23-77/2022-07.md#L13-L53) [HO 23 77 2022-07, W.1.21–W.1.25](repo://forms/HO/MS/HO-23-77/2022-07.md#L171-L187)
+## Evidence and adjustment record
 
-The claim file should preserve the reported date and cause, policy and endorsement review, safe inspection findings, photographs of damaged and representative undamaged areas, roof material and component identification, weather information, prior-loss and repair history, age evidence, samples when necessary, estimates, invoices, code evidence, matching analysis, valuation calculation, deductible and limit treatment, communications, and unresolved disputes. Investigation evidence helps establish cause, scope, age, condition, and value; it does not itself create coverage. [Roof Claim Handling Guidance, H.2.1–H.2.18](repo://guidelines/claims/roof-claim-handling.md#L141-L179) [Claims Manual, Chapter 4, 4.27–4.30 and 4.53–4.61](repo://manuals/claims/manual.md#L1289-L1311) [Claims Manual, Chapter 4, 4.53–4.61](repo://manuals/claims/manual.md#L1445-L1497)
+The contract places the relevant evidence in the adjustment process. Under 2025-05 W.5, age may be supported by **“installation records, permits, invoices, inspections, photographs, statements, or other reliable evidence.”** W.15–W.16 require preservation, reasonable access, and cooperation, and identify invoices, maintenance records, repair records, photographs, and estimates as potentially relevant information. W.19 permits comparison of estimates, invoices, and other evidence addressing the same covered damage and says payment is not based solely on an estimate containing unrelated work.
 
-Operational handling remains distinct from contract interpretation. The claims manual permits emergency repair expense up to **$5,000 without prior approval** when immediate action is needed to protect covered property, while requiring review above available authority or for unrelated work. Roof guidance separately calls for referral before final payment when incurred amount exceeds **$10,000**, and for prompt undisputed payment when coverage and amount are established. These are internal handling controls, not coverage grants or settlement percentages. [Claims Manual, Chapter 4, 4.5–4.8](repo://manuals/claims/manual.md#L1157-L1179) [Roof Claim Handling Guidance, H.5.24–H.5.30](repo://guidelines/claims/roof-claim-handling.md#L425-L437) [Claims Manual, Chapter 4, 4.57–4.61](repo://manuals/claims/manual.md#L1469-L1497)
+Request and preserve evidence that answers a specific valuation question:
 
-## Underwriting and state overlays are not contract terms
+- **Cause and coverage:** weather or event information, photographs, inspection findings, and the reported circumstances;
+- **Age:** installation or replacement invoices, permits, inspection records, photographs, warranties, and reliable statements;
+- **Condition:** pre-loss photographs, maintenance and repair records, prior claim material, and inspection observations;
+- **Scope:** marked photographs, measurements, estimates, material and labor pricing, and the reason repair is or is not feasible;
+- **Matching or code:** supplier information, available comparable materials, written direction from the authority having jurisdiction, permits, plans, and applicable code provisions; and
+- **Mitigation:** receipts and records for reasonable emergency measures taken to protect the roof from further damage.
 
-The Personal Lines Underwriting Manual is internal risk-selection direction. It says not to use the manual to alter coverage. Rule 210 requires inspection findings before binding when roof age is at least 15 years, declines a risk at or above 25 years, and requires reliable age and condition evidence. Those controls govern acceptance, referral, and documentation; they do not authorize denying a covered claim or replacing the attached HO 23 74 rule with an underwriting threshold. [Personal Lines Underwriting Manual, Rule 100.B and Rule 100.D](repo://manuals/underwriting/manual.md#L21-L35) [Personal Lines Underwriting Manual, Rule 210.A–Rule 210.D](repo://manuals/underwriting/manual.md#L2211-L2235)
+If reliable evidence does not establish age, the 2025 endorsement permits use of available information about the roof surfacing, including its condition, construction, materials, and history (W.5–W6). Document the source and limits of the conclusion rather than treating an estimate’s age assumption as conclusive.
 
-Florida bulletins constrain underwriting, notice, and disclosure practice rather than silently rewriting the contract:
+## Deductibles and limits
 
-* OIR-2019-11 is the superseded historical bulletin; OIR-2023-04 supersedes it for actions on or after April 11, 2023. The current bulletin distinguishes roof age from condition, says an ACV schedule must be authorized by the policy form, and requires a roof inspection before binding coverage for a 15-year-old roof. The bulletin does not replace the attached claim-settlement endorsement. [Florida Bulletin OIR-2019-11, supersession marker](repo://bulletins/FL/oir-2019-11-roof-age.md#L2-L9) [Florida Bulletin OIR-2023-04, B.1 and B.2.5–B.2.10](repo://bulletins/FL/oir-2023-04-roof-age-nonrenewal.md#L13-L29) [Florida Bulletin OIR-2023-04, B.2.5–B.2.10](repo://bulletins/FL/oir-2023-04-roof-age-nonrenewal.md#L69-L79) [Florida Bulletin OIR-2023-04, B.3.1–B.3.3](repo://bulletins/FL/oir-2023-04-roof-age-nonrenewal.md#L161-L167)
-* Colorado DOI-2022-08 applies to Colorado roof claims and settlement communications by an admitted insurer. Its roof-disclosure requirements are effective upon issuance, require clear written explanation of method, depreciation, materials, labor, deductibles, exclusions, and age basis, and require the claim standards to apply to claim activity while the bulletin is effective. It states a 15-year schedule trigger and a 25% minimum when roof surfacing is replaced. Treat the bulletin as a regulatory communication and administration constraint: if it appears to conflict with a filed form or the 2025-05 12-year, 20%-versus-30% language, preserve the conflict and obtain state-specific legal or compliance direction instead of silently changing the policy. [Colorado Bulletin DOI-2022-08, metadata](repo://bulletins/CO/doi-2022-08-roof-settlement.md#L1-L8) [Colorado Bulletin DOI-2022-08, B.1.1–B.1.8](repo://bulletins/CO/doi-2022-08-roof-settlement.md#L13-L31) [Colorado Bulletin DOI-2022-08, B.2.2–B.2.16](repo://bulletins/CO/doi-2022-08-roof-settlement.md#L114-L174) [Colorado Bulletin DOI-2022-08, B.2.23–B.2.32](repo://bulletins/CO/doi-2022-08-roof-settlement.md#L203-L240) [Colorado Bulletin DOI-2022-08, B.4.1–B.4.2](repo://bulletins/CO/doi-2022-08-roof-settlement.md#L464-L469)
+Calculate the covered roof-surfacing amount before applying the deductible. The 2018 endorsement states this expressly in its Limit of Liability W.5: **“We calculate the amount of covered damage before applying the applicable deductible.”** The 2025 endorsement likewise states in W.19 that payment is subject to the applicable limit and deductible and in W.20 that the deductible applies to the covered loss before payment.
 
-When a form, bulletin, underwriting record, contractor estimate, inspection opinion, or state-specific rule points in different directions, record the competing evidence and the exact provision at issue. Do not use an underwriting rule as a coverage exclusion, a bulletin as a replacement for policy language, or an estimate as proof of cause. Escalate unresolved contract, regulatory, or safety questions through the appropriate claims, legal, compliance, or supervisory path.
+Apply the deductible required by the policy and any applicable deductible endorsement; the roof endorsement does not waive or change it. Do not reduce the limit of liability by the deductible, and do not use a separate roof adjustment to increase the total applicable limit. Confirm the policy’s declarations and state or other amendatory endorsements before communicating a payment amount.
+
+## Contract rule versus handling guidance
+
+The contract controls coverage, the settlement basis, the age threshold, depreciation, scope, limits, and deductible. Internal materials support consistent investigation but cannot add or remove coverage. The [Property Claims Handling Manual](../../claims/manual/property-perils-and-loss-types.md) should be treated as operational guidance only; the seeded roof guidance likewise instructs handlers to document cause, condition, age evidence, scope, and the settlement calculation, while expressly disclaiming contract status.
+
+A defensible file should state: the attached form and endorsement edition; the covered cause and direct physical damage; the damaged surfacing area and age evidence; the repair-versus-replacement rationale; the depreciation basis; separately evaluated other-property scope; the applicable limit and deductible; and any unresolved issue or escalation. See the [HO-3 form overview](../forms/ho-3.md) for the base-form context, but return to the policy and attached endorsement for the controlling terms.
+
+## Edition comparison at a glance
+
+| Issue | HO 23 74 2018-09 | HO 23 74 2025-05 |
+|---|---|---|
+| ACV trigger | Roof surfacing has reached **15 years** at loss (W.2). | Roof Age is **12 years or greater** at loss (W.4). |
+| Age evidence | Reliable evidence; if unavailable, available condition, construction, materials, and history (W.17–W.18). | Installation records, permits, invoices, inspections, photographs, statements, or other reliable evidence; age is tied to the damaged portion (W.5–W.6). |
+| Depreciation | Age, condition, useful life, wear, and obsolescence; may differ by material, component, or area; may apply to labor (W.3, W.6–W.8). | Age, condition, maintenance, wear, weathering, useful life, performance, prior repairs/damage, and defects; only to the extent reasonably supported by pre-loss condition (W.8–W.10). |
+| Scope | Repair if reasonably available; replacement if repair is not reasonably feasible; no payment for undamaged surfacing except when needed to complete covered repair (W.9–W.10, W.20). | Like-kind-and-quality repair or replacement; separate roof evaluation; specific rules for detach/reset, matching, and code costs (W.11–W.28). |
+| Deductible | Covered damage is calculated before deductible; deductible then applies (Limit of Liability W.5). | Deductible applies to covered loss before payment; payment remains subject to limit and deductible (W.19–W.20). |
+| Conflict rule | The section governs roof-surfacing settlement when inconsistent with another provision (W.55). | The endorsement controls with respect to roof surfacing when it conflicts with the policy; other policy provisions remain applicable (W.0). |
+
+When a policy’s edition, attachment, or effective date is uncertain, do not select the more favorable or more restrictive threshold by assumption. Obtain the policy record and escalate the unresolved contract-interpretation issue before issuing a definitive settlement position.

@@ -1,161 +1,151 @@
 ---
 type: underwriting-guidance
-title: Binding Authority and Exceptions
-description: Explains internal binding ceilings, evidence gates, referral holds, exception approvals, attachment controls, and file requirements for personal-lines underwriting. It separates carrier authority and operational restrictions from policy coverage and state requirements.
-tags: [underwriting, binding-authority, referrals, exceptions, documentation]
+title: Binding Authority Guidance
+description: Internal carrier guidance for deciding when a personal-lines risk may be bound within delegated authority. Covers authority thresholds, required facts, referral and hold triggers, effective-date controls, endorsement constraints, prohibited commitments, and underwriting-file documentation.
+tags: [underwriting-guidance, binding-authority, referrals, delegated-authority, effective-dates]
 verified:
-  - by: openwiki/0.5.2
-    at: 2026-09-19T07:29:25.602Z
+  - by: openwiki/0.10.0
+    at: 2026-12-18T16:58:07.486Z
 sources:
-  - id: openwiki-source-7176aead92778c93cb0441d2
-    resource: repo://forms/HO/MS/HO-3/2024-03.md
   - id: openwiki-source-e3f8eeadc60c530791e87a00
     resource: repo://guidelines/authority/binding-authority.md
-  - id: openwiki-source-c7690df4255f266075cd43d2
-    resource: repo://guidelines/authority/referral-matrix.md
   - id: openwiki-source-2b86de67275893a8b33d953b
     resource: repo://manuals/underwriting/manual.md
-generated: { by: "openwiki/0.6.1", at: "2026-10-07T07:41:42.292Z" }
+  - id: openwiki-source-d2ea423343a02d2233c77383
+    resource: repo://training/attaching-endorsements.md
+generated: { by: "openwiki/0.10.0", at: "2026-12-18T16:58:07.486Z" }
 ---
-# Binding Authority and Exceptions
 
-## Scope and governing boundary
+> **Status and scope.** This page is **carrier guidance** for internal underwriting operations. It is not policy language, a coverage grant, or a regulation. The Personal Lines Underwriting Manual is also internal carrier direction and must not be used to alter coverage (Manual 100.B, 100.D). A control that limits whether a risk, endorsement, or form may be bound **constrains underwriting**; it does not change coverage or amend the policy.
 
-This is **internal underwriting guidance** for binding, changing, or attaching terms. It answers whether the handler may act within active delegated authority, what evidence must support the action, when the action must stop for referral, and how an exception is recorded. It is not a policy contract, coverage grant, coverage limitation, or substitute for the underwriting manual, issued policy package, endorsement, state requirement, or law. [Binding Authority and Exceptions H.0.1–H.0.6](repo://guidelines/authority/binding-authority.md#L13-L25) [Manual Rules 100.A–100.E](repo://manuals/underwriting/manual.md#L13-L43)
+## Binding gate
 
-**Authority cannot alter coverage.** Use the governing policy edition, Declarations, attached endorsements, applicable state form, and law to determine contractual rights, duties, limits, exclusions, and settlement. An internal approval, referral outcome, roof review, deductible instruction, or exception may constrain whether the carrier binds or attaches a term; it cannot create, remove, waive, expand, or reinterpret coverage. The HO-3 form makes coverage dependent on the policy terms and says coverage is determined from the facts, policy terms, and applicable law. [HO-3 2024-03 AGR.1–AGR.3 and AGR.9–AGR.12](repo://forms/HO/MS/HO-3/2024-03.md#L13-L37) [Guidance Versus Contract Language L.1.1–L.1.5 and L.2.7–L.2.12](repo://training/guidance-versus-contract.md#L13-L23) [repo://training/guidance-versus-contract.md#L73-L83)
-
-Do not describe an internal threshold as a policy limit, an underwriting referral as an exclusion, an exception as an endorsement, or a binding decision as a promise of payment. If guidance and the contract appear to differ, use the contract for the coverage position and escalate the internal-control question through the appropriate underwriting process. [Manual Rule 100.D](repo://manuals/underwriting/manual.md#L33-L37)
-
-## Authority decision flow
+A binding decision is permitted only after the underwriter has applied current Manual direction, confirmed active delegated authority, resolved material facts, and recorded the final disposition. Do not bind a risk that requires referral (Manual 100.C, 100.E, 100.F; Guideline H.0.3, H.0.4, H.0.12, H.0.16).
 
 ```mermaid
 flowchart TD
-    A["Receive submission or requested change"] --> B["Verify current material facts and requested terms"]
-    B --> C{"Within appetite and active authority"}
-    C -->|"no or unclear"| E["Hold affected action and refer"]
-    C -->|"yes"| D["Check required evidence and terms"]
-    D --> F{"Evidence complete and no mandatory referral"}
-    F -->|"no"| E
-    F -->|"yes"| G["Bind or attach approved standard terms"]
-    E --> H{"Authorized direction recorded"}
-    H -->|"no"| I["Keep action pending and gather permitted facts"]
-    I --> E
-    H -->|"yes"| J{"Requested terms match approval"}
-    J -->|"no"| E
-    J -->|"yes"| G
-    G --> K["Record authority basis and monitor material changes"]
+    Receive["Receive binding request"] --> Facts["Confirm required facts and effective date"]
+    Facts --> Authority["Check active delegated authority and limits"]
+    Authority --> Concern{"Material concern or referral trigger"}
+    Concern -->|"Yes"| Hold["Hold binding and refer"]
+    Concern -->|"No"| Terms["Confirm approved terms and deductible"]
+    Terms --> Changed{"Terms or facts changed before issuance"}
+    Changed -->|"Yes"| Recheck["Reassess authority and underwriting"]
+    Recheck --> Concern
+    Changed -->|"No"| Record["Record final review and bind"]
+    Hold --> Approval{"Approval recorded"}
+    Approval -->|"No"| Decline["Do not bind"]
+    Approval -->|"Yes"| ApprovedTerms["Bind only within approved terms"]
+    ApprovedTerms --> Record
 ```
 
-*This flow shows the internal underwriting authority lifecycle; it does not decide coverage, change a policy, or replace state-law review.*
+*This flow shows the carrier-guidance sequence from request intake through fact review, referral, approval, and final binding.*
 
-The control is conservative: evaluate the risk as presented, obtain complete information, compare the exposure with active delegation, stop the affected action when authority or facts are unclear, obtain express direction, and act only within the recorded approval. A tentative indication may be withdrawn when later information changes the assessment. Missing information, silence, informal discussion, and incomplete responses are not approval. [Binding Authority and Exceptions H.0.3–H.0.5 and H.0.12–H.0.22](repo://guidelines/authority/binding-authority.md#L19-L57) [Manual Rules 300.X–300.Z](repo://manuals/underwriting/manual.md#L4131-L4147)
+## Authority levels and binding thresholds
 
-## Delegated ceilings and non-bypass rules
+The applicable limit is the authority of the person acting on the particular submission, not a limit that can be assembled by splitting, sequencing, or restructuring the transaction.
 
-The guideline and Manual state separate Coverage A ceilings:
+| Control | Carrier guidance | Citation |
+|---|---|---|
+| Line underwriting Coverage A authority | A line underwriter may bind Coverage A only when the requested limit does not exceed **$800,000**. | Manual 300.A; Guideline H.7.1 |
+| Senior underwriting Coverage A authority | A senior underwriter may bind Coverage A only when the requested limit does not exceed **$1,500,000**. | Manual 300.B; Guideline H.7.2 |
+| Above delegated authority | Refer before issuing a binder or accepting the risk. Do not divide the limit among related locations, schedules, or submissions. | Manual 100.F, 300.C, 300.D; Guideline H.7.3, H.7.4 |
+| Coverage A change after binding | Obtain appropriate approval before increasing Coverage A or changing the approved limit. | Guideline H.7.6, H.7.7, H.7.19 |
+| Wind mitigation evidence | Obtain a wind mitigation inspection before binding Coverage A **above $1,000,000** and review whether it identifies the insured location and relevant construction findings. | Guideline H.3.2, H.3.3, H.3.4; Manual 300.F, 300.AS |
+| Reported loss referral | Refer an account with a reported loss **at or above $100,000** and hold binding authority pending disposition. | Manual 310.A |
+| Florida roof review | For a Florida risk, require a roof inspection when roof age is **at or above 15 years**. Decline when roof age is **at or above 20 years**; discretionary pricing does not override that appetite limit. | Manual 500.C, 500.D |
 
-- A line underwriter may bind a requested limit **up to and including $800,000**.
-- A senior underwriter may bind a requested limit **up to and including $1,500,000**.
-- A request above the applicable delegation must be referred **before a binder is issued**. Record the requested limit, authority level, and disposition. These are authority ceilings, not an acceptance decision and not policy limits. [Binding Authority and Exceptions H.7.1–H.7.3 and H.7.15](repo://guidelines/authority/binding-authority.md#L599-L605) [repo://guidelines/authority/binding-authority.md#L627-L631) [Manual Rules 300.A–300.D](repo://manuals/underwriting/manual.md#L3991-L4015)
+The $800,000 and $1,500,000 figures are delegated binding thresholds, not a promise that a risk is eligible up to those amounts. Eligibility, valuation, territory, occupancy, construction, condition, and all mandatory referrals still apply (Manual 300.C, 300.K, 300.P, 300.Q, 300.R; Guideline H.7.5, H.7.20, H.7.39).
 
-Apply the ceiling to the actual requested exposure. Do not divide Coverage A among related locations, schedules, or submissions; sequence or structure a transaction to bypass review; offset it with a reduction in another coverage; bind an unsupported estimate; or increase Coverage A after a binder without approval. Resolve conflicting amounts across the application, valuation, quote, and binder, and bind only the amount in the approved submission. [Binding Authority and Exceptions H.7.4–H.7.19](repo://guidelines/authority/binding-authority.md#L607-L637) [Manual Rules 100.F and 300.BC](repo://manuals/underwriting/manual.md#L45-L49) [repo://manuals/underwriting/manual.md#L4317-L4321)
+The Manual contains a separate Florida state-appetite control: a Florida roof at or above 20 years is declined under Manual 500.D, while the general authority table does not replace state-specific eligibility controls. Link state and edition questions to [editions and state attachments](../../policy-assembly/editions-and-state-attachments.md).
 
-A limit within a ceiling still requires active delegation and a match among the named insured, covered property, classification, valuation, conditions, and requested terms. Unusual complexity, incomplete property description, a material classification change, unusual valuation, or a concern outside standard practice can require referral even when the dollar amount is in range. [Binding Authority and Exceptions H.7.20–H.7.48](repo://guidelines/authority/binding-authority.md#L639-L695) [Manual Rules 300.C–300.D, 300.Q, and 300.W](repo://manuals/underwriting/manual.md#L4005-L4015) [repo://manuals/underwriting/manual.md#L4089-L4093) [repo://manuals/underwriting/manual.md#L4125-L4129)
+## Required facts before binding
 
-## Evidence gates before binding or attachment
+The underwriter must evaluate the risk as presented and use current, reliable, supportable information. Do not assume favorable conditions or rely on an expectation that missing information will later confirm eligibility (Manual 100.H, 100.I, 100.J, 100.S; Guideline H.0.5, H.0.14, H.0.15).
 
-Treat the following as gates, not optional file decoration:
+At minimum, the account record and submission must support the following:
 
-1. **Identity and interest:** confirm the legal named insured, insurable interest, ownership or tenancy, location, territory, occupancy, and use. Conflicting identity, ownership, location, or occupancy information requires resolution or referral. [Binding Authority and Exceptions H.1.1–H.1.10 and H.1.17–H.1.19](repo://guidelines/authority/binding-authority.md#L61-L97) [Manual Rules 300.E–300.K](repo://manuals/underwriting/manual.md#L4017-L4057)
-2. **Current risk facts:** verify construction, property condition, protective features, prior losses, known incidents, valuation, requested coverage, deductible, premium, payment handling, material rating information, and required notices. Use current and reliable sources; do not assume a favorable condition that is not supported. [Binding Authority and Exceptions H.1.11–H.1.46](repo://guidelines/authority/binding-authority.md#L81-L151) [Manual Rules 300.F, 300.L–300.T, and 300.AC](repo://manuals/underwriting/manual.md#L4023-L4111) [repo://manuals/underwriting/manual.md#L4161-L4165)
-3. **Authority and transaction controls:** confirm delegated authority is active, use approved carrier systems and access channels, confirm effective date and expiration, do not backdate, and do not bind while payment or premium handling is unresolved. [Manual Rules 300.AA–300.AG](repo://manuals/underwriting/manual.md#L4149-L4189)
-4. **Attachment-specific evidence:** a material endorsement, altered exclusion or limitation, revised wording, manuscript term, or special condition is not routine discretion. Confirm eligibility, current facts, named insured, location, insured property, required information, and wording before attachment; do not use an endorsement to cure an ineligible risk. [Manual Rules 300.U–300.V](repo://manuals/underwriting/manual.md#L4113-L4123) [Manual Rules 400.A–400.G](repo://manuals/underwriting/manual.md#L5089-L5131)
-5. **Evidence currency:** when an inspection supports an endorsement attachment, treat the report as valid for **6 months** and obtain current information when it is older; compare inspection observations with submitted facts and review photographs for relevance and clarity. [Manual Rules 400.AN–400.AP](repo://manuals/underwriting/manual.md#L5325-L5341)
+- **Party and interest:** Confirm the named insured’s identity, ownership or other insurable interest, and the authority to insure the property. Refer conflicting identity, unclear ownership, or uncertain occupancy rights (Manual 300.G, 300.H, 310.O, 310.P; Guideline H.1.2, H.1.3, H.1.5).
+- **Location and territory:** Confirm the property location and that it is within accepted territory. Refer incomplete or conflicting location information (Manual 300.J, 300.K; Guideline H.1.4, H.1.28).
+- **Occupancy and use:** Confirm actual occupancy, use, operations, and any vacancy, intermittent occupancy, business, rental, or public-access exposure. Refer vacant or unoccupied property, business or commercial use, and regular public access under the applicable referral rules (Manual 300.I, 300.AK, 300.AP, 310.Q, 310.T, 310.U; Guideline H.1.7, H.1.9, H.1.10, H.1.39).
+- **Physical condition:** Confirm acceptable property condition, construction, protective features, utilities, and material hazards. Refer deferred maintenance, damage, unsafe conditions, unusual construction, or unsupported protective features (Manual 300.L, 300.P, 300.AL, 300.AN, 300.AT, 300.AV; Guideline H.1.11, H.1.12, H.1.13, H.1.40).
+- **Valuation and limits:** Confirm a supportable valuation and that the Coverage A limit is consistent across the application, quote, supporting records, and binder. Do not bind an estimated or conflicting limit, or a limit that appears insufficient for the described property (Manual 300.Q, 300.R; Guideline H.7.9, H.7.10, H.7.11, H.7.13, H.7.33, H.7.35).
+- **Loss and claim history:** Review prior losses, prior cancellation or nonrenewal, open or disputed claims, known circumstances, and corrective action. A paid or resolved loss is not automatically acceptable; recurring, unexplained, incomplete, or unresolved conditions require referral (Manual 300.M, 300.N, 300.O, 310.A, 310.B, 310.C; Guideline H.5.1, H.5.6, H.5.7, H.5.12, H.5.19, H.5.24, H.5.27).
+- **Coverage and deductible selection:** Confirm that requested coverage is available for the accepted risk and that the selected deductible is clear, available, consistent, and acceptable. Apply the AOP deductible floor, named-storm minimum, and wind deductible ceiling as directed; refer exceptions rather than inferring or altering a deductible (Manual 100.G, 300.S, 300.T, 410.C, 410.D, 410.F, 410.G, 410.M, 410.N, 410.P; Guideline H.0.8, H.1.22, H.3.9, H.3.10, H.3.11, H.6.30).
+- **Premium and payment handling:** Confirm an available premium indication and resolve required payment handling before binding (Manual 300.AF, 300.AG; Guideline H.1.20, H.1.33, H.1.34).
 
-Do not represent an endorsement as operative from a title, schedule, system availability, underwriting note, or conversation alone. The complete issued package and actual wording control the contract question; the manual controls whether the carrier may attach the form. [Attaching Endorsements Correctly L.2.1–L.2.11](repo://training/attaching-endorsements.md#L61-L103) [Manual Rules 400.A–400.G](repo://manuals/underwriting/manual.md#L5089-L5131)
+## Referral, hold, and escalation triggers
 
-## Guideline-specific referral gates
+Referral is required when a condition exceeds the actor’s authority, is materially unresolved, or is expressly identified by the Manual or guidance. A pending referral is not approval. Do not bind until approval is recorded, and then bind only within the approved terms (Manual 300.W, 300.X, 300.Y, 300.Z; Guideline H.0.16, H.0.17).
 
-Refer before binding or changing terms when the risk is outside appetite, a material fact is incomplete or conflicting, a hazard is unsupported, a requested term is unavailable, or the condition exceeds the handler's delegation. Evaluate the risk as presented; do not assume later information will establish eligibility or turn a producer statement into approval. [Binding Authority and Exceptions H.0.4–H.0.5 and H.0.12–H.0.18](repo://guidelines/authority/binding-authority.md#L21-L49) [Binding Authority and Exceptions H.1.1–H.1.46](repo://guidelines/authority/binding-authority.md#L61-L151)
+### Always hold binding pending disposition
 
-### Roof age and condition
+The following are material examples of mandatory referral controls:
 
-Use clear exterior photographs when they show the covering, edges, penetrations, and drainage features. Refer when evidence is unavailable, unclear, obstructed, or inconsistent; materials are missing, lifted, curled, cracked, broken, displaced, incompatible, or improperly installed; damage is active, widespread, storm-related, or repeatedly patched; drainage or flashing is compromised; interior staining or moisture suggests unresolved leakage; or the roof line shows sagging, bowing, settlement, deformation, or deck movement. [Binding Authority and Exceptions H.2.1–H.2.30](repo://guidelines/authority/binding-authority.md#L155-L215)
+- An open or disputed claim, a reported loss at or above $100,000, bodily-injury or property-damage allegations, pending litigation, or a demand for damages (Manual 310.A–310.I).
+- Prior cancellation or nonrenewal for underwriting reasons, a hazard-related decline by another carrier, materially inconsistent application information, suspected material misrepresentation, or unverifiable ownership (Manual 310.J–310.O).
+- A trust, estate, or similar ownership arrangement, business or commercial activity, commercial storage, manufacturing, repair or processing, regular public access, or vacancy or unoccupancy (Manual 310.P–310.U).
+- Unrepaired structural damage, foundation movement, roof damage or leakage, recurring water intrusion, unresolved plumbing leakage, sewer or drain backup, suspected mold, fungi, or rot (Manual 310.W–310.AC; Guideline H.2.4, H.2.6, H.2.9, H.2.18, H.2.19, H.2.31, H.2.32, H.4.6, H.5.19).
+- A material concern not addressed by standard guidance, a material conflict between source documents, suspected concealment or fraud, a legal, regulatory, or compliance concern, or a disagreement about authority, eligibility, or terms (Manual 300.W, 300.AI, 300.AJ, 300.BE, 300.BO; Guideline H.0.4, H.0.20, H.0.21).
 
-A stated repair is not proof of a sound roof. Record the observed condition and obtain evidence of the scope, quality, and completion of professional corrective work. Refer conflicting application, photograph, inspection, repair, or loss-history information; a roof near the end of useful condition; a condition that may require a limitation or modified settlement treatment; or known active leakage without a confirmed authorized exception. [Binding Authority and Exceptions H.2.31–H.2.60](repo://guidelines/authority/binding-authority.md#L217-L275)
+These triggers are carrier controls, not coverage determinations. For referral ownership and the approval path, see [Referral Authority](referral-authority.md) and [Authority Referrals and Clearance](../manual/authority-referrals-and-clearance.md).
 
-### Wind and hail
+### Roof, catastrophe, and condition controls
 
-Obtain a wind mitigation inspection **before binding Coverage A above $1,000,000**. Review legibility, property identification, construction findings, and the match to the insured building. Refer conflicting inspection and application or photograph evidence, visible deterioration, unrepaired storm damage, unsecured exterior features, unidentified roof material or opening protection, unusual construction or occupancy, unusual wind-driven-rain exposure, or a request to remove wind or hail coverage. [Binding Authority and Exceptions H.3.1–H.3.8 and H.3.24–H.3.30](repo://guidelines/authority/binding-authority.md#L277-L293) [repo://guidelines/authority/binding-authority.md#L325-L337)
+Roof evidence must be current and sufficient. Under the general guidance, refer unclear, obstructed, inconsistent, actively damaged, leaking, structurally irregular, or materially deteriorated roof conditions; do not treat a stated repair or cosmetic appearance as proof that the roof is sound (Guideline H.2.1–H.2.10, H.2.18–H.2.22, H.2.28–H.2.40, H.2.45, H.2.52–H.2.60). For Florida, apply the more specific inspection and age controls in Manual 500.C–500.G.
 
-Use the applicable approved wind, hail, and named-storm deductible terms. Refer a request outside the approved deductible ceiling, document every deductible exception, and do not alter a deductible after binding without supporting documentation and approval. Do not apply a named-storm deductible merely because wind was reported in the area. Suspend binding while required wind information is outstanding; resume only after it is evaluated or an authorized exception is recorded. [Binding Authority and Exceptions H.3.9–H.3.23 and H.3.31–H.3.37](repo://guidelines/authority/binding-authority.md#L295-L323) [repo://guidelines/authority/binding-authority.md#L339-L351)
+Refer catastrophe accumulation, unusual construction or occupancy, wind-driven-rain exposure, or a request to remove wind or hail coverage from an otherwise eligible package risk (Guideline H.3.21, H.3.30, H.3.35; Manual 300.AL, 300.BA, 310.Y). Do not use a deductible or a form restriction to cure an unacceptable physical condition (Manual 410.Q; Guideline H.3.1, H.6.30).
 
-### Water backup
+## Effective dates and prohibited commitments
 
-Treat water backup as a cause-specific underwriting and attachment question. Establish the drainage, sewer, and sump arrangement; distinguish backup through a drain, sewer, or sump from surface water, floodwater, rising groundwater, or water entering through an external opening; review prior intrusion, overflow, discharge, equipment condition, maintenance, and repairs; and obtain repair evidence when recurrence or an unresolved condition is indicated. Confirm that the applicable endorsement is actually attached before representing that endorsement-based coverage may apply. [Binding Authority and Exceptions H.4.1–H.4.18](repo://guidelines/authority/binding-authority.md#L353-L389) [Manual Rules 400.M–400.O](repo://manuals/underwriting/manual.md#L5163-L5179)
+### Effective-date controls
 
-Do not characterize all lower-area water as backup, combine causes without identifying the damage attributable to each, or promise payment before cause, coverage, and damage are evaluated. Preserve point-of-entry information, affected areas, photographs, equipment and service records, invoices, repair proposals, and damaged-property descriptions when relevant. The HO-3 base form separately excludes flood or surface water and sewer, drain, or sump backup unless the applicable endorsement is attached; that is a contract boundary, not an underwriting limit. [Binding Authority and Exceptions H.4.19–H.4.38](repo://guidelines/authority/binding-authority.md#L391-L429) [HO-3 2024-03 X.7–X.10](repo://forms/HO/MS/HO-3/2024-03.md#L591-L601)
+- Confirm the requested effective date before binding. Refer an unclear effective date and record both the date and its confirmation source (Manual 300.E; Guideline H.1.31).
+- Confirm that the requested expiration or coverage term can be handled by the carrier transaction. Refer an unclear term and record the requested expiration (Manual 300.AE).
+- Do not backdate coverage or provide retroactive treatment without required authority. Refer the request and record the requested treatment and approval authority (Manual 300.AD; Guideline H.1.32).
+- Do not use an endorsement to retroactively address a known loss circumstance. Confirm that the endorsement effective date aligns with the underwriting transaction and record the transaction facts and disposition of the known circumstance (Manual 400.AB; Training L.2.12, L.4.67–L.4.68).
+- Reassess authority when material information changes before issuance. If the change moves the risk outside authority, refer it; do not rely on the earlier indication or quote (Manual 300.BG; Guideline H.0.18, H.5.30).
 
-### Prior losses and changed information
+An indication, quote, or tentative communication is not approval to bind. Do not promise acceptance before review is complete, and withdraw or revise a tentative indication when later information changes the assessment (Manual 100.AV; Guideline H.0.15, H.0.18).
 
-Obtain complete prior-loss information before binding or changing coverage. Treat reported, paid, denied, open, disputed, unpaid, and known-circumstance matters as potentially relevant. Identify cause, affected property or operation, current status, repairs or remediation, recurrence concerns, and the source of material information that differs from the applicant's account. Refer unresolved hazards, repeated water or moisture loss, uncertain fire or combustion cause, recurring theft or malicious damage, liability allegations, structural or maintenance concerns, unexplained losses, suspected concealment or fraud, incomplete corrective action, or absent prevention measures. [Binding Authority and Exceptions H.5.1–H.5.24](repo://guidelines/authority/binding-authority.md#L431-L479)
+### Prohibited commitments and circumvention
 
-Do not minimize, omit, or recategorize a loss to fit authority; treat lack of payment as irrelevant to whether the underlying condition may matter; bind while a required referral is pending; or issue, reinstate, or amend coverage to avoid a newly discovered loss referral. Re-elevate information received after an indication, quote, application, or binding when it materially changes the risk. [Binding Authority and Exceptions H.5.25–H.5.42](repo://guidelines/authority/binding-authority.md#L481-L515) [Manual Rules 300.BG–300.BI](repo://manuals/underwriting/manual.md#L4341-L4357)
+The underwriter must not:
 
-## Manual referral, no-clearance, and appendix paths
+- Bind outside the active delegation, split or sequence a transaction to avoid referral, or treat an exception for one risk as authority for another risk (Manual 100.C, 100.F; Guideline H.7.4, H.7.46, H.7.48).
+- Bind a referred risk while approval is pending, rely on unrecorded or verbal approval, or change the approved terms without renewed review (Manual 300.X, 300.Y, 300.Z; Guideline H.7.42, H.7.43).
+- Add an unapproved coverage grant, exception, or special condition, revise required wording, alter an exclusion or limitation, or make a representation that conflicts with policy language or approved terms (Manual 300.S, 300.V; Guideline H.1.24, H.1.26, H.0.20).
+- Treat incomplete information, applicant assurances, producer requests, urgency, or favorable account history as a substitute for required facts or authority (Manual 100.J, 100.N, 100.AV; Guideline H.0.5, H.0.15, H.5.38, H.5.39).
 
-The Personal Lines Underwriting Manual has controls related to, but distinct from, this guideline. Apply the source relevant to the decision and escalate an unresolved conflict; do not merge thresholds or outcomes.
+## Endorsements and forms: constraints on underwriting
 
-- **Rule 310 — mandatory referral and hold:** refer a reported loss **at or above $100,000**, open or disputed claims, bodily-injury or property-damage allegations, litigation or demands, adverse prior underwriting action, inconsistent or unverifiable information, unusual ownership or use, vacancy, renovation, structural or roof damage, recurring water intrusion, unsafe systems, animals and recreational hazards, unusual vehicle or rental activity, fraud indicators, adverse inspection findings, unverified protections, unusual construction, and other material hazards listed in the rule. Hold the relevant binding, renewal, or issuance action pending disposition. [Manual Rules 310.A–310.P](repo://manuals/underwriting/manual.md#L4413-L4509) [repo://manuals/underwriting/manual.md#L4511-L4761)
-- **Rule 320 — no-clearance outcome:** decline a known condition that materially increases expected loss and cannot be corrected before binding. Listed outcomes include unresolved structural, foundation, roof, water, plumbing, electrical, heating, fire, mold, premises, occupancy, ownership, prior-loss, information, environmental, access, protection, valuation, commercial-use, and professional-repair conditions. An unlisted condition that cannot be cleared before binding is referred under Rule 320.54; it is not silently accepted as a local exception. [Manual Rules 320.1–320.54](repo://manuals/underwriting/manual.md#L4763-L5087)
-- **Rule 900 — separate appendix positions:** refer a reported loss **exceeding $25,000** to claims authority; route new business Coverage A **above $1,500,000** to senior underwriting; obtain **3 years** of loss history before eligibility; send roof age **at or beyond 25 years** to declination processing absent an authorized exception; and refer requested water backup **above $25,000**. The appendix also lists discrepancies, unrepaired damage, vacancy, business or rental activity, valuation conflict, deferred maintenance, structural indicators, unclear losses, unsupported protection, adverse inspection recommendations, requested exceptions, material post-bind changes, and files that do not support a clear eligibility decision. It is an appendix control and does not replace Rules 300–320. [Manual Rules 900.A–900.E](repo://manuals/underwriting/manual.md#L9865-L9895) [repo://manuals/underwriting/manual.md#L9897-L10093)
+Review every requested endorsement before binding or renewal. Resolve unclear requests, confirm that the form matches the accepted risk and intended transaction, and refer material changes to risk or coverage scope (Manual 400.B, 300.U; Training L.2.3, L.2.12, L.2.21–L.2.23).
 
-These positions have different owners and outcomes. Rule 900's reported-loss threshold is a claims-authority position, not a replacement for Rule 310's underwriting referral threshold. Rule 320's listed conditions are no-clearance declines, not ordinary referrals. Likewise, the Manual's numeric positions are not silently imported into the Binding Authority and Exceptions guideline. The guideline's water-backup and prior-loss sections specify cause, evidence, and unresolved-condition review rather than a numeric water-backup limit or claim-count threshold. [Binding Authority and Exceptions H.4.1–H.4.18](repo://guidelines/authority/binding-authority.md#L353-L389) [Binding Authority and Exceptions H.5.1–H.5.12](repo://guidelines/authority/binding-authority.md#L431-L455)
+Carrier guidance **constrains underwriting** in the following ways; it does not itself change coverage:
 
-## Exceptions and approved direction
+- Attach an approved endorsement only when it matches the disclosed exposure. Do not add an unapproved coverage grant, exception, or special condition (Guideline H.1.23–H.1.25; Manual 300.S, 300.U, 300.V).
+- Review an endorsement that restricts coverage for appropriateness, obtain the authority supporting the restriction, and do not remove a prior restriction without documented support (Manual 400.AA, 400.AD; Training L.2.22, L.3.54).
+- Confirm the endorsement effective date aligns with the transaction and do not use it to retroactively address a known loss. Review pending claims before attaching a form that could affect related coverage (Manual 400.AB, 400.AC).
+- Resolve a mismatch between the endorsement list and attached materials, duplicate or competing forms, blank schedules, or unclear wording before relying on the package (Training L.2.5–L.2.7, L.2.29–L.2.35, L.4.69–L.4.74).
+- Preserve the issued wording and record why the form was attached. A file note documents the underwriting decision; it does not replace the endorsement or rewrite the contract (Training L.2.28, L.2.36–L.2.39, L.2.69–L.2.70; Guideline H.0.20).
 
-An exception is not a local workaround. The request must state the condition or proposed departure, risk concern, decision requested, and supporting evidence. Only the authorized reviewer may accept responsibility for an exception beyond the handler's authority. Communicate the direction in a verifiable way, record it before binding, apply it consistently to comparable risks, and bind only the approved amount, standard terms, conditions, property, insured, classification, and material facts. [Binding Authority and Exceptions H.0.12–H.0.22](repo://guidelines/authority/binding-authority.md#L37-L57) [Binding Authority and Exceptions H.7.26–H.7.32](repo://guidelines/authority/binding-authority.md#L649-L663) [Manual Rules 300.M–300.N and 300.X–300.Y](repo://manuals/underwriting/manual.md#L87-L97) [repo://manuals/underwriting/manual.md#L4131-L4141)
+## Documentation standard
 
-A pending referral is not approval. Silence, informal discussion, a producer assurance, or undocumented verbal direction cannot authorize a departure. If the requested terms or material facts change after approval, stop and obtain renewed direction. An exception for one risk is not authority for another risk. [Binding Authority and Exceptions H.7.18 and H.7.37–H.7.48](repo://guidelines/authority/binding-authority.md#L633-L695) [Manual Rules 300.X–300.Z and 300.BN](repo://manuals/underwriting/manual.md#L4131-L4147) [repo://manuals/underwriting/manual.md#L4383-L4387)
+The account record must allow another authorized reviewer to understand what was known, what authority was used, what decision was made, and why. Record the decision contemporaneously rather than relying on informal communication or memory (Manual 100.V, 100.W, 100.X, 100.AW; Guideline H.0.12, H.0.13).
 
-An exception may constrain whether the carrier binds or attaches a term; it cannot change issued policy wording. Do not remove a required underwriting condition, use manuscript wording, alter valuation or settlement wording, or make a retroactive attachment to avoid referral. [Binding Authority and Exceptions H.7.26–H.7.32](repo://guidelines/authority/binding-authority.md#L649-L663) [Manual Rules 100.D and 400.G](repo://manuals/underwriting/manual.md#L33-L37) [repo://manuals/underwriting/manual.md#L5121-L5131) [repo://manuals/underwriting/manual.md#L5253-L5257)
+Before completing the binding action, record at least:
 
-## Time controls and lifecycle
+1. **Risk facts and sources:** named insured, insurable interest, location, territory, occupancy and use, construction, condition, protective features, valuation, loss and claim information, and the source of material verification (Manual 300.F–300.Q; Guideline H.1.1–H.1.21).
+2. **Authority basis:** assigned authority level, Coverage A limit, effective date, expiration or term, deductible, premium indication, system or access channel, and any authority status checked (Manual 300.A–300.AE, 300.AF–300.AH; Guideline H.7.1, H.7.2, H.7.15, H.1.31, H.1.33, H.1.34).
+3. **Referral record:** the material facts creating the referral, information requested, referral response, approving authority, exact approved terms, imposed conditions, and any reason the risk was declined or held (Manual 100.W, 100.X, 100.Y, 300.X–300.Z, 300.BJ; Guideline H.0.12, H.0.16, H.5.13, H.5.16, H.5.17).
+4. **Final check:** confirmation that no material facts changed before issuance, that the account record is complete, and that the final authority and risk review was completed before binding (Manual 300.BG, 300.BM, 300.BR; Guideline H.7.42–H.7.44).
+5. **Endorsement record, when applicable:** the request, form and schedule reviewed, reason for attachment or restriction, effective date, authority, issued wording, and correction record for any mismatch or duplicate (Manual 400.B, 400.AA–400.AD; Training L.2.36–L.2.39, L.2.69–L.2.70).
 
-- Complete the authority and evidence review **before binding**; do not issue a binder while a required referral or material fact is unresolved. [Manual Rules 100.E and 300.BR](repo://manuals/underwriting/manual.md#L39-L43) [repo://manuals/underwriting/manual.md#L4407-L4411)
-- Obtain the wind mitigation inspection **before binding Coverage A above $1,000,000**. [Binding Authority and Exceptions H.3.2](repo://guidelines/authority/binding-authority.md#L279-L283)
-- Treat an inspection report used for endorsement attachment as current for **6 months** only; obtain an updated report after that period. [Manual Rule 400.AN](repo://manuals/underwriting/manual.md#L5325-L5329)
-- **Suspend binding for storm-exposed risks when forecast landfall is within 48 hours.** Record the forecast and suspension; do not treat a later weather outcome as permission to bypass the hold. [Manual Rule 320.39](repo://manuals/underwriting/manual.md#L4993-L4997)
-- Obtain **3 years of loss history** before completing the eligibility decision under Rule 900.C. This is a Manual evidence requirement, not a coverage period or a claim-count rule. [Manual Rule 900.C](repo://manuals/underwriting/manual.md#L9879-L9883)
-- Match endorsement effective dates to the transaction and do not use an endorsement retroactively to address a known loss circumstance. [Manual Rule 400.AB](repo://manuals/underwriting/manual.md#L5253-L5257)
-- Reassess authority when material information changes before issuance and route material post-bind changes through the underwriting process. [Manual Rules 300.BG–300.BI](repo://manuals/underwriting/manual.md#L4341-L4357) [Manual Rule 900.AK](repo://manuals/underwriting/manual.md#L10083-L10087)
+Do not delete material rationale after action is taken. Preserve the submission, verification, communications, approvals, and final binding or referral disposition (Manual 100.AW, 300.BL, 300.BQ; Guideline H.1.30, H.5.40).
 
-## Exception, referral, and binding file controls
+## Relationship to other guidance
 
-A usable account record must let another reviewer reconstruct the decision. Preserve the authority level and active status, requested Coverage A and valuation basis, material facts, evidence and sources reviewed, conditions, endorsement or requested change, referral reason and trigger, information supplied for review, approval or exception, authorized reviewer, exact approved terms, communications, follow-up, and final disposition. Rule 300 separately requires material facts, authority, and disposition; the guideline requires the authority basis, submission materials, referral or exception reason, and information supplied for review. [Binding Authority and Exceptions H.0.12–H.0.17](repo://guidelines/authority/binding-authority.md#L37-L47) [Binding Authority and Exceptions H.2.55–H.2.60](repo://guidelines/authority/binding-authority.md#L265-L275) [Binding Authority and Exceptions H.3.23 and H.3.35–H.3.37](repo://guidelines/authority/binding-authority.md#L321-L351) [Binding Authority and Exceptions H.5.13–H.5.17 and H.5.39–H.5.41](repo://guidelines/authority/binding-authority.md#L457-L465) [Manual Rules 300.BL–300.BR](repo://manuals/underwriting/manual.md#L4371-L4411)
-
-Before confirming the action, check:
-
-- **Ceiling bypass:** the exposure was split, sequenced, offset, or represented as bound before approval. Recombine the exposure, apply the actual requested Coverage A, and refer. [Binding Authority and Exceptions H.7.1–H.7.8](repo://guidelines/authority/binding-authority.md#L599-L615) [Manual Rules 100.F and 300.BC](repo://manuals/underwriting/manual.md#L45-L49) [repo://manuals/underwriting/manual.md#L4317-L4321)
-- **Unsupported exception:** silence, informal conversation, producer assurance, or a missing file note is being treated as approval. Hold the action and obtain recorded authorized direction. [Binding Authority and Exceptions H.0.16–H.0.18](repo://guidelines/authority/binding-authority.md#L45-L49) [Manual Rules 300.X–300.Z](repo://manuals/underwriting/manual.md#L4131-L4147)
-- **Stale or conflicting evidence:** valuation, roof, inspection, occupancy, loss, or requested terms no longer match the property or other records. Reassess and re-refer before binding. [Binding Authority and Exceptions H.1.17–H.1.18 and H.1.46](repo://guidelines/authority/binding-authority.md#L93-L95) [repo://guidelines/authority/binding-authority.md#L147-L151) [Manual Rules 300.BD–300.BG](repo://manuals/underwriting/manual.md#L4323-L4345)
-- **Attachment workaround:** an endorsement or special wording is being used to cure an ineligible risk or avoid review. Stop, verify the risk and wording, and obtain the required authority. [Manual Rules 400.A–400.G](repo://manuals/underwriting/manual.md#L5089-L5131)
-- **Contract substitution:** an internal ceiling, roof review, deductible instruction, referral, or exception is being described as a coverage limit, exclusion, settlement rule, or endorsement. Return to the issued policy package for the coverage analysis. [HO-3 2024-03 AGR.1–AGR.3 and AGR.9–AGR.12](repo://forms/HO/MS/HO-3/2024-03.md#L13-L37) [Manual Rule 100.D](repo://manuals/underwriting/manual.md#L33-L37)
-
-## Related reading
-
-<!-- openwiki: broken internal link [/openwiki/policy-assembly/editions-and-state-attachments.md] link "/openwiki/policy-assembly/editions-and-state-attachments.md" is root-absolute, which no real consumer resolves against the repository root (not a coding agent reading the page, not GitHub's Markdown renderer, not a local viewer); use a path relative to this file instead. Fix the href or restore the target, then delete this comment. -->
-- [Editions, Endorsements, and State Attachments](/openwiki/policy-assembly/editions-and-state-attachments.md) for the governing contract package and state attachments.
-<!-- openwiki: broken internal link [/openwiki/underwriting/guidelines/referral-authority.md] link "/openwiki/underwriting/guidelines/referral-authority.md" is root-absolute, which no real consumer resolves against the repository root (not a coding agent reading the page, not GitHub's Markdown renderer, not a local viewer); use a path relative to this file instead. Fix the href or restore the target, then delete this comment. -->
-- [Underwriting Referral and Authority Guidance](/openwiki/underwriting/guidelines/referral-authority.md) for the broader referral lifecycle.
-<!-- openwiki: broken internal link [/openwiki/underwriting/manual/authority-referrals-and-clearance.md] link "/openwiki/underwriting/manual/authority-referrals-and-clearance.md" is root-absolute, which no real consumer resolves against the repository root (not a coding agent reading the page, not GitHub's Markdown renderer, not a local viewer); use a path relative to this file instead. Fix the href or restore the target, then delete this comment. -->
-- [Manual Binding Authority, Referrals, and Unclearable Conditions](/openwiki/underwriting/manual/authority-referrals-and-clearance.md) for Rules 300, 310, 320, and 900.
-<!-- openwiki: broken internal link [/openwiki/underwriting/manual/eligibility-and-product-lines.md] link "/openwiki/underwriting/manual/eligibility-and-product-lines.md" is root-absolute, which no real consumer resolves against the repository root (not a coding agent reading the page, not GitHub's Markdown renderer, not a local viewer); use a path relative to this file instead. Fix the href or restore the target, then delete this comment. -->
-- [Manual Eligibility by Product Line](/openwiki/underwriting/manual/eligibility-and-product-lines.md) for product eligibility before applying authority ceilings.
-lings.
-al-authority.md) for the broader referral lifecycle.
-<!-- openwiki: broken internal link [/openwiki/underwriting/manual/authority-referrals-and-clearance.md] link "/openwiki/underwriting/manual/authority-referrals-and-clearance.md" is root-absolute, which no real consumer resolves against the repository root (not a coding agent reading the page, not GitHub's Markdown renderer, not a local viewer); use a path relative to this file instead. Fix the href or restore the target, then delete this comment. -->
-- [Manual Binding Authority, Referrals, and Unclearable Conditions](/openwiki/underwriting/manual/authority-referrals-and-clearance.md) for Rules 300, 310, 320, and 900.
-<!-- openwiki: broken internal link [/openwiki/underwriting/manual/eligibility-and-product-lines.md] link "/openwiki/underwriting/manual/eligibility-and-product-lines.md" is root-absolute, which no real consumer resolves against the repository root (not a coding agent reading the page, not GitHub's Markdown renderer, not a local viewer); use a path relative to this file instead. Fix the href or restore the target, then delete this comment. -->
-- [Manual Eligibility by Product Line](/openwiki/underwriting/manual/eligibility-and-product-lines.md) for product eligibility before applying authority ceilings.
+- [Referral Authority](referral-authority.md) — escalation ownership and referral handling.
+- [Authority Referrals and Clearance](../manual/authority-referrals-and-clearance.md) — manual workflow for referred risks.
+- [Eligibility and Product Lines](../manual/eligibility-and-product-lines.md) — product and eligibility controls that apply alongside authority.
+- [Editions and State Attachments](../../policy-assembly/editions-and-state-attachments.md) — governing-edition and state-specific attachment context.

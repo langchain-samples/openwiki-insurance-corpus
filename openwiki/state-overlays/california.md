@@ -1,8 +1,11 @@
 ---
 type: state-overlay
 title: California State Overlay
-description: California’s homeowners overlay separates the regulator-mandated earthquake offer and disclosure process from the HO-3 base policy, attached earthquake endorsement, and California amendatory contract terms. It records the effective positions of HO 01 04 and both CDI earthquake-offer bulletins, including deductible, notice, deadline, filing, underwriting, and claims controls.
-tags: [California, state overlay, earthquake offer, homeowners insurance]
+description: California overlay for mandatory earthquake offers, earthquake and wind/hail deductibles, notice and claim deadlines, and the California-specific form and underwriting controls that implement them. It separates regulatory bulletin requirements from carrier contract terms and appetite rules.
+tags: [California, state overlay, earthquake, deductibles, notices, homeowners]
+verified:
+  - by: openwiki/0.10.0
+    at: 2026-12-18T16:58:07.486Z
 sources:
   - id: openwiki-source-9709b20a8d828015e4701480
     resource: repo://bulletins/CA/cdi-2014-06-earthquake-offer.md
@@ -10,152 +13,88 @@ sources:
     resource: repo://bulletins/CA/cdi-2022-03-earthquake-offer.md
   - id: openwiki-source-e727eafd0d05d9605e658315
     resource: repo://forms/HO/CA/HO-01-04/2021-06.md
-  - id: openwiki-source-09215072b3a400cd4e019ee6
-    resource: repo://forms/HO/MS/HO-04-54/2009-04.md
-  - id: openwiki-source-257a02c08bc458631333e97f
-    resource: repo://forms/HO/MS/HO-04-54/2021-12.md
-  - id: openwiki-source-7176aead92778c93cb0441d2
-    resource: repo://forms/HO/MS/HO-3/2024-03.md
+  - id: openwiki-source-1a7fd187295c6f9ef57d73cb
+    resource: repo://guidelines/appetite/ca-homeowners.md
   - id: openwiki-source-2b86de67275893a8b33d953b
     resource: repo://manuals/underwriting/manual.md
-generated: { by: "openwiki/0.6.1", at: "2026-10-07T07:41:42.292Z" }
-verified:
-  - by: openwiki/0.5.2
-    at: 2026-09-19T07:29:25.602Z
+generated: { by: "openwiki/0.10.0", at: "2026-12-18T16:58:07.486Z" }
 ---
+
 # California State Overlay
 
-## Scope and the controlling layers
+## Scope and corpus inventory
 
-California has two distinct control layers:
+This page is the California **state-overlay** summary. It distinguishes (1) Department bulletin requirements, (2) the contract terms supplied by the California amendatory endorsement, and (3) internal carrier appetite and underwriting controls. The policy form controls the contract; the appetite guide and underwriting manual do not change coverage.
 
-1. **Regulatory transaction layer.** An admitted insurer offering or issuing eligible residential property insurance must make and document the earthquake-coverage offer. The offer, notice, response, filing, and claims-handling duties come from the applicable California Department of Insurance (CDI) bulletin.
-2. **Contract layer.** Earthquake coverage exists only under the policy terms and an attached earthquake endorsement. An offer, acceptance record, or declination does not by itself turn an unendorsed homeowners policy into earthquake coverage.
-3. **Internal underwriting layer.** The carrier manual controls eligibility, authority, referral, and file documentation. It is internal guidance and must not be used to alter coverage.
+The California bulletin and amendatory-form editions present in the corpus are:
 
-```mermaid
-flowchart TD
-    A["California residential policy transaction"] --> B["Identify applicable CDI bulletin and effective position"]
-    B --> C["Make clear written earthquake offer"]
-    C --> D{"Affirmative response"}
-    D -- "Decline or no authorization" --> E["Record response and do not issue earthquake coverage"]
-    D -- "Accept and satisfy issuance terms" --> F["Issue matching earthquake contract"]
-    F --> G["Attach applicable HO 04 54 edition and HO 01 04 when required"]
-    G --> H["Apply California contract deductible and claim conditions"]
-    H --> I["Handle claim under contract and applicable CDI claims standards"]
-```
+| Kind | Edition | Role and status |
+|---|---|---|
+| Bulletin | [CDI-2014-06, edition 2014-06-30](../../bulletins/CA/cdi-2014-06-earthquake-offer.md) | Earlier mandatory-earthquake-offer edition. It is superseded for policies effective on or after 2022-03-14, but remains in force for policies written under it. |
+| Bulletin | [CDI-2022-03, edition 2022-03-14](../../bulletins/CA/cdi-2022-03-earthquake-offer.md) | Current corpus edition for the mandatory earthquake offer, effective 2022-03-14. |
+| Amendatory form | [HO 01 04, edition 2021-06](../../forms/HO/CA/HO-01-04/2021-06.md) | California HO-3 amendatory endorsement. It supplies the contract wording for California deductibles, notices, claims handling, and earthquake terms. |
 
-*This flow separates the California offer-and-record process from the contract grant and subsequent claim handling.*
+The corpus contains two California bulletins and one California HO amendatory-form edition; no other file under `bulletins/CA` or `forms/HO/CA` is included in this overlay inventory.
 
-The separation matters operationally: the offer process must be completed even when acceptance is unlikely, while coverage analysis must begin by identifying the policy package, attached form, edition, limits, deductible, exclusions, and conditions. The manual’s general rules also prohibit treating internal underwriting direction as a coverage grant ([manual Rule 100.B and 100.D](repo://manuals/underwriting/manual.md#L21-L37)).
+## Regulatory earthquake-offer requirements
 
-## Effective positions and edition control
+### Edition transition
 
-The repository contains one California homeowners amendatory-form edition and two California earthquake-offer bulletin positions. The multistate HO 04 54 editions are included because they supply the underlying earthquake contract that the California form may modify; they are not additional California amendatory-form editions.
+CDI-2014-06 applies to its legacy policy population. CDI-2022-03 is effective 2022-03-14 and applies its offer requirements to eligible residential property insurance issued or renewed on or after the applicable effective date. The 2014 bulletin expressly marks itself superseded for policies effective on or after 2022-03-14 while preserving its application to policies written under that edition ([CDI-2014-06, heading and B.1-B.2](../../bulletins/CA/cdi-2014-06-earthquake-offer.md); [CDI-2022-03, metadata and B.2.1-B.2.2](../../bulletins/CA/cdi-2022-03-earthquake-offer.md)).
 
-| Authority | Effective position | Current or superseded treatment |
-| --- | --- | --- |
-| **HO 01 04 California Amendatory Endorsement, 2021-06** | Effective 2021-06-01. Applies to property and interests located in California and controls over conflicting policy language to the extent permitted by California law. | The California amendatory edition represented in this corpus; use it when it is the applicable attached state form. ([T.0](repo://forms/HO/CA/HO-01-04/2021-06.md#L1-L27)) |
-| **CDI-2014-06 Mandatory Earthquake Coverage Offer** | Effective 2014-06-30. | Superseded by CDI-2022-03 for policies effective on or after 2022-03-14, but remains in force for policies written under the earlier bulletin. ([supersession and metadata](repo://bulletins/CA/cdi-2014-06-earthquake-offer.md#L1-L9)) |
-| **CDI-2022-03 Mandatory Earthquake Coverage Offer** | Effective 2022-03-14. Applies to offers made on or after the applicable effective date and to eligible new or existing business when an offer obligation arises. | Current bulletin position in the source set; it requires procedures for the effective-date transition and consistent application. ([B.1.6-B.1.8](repo://bulletins/CA/cdi-2022-03-earthquake-offer.md#L25-L29), [B.1.21](repo://bulletins/CA/cdi-2022-03-earthquake-offer.md#L51-L57)) |
-| **HO 04 54 Earthquake, 2009-04** | Effective 2009-04-01. | Superseded by the 2021-12 edition for policies effective on or after 2021-12-01, while remaining in force for policies written under it. ([metadata and supersession](repo://forms/HO/MS/HO-04-54/2009-04.md#L1-L9)) |
-| **HO 04 54 Earthquake, 2021-12** | Effective 2021-12-01. | Later multistate earthquake-endorsement edition; confirm that it is the edition attached to the issued policy before applying its terms. ([metadata and attachment rules](repo://forms/HO/MS/HO-04-54/2021-12.md#L1-L27)) |
+### Offer, timing, and response
 
-The supplied underlying **HO-3 Homeowners 3—Special Form, 2024-03** is effective 2024-03-01. It is a multistate base form, not a California amendatory form or a grant of earthquake coverage: its P.8 and X.4 exclude earth movement, including earthquake, so earthquake coverage requires the applicable attached endorsement and any California form in the issued package ([HO-3 metadata](repo://forms/HO/MS/HO-3/2024-03.md#L1-L7), [P.8](repo://forms/HO/MS/HO-3/2024-03.md#L467-L489), [X.4](repo://forms/HO/MS/HO-3/2024-03.md#L579-L591)). The base form has its own contract conditions, including a **90-day** proof-of-loss period after request and payment within **60 days** after agreement, final judgment, or appraisal; do not substitute those terms for attached HO 01 04 or HO 04 54 provisions without reading the complete package ([HO-3 S.13-S.18](repo://forms/HO/MS/HO-3/2024-03.md#L731-L747), [S.35](repo://forms/HO/MS/HO-3/2024-03.md#L769-L783)).
+For the 2022 regime, an insurer must make the earthquake offer when issuing or renewing eligible residential property insurance; acceptance must be optional ([CDI-2022-03, B.2.1](../../bulletins/CA/cdi-2022-03-earthquake-offer.md)). The offer must be written, although electronic delivery is permitted with consent, and must give the applicant or insured a meaningful opportunity to consider it ([CDI-2022-03, B.2.5-B.2.6 and B.3.2-B.3.3](../../bulletins/CA/cdi-2022-03-earthquake-offer.md)). The 2014 edition likewise requires the notice when residential property insurance is offered and when a renewal offer is presented ([CDI-2014-06, B.3.1-B.3.2](../../bulletins/CA/cdi-2014-06-earthquake-offer.md)). Neither bulletin supplies a numeric number of days for accepting the earthquake offer; the timing standard is the offer/renewal transaction and a meaningful opportunity to consider it.
 
-Do not select a form from the loss date alone. Verify the policy effective date, the edition shown in the package, the California attachment, and the bulletin position governing the transaction. A superseded source remains relevant to policies written under it; its deductible, notice period, and claim conditions must not be blended with a later edition.
+The offer must be clear and conspicuous and must identify the offering insurer and the related residential property policy. It must explain that earthquake damage may not be covered by the underlying residential policy unless earthquake coverage is purchased, identify how to request coverage, and provide accessible contact information ([CDI-2022-03, B.3.2-B.3.7](../../bulletins/CA/cdi-2022-03-earthquake-offer.md)). The 2014 edition uses the same separate-coverage and plain-language approach ([CDI-2014-06, B.3.3-B.3.6](../../bulletins/CA/cdi-2014-06-earthquake-offer.md)).
 
-## CDI-2014-06: requirements for its policy position
+The offer must disclose material limitations, exclusions, conditions, coverage limits, premium treatment, and deductible operation. The insurer must not represent optional earthquake coverage as included in the underlying policy, and must not condition the offer on unrelated insurance ([CDI-2022-03, B.2.7-B.2.14 and B.3.8-B.3.14](../../bulletins/CA/cdi-2022-03-earthquake-offer.md); [CDI-2014-06, B.3.7-B.3.16](../../bulletins/CA/cdi-2014-06-earthquake-offer.md)). Silence is not affirmative acceptance: the 2022 bulletin requires authorization before adding the coverage and requires written confirmation of acceptance or declination ([CDI-2022-03, B.2.20-B.2.25 and B.3.23-B.3.25](../../bulletins/CA/cdi-2022-03-earthquake-offer.md)).
 
-### Offer, notice, and disclosure
+The insurer must retain evidence of the offer and its disposition, including the recipient, delivery method, and acceptance, declination, or ineligibility basis. Producer-created records must be incorporated into the insurer’s records and made producible to the Department ([CDI-2022-03, B.2.26-B.2.30](../../bulletins/CA/cdi-2022-03-earthquake-offer.md)).
 
-For transactions subject to CDI-2014-06, the admitted insurer must make a clear, timely, verifiable earthquake offer when it offers or issues California residential property insurance. The offer must make clear that earthquake coverage is separate from the underlying policy, explain that earthquake damage may not be covered without the separate coverage, identify material coverages, limitations, exclusions, conditions, limits, and premium implications, and avoid language that discourages consideration. The insurer may use an affiliated or participating insurer but remains responsible for the offer ([B.1](repo://bulletins/CA/cdi-2014-06-earthquake-offer.md#L13-L35)).
+### Earthquake deductible and the form that implements it
 
-The notice is due **when residential property insurance is offered and again when a renewal offer is presented**. It must be clear, conspicuous, understandable, reasonably likely to be seen, and distinct from unrelated disclosures. It must state how to accept and decline, identify material limitations and the deductible, distinguish an offer from coverage already in force, and provide a contact method. Electronic delivery is permitted when lawful and agreed to, but the notice must remain printable or retainable ([B.3.1-B.3.22](repo://bulletins/CA/cdi-2014-06-earthquake-offer.md#L181-L225)).
+The deductible requirement changes by bulletin edition:
 
-The offer must disclose a **10% seismic deductible** and explain that the deductible applies before payment. It must provide a reasonable acceptance method, may require reasonably necessary underwriting information, and must not condition the offer on unrelated products. Silence cannot be treated as acceptance without affirmative authorization; the insurer must preserve evidence of the offer and the applicant’s acceptance, declination, or other response ([B.2.7-B.2.22](repo://bulletins/CA/cdi-2014-06-earthquake-offer.md#L69-L103)).
+- **CDI-2014-06:** the offered earthquake coverage must provide a **10% seismic deductible**, with the basis of application explained in plain language ([CDI-2014-06, B.2.7-B.2.9](../../bulletins/CA/cdi-2014-06-earthquake-offer.md)).
+- **CDI-2022-03:** the offer must state a **15% seismic deductible of the applicable covered loss** and explain how it applies ([CDI-2022-03, B.2.10-B.2.11](../../bulletins/CA/cdi-2022-03-earthquake-offer.md)).
 
-### Claims and records
+The corpus form mapping is explicit: **HO 01 04 (2021-06) implements the CDI-2022-03 earthquake-deductible treatment**, stating a 15% deductible and cross-referencing CDI-2022-03’s requirements ([HO 01 04 (2021-06), T.8 and T.57](../../forms/HO/CA/HO-01-04/2021-06.md)). The endorsement states the deductible as 15% of applicable covered property value, while the 2022 bulletin describes the offer disclosure as 15% of applicable covered loss; those are separate regulatory-disclosure and contract-wording descriptions and should not be silently conflated. The form’s 2021-06 metadata predates the bulletin’s 2022-03-14 effective date, so the applicable bulletin edition and policy effective-date transition must still be checked rather than assuming retroactive application.
 
-CDI-2014-06 applies its claims standards to earthquake claims **received on or after 2014-06-30**. It requires written procedures for prompt, fair, and equitable handling; prompt acknowledgment with responsible-person contact information; reasonable investigation before denial or payment limitation; qualified personnel; plain-language assistance; reasonable requests for information; a written decision stating the relevant policy provisions and basis; distinction between covered and noncovered damage; payment of undisputed covered amounts without conditioning payment on disputed portions; and claim files containing material communications, investigation, evaluation, and decision records ([B.4.1-B.4.19](repo://bulletins/CA/cdi-2014-06-earthquake-offer.md#L259-L297)). There is no numeric acknowledgment or payment period in this bulletin’s claims section; “promptly” and “reasonable” are the operative timing standards.
+The underwriting manual separately prohibits altering, waiving, or negotiating the quake deductible without authorized direction; that is an internal control, not a California coverage grant ([Personal Lines Underwriting Manual, Rule 520.BB](../../manuals/underwriting/manual.md)).
 
-The insurer must file the offer and related materials before use, identify the policy forms and presentation method, identify the effective date of each filed material, keep delivered materials identical to filed materials, and discontinue noncompliant material. The filing section applies on the bulletin’s effective date ([B.5.1-B.5.16](repo://bulletins/CA/cdi-2014-06-earthquake-offer.md#L305-L337)).
+### Nonrenewal and other material deadlines
 
-## CDI-2022-03: current offer and disclosure controls
+CDI-2022-03 requires a **nonrenewal notice at least 75 days before nonrenewal takes effect**, and the notice must clearly state that the related residential property policy will not be renewed ([CDI-2022-03, B.3.15-B.3.17](../../bulletins/CA/cdi-2022-03-earthquake-offer.md)). The form also states a 75-day nonrenewal notice period ([HO 01 04 (2021-06), T.4 T.29-T.33](../../forms/HO/CA/HO-01-04/2021-06.md)).
 
-### Offer mechanics and required content
+The California endorsement’s contract-facing notice and claims deadlines are:
 
-For the 2022-03 position, the insurer must make an earthquake offer when issuing or renewing eligible residential property insurance. The offer must be written; electronic delivery is allowed only with the recipient’s consent and must be retainable or reproducible. It must use clear and conspicuous language, identify the offering insurer and related policy, describe the property, state limits and material terms, identify exclusions and conditions, state the premium or rating basis, and disclose underwriting conditions without using undisclosed criteria ([B.2.1-B.2.19](repo://bulletins/CA/cdi-2022-03-earthquake-offer.md#L59-L97)).
+| Event | Contract requirement in HO 01 04 (2021-06) |
+|---|---|
+| Deductible change | Written Deductible Change Notice **before** the changed deductible applies; the notice states the changed deductible, affected coverage, and effective date. The changed deductible applies only to a loss occurring on or after that date ([T.2-T.5 and T.11-T.15](../../forms/HO/CA/HO-01-04/2021-06.md)). |
+| Cancellation for nonpayment | Mail or deliver notice at least **10 days** before cancellation takes effect ([T.4](../../forms/HO/CA/HO-01-04/2021-06.md)). |
+| Cancellation for another reason | Mail or deliver notice at least **20 days** before cancellation takes effect ([T.5](../../forms/HO/CA/HO-01-04/2021-06.md)). |
+| Claim acknowledgment | Acknowledge receipt within **15 days** ([T.5](../../forms/HO/CA/HO-01-04/2021-06.md)). |
+| Claim decision | Accept or reject after receiving requested items within **40 business days**; if no decision is possible, provide a written explanation ([T.31](../../forms/HO/CA/HO-01-04/2021-06.md)). |
+| Accepted-claim payment | Pay an accepted claim within **30 business days**, subject to applicable conditions and payment interests ([T.36](../../forms/HO/CA/HO-01-04/2021-06.md)). |
+| Suit against the insurer | An action must be brought within **one year after the date of loss** ([T.9, action-against-us provision](../../forms/HO/CA/HO-01-04/2021-06.md)). |
 
-The offer must state a **15% seismic deductible of applicable covered loss** and explain how it applies. Acceptance must be affirmative and must identify the selected coverage and accepting person; silence is not acceptance. The insurer must confirm acceptance in writing with coverage, premium, deductible, and material conditions, confirm a declination in writing, preserve delivery and response records, and preserve the underwriting basis for any ineligibility decision ([B.2.10-B.2.29](repo://bulletins/CA/cdi-2022-03-earthquake-offer.md#L77-L117)).
+The form also requires prompt notice of a claim and notice before permanent repairs when inspection is reasonably necessary; those are promptness conditions rather than fixed numeric deadlines ([HO 01 04 (2021-06), Claims Handling T.1 and T.39](../../forms/HO/CA/HO-01-04/2021-06.md)).
 
-The notice must identify the insurer and related policy, state that earthquake damage may not be covered unless earthquake coverage is purchased, explain how to request coverage, identify material limitations, exclusions, and deductibles, disclose underwriting requirements and separate premium when applicable, and state who will issue the coverage. It must be provided early enough to give a **meaningful opportunity to consider the offer** and must not be withheld until after the related policy transaction ([B.3.1-B.3.14](repo://bulletins/CA/cdi-2022-03-earthquake-offer.md#L181-L209)). A request for information is not a declination, and absence of a response is not affirmative acceptance ([B.3.22-B.3.25](repo://bulletins/CA/cdi-2022-03-earthquake-offer.md#L225-L231)).
+## Other California contract deductible terms
 
-A separate material notice deadline applies to nonrenewal: the insurer must provide a written notice of nonrenewal **at least 75 days before nonrenewal takes effect**. The earthquake offer must be kept separate from cancellation or nonrenewal communications when combining them would be misleading ([B.3.15-B.3.18](repo://bulletins/CA/cdi-2022-03-earthquake-offer.md#L211-L217)).
+The form’s windstorm-and-hail provision applies the **Windstorm and Hail Deductible shown in the policy** to a covered loss caused directly by windstorm or hail, separately for each occurrence, and subtracts it from the covered amount of loss ([HO 01 04 (2021-06), T.1-T.13](../../forms/HO/CA/HO-01-04/2021-06.md)). The California form does not supply a universal numeric wind/hail amount; the declarations or policy schedule supplies the applicable amount.
 
-### Claims, records, and filing controls
+The carrier manual requires application of the carrier’s AOP deductible floor and referral of requests that do not meet carrier direction. That is an internal underwriting control, not a bulletin-mandated deductible ([Personal Lines Underwriting Manual, Rule 100.G](../../manuals/underwriting/manual.md)). For related peril interpretation, see [Earthquake](../coverage/perils/earthquake.md) and [Wind and hail deductibles](../coverage/perils/wind-hail-deductibles.md).
 
-CDI-2022-03 requires prompt claim acknowledgment, information sufficient to understand the process, a reasonable investigation before denial or limitation, qualified claim personnel, clear and nonmisleading communication, only reasonably relevant requests, consideration of available alternative evidence when records are unavailable through no fault of the claimant, inspection when reasonably necessary, and claim notes supporting material decisions. Denials or limitations must explain the policy provision and facts relied on; covered payment is due without unreasonable delay after the amount is determined, and undisputed payment cannot be withheld while another portion remains under review ([B.4.1-B.4.17](repo://bulletins/CA/cdi-2022-03-earthquake-offer.md#L259-L293)). The bulletin also preserves a reasonable opportunity for supplemental information and requires catastrophe-claim supervision and claim records available to CDI ([B.4.23-B.4.27](repo://bulletins/CA/cdi-2022-03-earthquake-offer.md#L305-L313)). It supplies no numeric claim-acknowledgment, decision, or payment deadline; “promptly,” “reasonable,” and “without unreasonable delay” are the stated standards.
+## Carrier appetite and underwriting controls (not regulation)
 
-Before use, the insurer must file the forms, endorsements, notices, offer, applications, elections, rejection or acknowledgment documents, and related materials. The filing must identify applicable policy forms, terms, limits, deductible, conditions, exclusions, presentation method, and response documentation. Unfiled or superseded materials may not be used, effective filings must be applied consistently, and the insurer remains responsible when a producer, vendor, or other person prepares, delivers, or administers the offer ([B.5.1-B.5.16](repo://bulletins/CA/cdi-2022-03-earthquake-offer.md#L315-L347)).
+The [California Homeowners Appetite Guide](../../guidelines/appetite/ca-homeowners.md) is internal underwriting and claims guidance. It expressly does not alter the insuring agreement, exclusions, conditions, or endorsements and is not a promise of coverage or a bind commitment ([California Homeowners Appetite Guide, H.0.1-H.0.3](../../guidelines/appetite/ca-homeowners.md)). Its notable California selection boundaries include:
 
-## HO 01 04: California contract overlay
+- Coverage A must be at least **$300,000** and no more than **$2,000,000** to bind under the stated appetite ([California Homeowners Appetite Guide, H.1.2-H.1.3](../../guidelines/appetite/ca-homeowners.md)).
+- Protection class must not exceed **7** ([California Homeowners Appetite Guide, H.1.4](../../guidelines/appetite/ca-homeowners.md)).
+- Brush, vegetation, access, property condition, occupancy, and prior-loss facts may require referral; these are appetite decisions, not substitutes for the earthquake-offer disclosure rules ([California Homeowners Appetite Guide, H.1.24-H.1.29 and H.1.34-H.1.35](../../guidelines/appetite/ca-homeowners.md)).
 
-HO 01 04 2021-06 applies only to property and interests located in California. It takes precedence over conflicting policy language, leaves nonconflicting provisions operating together, and enforces its terms only to the extent permitted by California law. It applies while the insurance is in force, subject to the form’s stated post-termination and legal-law exceptions ([T.0](repo://forms/HO/CA/HO-01-04/2021-06.md#L13-L29), [T.0 continuation](repo://forms/HO/CA/HO-01-04/2021-06.md#L41-L57)).
+The [Personal Lines Underwriting Manual](../../manuals/underwriting/manual.md) adds California-specific operational controls: bind only within delegated authority and refer amounts above the **$1,000,000 line-underwriter ceiling**; do not issue Coverage A above **$2,000,000**; require a 100% insured-to-value review for replacement-cost settlement; verify the address; and refer material condition, roof, wildfire, occupancy, construction, foundation, drainage, and related hazards ([Rule 520.A-520.S](../../manuals/underwriting/manual.md)). It also requires a complete file for each California referral, exception, and adverse decision ([Rule 520.AT](../../manuals/underwriting/manual.md)). These rules govern carrier risk selection and authority, not what the California contract covers.
 
-Its earthquake-specific contract terms are in T.8. The form states that the earthquake deductible is **15% of the applicable covered property value**, applies it to a covered earthquake loss, and treats damage arising from the same earthquake occurrence together. It also states that replacement-cost settlement for a covered building requires the building to be insured to at least **100% of replacement cost** at the time of loss ([T.8 T.7-T.19](repo://forms/HO/CA/HO-01-04/2021-06.md#L689-L729)). The contract’s percentage basis (“applicable covered property value”) must be reconciled with the wording of the filed offer, which CDI-2022-03 describes as 15% of applicable covered loss; do not silently substitute one basis for the other.
-
-### Contractual notice and claim deadlines in HO 01 04
-
-These are contract terms and must be kept separate from CDI’s regulatory offer requirements:
-
-- A deductible-change notice must be written, identify the changed deductible, state its effective date, and be sent before the changed deductible applies. A changed deductible applies only to a covered loss occurring on or after that stated date ([T.2.1-T.2.12](repo://forms/HO/CA/HO-01-04/2021-06.md#L213-L237)). No numeric advance period is stated in this provision.
-- Cancellation for nonpayment requires at least **10 days’ notice**; cancellation for another reason requires at least **20 days’ notice** and a stated reason. The notice must be written and identify the policy ([T.4.4-T.4.6](repo://forms/HO/CA/HO-01-04/2021-06.md#L349-L363)).
-- Nonrenewal requires at least **75 days’ notice before the policy expires**. The written notice must identify the policy and state that it will not be renewed ([T.4.29-T.4.33](repo://forms/HO/CA/HO-01-04/2021-06.md#L407-L415)).
-- A claim must be acknowledged within **15 days**. After requested items are received, the insurer must accept or reject the claim within **40 business days**, or provide a written explanation if it cannot decide; an accepted claim must be paid within **30 business days** ([T.5.1-T.5.6](repo://forms/HO/CA/HO-01-04/2021-06.md#L471-L483), [T.5.29-T.5.38](repo://forms/HO/CA/HO-01-04/2021-06.md#L529-L547)).
-- The policyholder must give prompt claim notice, cooperate, protect property, preserve inspection evidence, provide a requested proof of loss, and comply with the policy’s proof-of-loss deadline. The form does not insert a numeric earthquake proof-of-loss deadline; it incorporates the deadline applicable elsewhere in the insurance ([T.5.1-T.5.18](repo://forms/HO/CA/HO-01-04/2021-06.md#L471-L507), [T.0 duties](repo://forms/HO/CA/HO-01-04/2021-06.md#L29-L47)).
-
-## Relationship to HO 04 54 earthquake coverage
-
-HO 01 04 does not replace the separate earthquake endorsement. Confirm that HO 04 54 is attached and identify its edition before applying coverage, limit, deductible, exclusion, or claim-condition language.
-
-- **HO 04 54 2009-04:** covers direct physical loss to covered property caused by earthquake and treats related earth shocks from the same movement as one earthquake loss. Its W.3 wording states an earthquake deductible of **5%**, applies it after the covered loss is determined, and addresses dwelling, other structures, personal property, and losses involving more than one class of covered property; the supplied edition does **not** state a dwelling-limit or one-deductible-per-occurrence basis ([W.1](repo://forms/HO/MS/HO-04-54/2009-04.md#L57-L107), [W.3](repo://forms/HO/MS/HO-04-54/2009-04.md#L263-L317)). Its claim conditions require prompt notice within **90 days after discovery**, protection and inspection access, cooperation, records, examination under oath, and a signed statement when requested ([W.5](repo://forms/HO/MS/HO-04-54/2009-04.md#L523-L549), [W.5 continuation](repo://forms/HO/MS/HO-04-54/2009-04.md#L563-L585)).
-- **HO 04 54 2021-12:** its W.1 grant covers the direct physical loss stated in that edition, including specified earthquake-caused ground movement and resulting physical damage. The same supplied edition later contains broad W.4 earth-movement exclusions that refer to earthquake loss, shaking, tremors, aftershocks, and shifting; that grant/exclusion tension must be read with the complete issued form and applicable California amendment, not simplified into an assumption that every earth-movement loss is covered or excluded. Its W.3 wording states an applicable earthquake deductible percentage of **10%**, applies it to covered Earthquake loss before payment, and says the deductible does not apply to property or loss that is not covered; the supplied edition does **not** state a Coverage A basis or a single aggregate across every property class ([W.1 grant](repo://forms/HO/MS/HO-04-54/2021-12.md#L80-L97), [W.3](repo://forms/HO/MS/HO-04-54/2021-12.md#L482-L522), [W.4 exclusions](repo://forms/HO/MS/HO-04-54/2021-12.md#L632-L645)). Its conditions require prompt notice and a report within **90 days after the loss occurs**, protection against further damage, preservation until inspection except for emergency action, cooperation, examination under oath, and a sworn proof of loss when requested ([W.5](repo://forms/HO/MS/HO-04-54/2021-12.md#L1032-L1065), [W.5 continuation](repo://forms/HO/MS/HO-04-54/2021-12.md#L1067-L1093)).
-
-For a California policy, HO 01 04’s 15% earthquake term is the state contract overlay shown in the source set. Do not carry forward the 5% or 10% multistate percentage merely because the attached earthquake endorsement is an older or newer HO 04 54 edition; use the issued declarations, attached state form, and filed offer package together. The multistate forms do not supply the California 15% contract basis.
-
-## How the form carries out the overlay
-
-The explicit form-to-bulletin implementation link is HO 01 04 **T.57**. It implements the referenced CDI-2022-03 B.2 requirement by directing that its provision be applied as required by the bulletin, subject to applicable law ([HO 01 04 T.57](repo://forms/HO/CA/HO-01-04/2021-06.md#L169-L175), [CDI-2022-03 B.2](repo://bulletins/CA/cdi-2022-03-earthquake-offer.md#L59-L97)). Because T.57 appears inside the endorsement’s windstorm-and-hail section, it is not a standalone earthquake grant and does not, by itself, prove that an insurer made the offer, obtained affirmative authorization, or completed CDI filing.
-
-The form also carries contract terms that make the regulatory disclosure operationally testable:
-
-- **Deductible:** HO 01 04 T.8 supplies the 15% contract term, while CDI-2022-03 B.2.10-B.2.11 requires the offer to state 15% and explain its application. The form provision and bulletin provision must be read together; their different stated bases require reconciliation in the filed policy package ([HO 01 04 T.8](repo://forms/HO/CA/HO-01-04/2021-06.md#L703-L709), [CDI-2022-03 B.2.10-B.2.11](repo://bulletins/CA/cdi-2022-03-earthquake-offer.md#L77-L81)).
-- **Nonrenewal:** HO 01 04 T.4.30 requires 75 days before expiration, matching CDI-2022-03 B.3.15’s 75-day nonrenewal notice requirement ([HO 01 04 T.4.29-T.4.33](repo://forms/HO/CA/HO-01-04/2021-06.md#L407-L415), [CDI-2022-03 B.3.14-B.3.17](repo://bulletins/CA/cdi-2022-03-earthquake-offer.md#L205-L217)). This aligns the contract notice with the regulator’s notice timing; it does not replace the separate earthquake offer.
-- **Claims:** HO 01 04 adds concrete contract acknowledgment, decision, and payment periods, while CDI-2022-03 supplies regulatory standards for prompt acknowledgment, reasonable investigation, written explanations, undisputed payment, supplemental information, supervision, and records. Meeting one layer does not eliminate the other ([HO 01 04 T.5](repo://forms/HO/CA/HO-01-04/2021-06.md#L471-L571), [CDI-2022-03 B.4](repo://bulletins/CA/cdi-2022-03-earthquake-offer.md#L259-L313)).
-
-## Internal underwriting controls
-
-Internal manual rules are not regulatory text and do not change the policy. Before binding or attaching earthquake-related coverage, the underwriter must confirm that the attachment reflects the risk location and construction characteristics and review the quake deductible ([manual Rule 400.AH](repo://manuals/underwriting/manual.md#L5289-L5293)). California state exceptions prohibit altering, waiving, or negotiating the quake deductible without authorized underwriting direction and require referral of requests outside approved handling ([manual Rule 520.AB](repo://manuals/underwriting/manual.md#L6741-L6745)). The file must preserve facts, sources, analysis, and authority action for referrals, exceptions, and adverse decisions ([manual Rule 520.AT](repo://manuals/underwriting/manual.md#L6849-L6853)).
-
-Other California manual thresholds are also internal controls, not contract limits: bind only within delegated line-underwriter authority of **$1,000,000** and refer above it; do not issue Coverage A above **$2,000,000**; and require the valuation review to support **100% insured-to-value** before offering replacement-cost settlement ([manual Rule 520.A](repo://manuals/underwriting/manual.md#L6577-L6583), [Rule 520.B-520.C](repo://manuals/underwriting/manual.md#L6585-L6595)). The 100% manual review is an underwriting eligibility and valuation control; it must not be confused with HO-3’s supplied **80%** replacement-cost threshold or with HO 01 04’s **100%** contract condition when that state form applies ([HO-3 A.10](repo://forms/HO/MS/HO-3/2024-03.md#L113-L123), [HO 01 04 T.18-T.19](repo://forms/HO/CA/HO-01-04/2021-06.md#L723-L729)).
-
-A practical handoff checklist is:
-
-1. Identify the policy effective date, the applicable HO-3 base edition, bulletin position, HO 01 04 attachment, and HO 04 54 edition.
-2. Confirm that the offer is written or lawfully electronic, clearly separate from the underlying policy, and includes insurer, policy, property, limit, premium or rating basis, exclusions, conditions, and the applicable deductible.
-3. Require affirmative acceptance before issuing earthquake coverage; record delivery, response, declination, or the documented eligibility basis.
-4. Assemble the issued contract so the HO-3 base form, attached California form, earthquake endorsement, declarations, limits, and deductible do not conflict with the filed offer.
-5. For a claim, record notice timing, occurrence or loss date, causation, covered property, deductible basis, inspection opportunity, proof and records, and any applicable CDI and contractual claim deadlines.
-6. Keep the CDI offer records, form version, filed-material evidence, policy document, and claim file available for examination.
-
-## Related pages
-
-<!-- openwiki: broken internal link [/openwiki/coverage/forms/ho-3.md] link "/openwiki/coverage/forms/ho-3.md" is root-absolute, which no real consumer resolves against the repository root (not a coding agent reading the page, not GitHub's Markdown renderer, not a local viewer); use a path relative to this file instead. Fix the href or restore the target, then delete this comment. -->
-- [HO-3 form editions](/openwiki/coverage/forms/ho-3.md)
-<!-- openwiki: broken internal link [/openwiki/coverage/perils/earthquake.md] link "/openwiki/coverage/perils/earthquake.md" is root-absolute, which no real consumer resolves against the repository root (not a coding agent reading the page, not GitHub's Markdown renderer, not a local viewer); use a path relative to this file instead. Fix the href or restore the target, then delete this comment. -->
-- [Earthquake coverage and California offer requirements](/openwiki/coverage/perils/earthquake.md)
-<!-- openwiki: broken internal link [/openwiki/policy-assembly/editions-and-state-attachments.md] link "/openwiki/policy-assembly/editions-and-state-attachments.md" is root-absolute, which no real consumer resolves against the repository root (not a coding agent reading the page, not GitHub's Markdown renderer, not a local viewer); use a path relative to this file instead. Fix the href or restore the target, then delete this comment. -->
-- [Edition and state-attachment control](/openwiki/policy-assembly/editions-and-state-attachments.md)
-<!-- openwiki: broken internal link [/openwiki/underwriting/guidelines/california-appetite.md] link "/openwiki/underwriting/guidelines/california-appetite.md" is root-absolute, which no real consumer resolves against the repository root (not a coding agent reading the page, not GitHub's Markdown renderer, not a local viewer); use a path relative to this file instead. Fix the href or restore the target, then delete this comment. -->
-- [California appetite and internal underwriting controls](/openwiki/underwriting/guidelines/california-appetite.md)
+For assembly and state-attachment context, see [Editions and state attachments](../policy-assembly/editions-and-state-attachments.md) and [California appetite](../underwriting/guidelines/california-appetite.md). The form’s California provisions remain subject to California law and control over conflicting otherwise-applicable policy wording ([HO 01 04 (2021-06), T.0](../../forms/HO/CA/HO-01-04/2021-06.md)).

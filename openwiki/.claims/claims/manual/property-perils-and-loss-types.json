@@ -1,404 +1,214 @@
 {
   "schemaVersion": 1,
-  "pageVersion": "sha256:8572045b6daea5134de45afdca7107db50d608cb307d589b9c43458abd64b761",
+  "pageVersion": "sha256:64a6e51b58742faad3d2cf41061de0417f93295b0d45ada639e138998ebe9b7a",
   "claims": [
     {
-      "id": "claim_d806391a69674b2a8a91b5089b45fe46",
-      "statement": "The claims manual governs internal investigation, evidence preservation, mitigation, valuation, authority, payment, and escalation, but does not create, expand, restrict, or waive insurance coverage; the issued policy and endorsements control coverage decisions.",
+      "id": "claim_3c05ff8b031a4e8fa6892fd7ee716658",
+      "statement": "Property claim handling must keep coverage analysis separate from damage evaluation: the manual requires review of policy terms before a coverage position and says an estimate does not itself establish coverage.",
       "evidence": [
         {
-          "resource": "repo://guidelines/claims/roof-claim-handling.md#L14-L21",
-          "version": "repo-lines-v1:sha256:380cf60ac3f00bc89c4b42028b90c7f469c818ef26e5feb689480d97be0c4047:eyJzZWxlY3RlZExpbmVDb3VudCI6OCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMDFiYTQ3MTljODBiNmZlOTExYjA5MWE3YzA1MTI0YjY0ZWVlY2U5NjRlMDljMDU4ZWY4Zjk4MDVkYWNhNTQ2YiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZjI3MDdmZDgxMTMxMDViNTg0MGIxODIwNDQ2Mjc0NWNjYTE0NWNlN2VmNjljZWFmYzk1ODdmYTQzNmZjZWJmMSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMTgzODk0MjZhOGVlY2QyM2M4ZTg3Yzc3YWNmYTk1YjVjMTU4OWIwMzAyYTliOTkxOTZhNDQ0ZTIxYTY1NjJkZCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZTNhZWEzYzhlNTQ4NGU2MTMwNjJkNDUxMjZkYjk5OWE3Y2M2YmFlNDY1NmRkNmMxNzdlNDcyOWRiM2FkNTc3NiJ9"
-        },
-        {
-          "resource": "repo://guidelines/claims/water-loss-handling.md#L13-L17",
-          "version": "repo-lines-v1:sha256:55920667d4876718d40b05cc2dba5b193ad39243810c3863bfbf718985cb7173:eyJzZWxlY3RlZExpbmVDb3VudCI6NSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMjVkNzhkN2FlM2Y5MTEyNDhmMTJlM2FhMGQ5YzY0MjRiODVjNGFjZGEzZmM5ZDE0MTM1NzE4N2I4NmIzMWI2ZCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNTYwZmY3MTE1YTM4ZTU1ODM2MzNiY2E4MGVjYjFkOTU2MjE3NjMxOTU2MWZhNjNmMjQ0NjIxNGRjOWJjZjk5MCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNmEzY2Y1MTkyMzU0ZjcxNjE1YWM1MTAzNGIzZTk3YzIwZWRhOTk2NDNmY2FmNWJiZTZkNDFhZDU5YmQxMjE2NyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNThkZDU3OWY3OWM3OTMxYjA2Yzc3ZmVlNTRkODI5YTMwMmQzNmM0ZmY4MjU4MDA4YWI4MDk4ODkwYzNjZTNmMyJ9"
-        },
-        {
-          "resource": "repo://manuals/claims/manual.md#L13-L19",
-          "version": "repo-lines-v1:sha256:19cab75035eda145d42ba9bed3783e6f8fe371fbdb6b167fb1d11820fb422a9b:eyJzZWxlY3RlZExpbmVDb3VudCI6NywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMmIyZGQzNzgxNmRiYjcyMTY3ODhkNzU3OTBhOGMyYTJhZDJmYzkwMWFmYmFmYmNhNmZlODY5ZjhmNTc4ODcyNyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMzhmMTBhNWM4NGY2ODM4MDI1Yzc1MjAwNDk3M2E2ZGZhMTUxMmY2MDc2ZTRlNGU0Zjk4OWI2MTY2NWFmMmRiNyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNmEzY2Y1MTkyMzU0ZjcxNjE1YWM1MTAzNGIzZTk3YzIwZWRhOTk2NDNmY2FmNWJiZTZkNDFhZDU5YmQxMjE2NyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiODBiY2M0MDE2MjA3ZjhmNWI1YTE0NTgxMTcxMTEwZWNiOGNlYzJlNGEwMzJiN2MwNTg1MjcxN2IyYzhhMWY3NyJ9"
+          "resource": "repo://manuals/claims/manual.md#L44-L90",
+          "version": "repo-lines-v1:sha256:275ed807e8a21dc5983afe514bd9a1771f98825c9b77a884e99c36314d5a8315:eyJzZWxlY3RlZExpbmVDb3VudCI6NDcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImQ0ZTBkZGNhZWEyYjhjOTZlMDI5NTljYzRkZTc3ZGQxNDdjZTM1YmQ5MTZlNTI3MmFhMjU0YjFlZTY1OGMxZTMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6Ijg3NDM0ZDhmNGIzNjE2ZmUwY2EyZjgxNzZhYzZiNzhjNmVjNTg0NTNmOGI1YTJhMmQyZTQ1YjMyZmVkNzdkNmMifQ"
         }
       ]
     },
     {
-      "id": "claim_53ec0e306a3c479d9899dc86e1de9668",
-      "statement": "Property claim handling separates coverage analysis from damage evaluation: the file must establish policy status and applicable terms, investigate cause and scope, preserve evidence, and avoid treating an estimate as proof that the policy responds.",
+      "id": "claim_3046bbbfdcc745668c94280ec6298ee5",
+      "statement": "Water-loss investigation must identify the water source and entry path, distinguish sudden accidental discharge from repeated leakage and excluded water movement, inspect before demolition when practical, and separate source-component repair from resulting property damage.",
       "evidence": [
         {
-          "resource": "repo://manuals/claims/manual.md#L27-L49",
-          "version": "repo-lines-v1:sha256:be6f40c73e9ae093d426e61ac56e902432d1d2e6a6f92e6571f1bb611ebbfae0:eyJzZWxlY3RlZExpbmVDb3VudCI6MjMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjZjNTcwYTg2NTRhN2Q5NzkwYzk2YmZhM2IxOWQ0OWI2NmE3NDYwZDc1YzFlYWNiZTVkMTU2ZGFiNTllNjE0ODQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjljMjg2M2M3OTA3ZmE2MjZmMDJkNTYwYTBkMjcyMzFkYzJjNjVhMTI5ZTNmZjg1Y2ZjZmFmMWIwOGRlOGViNDciLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImVlY2VjNzY4ZjkxYWQ3OWZlMDVjMDlkMGIwN2VhYzg1MWM2ZGNkOTVlNmRiZTgzOThhYjNmZGVjY2ZlYjQ3YzIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImI4ZGExY2E0OWNlYTczOGY0N2Y0ZWE4OGY0YmZlODQ3MWJkYTRmYmMwODFmYjZkZDAxYjI1Nzc5ZjUzZDcxZTUifQ"
+          "resource": "repo://manuals/claims/manual.md#L710-L812",
+          "version": "repo-lines-v1:sha256:9f388b81150b49a7a71aea3b18f4a9b7a08c69f3223326bf2ed99d42a88dc24f:eyJzZWxlY3RlZExpbmVDb3VudCI6MTAzLCJmaXJzdFNlbGVjdGVkTGluZUhhc2giOiIwMWJhNDcxOWM4MGI2ZmU5MTFiMDkxYTdjMDUxMjRiNjRlZWVjZTk2NGUwOWMwNThlZjhmOTgwNWRhY2E1NDZiIiwibGFzdFNlbGVjdGVkTGluZUhhc2giOiIwMWJhNDcxOWM4MGI2ZmU5MTFiMDkxYTdjMDUxMjRiNjRlZWVjZTk2NGUwOWMwNThlZjhmOTgwNWRhY2E1NDZiIiwicHJlY2VkaW5nQ29udGV4dExpbmVDb3VudCI6MywicHJlY2VkaW5nQ29udGV4dEhhc2giOiJkZmNjMGRjZTIyOTBjNDIzNTRiZjhkZWFmZGJiZDNhZDcwMDRlOGI0OTIxODZhN2QxOThlZTI5ZjNmZTM5YWViIiwiZm9sbG93aW5nQ29udGV4dExpbmVDb3VudCI6MywiZm9sbG93aW5nQ29udGV4dEhhc2giOiI5YzAxM2EyNDZhZjI3NTBmOGM5OWJjM2QxZTA2ZWM4YjE0MGMyYjc2Yjc1ZjM0NGRkMjYxNjFhMGI5ZTFhN2MxIn0"
         },
         {
-          "resource": "repo://manuals/claims/manual.md#L63-L103",
-          "version": "repo-lines-v1:sha256:53730a395fce24ff47e7da8c75ccbdd49a0cc8219153f8063966952e52db754d:eyJzZWxlY3RlZExpbmVDb3VudCI6NDEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjBkZTk5MTcyNmM5ODliMGViZmE0MjliYjdlNjMwYzU0MDRhOGZhMmE3YmFjMTU4YzA0OTAxMDIyZmE2ZDc3Y2QiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImJkYzAxYjI0NGFiNTFiYTc0ZmIxMjNlZDM2Njg5M2Y1YWE5OWIzZDYzYmI0NzQ5ZWYwNjczOTQ3ZWUyODZiYjIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjJmZjg2ZjIzZjdmZmEwNDc3NDViNDA5M2Y2ZTk3Mzk0ZjE4ODRkZTVlMjc0N2VmMDhmYTIzODNmNDg5MmRhYWEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjEzMDU5NjA3YmVlY2Q4MDc0MDZlMjgxNWVjYzE4OGFkMDljYjc0MGI5YTI3MDE1MzExYmNkMDYzZWM4YTJlNDUifQ"
+          "resource": "repo://manuals/claims/manual.md#L812-L886",
+          "version": "repo-lines-v1:sha256:1baa11a308dcc377ad6ceb405d76a9310f732539ead1bef4f72879b691a1b4c3:eyJzZWxlY3RlZExpbmVDb3VudCI6NzUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImYwMzI0ZDFjYTY5OGRiYzE5NTllY2ExZDVhMTljMmIzMmYwMDVhODZjODczNGQ0MjQ3YWUyZDU1MTE3NzI4YzkiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjYzNTc0OTJjNjU1Njc4M2Y1MDdhNTVhYWUyM2FiZWRmNzU0MGFjMjczNWNmODgyODNhZWU0ZDliMjllMjRiNDQifQ"
         }
       ]
     },
     {
-      "id": "claim_ebebe7ad12794298abc414732af02314",
-      "statement": "The dwelling-loss workflow requires establishing the efficient cause and sequence of damage, preserving evidence, authorizing only reasonable mitigation, separating direct physical damage from pre-existing or maintenance conditions, and documenting allocation of covered resulting damage before a final coverage position.",
+      "id": "claim_6a7d8cde225d420aa4c7c291147d1a4b",
+      "statement": "The manual requires prompt water mitigation, including beginning mitigation within three days after discovery when covered water affects insured property, while keeping emergency services distinct from permanent repairs and reviewing invoices for reasonable relation to the loss.",
       "evidence": [
         {
-          "resource": "repo://manuals/claims/manual.md#L5095-L5147",
-          "version": "repo-lines-v1:sha256:d084e8d988cdd6de49f06988d433a701dae9ebbc808d318fba626c49e2cdf40b:eyJzZWxlY3RlZExpbmVDb3VudCI6NTMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImIwOWMzZTJjMDk2MTkyYTMxMzA4NDM2YjNhNzY2ZDUwMDk1YjJlYWI1NDIxN2U4OTg2YzAwMzA1MjBjNDE5MmIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjI2N2UzNjMwN2UyYzMxM2VhZmE5NTU2OTIyY2RiMGNkMWJhNGVlODZmNjEzYTk4NTc1NjllZmYzMmY3ODQyNzkiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjQ0MzU0YmJhZWU5MjQzNDdkNzdkZmE1NDNjNWIyOTg0NjJhZTZhMjM4YWM5MTA4ZjM4NDM2MmI1NDZlMWZhOTAiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjAzM2FiZDBlNmZhNzk5OTAxZDNjZWRhOGY2ZDdlNDQ3ZWZiZDk0OTg3OWRhMTZjMjA4NDljNzIyNWFlM2JjNzMifQ"
+          "resource": "repo://manuals/claims/manual.md#L710-L766",
+          "version": "repo-lines-v1:sha256:80b8fc8ba4c325cf6daf928c82ea6e6c98f15e966d92ac8cc3858e5fae9a0429:eyJzZWxlY3RlZExpbmVDb3VudCI6NTcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImRmY2MwZGNlMjI5MGM0MjM1NGJmOGRlYWZkYmJkM2FkNzAwNGU4YjQ5MjE4NmE3ZDE5OGVlMjlmM2ZlMzlhZWIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImZkYmI5Yzg2MTA4M2FmY2YxNDBmNzM1YWVhZDFhNzk3ZDYzMTA0ODFhMDBmMmJmOTY5YzVlYmQ4MmJmNDAwN2UifQ"
+        },
+        {
+          "resource": "repo://manuals/claims/manual.md#L995-L1039",
+          "version": "repo-lines-v1:sha256:21f5c7463b6d9b714bd5c2f17c10b41ff2d398ad11dae18dde350c89dbe49634:eyJzZWxlY3RlZExpbmVDb3VudCI6NDUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjVlYjY3NmJiMjlhMDdmZmIzZmI2MWJiM2U2Mzk3NDBhZjNlODViNDk4ZDFhMGY5M2VhNjU5Y2QxZWVlMjg2OWUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjEwNmIwNDZjZWU4OGRmYmNhOTY1OWRiMjFiZTMwMWY3NTgzNWVkMjcxOGRmZDM1YWY2YmY5OGFmMDI0NzllZDciLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImZkYjU4YWE1MGFjOTE5Mzg0ZWNkM2Q5Njc2ZDUzYmFiYTk1MmYxNzA3ZWY5ZTg0NGRmNDQ2NTRkYmMxNzRmNjQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjUzNmQ1Mjc3ODI1OWI2Mjg2ZGJmYzg5MzU0NmJkNDllOTU3MDhlZDM2YTE3NTBlMzA1NWUyYjZiZWNkMmM0ZjgifQ"
         }
       ]
     },
     {
-      "id": "claim_811ebbeb1bd94cbdaa03c9f13679130e",
-      "statement": "Under the HO-3 2024-03 example, accidental discharge or overflow from specified interior systems can cover resulting direct physical loss, while continuous or repeated seepage, loss to the failed system itself, flood or surface water, below-surface water, sump or drainage failure, and defective maintenance or workmanship are separately limited or excluded.",
+      "id": "claim_886cfa3e05164b21968062aaadd723b1",
+      "statement": "Roof and weather claims require physical cause evidence rather than age, staining, nearby weather, or contractor opinion alone; the investigation must separate storm-created openings and impact damage from wear, deterioration, prior repairs, installation defects, and other competing causes.",
       "evidence": [
         {
-          "resource": "repo://forms/HO/MS/HO-3/2024-03.md#L575-L605",
-          "version": "repo-lines-v1:sha256:cc04b80e78514c5d63cababfce4b42dbf233fad764a8edba7b12941cc356e4e8:eyJzZWxlY3RlZExpbmVDb3VudCI6MzEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjM5YjNiNmRjYTM3ZTFiNGUyMTI2MzQ2NDI5N2U1NDZkNWU4OGFlOTQ0MTI5NzBjYzVlMjJmNWMyNGVmODFiZDEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImZlMWJjYTgxYmY1ZDA0NGU4NzRjYjUxODQ4ZGRiMjE1ZGU3YWIxNmVlYWMyOWI4NmMxZTRjYjFmNjkwM2MzNjYiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjViNjRiOTVlZjY0ZWEwYzc4OWM3YjZiMjQ2YWQ5MTAzNWUwNTczMzk5MWJiYmMwY2JkMmYxYjJlMmU4YjdhZjMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6Ijc0MWNmYWFmNWI5ZGI2ZWVmOGRlNDNiOWFiZWI2ZjJiNDljOWVhMDIzOTE3Y2NjMGRmN2Y1OTBmNTQ1MmM3NTIifQ"
+          "resource": "repo://manuals/claims/manual.md#L1190-L1324",
+          "version": "repo-lines-v1:sha256:877c26717519c1f423baed94521259e604583b51c7bec7868a1575870203d6ef:eyJzZWxlY3RlZExpbmVDb3VudCI6MTM1LCJmaXJzdFNlbGVjdGVkTGluZUhhc2giOiIwMWJhNDcxOWM4MGI2ZmU5MTFiMDkxYTdjMDUxMjRiNjRlZWVjZTk2NGUwOWMwNThlZjhmOTgwNWRhY2E1NDZiIiwibGFzdFNlbGVjdGVkTGluZUhhc2giOiIwMWJhNDcxOWM4MGI2ZmU5MTFiMDkxYTdjMDUxMjRiNjRlZWVjZTk2NGUwOWMwNThlZjhmOTgwNWRhY2E1NDZiIiwicHJlY2VkaW5nQ29udGV4dExpbmVDb3VudCI6MywicHJlY2VkaW5nQ29udGV4dEhhc2giOiI5NDQ4OGI4NjA2YmM5YjE5MTgxMWE2Yjk1MTQxMDhkMWIyZGQ4NzllNzkyY2Q2MGUwYWJhYWQ0YmNiNjMwMWM1IiwiZm9sbG93aW5nQ29udGV4dExpbmVDb3VudCI6MywiZm9sbG93aW5nQ29udGV4dEhhc2giOiI1NDViODc4YTM2YzM2ZDAzN2YxNjVkY2NjN2E2NzQwNzMxZDZhNzFhNGViOWZmOWJkZDQyYTM0NjA0N2JjMWE4In0"
         },
         {
-          "resource": "repo://forms/HO/MS/HO-3/2024-03.md#L615-L623",
-          "version": "repo-lines-v1:sha256:5c50a2f9208e37845e38fe770af1434a0bd37511fcc6501a4f25c4b46939542a:eyJzZWxlY3RlZExpbmVDb3VudCI6OSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNDg3NDJmZjUyYzQ3OTEzNjNmN2RjNjUzMjI4NDQwYzcyYzRiZWE2ZjVhZTE0MzgwY2I4MDA3Y2VlZjVlY2VjZSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiYjY2MTc5M2E2ZjE0NzA4ZmUxNDM3MjYwNTUyYTY0NzIxNzM0YTAxYzRmYTNmMDFiMjM0OWFkYTFmMjFlNjAxNyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZTViZjg1NDk4NGM1NWY4YjU1M2RhOWEwYzJiYmFmOTRkZDQyZjJhN2NlOWI2ZGQxZDUwM2NiNDRjMjQ0ZmM2ZSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNjE1YzRkYmJmNzg4YzAyNjQ5NDUzNzRlYzMwNGQ4NzgwODBhNzc3MTI5ODAyYTYxMDMzZjllNGIxNTA5ZjQwMSJ9"
+          "resource": "repo://manuals/claims/manual.md#L2158-L2240",
+          "version": "repo-lines-v1:sha256:a975b536823054d6133a19e45f7f224943ddb57b35ce2cfb7b5437c922062f66:eyJzZWxlY3RlZExpbmVDb3VudCI6ODMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjIwN2VlNzY2ZWU2ZGUxY2Y3MTllYjg2YWZlZTllNjM4YTM4ZWVmMzU4MTExYzRjZDAxNzNjMTc4NzEwNzg2MDYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjgxYjY1MzY2MDdmYTc2NGQwMmY3NjI3NjlkNjYxOGU0MDZmZjcwZDJkMDZlMTNhNjdhMTBlOWYyZTRmNjFhMzEifQ"
+        },
+        {
+          "resource": "repo://manuals/claims/manual.md#L2452-L2480",
+          "version": "repo-lines-v1:sha256:a4d1c94403b7f58754338784c43fb5aad38022d7b873211c66c32dd970f7ddc2:eyJzZWxlY3RlZExpbmVDb3VudCI6MjksImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjdiNmVhN2EwNGEzYTcxZTM0ZDllODEwZjI3ZjFjMzY0NjkxZDgwYWNkODA5ODZmYmQ3ODdmMGQyNzliNjhkMjEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjYyYWIzYjU5NWZiNDg0YTViMTE2ZTZlN2QxMDA1NTQwMzU5MGExY2RhZWQ3ZGRiYTA0YzQ3YzA1YmUzZWMwOWIifQ"
         }
       ]
     },
     {
-      "id": "claim_3449eb4da6504b95943dcc6a78877a42",
-      "statement": "The HO-3 2024-03 example excludes sewer, drain, or sump backup unless a water-backup endorsement is attached, so backup claims require consultation of the attached endorsement rather than assumption from the base form.",
+      "id": "claim_7b3124b034d9453bac79493e7f2208e2",
+      "statement": "Fire and smoke handling must preserve the origin area and refer suspicious or unsafe circumstances, separate fire, heat, smoke, suppression, chemical, and impact damage, and individually evaluate contents for cleaning, restoration, replacement, salvage, and specialized handling.",
       "evidence": [
         {
-          "resource": "repo://forms/HO/MS/HO-3/2024-03.md#L681-L685",
-          "version": "repo-lines-v1:sha256:a1928cf98fb40c68bbd6f8a38895517cfe09e1767e6a61dae080ea719e29b97a:eyJzZWxlY3RlZExpbmVDb3VudCI6NSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiODMzZTI3NGY4ZTY2YTZhYzYwZGVhNjQyOTEwOTRiNGVlYjYzNmYyNjY4MTU4MTMzYzBjMjAwY2E0Y2U1M2VkOSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZDI1NGQ2ODhkZDFlNDNhMGEwYTgzOWUyMmVhZGI5ZGViMWNkNGE2ZmExYzY1ZjZkMDk0ZWZmMDg2M2FmNGJkMyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMWU3ZTIxMjc0NGMyNjkxNzQ5N2ZiZTkzOGRhZGM0YmFiNWY4NjUyMjUyZjMxM2EzMmZlODlkYWE5ZmJkZjUyYSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZjg2ZjllZWU5OTAyMTRkOGUxZTEwOTAyNWVjZDQzMjI3OGE2MDQyMGI0ZTA1NTg3OGQxZDQwNGU2Zjc5Yzk5NyJ9"
+          "resource": "repo://manuals/claims/manual.md#L1499-L1705",
+          "version": "repo-lines-v1:sha256:08575bc47cef5b57b3d9d7204e93f3328d7e0fe58668dfc4906241786221fe21:eyJzZWxlY3RlZExpbmVDb3VudCI6MjA3LCJmaXJzdFNlbGVjdGVkTGluZUhhc2giOiJhZWIzZGZjYzVjZDRjMGIzNjk5YzM0M2VlMjA3NWYzYTQzNTg0Yjk2OWI4MmY4MWE0OThjZGU2YmFlNGE1ODYyIiwibGFzdFNlbGVjdGVkTGluZUhhc2giOiIyYmQ1MTM4OGYyNTM1NjVlODBiMmI1OGYzM2I4ZjI0NGJmYmRmNDk0ZGM3M2E5NTM1YWUwZDZlM2Y3NjExZjQ0IiwicHJlY2VkaW5nQ29udGV4dExpbmVDb3VudCI6MywicHJlY2VkaW5nQ29udGV4dEhhc2giOiI1M2Q0ZWUyMzFlNmNiZGU5NWFlZjBjNjM1NmMzN2ZlMDI4ZTNhYzZjNTFiZTlhZjcyYmI3ZTZkZjg3YmYwZjA2IiwiZm9sbG93aW5nQ29udGV4dExpbmVDb3VudCI6MywiZm9sbG93aW5nQ29udGV4dEhhc2giOiI4YmY2ZWI4YjQ0YmEyZWVmNGM5ZGZhZmYzMDIwNmU5ODYwNDUwZTM5ZTM0NmFjODJmM2JkNTk4NjFhNzY1YmFjIn0"
         }
       ]
     },
     {
-      "id": "claim_0ab1803c7f2e480c99d9e9ac587c6533",
-      "statement": "The HO 04 27 2016-05 form is an edition-specific limited water-damage endorsement whose coverage and exclusions must be read as issued, including provisions addressing repeated leakage, maintenance, defective work, seepage, and external or drainage-related causes.",
+      "id": "claim_2537cab1d627425e92d58b7c3088424e",
+      "statement": "Theft and mysterious-disappearance handling must verify possession or ownership, discovery and access circumstances, item-specific inventory and supporting evidence, and whether the facts establish theft rather than misplacement, transfer, or unexplained absence; special property limits are applied only after the property category is identified.",
       "evidence": [
         {
-          "resource": "repo://forms/HO/MS/HO-04-27/2016-05.md#L207-L319",
-          "version": "repo-lines-v1:sha256:96f06bc43f55076f986b6847b10b37603d73f740d807d42c63259bcf448b4bfb:eyJzZWxlY3RlZExpbmVDb3VudCI6MTEzLCJmaXJzdFNlbGVjdGVkTGluZUhhc2giOiI4YjAzNWQxZDkzYmY0MjQ4NGFiOTExOWUwZTUxNDZjOTM1ODkwNTdjMTE4ODNiYzhlYzY0M2RkN2UwZjBhMDg2IiwibGFzdFNlbGVjdGVkTGluZUhhc2giOiI5Y2VjMzBhMDhmYTYyNjcxODVhYjVjYjIxNjU2NGNjYjYxZmY5M2Y3MGFlZGQ1Yzc5NWQ0NjU0Y2M4NDA2N2Y0IiwicHJlY2VkaW5nQ29udGV4dExpbmVDb3VudCI6MywicHJlY2VkaW5nQ29udGV4dEhhc2giOiJlNWIwNTQ1ZjZkZDNmODFiNDJjOTJlOTIwNmNlM2Y0NGFkMWZkZTY0ZDA0OGNiYmU2NzA2ZGQxYTM1YTJlZGM2IiwiZm9sbG93aW5nQ29udGV4dExpbmVDb3VudCI6MywiZm9sbG93aW5nQ29udGV4dEhhc2giOiJhN2M2YjUxYzNjYWMzMzEyMTM3ZDRiYmVmYTM0YWMwZTI3MGI1N2NiM2U1MWIxODk4ZGQxODk5OGM0ZTI3MmJhIn0"
+          "resource": "repo://manuals/claims/manual.md#L1826-L1940",
+          "version": "repo-lines-v1:sha256:ae53ce6ed4be7989ea1aa33a87f827a29116a7e8c2990f891c1849e0be0e502b:eyJzZWxlY3RlZExpbmVDb3VudCI6MTE1LCJmaXJzdFNlbGVjdGVkTGluZUhhc2giOiIwMWJhNDcxOWM4MGI2ZmU5MTFiMDkxYTdjMDUxMjRiNjRlZWVjZTk2NGUwOWMwNThlZjhmOTgwNWRhY2E1NDZiIiwibGFzdFNlbGVjdGVkTGluZUhhc2giOiIwMWJhNDcxOWM4MGI2ZmU5MTFiMDkxYTdjMDUxMjRiNjRlZWVjZTk2NGUwOWMwNThlZjhmOTgwNWRhY2E1NDZiIiwicHJlY2VkaW5nQ29udGV4dExpbmVDb3VudCI6MywicHJlY2VkaW5nQ29udGV4dEhhc2giOiI4Njc1NWJjNGVlYjQ0NzJlNzAyMTdiNmMwYWEyNzVhZTNkMzQ0NGE1YjA1Y2E2MjYwMmU5ZmE3OGQ4YzdkMzVmIiwiZm9sbG93aW5nQ29udGV4dExpbmVDb3VudCI6MywiZm9sbG93aW5nQ29udGV4dEhhc2giOiJkMTFkZWIxN2YzYzRjZTllZTZhNTZlYjdkYTFiOTljY2ZjMzk2OWU3ZjcwNzY0YWMwZjM5MDU0Njg3OGU2ZWNkIn0"
         },
         {
-          "resource": "repo://forms/HO/MS/HO-04-27/2016-05.md#L41-L85",
-          "version": "repo-lines-v1:sha256:8142cfd1a5766ad41accab92f7fe8010a6d4c7c16cc6d030049770e9640a419c:eyJzZWxlY3RlZExpbmVDb3VudCI6NDUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjFjNzc3ZDYxZGE4N2VkZGMwYjIxZGQ3YmExYmI0ZjlkYWZmOTA1MjYzNGRkOWZlN2UxYjBiODIyNWE1ZGEyYTUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjE1NTJlMTY1ODliYjRmODhhNjM2NTk3NzM2OGE0MWIxNzY3MmNmZGU2MzcxNDVjYTkwZDlmOTk0OWZiZDBhNmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjdiZjM4OTE3YmFhZDEzNDkzYzM4ZDBlMzJiMDRiYzU0M2YwZGNhZGFkZjljZDc4OTk5MDRhZDk3NThiMzM1YjAiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjA0NmE0MzYzMWRlNDRjNDlkN2FlMzdjMTMwNWI0OWRkNTYxYjFhODZkNWUxNzU2ZWRiMjM3OWI1NGRhMDg2ZWIifQ"
+          "resource": "repo://manuals/claims/manual.md#L1970-L2025",
+          "version": "repo-lines-v1:sha256:7e5031b736cdaa8d4375238168a6478d3c3f5de8d62b9b8080b5c64fce8c178c:eyJzZWxlY3RlZExpbmVDb3VudCI6NTYsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImU4OWE2ODZjMGRiZGQ5NDRjYmNmZmUwMTc5NGRhM2Q4YWIzZDIzODRhY2MxYzM4Mjg4Yzg4MTQzMWQ5MGMyYTIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6Ijc4ZjNmZWVkZjFmY2I1M2MyNWIwYzYyYjNkZDI1ZTJiZDYyNzBhODBlZTMwNDlhZjQzZjFkODZjYWRkM2U3YmEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjYwMWMwOWFiOTdmNzJkNDU3YTkzOTQ2YTQ2YmE1NTQ3ZTEzZWQ1NTE3M2M5ZjQwZTBjMjg4YjBkNDk1NjUxM2EifQ"
+        },
+        {
+          "resource": "repo://manuals/claims/manual.md#L2050-L2108",
+          "version": "repo-lines-v1:sha256:d0d81a068a5a0c30004f6e220bbf6374a971d9c56cb7bb19d25d42bec4780ebe:eyJzZWxlY3RlZExpbmVDb3VudCI6NTksImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImEzOTU0MmM3ZGFhMjQ0ZGZkYWJhZjA4MTczN2YyNTYzNDEyYWY0ZmIwNTEyZDMzMTc5MWFiMGFkY2Q0ZTllYjciLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjZlODI5ZGY4ZDE2YWY3NThmZTdjZTg4ZDYyMzA5YThhNDRmMDRhODAwM2ZkZWExZTE0ZDRhNDBmZTA3ZjE3OTkifQ"
         }
       ]
     },
     {
-      "id": "claim_8a31d59b847b498985a4068ad59e22a7",
-      "statement": "The HO 04 90 2027-01 endorsement covers direct physical loss caused by Water Backup or Sump Discharge or Overflow and includes reasonable expenses to prevent further covered damage and remove water within the applicable limit. Its W.2 limit is $10,000 for the loss regardless of the number of insured persons, claims, or covered-property items; coverage remains subject to covered-property, policy-period, and other policy terms, and W.3 provides a $1,000 deductible for each covered water-backup loss.",
+      "id": "claim_88bda5cd1f334d91b0846c9484781a35",
+      "statement": "Mold or microbial allegations require separate causation and scope analysis rather than treating visible growth or a vendor label as coverage proof; the manual requires referral for mold and microbial claims and controlled preservation of evidence.",
       "evidence": [
         {
-          "resource": "repo://forms/HO/MS/HO-04-90/2027-01.md#L247-L316",
-          "version": "repo-lines-v1:sha256:6640258138d3873167bf5c5ceacc04b854f9bf4ac44571824c7203e9d4c40054:eyJzZWxlY3RlZExpbmVDb3VudCI6NzAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijc4MTI1YTc1NTdjNjhmZmZlMWE2ZTg3ZDg4MWVmNjA4NGQxZDhjMmY1Y2I3ZTZlYzA3YTlkMDdiZWY2NDU4MWQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjI5NzVhNGJiY2NkZDAwOWE0ZWRlMTRlZTIzMjdmM2ZjODQ0NWQ3NTc1OWZjY2U3MGJmNWQ5MmY3ZThmMzQ1NjMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjA5NzBjM2U2YjM5YmEyOTdhMDAzMzg0ZjFhYmY0ZGM0M2NiMDg1OTE4MTQyMDQ4NmJhZjM2MmZiZDk3ZDdmOGIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjczZWFhMDFiNTQ1YTI5MjhiZjRmMTE4NGJiZDZlNjFhZDBiNWE0NDkwMjJmNzY1MzJlZjM5YmI3NzM5ZTZhNWEifQ"
+          "resource": "repo://guidelines/claims/mold-claim-handling.md#L599-L646",
+          "version": "repo-lines-v1:sha256:34622766517f457a1559a246e382d701f88422ff29015f09e0cc43d814d78683:eyJzZWxlY3RlZExpbmVDb3VudCI6NDgsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImI0ZjdlNjAyMjAxNTg2YjdlZjZjZWY1MjY5NzNmYTI4ODA2ZWVjNWUwN2Q5OThiZTI1NDE4ODNlNTgzMDg3ZTAiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjE4MWNhODVmN2E5OWJhZTUyZDU0MzU3MDBjOTQ1Y2JhMDlhM2E1MmM0OGM3NzA4MmQ4NGViYjcwNGE3NjMyNzAiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImQ0ZWNiNmE5ZThmMzkzM2M0ZDA0NGJmZjU5ODU2MzFjMzg4MzNjZTJiYTNhYjM0NzNjYTk5NmMzNjE2YmJjYTYifQ"
         },
         {
-          "resource": "repo://forms/HO/MS/HO-04-90/2027-01.md#L391-L412",
-          "version": "repo-lines-v1:sha256:e94e8403938d55ea8b26eef232f5c080a34e48ac56c6e95b0da4ab1f12e748e2:eyJzZWxlY3RlZExpbmVDb3VudCI6MjIsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImI1NDVkNTk0YjRlNmRkODdiNjc0YmMxNjZiNjAzODZiOTQxM2Y1NTEzNTUwYzIzNTU0MTM3MDM5ZTVlZjhlOGQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImUyNjQ0NzAwOTUzM2RlY2MwOTViYTlkMzMwM2UxMzg3MDNlYjc4MzhkYWY1NTUwMTU1ZTY1ZDcxZmZlMGVmNjgiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImI1YTJjZWM3MTdiNDM1YmExYjI4NDZiNGNmNzkzMzE4YzE3NzdhM2FhZTRlNTFhMDk0OGE4YTVlNDAzZWQ5NTgiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjRhZGU2MWI0NWNlYjg4ZmVjMjY1YTExZTBjOWE5MmE1YjI3YjE3YjRiZTBjNWIzODg1ZDMzZWYyOWY2NWYxMTkifQ"
-        },
-        {
-          "resource": "repo://forms/HO/MS/HO-04-90/2027-01.md#L62-L117",
-          "version": "repo-lines-v1:sha256:13d06678ca4f9cadc64ae3d3fbb03a7b307bdd0569a97e52e2b26662e5e79368:eyJzZWxlY3RlZExpbmVDb3VudCI6NTYsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjFjNzc3ZDYxZGE4N2VkZGMwYjIxZGQ3YmExYmI0ZjlkYWZmOTA1MjYzNGRkOWZlN2UxYjBiODIyNWE1ZGEyYTUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjhkNDQyMmQ4M2FjY2JhY2E2ZGVkMWYzNzNiZjVhYzJhYjkxM2U5Yzk2ODU1MGM5OTU5OTIyZjIzZTFkYmZmYzEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6Ijc5ZjQ4NjY2MTkxNmUwNGM4OTE2OTM3ZTkyNDBjNTdiMDI1ZmQ4ODRmOTVmYmE3YWQ2YjE2NjMwODg4ZjBlNmQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImQ4MzA2NTE1YTI2NWZlYzE5OThiYzgwOTQzYzgwMWM3MTYxNGVlODIzMDQ1ZDViNjJjM2FjNDNjMjgxNGExZDYifQ"
+          "resource": "repo://manuals/claims/manual.md#L6350-L6395",
+          "version": "repo-lines-v1:sha256:bfaac4e35203d2226093f5715e33b61a950bb7066cfd91aed5f667229525b98f:eyJzZWxlY3RlZExpbmVDb3VudCI6NDYsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAzYWE4YTcwNzVlNTU0YTE5ZDkwMzI1ZmYxNjcyNzNhOWQwMTI0MmYwMDE0YWE5NzdhYmI5ZWQ5NDU3OGFmYWEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjU1NDAxZDc3MDkzNzU2YzE2NGJiZTVjZWQzMzliZjkwMTI5MzdhODlhYzM4YzBlYzBmYmY3Nzk4MjE5ZDNlZTQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImMyMDFlNGRlNTY0MDI2NWU3ZWRlYmE2NGVmYzFlNmY2OGYyYjc3YmUxOTk1NDU3MjAzNTI0YmIxNTdiY2VlZDQifQ"
         }
       ]
     },
     {
-      "id": "claim_57e240622bf444f1802041a22bb1c6ac",
-      "statement": "Water-loss handling requires the adjuster to establish source, path, duration, and prior condition, preserve failed components and claim records, separate emergency mitigation and source repair from resulting damage, and refer external water, backup, freezing, mold, roof leakage, or conflicting-cause issues when the facts or contract require further review.",
+      "id": "claim_eac520663ca0495398a521903f4fea2c",
+      "statement": "Loss-of-use payment requires covered direct physical loss that makes the residence unfit for normal use, classification as additional living expense or fair rental value based on occupancy facts, support for the increased necessary expense, and a period limited to reasonably necessary repair or replacement and no more than 24 months under the manual.",
       "evidence": [
         {
-          "resource": "repo://guidelines/claims/water-loss-handling.md#L127-L151",
-          "version": "repo-lines-v1:sha256:aa9fa5b69eb409bf933b578918ce6621036e97d59f159292b8f9c6ea18a8fef1:eyJzZWxlY3RlZExpbmVDb3VudCI6MjUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjRhNjdiYjk2MDU1YzYxYzU1ZGJiNDQxM2VhNDZhZWZkZDBmMmY0ZmI2M2Q1OTRkOTAwMDYzY2Y0OGI4OTBmYjQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjlhMDZhODcxY2I0OTNiYTZlOTE1NDZkNWI4N2NjNWFjZGQxNDYyMmYxZWI0MDg0MmFkZWZlZTVhY2Y1YjkzODEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjJkOTM3MDA5MzdkZDI5ZmJiNDc5OTg5MGI4ZWE5NTE0MGY3NTVlY2FjNjAyZTViZWU1MWFjYzFiNGM2MjAzMjciLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImQzYjg0OWI0MTQyYWQwZjdjZjI3ZmUzMDhhNGFjMDFhMjgxZDA2NDg4N2RhNTI4MmQ4NzEyNzJmZDkxNzcwYzcifQ"
+          "resource": "repo://manuals/claims/manual.md#L3388-L3510",
+          "version": "repo-lines-v1:sha256:f82409bb7d0fd6bcd448a859f45d5fce28d72524f85baba0f9b113b689835866:eyJzZWxlY3RlZExpbmVDb3VudCI6MTIzLCJmaXJzdFNlbGVjdGVkTGluZUhhc2giOiIwMWJhNDcxOWM4MGI2ZmU5MTFiMDkxYTdjMDUxMjRiNjRlZWVjZTk2NGUwOWMwNThlZjhmOTgwNWRhY2E1NDZiIiwibGFzdFNlbGVjdGVkTGluZUhhc2giOiIwMWJhNDcxOWM4MGI2ZmU5MTFiMDkxYTdjMDUxMjRiNjRlZWVjZTk2NGUwOWMwNThlZjhmOTgwNWRhY2E1NDZiIiwicHJlY2VkaW5nQ29udGV4dExpbmVDb3VudCI6MywicHJlY2VkaW5nQ29udGV4dEhhc2giOiJhMTlmMWM0OWUzODE0NDg2ZjliZDY5NDFkYzEzM2FiNDIzNjA4NWRiZThkMjQ5OTliYTdmZTM2MzY4NTdiNmNhIiwiZm9sbG93aW5nQ29udGV4dExpbmVDb3VudCI6MywiZm9sbG93aW5nQ29udGV4dEhhc2giOiI3ODI4ODllMGU2YWQyOWVmNjQyNWRkYjkxNGMxZGQ1YWY0MWVlNmQxM2Q5NjE2YWM2NTM1ZjBkMmI3ZDFhZTNkIn0"
         },
         {
-          "resource": "repo://guidelines/claims/water-loss-handling.md#L61-L111",
-          "version": "repo-lines-v1:sha256:a64bae67ed5f838d3b893d5a8fafd34c637babb8209ddde2d21260c6726abe4a:eyJzZWxlY3RlZExpbmVDb3VudCI6NTEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjM0NDI1YjBlOWVmNDM3NjBjZmVkNjk3NWM1YjdkYTNkYjk5MWJlOTJlMzE2MTYzODk3MGEyM2RiOTZmNWYwYWMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjM4MDNhODRiZjFkOTc1ZGQ3ZjNjMmQxNTdiOGM5NDk4MmY0NjY5NmY2ZTg3ZTBmNmUzNzJjMTAxOGVlN2Q1MWYiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImU3MWRkNjRlN2RjM2ExNDYyZjE5NjQxOTdiMWY2ZTMzMjcwN2RmYmYwMzY2YzIwN2E1MjYxNjFjNjU5N2NkYzYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjJhN2Q2YzczMWMwZmIzNWM1OGRkZjExYzMxOWNhNzY0YzE0ZjgyODFmMTRkZjQwMjY3OTkyOGU0M2FlMWVlNGQifQ"
+          "resource": "repo://manuals/claims/manual.md#L3510-L3601",
+          "version": "repo-lines-v1:sha256:37bfbc992f225fbb243868a82d98c36a0a83cca68def1ff76f7c05e8194f74ca:eyJzZWxlY3RlZExpbmVDb3VudCI6OTIsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjhiZDM1ODkyZTZjNWM4YTlmZGJkMjZiMWRlM2M0YmU1NjU2YWU0NDBiZDFmMjZmZjQ4YWVjMmRjZTVhZjE2YjIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImRkM2Y1OTVhOTdiNjZkN2I4MTAzMWUxZjA5NjVmZjZlNGRkODI5YTE0OTQ5OGY5MWU3MzNkZDY2Yzk3NjkyNDIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6Ijc0OGE1OWE4NGFlNzc4MjRlMWJlMjRmNTcwNzZjYmI1OTk4MDM5MDUzNTZkNzcyMzczMjc1ZWE2ZjBhYjYwZjIifQ"
         }
       ]
     },
     {
-      "id": "claim_dfa5aaab16c54f1f95449014f28f30a5",
-      "statement": "The HO-3 2024-03 example lists windstorm, hail, falling objects, fire, smoke, and other specified perils, but limits interior rain or snow damage unless wind or hail first creates an opening and excludes cosmetic-only roof-surfacing damage while covering wind or hail damage that impairs water shedding.",
+      "id": "claim_ba48115d8f094f0b90a66573cf1272d9",
+      "statement": "Dwelling claims require efficient-cause analysis and separate treatment of building, personal property, detached property, water, roof, weather, theft, fire, and loss-of-use components; undisputed covered amounts may be paid while unrelated disputed issues remain under review.",
       "evidence": [
         {
-          "resource": "repo://forms/HO/MS/HO-3/2024-03.md#L625-L639",
-          "version": "repo-lines-v1:sha256:4a7e370e3c051d6a3ce543ba6d71753dbf7bfc3749f511e4f765c5212065942f:eyJzZWxlY3RlZExpbmVDb3VudCI6MTUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjI1YzhmYzZjMTRiZTMzMjcwZjczYWUyYzRkMWVmMDg1ZTMwNDhjNjcxZTgwZTAxYTA2YjEyZDIxZWQ3NzQzNGQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImRhZDE1MDYxMWU0NzFmNWU5NzhhYzNlMmIyNTg1NDViZmZhM2EzNWIwNWU5YWYwZjlmZTIzOWE4OWIwMjk1YWMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjE0NmRlNTY1YmU1MTViYWJmMTdkYjA2MGRlNGFmZjQ0MjVmODVjNGNhZDEwOGIxNmFhYmU3ZWY2YzMwMDY4ODMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjA0YjhjYmVkM2UyNTkzYjhmZWM3MTg2MTFjZDU3NjBhYjZlZmE0NmFkNDYyOWVjMzhkZWZjYTg1NzA0Yjc2NmQifQ"
+          "resource": "repo://manuals/claims/manual.md#L5312-L5615",
+          "version": "repo-lines-v1:sha256:ec528f6e2a4020fc52f7fb8a7fc718a2053f054811ed0afe191ca01a3f3fa76c:eyJzZWxlY3RlZExpbmVDb3VudCI6MzA0LCJmaXJzdFNlbGVjdGVkTGluZUhhc2giOiIwMWJhNDcxOWM4MGI2ZmU5MTFiMDkxYTdjMDUxMjRiNjRlZWVjZTk2NGUwOWMwNThlZjhmOTgwNWRhY2E1NDZiIiwibGFzdFNlbGVjdGVkTGluZUhhc2giOiI2MjRlYTRjODA4MTY1OWJiMDk4OWI2OTRjN2YyZjFhMDJiNjY1MTE2ZWIzMDA0ZmRkZTgwZWRiMjNhZTY0ZmU1IiwicHJlY2VkaW5nQ29udGV4dExpbmVDb3VudCI6MywicHJlY2VkaW5nQ29udGV4dEhhc2giOiI1MGJjMGZkNjMyOTk2MTkwZjkyZmE0ZDdlM2EzYTVkZDQ5NGYyYjY5MWU1YTZhMWNiZjAyNzA1MjA0M2IxNzFlIiwiZm9sbG93aW5nQ29udGV4dExpbmVDb3VudCI6MywiZm9sbG93aW5nQ29udGV4dEhhc2giOiJkYTIyZWI3ZWVkMjQ2MDYyZTE5ZjdiNzQ2MDViMTljMWZhYjdiMjI1ODFmZmNhZTdlYjcyYzNlY2MyNTI3NmU0In0"
+        },
+        {
+          "resource": "repo://manuals/claims/manual.md#L5615-L5780",
+          "version": "repo-lines-v1:sha256:1239bb5f7a09277166b626a500269b70c1258559f575f16d17dc46968cec76ba:eyJzZWxlY3RlZExpbmVDb3VudCI6MTY2LCJmaXJzdFNlbGVjdGVkTGluZUhhc2giOiI2MjRlYTRjODA4MTY1OWJiMDk4OWI2OTRjN2YyZjFhMDJiNjY1MTE2ZWIzMDA0ZmRkZTgwZWRiMjNhZTY0ZmU1IiwibGFzdFNlbGVjdGVkTGluZUhhc2giOiIwMWJhNDcxOWM4MGI2ZmU5MTFiMDkxYTdjMDUxMjRiNjRlZWVjZTk2NGUwOWMwNThlZjhmOTgwNWRhY2E1NDZiIiwicHJlY2VkaW5nQ29udGV4dExpbmVDb3VudCI6MywicHJlY2VkaW5nQ29udGV4dEhhc2giOiIyYmE5MWVlOTVjNDNmY2QwN2VlMzlmN2U4YzEyNTMwODVhODQwYTc2YWYzYTZmMjcyYjI1ZjJjNjUxZGJjYmJjIiwiZm9sbG93aW5nQ29udGV4dExpbmVDb3VudCI6MywiZm9sbG93aW5nQ29udGV4dEhhc2giOiIzNDBlYjI0NmY0ODdlM2NiNjQyZGVkNjdhNTlkZjg0YmRmMTkwOWQ5OTEyZThkZWQ1YWM0MDJjM2NjNWIwZjNmIn0"
         }
       ]
     },
     {
-      "id": "claim_1d79a774a9b945e29b6d37f79d9b44b5",
-      "statement": "Roof claim handling requires inspection and evidence connecting the reported event to physical damage, including roof and interior photographs, weather information, repair history, adjoining-area comparison, and separation of storm-created openings from deterioration, installation defects, prior repairs, and maintenance.",
+      "id": "claim_efae9d8579b246818ff9caeb459bef5f",
+      "statement": "Condominium and association claims must keep unit, common-element, shared-system, association, neighboring-unit, and personal-property interests separate, verify repair and payment authority, check for duplicate scopes, and escalate large-loss exposure at or above $100,000 and unresolved responsibility or access conflicts.",
       "evidence": [
         {
-          "resource": "repo://guidelines/claims/roof-claim-handling.md#L21-L45",
-          "version": "repo-lines-v1:sha256:791abfde10add6ade9e09f592a44316feca245023c18a3f31474e86031403beb:eyJzZWxlY3RlZExpbmVDb3VudCI6MjUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImYyNzA3ZmQ4MTEzMTA1YjU4NDBiMTgyMDQ0NjI3NDVjY2ExNDVjZTdlZjY5Y2VhZmM5NTg3ZmE0MzZmY2ViZjEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQ3MmJlMGE0MWUxNjk2NGQwMGEyYTljMmU0NDBiYjkwZDNhNTVjMWJmOWVlN2VmM2Q1ZmIxMjY5ZmVhNDUzOTUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjdiNDY4OTg2NzRlMzQ4YWRhZDg1ZDE5NzYzMGE5MjZkYmNmY2E4MjIxNjI1ZGVlMmU3YTcxNmQzMTQ5ODcxYmYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImU3MWRkNjRlN2RjM2ExNDYyZjE5NjQxOTdiMWY2ZTMzMjcwN2RmYmYwMzY2YzIwN2E1MjYxNjFjNjU5N2NkYzYifQ"
+          "resource": "repo://manuals/claims/manual.md#L4720-L4900",
+          "version": "repo-lines-v1:sha256:72e7477e533300f5b3d13d6bcac8fa7d40016173846af5425501b73028c0431b:eyJzZWxlY3RlZExpbmVDb3VudCI6MTgxLCJmaXJzdFNlbGVjdGVkTGluZUhhc2giOiIwMWJhNDcxOWM4MGI2ZmU5MTFiMDkxYTdjMDUxMjRiNjRlZWVjZTk2NGUwOWMwNThlZjhmOTgwNWRhY2E1NDZiIiwibGFzdFNlbGVjdGVkTGluZUhhc2giOiIwMWJhNDcxOWM4MGI2ZmU5MTFiMDkxYTdjMDUxMjRiNjRlZWVjZTk2NGUwOWMwNThlZjhmOTgwNWRhY2E1NDZiIiwicHJlY2VkaW5nQ29udGV4dExpbmVDb3VudCI6MywicHJlY2VkaW5nQ29udGV4dEhhc2giOiJjYzlkMTRmZmQwMjA0ZGFlMzRjOTlhMTYyNjIxNWFkZDA2MzdlOTI1OWQ1MzRiM2MwZjQyNDA5MGQ1N2M2NTBkIiwiZm9sbG93aW5nQ29udGV4dExpbmVDb3VudCI6MywiZm9sbG93aW5nQ29udGV4dEhhc2giOiJhZTcxOGQ3YTYwN2NlMzY2OWU2YzJjM2ZiMjI2Y2M1ZDA4N2Q2MWQzZTViMGU0NmUyYjQ0N2ZiZThiMzU5NzNlIn0"
         },
         {
-          "resource": "repo://guidelines/claims/roof-claim-handling.md#L47-L85",
-          "version": "repo-lines-v1:sha256:9af5906899aa6c0a81b5ab8d484e1ee8f65dbf885b9ead50ac0d8bff96cee54e:eyJzZWxlY3RlZExpbmVDb3VudCI6MzksImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijg0MjYzY2MxMTAzMjJhMzkwNjQ0ZWZhOWRjNzk5NjZlMmNiMTRkZmFmNDk1ZTA5ZWY0ZDNjNmNiYTUxNzFlMjIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijg2OGEzZmQ4MjFkZGUxYjBhNjVkYjExN2I3MGJkN2NhMWVjNmRkMmRjOTkwYmFmZDhjYmFiOTYyZDFhYmNlM2EiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjI4ODhjZDQ2YTUzY2YzOGU4ZmZiOThjYzIyZjQ0ZWJhMjQ1ZTJhOTE3NjA4NGE3OWFlMjAwNmU5NDE0YjRjNDAiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUzYWMxZWMzY2Y3Y2EwN2I1ZWNmNzUyNzE0MjY0NzE5YjBlNjBhNzVkYTNhNzM1OGM0NTIzYzg2NTA0NzU2M2EifQ"
+          "resource": "repo://manuals/claims/manual.md#L5005-L5095",
+          "version": "repo-lines-v1:sha256:1de11a06d598e82f174e3beb051504dc6d0118c5f1bb5b6c0a7522ea800f9241:eyJzZWxlY3RlZExpbmVDb3VudCI6OTEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImNkNDJmZWJlZDFkNWFmZGE1YzBkODAzNWRhYzVkM2JlNGFjM2I3ZTFiYTgyZmEwNTVjZjM2ZTRlODBlM2RmM2IiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImIwOWMzZTJjMDk2MTkyYTMxMzA4NDM2YjNhNzY2ZDUwMDk1YjJlYWI1NDIxN2U4OTg2YzAwMzA1MjBjNDE5MmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjQwY2VjNmFiNjVhMWI0MTIxMTFkNTk3YWNiZmYwYTcwMzhhNmRiN2MwYzg0MDBlM2JjYTk4ODIwYWZiNjRjN2UiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjFiZjgxZTBmMjA2MTNlODhjOTViYjIxNGEwMGNjNDM3ZmY4Zjk4MzY2NDdkNzI2OTgwMGY2Y2MxNWVhMzlhZTIifQ"
         },
         {
-          "resource": "repo://manuals/claims/manual.md#L5167-L5183",
-          "version": "repo-lines-v1:sha256:247f36babadda7d85c7a479aa589415c1e251f487d1ce485d1264b02a698fe1c:eyJzZWxlY3RlZExpbmVDb3VudCI6MTcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjVkZGVmNjY2ZWMwY2Q3MTkxMjQzYTcwYjQ5NDRjOTRlNGJlMmEzMjc4ZmJhMWM0OTU3OTFkYTA0ODIwNTVhNTEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjI0OWRlYjViNGU2NmFlOTQ2NDBiNzMzMDc5NTczM2I5ZmUxM2FlMzUzZjgzNjUxYjUwNmM1MjZhMmQ4NDRmYjIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjgzYjI0ZWEyZGM2NWI5YmNkZjAxMWI0M2UyMGE4OGVmMzFhZDMyODk3YjQ0YmFmNDUwZjFiYjVmMGUwM2U3NWQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjZjNjRhZGNiNjAxY2ExYjE2YjI1MDJmYTEyNzdiN2E5OGNkMTI4MzUxODQ2MzY5ZDQyODdlNDBiNThjMTZhNjQifQ"
+          "resource": "repo://manuals/claims/manual.md#L5200-L5311",
+          "version": "repo-lines-v1:sha256:89f60bf3c5c2b18077728a3c5a064811d49e71dd74105af45996a40496e4cca4:eyJzZWxlY3RlZExpbmVDb3VudCI6MTEyLCJmaXJzdFNlbGVjdGVkTGluZUhhc2giOiIwMWJhNDcxOWM4MGI2ZmU5MTFiMDkxYTdjMDUxMjRiNjRlZWVjZTk2NGUwOWMwNThlZjhmOTgwNWRhY2E1NDZiIiwibGFzdFNlbGVjdGVkTGluZUhhc2giOiI5NTJjMjcwNjcxOGUxOTZlZjhmY2JkZDkwYTQ3MWRiZGU4ZjgwNDVmZTY2N2U4MzQyOTUwYTAwNjE2ZmJkZDRiIiwicHJlY2VkaW5nQ29udGV4dExpbmVDb3VudCI6MywicHJlY2VkaW5nQ29udGV4dEhhc2giOiIwN2I4NGQ0MTA2YzNmZjBmMWUxYTQ4ZWIwZTk3NWM2NTg0N2RlZGQwODIyOTY2NWM1NWE5ZDlkZWQwMzUyMDVhIiwiZm9sbG93aW5nQ29udGV4dExpbmVDb3VudCI6MywiZm9sbG93aW5nQ29udGV4dEhhc2giOiIyZmY3ZGU4ZjZkNzI0ZGVhZGE0NTUxODg5MzJiZjNiZDk5YzJjMmM4YmUwYzA3NzM4Nzc4MDliM2QzZWEzMGI0In0"
         }
       ]
     },
     {
-      "id": "claim_f156829c32b8471d810313de48be0b4b",
-      "statement": "When HO 23 74 2025-05 is attached, roof surfacing aged 12 years or more is settled on an actual-cash-value basis whether or not repaired or replaced; the endorsement uses evidence for the directly damaged portion's roof age, applies the policy limit and deductible, and separately evaluates roof surfacing and other covered property when reasonably possible.",
+      "id": "claim_0ee9e4d359ae401c9d4a1e7d9f2abe78",
+      "statement": "Scheduled and high-value property handling requires item-to-schedule matching, preserved condition and custody, ownership and value support, specialized referral for authenticity or provenance disputes, and a 60-day contents inventory; repair estimates do not by themselves establish pre-loss value.",
       "evidence": [
         {
-          "resource": "repo://forms/HO/MS/HO-23-74/2025-05.md#L163-L176",
-          "version": "repo-lines-v1:sha256:4c711c020bbf3a8451db8c22e9025f92202eec1537d7f7c9cce4da723a83825f:eyJzZWxlY3RlZExpbmVDb3VudCI6MTQsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjdiY2YyMGFkNjRhNGJkYTI0ZDQ0NGRkNzNiYzE4MWE2ZjM1MTVhZGUzNDJkOTBiNmQ2ZDY2NTNlMTVmMGMzNzkiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjdmYTNkNGNlMWE2YWNiYjg2ZmM1OGM4NWE4ZWUxZmI1MWI0ZTEzYmFiZGVkODc3M2UyZTRhOWFkY2FlMWQ5ZDciLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImZjYmVjYWU1NGQ1NGNkYjE2NTYwNWZhZTEyNmJhNzRlYmRiODVjMzI3ZTczYmQ4YjRhZGI0MDkzMzlkMjMyZjUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjUwNmRmMWM2Zjc3MGU1NWM3Y2MzODk3OGFlZTJmNTUzNzM5OTEzYWFiMTE0ODdmZDY5NjY0MGFjMzFiYzQyYjAifQ"
+          "resource": "repo://manuals/claims/manual.md#L5782-L5910",
+          "version": "repo-lines-v1:sha256:0eeabde86e015759cded2802dcfe17d75a02bb9dd13b895102fe0bd21bb6859b:eyJzZWxlY3RlZExpbmVDb3VudCI6MTI5LCJmaXJzdFNlbGVjdGVkTGluZUhhc2giOiIwMWJhNDcxOWM4MGI2ZmU5MTFiMDkxYTdjMDUxMjRiNjRlZWVjZTk2NGUwOWMwNThlZjhmOTgwNWRhY2E1NDZiIiwibGFzdFNlbGVjdGVkTGluZUhhc2giOiIwMWJhNDcxOWM4MGI2ZmU5MTFiMDkxYTdjMDUxMjRiNjRlZWVjZTk2NGUwOWMwNThlZjhmOTgwNWRhY2E1NDZiIiwicHJlY2VkaW5nQ29udGV4dExpbmVDb3VudCI6MywicHJlY2VkaW5nQ29udGV4dEhhc2giOiI5NjNkNGE4OTEwZTZiNTY5YTU2Y2FlMzU5ZmNkN2YxYTkxNTM5OWUwNDhkYzhhYjI5ZDdiOTljNTU4NzE3NmMyIiwiZm9sbG93aW5nQ29udGV4dExpbmVDb3VudCI6MywiZm9sbG93aW5nQ29udGV4dEhhc2giOiIxMmYzNzczMmJjZTdkMmZkMDNkMzZmMDU2ZjQxNDRiY2YzNzZhOTBiYjk0MzMwZmJiM2U3ZTVmZjY2YjMxNDY2In0"
         },
         {
-          "resource": "repo://forms/HO/MS/HO-23-74/2025-05.md#L88-L118",
-          "version": "repo-lines-v1:sha256:491334fd0ae7d81ef5e40709952393face18143ae32bfe0239a7a5cc78ba711c:eyJzZWxlY3RlZExpbmVDb3VudCI6MzEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjFjNzc3ZDYxZGE4N2VkZGMwYjIxZGQ3YmExYmI0ZjlkYWZmOTA1MjYzNGRkOWZlN2UxYjBiODIyNWE1ZGEyYTUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjJjZDEzOTQzMzMxZWQxMmQ4MTE2YTA1ZDdiNjYwMGM1NTZkMTgwODY4NWM0OTBiMTc2NWNlMjg0MTdkZmQ3NTEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjQwZmZiNjFhMGI1MDRmMTI1ZGZlOTNiNDQxYzk1ODY5ZTQ1N2Y0MzgyOTI0YjgzYWE3YTYyNjAyOTVmODAyYjUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUzYzYzNzQyYzhhODFjOWQ1MWU0NDQ0YTZmOWNmNGIyY2VhZWY0ZmEyNmI0MDRmMmQ0MDdlMGMwMWViZWYzNGUifQ"
+          "resource": "repo://manuals/claims/manual.md#L5910-L5983",
+          "version": "repo-lines-v1:sha256:0b25fc4565816732925189de7f7fd47d747bc93cf868be4894364ee6249ac6b9:eyJzZWxlY3RlZExpbmVDb3VudCI6NzQsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjJhMDQ0MjI4YmZiYjZlM2ZhNTAwODQ1MmQzYjA0NmMwZTI5MGRkN2FhZDBiNWMxYmZmNzA5YmY2ZDIxYTc1NmUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjJiMDQwZmViYThmNzViMWQ3MmJmZmFlZjE5ZTM4YTY2NzFhZGZjMTE5Zjg3OTQ1ZThjYzA2ZjNiYzE0Mzc5OWYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImQwODRmYmZlNGExMWFjYzc5YTBmYWViOWQ2ZTU5NDY1NGRlYjI5ZGZhYTU4N2NmYjc3YmY3NWFmYmNjY2M4NzcifQ"
         }
       ]
     },
     {
-      "id": "claim_45430393770145508f1f229ef0665249",
-      "statement": "HO 23 74 2025-05 limits roof settlement to supported direct physical damage and like-kind-and-quality repair, while treating matching, detach-and-reset, building requirements, emergency protection, hidden damage, supplements, local pricing, and overhead or profit as fact- and policy-dependent rather than automatic replacement of undamaged surfacing.",
+      "id": "claim_f0f9ddad7ee34636b66e5f0686618e2d",
+      "statement": "Under HO 04 16 Ordinance or Law Coverage Edition 2023-11, ordinance-or-law coverage applies only when an applicable governmental requirement is enforced because of a policy-covered direct physical loss during the policy period; required demolition of an undamaged portion and increased construction cost are covered only within that causal and policy boundary.",
       "evidence": [
         {
-          "resource": "repo://forms/HO/MS/HO-23-74/2025-05.md#L135-L149",
-          "version": "repo-lines-v1:sha256:cc1ec23a4664b7d270b1d0f222fb849a07d73230efcea152c45e2dcc57847b52:eyJzZWxlY3RlZExpbmVDb3VudCI6MTUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImRmNTc0YjlhMThmMTIzOGUzNDc4MDNiYTcwNDM2MWU2MWJjNGJmMDI5NDg3ODRlYjEzMzlkNWNjNGU2ZDQyZTUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQwNDFkMTEyYmI3ODVjZmJlZGVhYmMyMzg2ZWI3ODIyYzA3NGM4MzgyZDhhYWZjZmU1ZTA3NDNhYTM5YzE1MWEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjkyNWQzNTZlNzM3NDQwNWEyNDliNTE2YjFmMzllN2E0NGE5YzkwMWM1YTQ3ZTViOTdhNGNkMWI4NjUwNDJmZjIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjhmMGM4YmZkYTllYWNkNzFlNjlkYTgxYjU0OGU1NGFjNWZkNGUxY2E2NTg0MWNkYjk3MGI4ZWUyY2VjYTNlMTEifQ"
+          "resource": "repo://forms/HO/MS/HO-04-16/2023-11.md#L100-L190",
+          "version": "repo-lines-v1:sha256:1fe8f1fb2abfc50ea61efc340d01de9435cd2763dd505f2ca4b3bfd1c60b6124:eyJzZWxlY3RlZExpbmVDb3VudCI6OTEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijk1OThlNDJiNTRjZWRhZjFhMTQwNzUyNzhkZjdmZWU0OGU0MzA1ZjY3NDM1Njg0ZmNiY2M4ZmVlYjdlZjMwMDgiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImNiYjU1MWU2NDUxY2Y1YWNmZTBjNzZmYjkzNjExNWRmOTViYWEzMmJhNjBhZjY1NTBmMTAyZWY4ZTc0NDA0ZTAiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjdjYjY5MGM3Mjc4ZThhNWYzZTU0ZTJlODQ2YWUyNmYyODdkYTc3MmU3M2QxNDAzOGJkOWRmMDQ0YjA2NWMyNmQifQ"
         },
         {
-          "resource": "repo://forms/HO/MS/HO-23-74/2025-05.md#L184-L212",
-          "version": "repo-lines-v1:sha256:238ad61526fb0542636b106a195d7dd611f694a58d097fa5b6861fb3b0f5b939:eyJzZWxlY3RlZExpbmVDb3VudCI6MjksImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImU5NWNhOGIwMDJiYzBiYWZmOGVhNThlODczY2FkNjk5MWE0NDk0MTYxNjM0OGRlNDY5NGMzNDI1ZGI5ZDg3NWIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjFmYWVhNDAzZDUxOGFiNjBmMjk5YjE3N2EwMTkzOTE3MTQ1YmU0NjJmOWE1Y2I1YzA4NTFmNmEyOTljZmQxMjQiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjE5MjU5NGQyMDMzMWFlZWRiNGNjMGQwMWY0YzZiZDlkMTU1NGJjNWVhY2UwZTk5MjgwNmMwNDZmODYwYTA5YjgiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjAwNGE3NjQwZmJlMDZjYTU2NzFiNDdlNTBhOTAzYTY0ODEyY2MyYzg4ZTEzZGZkNjU2ODM5MTk4MTEwZmYxN2UifQ"
-        },
-        {
-          "resource": "repo://forms/HO/MS/HO-23-74/2025-05.md#L261-L334",
-          "version": "repo-lines-v1:sha256:b8f2ca784e436e6803c85324d80ea58e267a574181fa88ecfb4ff443a9e11fae:eyJzZWxlY3RlZExpbmVDb3VudCI6NzQsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjIzMDVkN2IwM2YyYTY0YWQwM2EyZWFkYjkwOTE3ZmY1NGQwYTNhNWVlZDljZDVhMjFiNWNmOTQ0OWJiY2EzOTAiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImQ4NWM0ZTFmNTZmZTRiMDg5MDA1NDZmNTI1MWIwYmU0NDhmMThlNDQzN2FiNGI4NTg3NDU2NTUwYzZkYjM5YjYiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjRiZmVhN2ZhOWEzZDM1MWI5ZGJkYmQ3ZjkyOTI4MGE0Nzg0NWMxZmZmYWU2ZTU5MDJhZWQ2ZGM5ZDkyZmYyZTEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjM3NmI4NWM5MzcyOGUwMmZiYzIxN2ViMDkyMzMzOTI4ZmM3NzNjOGYwNjMzYjdlYzlmOGVkMjMxNTkyMDliODgifQ"
+          "resource": "repo://forms/HO/MS/HO-04-16/2023-11.md#L14-L117",
+          "version": "repo-lines-v1:sha256:4a40243d435bebfea34f8d699082ae7597af7bfe062ed3ab5cc7d90d4d6d5883:eyJzZWxlY3RlZExpbmVDb3VudCI6MTA0LCJmaXJzdFNlbGVjdGVkTGluZUhhc2giOiJkMWE1MjNjYmVmYWNmODBhZTY0NTE2MzY5OTAzMDM5MTIzMjNkMWVjYzM1Nzg4ZTlkODg0OTIxZWJkYTlkZGYxIiwibGFzdFNlbGVjdGVkTGluZUhhc2giOiIwMWJhNDcxOWM4MGI2ZmU5MTFiMDkxYTdjMDUxMjRiNjRlZWVjZTk2NGUwOWMwNThlZjhmOTgwNWRhY2E1NDZiIiwicHJlY2VkaW5nQ29udGV4dExpbmVDb3VudCI6MywicHJlY2VkaW5nQ29udGV4dEhhc2giOiJiMGE3NDEwOWUyMzdlNWE2ZDllZmE5ZWNlYWNhNTJjNGNmNzRiNThlZmE0ZjUxZmMwNWIxNmNiMWY3OTQyMDc3IiwiZm9sbG93aW5nQ29udGV4dExpbmVDb3VudCI6MywiZm9sbG93aW5nQ29udGV4dEhhc2giOiJkNThhNjgzMzEzZmEyNzM1NzZjMDc3ZWRhMzk3YmNhZmFjOGIwNmQ1ZDc3MDlkNDA5ZmU2YjJlYjFiMjQwOWRlIn0"
         }
       ]
     },
     {
-      "id": "claim_a6c5032b155747bebbddebe3ad92b277",
-      "statement": "Fire and smoke losses require origin, cause, safety, evidence preservation, and recovery review; smoke scope must identify the source and affected components and distinguish smoke residue from ordinary dirt, cooking residue, or pre-existing staining.",
+      "id": "claim_4880d7043b96413e9d3fb5913423667f",
+      "statement": "The HO 04 16 Edition 2023-11 endorsement states a 25% ordinance-or-law limit, requires supported and separately identified covered costs with the applicable deductible applied after coverage is established, and excludes voluntary improvements, unrelated or preexisting conditions, unsupported requirements, duplicate recovery, and costs not attributable to enforced compliance.",
       "evidence": [
         {
-          "resource": "repo://manuals/claims/manual.md#L5197-L5207",
-          "version": "repo-lines-v1:sha256:9236379496ed36d4e7c8272932d749aa8ce2ba952f7626b01d5b076d747fe528:eyJzZWxlY3RlZExpbmVDb3VudCI6MTEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjhlZmQ5YjQ1Yzg1Y2VjZjhhNjlmOTVjOWFjZTM3NjI3MTNiMzQ2OTc1MzMxYjhhNTg0ZDY3NjEwOTA5MTA5ZGEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImY5NDE5OTM4OGRiYjQ4MjgwYTE5MzViZGU5ZTRmNDRkZjdmYmFiMmExMTU4MzYyNDZlZDk5N2M1MDg1MmJlOTAiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjdiNmRmYTMyMzA2YWIxZjhlOTZmNzlhNDEzZjhmNWVhMjFkMDI2OGI3NDZkNmMwNDlkYjAwMGM0YjExNzZjYTIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImI1ODM2NjhhZGVmOGI4OWZhYmFkNzQxNDEzNmRkZWRiMjBhNDEzYTllMDEwMmM3ZjFiMmFiYzZkNDhjZjMzNTgifQ"
+          "resource": "repo://forms/HO/MS/HO-04-16/2023-11.md#L1695-L1833",
+          "version": "repo-lines-v1:sha256:56d97258966316f3a86271d72ca9392ca55d8d70920348ebaec5865fd21d17c2:eyJzZWxlY3RlZExpbmVDb3VudCI6MTM5LCJmaXJzdFNlbGVjdGVkTGluZUhhc2giOiI0ZjI2ZDE1OTViNjgxY2ZhNWJmNzhkYTY4NjcxOWE5OGU4NzAwMDBhNmFjNDlkMTc1YzViMTZhMmYwYWZiYjFmIiwibGFzdFNlbGVjdGVkTGluZUhhc2giOiIwMWJhNDcxOWM4MGI2ZmU5MTFiMDkxYTdjMDUxMjRiNjRlZWVjZTk2NGUwOWMwNThlZjhmOTgwNWRhY2E1NDZiIiwicHJlY2VkaW5nQ29udGV4dExpbmVDb3VudCI6MywicHJlY2VkaW5nQ29udGV4dEhhc2giOiJmYWY2MmZmMjc4Y2M5MTc3NzRiMzBkOGQ4YjE1MTQ4NmU4NmMxY2E3MGY0MTUxMTM3NzI5Yjc1MzM5ZjI0YTk3IiwiZm9sbG93aW5nQ29udGV4dExpbmVDb3VudCI6MywiZm9sbG93aW5nQ29udGV4dEhhc2giOiJmZDI3MDM3OWFmMWFlMjM5YzVjYjNmOTUwNWUzZDE3NjEzZWYwOTI5MzQxYTlkMTViNjE1YjVkNTdiZjE1MzY5In0"
+        },
+        {
+          "resource": "repo://forms/HO/MS/HO-04-16/2023-11.md#L356-L420",
+          "version": "repo-lines-v1:sha256:5efff46e3b6fc912f3d37ed04d4c2fc70e1aab68eba45cfd523b00ac46143c58:eyJzZWxlY3RlZExpbmVDb3VudCI6NjUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjJhYWNhNzI1MjE3MWUyMzc5ODdhZDFhMGU1MjY4NGNhNjBiMWM0MTZiYjc2OThjMjk3ZjQ4M2MxNDY0MzQyMDEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImI2YjQ2ZGZkOTIxZmM5NzkwMjBmYmI1NDc5NmYzNTRiNzJhNTE0N2ZiNDBkMzUzYmNiOWNjZDk2NGM4ZjE3MDMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImNjZTlkYzYxMTM1MTUyMjRiZjlmODYyMjBiN2M2NDY3Nzg0NTQyZDE2MDVjZDA5Njk5NmVjZDJkYzE3MDExZGYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjBhNDhlNjY0YjEzZjg4ZGU1MThlMDNjZWNlNDQzMmE4MGUzNWQ4Yzk5YjBlNTdmNDM4ODc3ZGZmZmEwY2Q5OGUifQ"
+        },
+        {
+          "resource": "repo://forms/HO/MS/HO-04-16/2023-11.md#L880-L1072",
+          "version": "repo-lines-v1:sha256:1b28e5e665a471e80c6f70a29746555434aebbf776b349909f1e07b7216555b8:eyJzZWxlY3RlZExpbmVDb3VudCI6MTkzLCJmaXJzdFNlbGVjdGVkTGluZUhhc2giOiI4ZGQ4MDgyZjgxMmU3MDljYWE0MzdlN2ZkZWY5NTY1Y2Y2YjhkYjdjNGIyNTI0ZjgxN2RkOWVlNThiOTg3YTA3IiwibGFzdFNlbGVjdGVkTGluZUhhc2giOiIxYTgxOGViODA5Yzk2MmM4ZDI4YmU5YjExOTlmMDljMWRkM2QzNmNhMTc4NjQ2YjcyZTQxMzIzMWVhODU4MmViIiwicHJlY2VkaW5nQ29udGV4dExpbmVDb3VudCI6MywicHJlY2VkaW5nQ29udGV4dEhhc2giOiI3ODdkYmUxYjMyMDViZmJmNzcwMjYwYTJjMDM2YTMyNDMzYTNhYTcxZjJjNTYyMWJiZDk3OGQ5ZGM1ZjIwYzU2IiwiZm9sbG93aW5nQ29udGV4dExpbmVDb3VudCI6MywiZm9sbG93aW5nQ29udGV4dEhhc2giOiJkNjBmMmEwODg4MjE0MzY5Y2M2MTZkZjg1ZTY2N2I2YjllNzA2MWZkOThlZTNkMjlmNWE3ODQ0YTFiZTM1MmM3In0"
         }
       ]
     },
     {
-      "id": "claim_54d76cb7c5ab4a1eba1536996170ee25",
-      "statement": "Theft handling requires identification of missing property, ownership, location, access, forced-entry facts, timing, and recovery efforts, while vandalism handling requires evidence of intentional damage and separation from accident, neglect, or deterioration; policy-specific vacancy, location, and special-limit terms must then be consulted.",
+      "id": "claim_b4ec21a8e53c47d08ad2a64e3df8ce71",
+      "statement": "The claims manual requires referral before final action for material exposure above $25,000, disputed coverage or cause, reservations of rights, fraud or misrepresentation, mold, backup, uncertain water origin, code enforcement, authority-ordered demolition, unsafe conditions, representation, disputed scope, and other material uncertainty.",
       "evidence": [
         {
-          "resource": "repo://forms/HO/MS/HO-3/2024-03.md#L609-L613",
-          "version": "repo-lines-v1:sha256:4874ecf0d0e81eadc8c9d51c46add3e6b8bcb1dbf8a3c10b9f7a9b9888f85fac:eyJzZWxlY3RlZExpbmVDb3VudCI6NSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZjg3ZWY3NmM5Yjc5YzlkMmNlYTIyNzNkOGM4ZGRkMDI3ZDViNDIzZGYwODE2YzFmZjFjODExM2MyOTBkYTE1OCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiYTc3NmM1N2U5ODM2YmE2MjA4MzFhNmIwOGQ2YWU0Mzg2YjJjNDkzNmI4YTJjYjY1OWUwMDljZTZmMWE2ZDljZiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNzQxY2ZhYWY1YjlkYjZlZWY4ZGU0M2I5YWJlYjZmMmI0OWM5ZWEwMjM5MTdjY2MwZGY3ZjU5MGY1NDUyYzc1MiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNjVmMDFlMmI0MjVmNzFmYzg0ZTMwZTJkZjI4ZmM4NWVjY2Y5ZGJlMDk1MWY0MDJhYzE4MzJiZDhhOTdkZjkyOCJ9"
+          "resource": "repo://manuals/claims/manual.md#L112-L135",
+          "version": "repo-lines-v1:sha256:4000a6efd9cd70971dbf09eac89fd9a15770927716afa13c97949d88a37b01ea:eyJzZWxlY3RlZExpbmVDb3VudCI6MjQsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjJiNzQxNjE3NDc3ODMwNGY4ZjZmOWExNjFhMjY0MmI4Mzg0N2NmM2RmYjJjN2IxMmI2ODFjODRjMjhiOTFlYmYiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjhmY2JkMzQ2YTY4NWY0ZTZkYjU2NmZlODQ2NzdjZmZkZWJiMDRkOTA4Y2JmZjNjY2RjMTFiNTg2NWEyOGNjNjEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjljN2ViZWMwZjRkY2RhNTQzM2QyOGViYjA2YTczNDlmMDhiNjIwYmEyNmQwMzA2YWI0NWZjNjQyMDcwODU5NmUifQ"
         },
         {
-          "resource": "repo://manuals/claims/manual.md#L5185-L5195",
-          "version": "repo-lines-v1:sha256:16121ef43982b5fa730894ee58056569db13cd308f1faf8c5fdb76598927d4a5:eyJzZWxlY3RlZExpbmVDb3VudCI6MTEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImM3ZDNjYTE2MTkwYzhmMzVjZGUzNjJjMDM0MDAzMzJjZWJkMTUyODQ3MDQ4NDFhMDgzYjY2MTBiN2E4ZGJhODIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImIwMzJkZWFlNDRhOTY5NjRhZTBhYjY1MTg5MDgwMmVhODdkY2Y2Y2M3ZDg3MGMzZWY5NGY3ZDA0OWRhMjBiNWMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjZmNjRjNDU4MzE1MWU1NmE4ZDIxYjZhNWRiYmY0MzlmYzEzMTI2OTZiMmZjNTAwMDU0MmM3NGZlNTIwZTEzYTgiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjAyOWRmOTdlNTZkM2U0YzFkZGEzYzlkMjAyOGMzZTc5ODgzMjMzNmUxZDdlNTNlMGRkYjFlYWQ0ZTcyOGViZmEifQ"
-        }
-      ]
-    },
-    {
-      "id": "claim_890be097e241457b92bf36759846fcb0",
-      "statement": "Mold and fungi handling begins with early identification of moisture, intrusion, concealed damage, odor, staining, or growth; it separates microbial damage from the initiating water event and requires the adjuster to connect each testing, cleaning, remediation, repair, or replacement expense to the applicable policy provision.",
-      "evidence": [
-        {
-          "resource": "repo://guidelines/claims/mold-claim-handling.md#L13-L33",
-          "version": "repo-lines-v1:sha256:e2dcb4dcc87c068637cc6338301ad491d0b663d77eaa08f50fc298dfbdaf5a66:eyJzZWxlY3RlZExpbmVDb3VudCI6MjEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjI1ZDc4ZDdhZTNmOTExMjQ4ZjEyZTNhYTBkOWM2NDI0Yjg1YzRhY2RhM2ZjOWQxNDEzNTcxODdiODZiMzFiNmQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijc5YjFhNmVkZWI5YzA1NjczZjY1OGYwOWE0MzVmM2QzMTE0NmJiYjk0YmUwMjBiNmQ1YmJjZWFmMzZiNWE4ZDAiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjZhM2NmNTE5MjM1NGY3MTYxNWFjNTEwMzRiM2U5N2MyMGVkYTk5NjQzZmNhZjViYmU2ZDQxYWQ1OWJkMTIxNjciLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjUwZjVkYWZmYzJlMmY2OGMxYWJiMGNkNzNiZWU2NDc1OWFiOWMxN2EwNjg3MThjZDFhZmQxMGE2YjkzMjJmOGIifQ"
-        }
-      ]
-    },
-    {
-      "id": "claim_3448aa45bc7a4504bfd146faa3b7161b",
-      "statement": "Loss of use requires a covered direct physical loss that makes the residence unfit for normal use, classification as additional living expense or fair rental value, a supported unfit-for-use date, and coordination of the payment period with necessary repair or replacement; the manual workflow caps additional living expense at 24 months.",
-      "evidence": [
-        {
-          "resource": "repo://manuals/claims/manual.md#L3388-L3407",
-          "version": "repo-lines-v1:sha256:a477b9609b174f64ff1257294f6824236cbc38062c02659f1f9d31e6b5e8751a:eyJzZWxlY3RlZExpbmVDb3VudCI6MjAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjZmMTcxZDE0ZjA2MjY3NzRmZDhlNzNmYzg1ZDMxNmMxZDU1MzJkOGVkYmJlNDg0OWQ3MDQ5ZTYxMzNjODk5M2EiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImExOWYxYzQ5ZTM4MTQ0ODZmOWJkNjk0MWRjMTMzYWI0MjM2MDg1ZGJlOGQyNDk5OWJhN2ZlMzYzNjg1N2I2Y2EiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImYwZjc3MTliYjRhOGY4Nzg2MDFmYzY5NjVkZjdiODM3NGUxYjFkZjkxNzUxZTBjNjgyMjg5YmVmMzk4MzNkYzkifQ"
-        },
-        {
-          "resource": "repo://manuals/claims/manual.md#L3457-L3491",
-          "version": "repo-lines-v1:sha256:00d5dc016b4fd7d98a1bc12ef9e9dce8e06d1be6b4ee29bfa7faa117a3acf0a0:eyJzZWxlY3RlZExpbmVDb3VudCI6MzUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImU0MzYzODgwOGE4N2U4YTdhZDI5YjlmMzM5ZDBlNmI4MDYxMTllZDZmNjcyN2Q3NGIwMzdkMjE3MjNkY2I4YmEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjEwNjE2ZWU5NTAxOGI0MzBmMmM4N2EwNjVmZGUxZmZkMzk4NjM1NzBkNDI2NTdhZWI0MjdkMmFmMDQ5MjBkOTYiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjlkYWUyZmY1YWNkNTM1OTcwNDAwYTJkNGZmODNlMTdjZDE0MDdkODkwYzJhOGI0M2QzZGI1NTU1ZTdlMDIwZDYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImY3ZjRlMGNhZGE0ZDFmNzdiNzBlMjgyNWJlNzdhNjM1MDdmNzhiMTA3MTU3YTQ2ZGE5MjA3NmQ5ZTU2MTBjOGEifQ"
-        }
-      ]
-    },
-    {
-      "id": "claim_a374c2791c9b4ddfa510b015ba3d75cd",
-      "statement": "Additional living expense is measured as the necessary increase over ordinary household costs and requires reliable records; lodging, meals, transportation, utilities, storage, moving, cleaning, and pet-related expenses are separately reviewed, while ordinary costs, upgrades, luxury accommodations, and discretionary services are excluded from the workflow.",
-      "evidence": [
-        {
-          "resource": "repo://manuals/claims/manual.md#L3405-L3455",
-          "version": "repo-lines-v1:sha256:388e398c2b7c22715caf2afd1cf95b08ea030b47946fbfa02b6d66e5452afaee:eyJzZWxlY3RlZExpbmVDb3VudCI6NTEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImRjMjBlZTZiZmFmYzkwZjBmZTg3YmFlYmNkMDZkOGU4YTRhZjA3YzAyOTFmNWI3MGFiZWMyZGZjMjg3OWE2MWUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImE4ZTQzZjNiYjg4YmFmZDY2ZjU1Y2ZjMDExNzJmMTMyMDZiYjFiNTUyMjk1Y2U1MTJhNWY4MTgwYmY3ZWI5ZGMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjkwOWFiYTI3NGYyODM2NWI3OWM2NmY2NzM2NDdhOTJhYzAyMWM5OTY4NDA5MWEzZjEyNGQ4NDQ2NzQ0NjhiNWEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjE2MjNkYjEzODY2MDlmOWM5OWIzYThiMDczMjgzNThiNWI3YmUwNzM5ODM0ODdjZmFjYjBmMWQwYTVkNGIyZDQifQ"
-        }
-      ]
-    },
-    {
-      "id": "claim_1dcff68afe584d409397115f75eb805f",
-      "statement": "Fair rental value handling requires evidence of an actual rental arrangement and distinguishes rental value from speculative income, repair cost, tenant damage, and business interruption; prolonged displacement, disputed habitability, substantial expense, civil-authority issues, and uncertain repair completion require escalation and duplicate benefits must be avoided.",
-      "evidence": [
-        {
-          "resource": "repo://manuals/claims/manual.md#L3481-L3489",
-          "version": "repo-lines-v1:sha256:a6d31d42cbb341a1d51c7c1cdfa4bc708065b7469e756e7d037a420c2e57abc0:eyJzZWxlY3RlZExpbmVDb3VudCI6OSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMjY0MjQ0OTljYjhlMTZiZGYxZGRjZDExZWU3MDk5ZWZiYjFmYmFjMzg5YjdkYmU5Y2FjNzgwZDIxNmRhNGRkYyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZmMwOGI4NTVkMWRhYmE1YjMwYmE2ZTVlMzE1NzI4NTRhODg0ZTk0YTc5MDRmM2RlZTJlNmFjOTI1YzZjZjM2NiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZTAzOGI1ZTY0NWUzZmEyZWYzZDI5NDI1NjAwODNmYmIxNGU0MTFmN2Y1NjlmZmU5NWUyZjBmMDk5YWQ2ODBkYyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMWY2YzRkMmExNzM3MTZlYTQ1MDYxOTJlNTMyNjQyNTc4NjllZWEyYzYwZDNmY2Y0ZWYxZGRmZDY4MTAxNjI2MSJ9"
-        },
-        {
-          "resource": "repo://manuals/claims/manual.md#L3493-L3519",
-          "version": "repo-lines-v1:sha256:44ff015a713608e0b734bf3c4b9bf39d1673d60dccc86a50e7643951f3f90376:eyJzZWxlY3RlZExpbmVDb3VudCI6MjcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjgyNzJjMmNlZDA4MWQwYjRhN2MzNGE2Yzk5YjBmZGY0YzJjNmE2OTMzZjUyMTVlOWU3NGEyZTZiY2RkMjcyNTgiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImZjZjQxZWYyYTAyMjk2YTVjODlhOTVjNzgxODQ0YzM3ZDM5OGY3YTA0Y2EyOTY0NDBmMTJlMTJiZjYyZDIyNDEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjFmNmM0ZDJhMTczNzE2ZWE0NTA2MTkyZTUzMjY0MjU3ODY5ZWVhMmM2MGQzZmNmNGVmMWRkZmQ2ODEwMTYyNjEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImExZGI4OTRkN2E1YTBhODlmNzQ2YzIzOGQ0NGE5ZmE0NDFjMDMwMjUzY2Q5ZmI4NTQ4OTJkYTAxODRhNjlhYWQifQ"
-        },
-        {
-          "resource": "repo://manuals/claims/manual.md#L3525-L3543",
-          "version": "repo-lines-v1:sha256:bede66a045d76c65908899b21216e54354a27a51242e2f4337c60a9438a073f7:eyJzZWxlY3RlZExpbmVDb3VudCI6MTksImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijk4NWNmNzBlNWFkMDBlNGRjODc0ZDY5N2FkYjI1OGVlMjAzOTg2N2IyOTQ0MGQxZjVhZjE0YTNkMThkZWRiOTYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjMwNzhiODJkYjY5ZjBlMDViMzAwYWI3MDgxMGQxNGU4M2UyM2NmMTQwZjkyYWVlNzkxYmYyNzMwNjBkNjVhMjIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjQ5NTU3NDgzOWMxZTNjZjAxMmU5MTg4M2VkMzk5NTI5NDI2MmFiNjQ1YThkNjc5MTgzM2MxYmM4NDIxZjU5MjciLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImM5ZTE3MWZkZmJmZDVlNmU5YTdjMGE5MjlmOWNkMGZlMDlhOTlkZjcxNzRhZWJjMjBhOWNlZDU5ZTUwMGUyMmMifQ"
-        }
-      ]
-    },
-    {
-      "id": "claim_c23561d30b804fada863efa8d23ecb52",
-      "statement": "The claims manual requires referral before settlement or payment when the evaluated loss exceeds $25,000, prohibits dividing activity to avoid authority review, requires approved payment methods and payees, and requires clear explanations for payment, partial payment, or denial.",
-      "evidence": [
-        {
-          "resource": "repo://manuals/claims/manual.md#L141-L169",
-          "version": "repo-lines-v1:sha256:524e043130f84eef5e206f982384a1084fec02f36c6ef307e8daaadce00be212:eyJzZWxlY3RlZExpbmVDb3VudCI6MjksImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjJhZmJjNDBlMWEyYjEwZTg3ZmIxMzZkMDE5Y2U4ZmM5NzQ1ZWNjN2QzMWU0OTkxY2M3ODJiMThiOTkyZjI0Y2MiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjBhNjYzNWU5MzQ0YTQ2ZmVhNzZiYmJhMjE3MzgwMTg2MThhMmMyYTg3YzE0ZmYzMTk5Njc3YWY1YTA0M2Y0ODYiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImQ0ODY1ZjIwYjZiMzU3MmIwY2ZlNTM2MGM1NjUwZmI4MDVkODE3ZmJiN2IzOTk0OThkOGUzY2YwYzhmMTVjYmIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjgwYjQyNjRiY2Q0M2Y2MzIxZWI1ZDAyZjA5NmJkMmE2NGY3MWQwZTQzMGMxMWY1MjZiNDYwMjUzNDc2NjEwNjgifQ"
-        }
-      ]
-    },
-    {
-      "id": "claim_172705a9e6e1419ca251239e97ac2023",
-      "statement": "When HO 04 81 2018-09 is attached, its fungi, wet-rot, dry-rot, and bacteria write-back requires a covered cause to first cause direct physical loss to covered property and the fungi-related loss to result from that loss; the endorsement excludes specified repeated water conditions, flood, preexisting conditions, neglect, maintenance deficiencies, and defective work, and covers remediation-related work only when reasonably necessary and tied to covered direct physical loss.",
-      "evidence": [
-        {
-          "resource": "repo://forms/HO/MS/HO-04-81/2018-09.md#L13-L27",
-          "version": "repo-lines-v1:sha256:a29bd92d6f7d050289ab214ff94c613de80f95c3b281b1a00948593c93388682:eyJzZWxlY3RlZExpbmVDb3VudCI6MTUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImQxYTUyM2NiZWZhY2Y4MGFlNjQ1MTYzNjk5MDMwMzkxMjMyM2QxZWNjMzU3ODhlOWQ4ODQ5MjFlYmRhOWRkZjEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjJlNWU3Zjc2MmI2ZDk3Nzc0M2FkOWM3MDgzOTJkNTU5MmYxYzY3NTRkZjhiMzVlM2RhZDY3Y2RlYWNhMmU5ZmYiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjZhM2NmNTE5MjM1NGY3MTYxNWFjNTEwMzRiM2U5N2MyMGVkYTk5NjQzZmNhZjViYmU2ZDQxYWQ1OWJkMTIxNjciLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImYwZmJhZDA2MTU0YTc5NTA0MTFjZjIzYTczN2Q3OTJjMDQ5NjE2MTIzNDgyOGRmYzczNTVjOTdmZGE0NGE5ODQifQ"
-        },
-        {
-          "resource": "repo://forms/HO/MS/HO-04-81/2018-09.md#L45-L77",
-          "version": "repo-lines-v1:sha256:f5425c69caf3dd8dc599a62a2a068a41abb255f58b88a354b796983c7c43c702:eyJzZWxlY3RlZExpbmVDb3VudCI6MzMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjFjNzc3ZDYxZGE4N2VkZGMwYjIxZGQ3YmExYmI0ZjlkYWZmOTA1MjYzNGRkOWZlN2UxYjBiODIyNWE1ZGEyYTUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjNmZjM5YWVjNzRmMzA2ZmY2NWZiY2E2NGYwNDg1NDUyMjRjYWU3ZjU4ODIzNTFmYmM1NzBkZmRmMDM5ZjM3NDIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjU3YTRkOWM4Zjk4YmNiYzZlOWJlNjFlMTA3MzFjNzMxOWFkMmUyZTg1ODJhNmQwZjFhYjJkNzI5ZDllOWExNzAiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImFhZDcyZDI0MWI1MTdmMDEzZDhmYjc1NTUyNThmMDE4ODQwMzI4NGNmZDFhOWQ4ZmE2MGZkNTcxOTg5OTg3YTcifQ"
-        },
-        {
-          "resource": "repo://forms/HO/MS/HO-04-81/2018-09.md#L89-L127",
-          "version": "repo-lines-v1:sha256:214534020dc86d0d2c51dc2dc327b7e1878a579dd073d8fda784dddb6ea6e2f0:eyJzZWxlY3RlZExpbmVDb3VudCI6MzksImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjM1N2YzYWRhNjI4MTRjYzRkYzQyNDY3ZTI0NWY1ZDU5YmU1MDZlMzM2YzZmM2FlYmU3OGY5MmNhNTAxOTMxMmUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImFhODRmMzI0YTM1NzgwMzlmZGNhYjBhMTVmMWQ0NzU0M2NkMDYwNWJmZjM3YjdlYzQ3ZTk0YzRmYzA5MGYwNjUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6Ijc3Y2ZkZjA0MjlhNGEwYzdiNjhlMmIxMjM3Yzc3NzU3MzU4ZWEzZmYzNzY1NTRmY2FkNDkxMmM5NGVmZTQ3NmMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjcwYWI0YWVmMGRjNWFiNzEzYWYxYWJmMWE3ZDBjZDQzOWFlZmMwZjk3ZmRiZDI0YmZkOWU5NmVjMmE2NWEwZGMifQ"
-        }
-      ]
-    },
-    {
-      "id": "claim_6dd010c45d9545248582a59cd9a90075",
-      "statement": "HO 04 81 2018-09 applies a $10,000 aggregate to all covered fungi, wet-rot, dry-rot, or bacteria loss during the policy term, including covered property damage and related covered expenses across claims, insured persons, and property items; payments reduce the remaining amount, and the applicable deductible is applied only after covered loss is determined.",
-      "evidence": [
-        {
-          "resource": "repo://forms/HO/MS/HO-04-81/2018-09.md#L139-L151",
-          "version": "repo-lines-v1:sha256:fffafa3ce6793fd31d4d874063760cfc8bd5f35f6f2c7c5a072c266cdcbf9bce:eyJzZWxlY3RlZExpbmVDb3VudCI6MTMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImE2NDA1OWQwZjUwYzBiYTEwOWQwNjgzZGY5NWExNWExMGZjMGMwMjVhYzgxMGVlZDY4MjU2MmYxZjk2ZTRjNWIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImQzMjdlZmRiNjQxMWI0ZTI3Njk1MGQ1N2NjYjE1NWYzMTlmMDVlNWUxNDU0YTQzMDBlMjIxNWRhOWVmOWNhNDgiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjhmZWVmMWE5MjFlNmM4MzViMzlmNTRkNTMxZDczMzgxNjU4NGY3ZGUyODEzYWYxZDY3NWQzODZjMTdhZDk4MzMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjMxZTNkZWQwYzI3MzIwM2YzYTU1NDZhZTRhNDBkZmM1NGM1MGIyMmIyMGY0ODUyOWExNDM3YWIyOWQ2NGExNzgifQ"
-        },
-        {
-          "resource": "repo://forms/HO/MS/HO-04-81/2018-09.md#L157-L185",
-          "version": "repo-lines-v1:sha256:5695c960996d5a60a7114a7dbbb1b4d13627c1d01da4019ae1998ec6f655d85c:eyJzZWxlY3RlZExpbmVDb3VudCI6MjksImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjJhYWNhNzI1MjE3MWUyMzc5ODdhZDFhMGU1MjY4NGNhNjBiMWM0MTZiYjc2OThjMjk3ZjQ4M2MxNDY0MzQyMDEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjYyZjEwN2I3MGVkNzdkYTlmNzA2YmM2MGExNzM2ODcxMzliN2VkN2RjZTYwNzBkYTBiMDdmOWYyNTEwNGRmZjkiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjBhZTJlZjFmNGZmMGJiNzIyYzU1OThkMWY3ZTZkMTIyNmEwY2Y0OTU1MTZhNmMxYTRkOTFmOWFlM2FkZmJkNTYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjQyMGFkMWYyM2ViMWQzNGU0NGQ2NzQ0NTdhZWZjZjgzMzA0ZWQwODBhNTYwYWQwYTVhY2RkNDM2MzBmNTc3MzIifQ"
-        },
-        {
-          "resource": "repo://forms/HO/MS/HO-04-81/2018-09.md#L235-L251",
-          "version": "repo-lines-v1:sha256:e5aa9dd4d4c2d50496551cc3323008c60f114b1c3074f2963a8b94f4b65770d4:eyJzZWxlY3RlZExpbmVDb3VudCI6MTcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImI1NDVkNTk0YjRlNmRkODdiNjc0YmMxNjZiNjAzODZiOTQxM2Y1NTEzNTUwYzIzNTU0MTM3MDM5ZTVlZjhlOGQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjBhNDk5NTc1M2QwYjhiYTA4ZTljOGQyNzI5OWFjYjZlMDA2NWM3OGQ1YTlhMGJkM2NhMTg5Mjg5YmE0MjI1ZjQiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjIyYTRkNzU3OTY1YzA0OTkyZGIzN2E5YzVjMzEyMTRjZjk2MWFiOTMyMTQ5OTg5ODMyOTc2ZmFjZDBlMDllYjEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImJjZjg3ZjczZmI5OGFjMzQyNDhjMGIzYjM4ZWEyOGExY2IyNzA5MTFkNmJhOTc2ZjhmMGNiZDJjYjk3OTgxMmMifQ"
-        }
-      ]
-    },
-    {
-      "id": "claim_ade86b7c8a5f4be3a18596fc2a957eb4",
-      "statement": "For Colorado roof-related claim communications, Colorado DOI-2022-08 requires a clear distinction between the coverage determination and the amount offered or paid, and requires disclosure of the settlement method, depreciation or actual-cash-value treatment, distinction between roof surfacing and other property, deductible effect, and material exclusions; its example permits an actual-cash-value roof schedule only when roof age is at least 15 years.",
-      "evidence": [
-        {
-          "resource": "repo://bulletins/CO/doi-2022-08-roof-settlement.md#L110-L178",
-          "version": "repo-lines-v1:sha256:d961cd910ac547c6364f9e084ee1909f51a2f24534c333dafcbe204bab762ef3:eyJzZWxlY3RlZExpbmVDb3VudCI6NjksImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjRlZWU0YmJmNDI2NjY2YmJiYTIyZDczOWE2YjUzZjAxMjNmZGZiZWM4N2UyNTEyNTYwNDZkZGJhMjFkMjk1Y2IiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjRmZWVhNTA3MjgwZGNjYzdkMzJlM2M4MTQyYzUxODY3NjYzYjVhMjFlYzYwYTg0ZGExNTRlOGIwNGQ2ZDA5MzkiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjJlZDdhYTE2Y2U0ZDhkNzFhZjc5NzY0M2EyMDdkZjEwZGRiNjc2ZTRkMGUxYTQ3MjQ2N2E3YTkzYjkyODhiNjQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImY4ZjhjNmIzNmZiZWNiNjM5ODEzNjdhMDYxNWE5YTZjYjBmOTc0YzJhOWQwYzU5YjMwMmViNDFjYjhiNjVmN2YifQ"
-        },
-        {
-          "resource": "repo://bulletins/CO/doi-2022-08-roof-settlement.md#L16-L49",
-          "version": "repo-lines-v1:sha256:2f747e8ff2b720be230e7587b4b9bdb69dd2ee5709144785ce25fc7739c75cd7:eyJzZWxlY3RlZExpbmVDb3VudCI6MzQsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjE0OTA1M2EwMzlhODg0YjI3MmM4Y2Q4ZDRjMjI0YTFiZmYzODQyYjBmNWRkNzI4YTZkOTdkZDg2ZjRmODU2ZjYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImYxOTE2NDQ4ZDQ2MzEyZjk4ZTU4NzIxMGJmZDgzOGZkMmE1ZDUwYTVjMzQ5ZjNmMDhlMjU3MmU4NzQ2OTUxZjUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjJmNGQ1NzI4Mjg2MTBmZTQyYjZkOTU0YzhiODc1NDI3NTk1OTY4MTQwNTQ5MTEzMjhmOTQyNWQzMzU1ZWRiZDUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImU2YzBiZjQ4MDA5ZDExMDU4ZDBhYzE1YWI1N2Q4OWZiM2E0NGNmNGJkZDQ0OTljMWE5MzFlZTM5ZDllNzJkNzYifQ"
-        }
-      ]
-    },
-    {
-      "id": "claim_4c6a3f7a92d84613a9b7cc735bc314be",
-      "statement": "The HO-3 (2024-03) and DP-3 (2026-01) examples exclude earthquake and related earth movement from the base property coverage, so an adjuster must verify a separately issued earthquake policy or endorsement and its covered property, limits, deductible, settlement, and loss-of-use terms before treating earthquake damage as covered.",
-      "evidence": [
-        {
-          "resource": "repo://forms/DP/MS/DP-3/2026-01.md#L1270-L1276",
-          "version": "repo-lines-v1:sha256:c986a01e3abf965c914e58194c7a49de4ae2f9b56066682223882591e87e4551:eyJzZWxlY3RlZExpbmVDb3VudCI6NywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYWMyMjgzNjYxNjA2MjgyMjdhOGY4NjE3YjdhODQ1YjhiNDM2NGQ3NWI2ODE0YjhmYzVlZDZlZTNjMjJkYzEzYSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiODc2ZWI2ZDliMzRhZWRjOWI2MDUyZGY3MWUxMmE1YzI3ZTZiODM3MTYwY2NlNTdmMzk0NmM3NzE2YTY3YjgxOSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZjkzZWI2NjZmZWJkYjA4OWFkNzBjZDFhNmI2MzY5MGM1NzY5OWY3ODZhNDk1ZTExMGVkMGI3OGE1YmM0ZTNiOCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMDNkYzYzMmU1NTE2ZmUzNmFiOWY2N2RmZmFiNWVkYjU1ZGYyZTg0NzNmZTBhZjZjZjQzYmM4MzczOTc1Zjc1YiJ9"
-        },
-        {
-          "resource": "repo://forms/DP/MS/DP-3/2026-01.md#L1447-L1457",
-          "version": "repo-lines-v1:sha256:33aed012ca6e315281e28370a6fb746cf950a99697e20214e122acf8381dfc42:eyJzZWxlY3RlZExpbmVDb3VudCI6MTEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImZhYTQ0Yjc0ZGI0ZWUxZGUwZTgzMzM1Nzc1NmNhNzYyYWMwYzhkMzcyYzA4NTg4NzU3MzNkNzcxYTQyODkxZDMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImVkYzVkNDdiZTQzNjkwMDI0NGIxYjAwZjNiYjRlOWFmYjAwNzFiMjIxZmQyOWZhY2YzOGRmMDQwODc4MjJmNTEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImE3ZjdkYWE4N2I1Y2YxODhlN2IxNWMxYTg0N2I2NWY2ZWUyYmEwNTkyN2NmNzhhNDAzZmU2MTdlYTc2YjMxMWMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjY1Y2E1YmQ3OWRhMDM2ZTUyNjQyMWUyZWQ2YTIyZDJhYjIxNTVjNDdmMjM1NTQyMTJhMWQyZjc0YmMzMDdkYTUifQ"
-        },
-        {
-          "resource": "repo://forms/HO/MS/HO-3/2024-03.md#L587-L593",
-          "version": "repo-lines-v1:sha256:c10f7ee413c07e24421aaa288af168a815e4ce5948b7dd1597d42171f3c20876:eyJzZWxlY3RlZExpbmVDb3VudCI6NywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMGUyNWFkOGZmMzQ4NTcyNGU0NTQzY2Q2NTUyNzc4NDA3OTYyNWM2NGMyMDMzYjliMzRjNDZkZWQwNTliN2FhZCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZjc0MWZlYTUyYmJiODdkYTk4Mjk4YjRjNWE1ZWQyMDM4MDlkOWM3ZmQyMDM2ZmI3ZjQ5ZjQwMTIyNjQxZjVkNyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNjMxMGRhMjBhZGJkMTJkN2JmNjNmNDFkMzliZDgwMjUwODc3MjIwYmU5MzFmMDFjMzY2NTRmYjc5OTE1MTc2YSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiODNlYTJkMDg5ZDQ3Y2NlYTU0YzAyNTU0NzFjZWZjMjM2OTYyN2M4NWY0OGQ3ZTk5MjM5ZWVlMTYxZDI1NDcyMiJ9"
-        }
-      ]
-    },
-    {
-      "id": "claim_8475bbc1f5f5428b89532390cb44c283",
-      "statement": "California CDI-2022-03 controls the offer and administration of earthquake coverage for eligible residential property, requiring a clear written or consented electronic offer that distinguishes earthquake coverage from the underlying policy and identifies material terms, limits, and deductible; the bulletin specifies a 15% seismic deductible of applicable covered loss and treats insured-to-value, replacement-cost settlement, and loss-of-use limits as material terms.",
-      "evidence": [
-        {
-          "resource": "repo://bulletins/CA/cdi-2022-03-earthquake-offer.md#L108-L155",
-          "version": "repo-lines-v1:sha256:415d0006ed7c1dc73c7b501c616414c7e27292a0bd4e41c6ac243c9276259923:eyJzZWxlY3RlZExpbmVDb3VudCI6NDgsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjU4NmY0ZjA0Njc5ZmY4ZjM2YmI3M2ZjNmE3MzZmYjUwNTM5ZDQ1NTFjNDgxNmM0MTMxYmQ0YzdhZDFmMzY4NWMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImI3OTAxZmVjMjY1NWVhYzkxMGRjMzIwMWU3YjI1NmJkOGFjNDY2ODkxNDdjNzM5ZjE5MWE2OGUxZDk5Njg4MzUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjJlZDdhYTE2Y2U0ZDhkNzFhZjc5NzY0M2EyMDdkZjEwZGRiNjc2ZTRkMGUxYTQ3MjQ2N2E3YTkzYjkyODhiNjQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjM3NGI2MTU5NWY5Y2Q1ZmUzZjM5ODA3N2M3M2QxMmEwNWZjZTA0ODkyMTZiMWUxOWU4NWE2MDViNDc3YzJiNDgifQ"
-        },
-        {
-          "resource": "repo://bulletins/CA/cdi-2022-03-earthquake-offer.md#L16-L73",
-          "version": "repo-lines-v1:sha256:3cebbba4f21f09d95c36560dace273ba54187bea073a7a2acf992e19a34602a4:eyJzZWxlY3RlZExpbmVDb3VudCI6NTgsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImQ3MjU5YzZiNDNlYWY0NjVjZDNlZThkYTQ1ODJmZWNjOGExMTJhYzkyMDRiZjAyY2ViYmEwMTYxOTM1MzRkYzAiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjliZWIzMWZlYzdlMzY5ZDhkMGI2MzI3MjM2MzMyY2ZhNjY5YjkyOGNhNDQyYjExYTU2YmMyZWU1YTBmYTU3OGQiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImU2ZjRiMjRiZDA4MzBhMzc4NmIzOTM1YzczM2UxOWYwZGQ2M2VmMTA5NjUzMjNjNjgwMmIyMGRlNjJlYjMzMjMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImNmNTA5Y2Q5ZTVhNzBkNmUyZTEzNGIwNTgzZjgxZTdkMDU1ZDNkMmQyOTk4MzFmMTEzZTczN2E5ZGM5NmMxM2IifQ"
-        }
-      ]
-    },
-    {
-      "id": "claim_823ee5b32ed04abebe8ae9654ce04098",
-      "statement": "DP-3 Dwelling Property 3 — Special Form (Edition 2026-01) insures direct physical loss to covered property caused by a covered peril subject to the applicable limit and policy period; its Coverage A provision states an 80% amount of insurance and its Coverage B limit is 15% of Coverage A.",
-      "evidence": [
-        {
-          "resource": "repo://forms/DP/MS/DP-3/2026-01.md#L154-L159",
-          "version": "repo-lines-v1:sha256:2df0e3f054e9f60624daffdf13051da1f7be76c1499b840ed9008fe694cca755:eyJzZWxlY3RlZExpbmVDb3VudCI6NiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiOGM0MGIzZmExNmNkN2YyYTE4OTU3MGM2ODMxNTYxYjNjYjZkYzVlNDFiZTNiZjExOWMwOWNkMTQ0ZDY4NGIwNCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZTFhMGZhN2QwNGFkNjVhMWRkYTUxYzM1OWY2MGUzNGNhYzE3NzMyNDk3Yzk1NDMzMGQyODNhOThhYWZmYWZhYyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMjY2NTZmYTdhYWVhYzQzYThiNGY0ODcyZGQ3YmFjYzU4ZDI5NmE0YzQxZTg1ZWUzMmRmNmU3MmJkYTk2OWJiZiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZjY3NDAyZmJkYmMzODZmNTNhNzkxNmQyMjIzNWJiNDJkMTdkM2EyODQ0NjdiYzQwMzE0MzU2ZDExZGRlOGExYiJ9"
-        },
-        {
-          "resource": "repo://forms/DP/MS/DP-3/2026-01.md#L16-L43",
-          "version": "repo-lines-v1:sha256:d0dd1e89c4bd7a1a3e0d3c1dd285347005d47b5ec772199932886b494af4a310:eyJzZWxlY3RlZExpbmVDb3VudCI6MjgsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjM1OWJhZDQ3NDgyMDMxZmI3NzkwN2NmM2NmNmJjNWQzMjY2NjUyZjMxN2IxNWUwNDc1YzZhMTcxYjA3MTVkOWIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjczNzNjYmU0MjI4MThmZDEwMGI3Y2ViMmFjNmIzNTAwYmIzZTcwOTM5OWE2NDhjNjVhODk4NDZiMzNkN2VjYjMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjYxOGQ4MDBjZTkyNTg1N2RmZmFkY2Q3M2ViNDU0OGI1YTM4OGM0ZjM3MmY4MTA4NWZmYTQ0MTNkZWZjMGVlZjQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImM4NDRkMTI4MzIxZTJjZGJmYWRlYzZlYzgxNjJjMDU2MTJmYjYzOTAzZmVjZmUyMTEzZmNhNGM1ODFhOWI2OGUifQ"
-        },
-        {
-          "resource": "repo://forms/DP/MS/DP-3/2026-01.md#L291-L306",
-          "version": "repo-lines-v1:sha256:3b90c983fdb255348a296f087e7c67c3c379ae9ebbf0e581258b009c91d17d22:eyJzZWxlY3RlZExpbmVDb3VudCI6MTYsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjZhNzMwZDJjNzQyMDgwNzMwOWUyZTk4NzZmODQzNzRkMjI5YmY3MGEwYWE3ZGY4YjRmYjlmNDQzNDk3ZTRlNTEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjllYWZkN2MwODdjY2VmYTRiYTQ4MmZhNmJmNzc2NThmODBmZjA5N2VhZGZlOGRkZTc0M2ZmM2EzYTljNjAxNGUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImRiYzMyMmE0ZjljYzRmMTU5YzA3MDI3YzE1ZWM3YmRmMzdlN2Q2MjEyMGFmODIwZGZiODcyOTZmNjQ1YTZmMDUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjhiNTE4MzdkYTU3MzgyZTI4OTNkNThjNmIxYmM5Yzc5ZDc2YzU4NTc1YmNiZGIzZjM4NzEzMzA4NTgxMTM0ZDUifQ"
-        }
-      ]
-    },
-    {
-      "id": "claim_6bbdd1670fb44eac97b070ebe7451a37",
-      "statement": "Under DP-3 (2026-01), sudden and accidental specified-system water discharge or overflow, fire or lightning, windstorm or hail, and falling objects are listed covered perils, while earth movement, external or below-surface water, repeated seepage, and fungi are excluded; the form can cover resulting direct physical loss while excluding the failed system or excluded condition itself.",
-      "evidence": [
-        {
-          "resource": "repo://forms/DP/MS/DP-3/2026-01.md#L1225-L1304",
-          "version": "repo-lines-v1:sha256:b034a57939608b7cfdaff76e2fa4150edab71a42ddddb05ae38d2e06a3997ab7:eyJzZWxlY3RlZExpbmVDb3VudCI6ODAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImRjYTE2YTI2MGE1YmNiMzU4ODFkM2YxOWZmZjI2ZTU3ODI2MGI0NGRiZDlkY2ZmNDM4YzZmNjY2ZGJjZGM5ODAiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjI5ZDdmM2UwYjZhMGJiZTg4ZDY4ZDM0ZmMxMWFhMzczZjc2MWJhYWE4OTRjZGM4MDIyNGVmOTE2MGZhNTY3YjMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6Ijc1MmY0ZDRlZTljYTBhM2E3NWRmMTJkYjYxMTgwZDNjZTg5OTEwOWVlM2E1ZjQ2ZWI4NWZlYjhmN2NjMmJlZTciLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjEzZTRmMjYxOWQ2NzhkN2EwZWRmYWI3YmVhZjZkODE3N2VkYzM3YTdkYWRhNTIxZmRiODM5Y2I0NjdmZDlmNDMifQ"
-        },
-        {
-          "resource": "repo://forms/DP/MS/DP-3/2026-01.md#L1334-L1386",
-          "version": "repo-lines-v1:sha256:5174c3095cb28ad412fd0ce3d4963abd0841287ae859096887bb25e6a97f7bae:eyJzZWxlY3RlZExpbmVDb3VudCI6NTMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjI2OWM2MTdhOGJmYzI1NDQzNjU1N2IxZDQ0NDBkNjM1MjcxN2M4ZjZhMGZmMjAwZDdkZDUxZTA1ZTI4N2Y2ODIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijc2MDdiNDgyYWU1MjY2ZWE3MGMwNGRmZjExMDY1MGExODI5ODU3NDFkNTEwZTRmNzhiMTI3MmI4YTY4OThmODciLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6Ijg5Y2JlZWNkMjEwYWMwN2NhMDk5N2I0NjY3ZDE1OGNmODE3NzhlYTI0Mjk4OWFjZjExODM5MmJiNGJmZGZlN2QiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImEwYjI3M2RhNmIwYzQ3YjljZTkxZWYwYjM2ZTdkNGZjNzg5ZTA0YWEzMDZjOTQ5M2ViMmQ1M2ZjZTcyMDVhYjAifQ"
-        }
-      ]
-    },
-    {
-      "id": "claim_e649e313a9ac4018855158abc8add534",
-      "statement": "DP-3 (2026-01) defines actual cash value as like-kind repair or replacement cost less depreciation and replacement cost without depreciation, settles roof surfacing on an actual-cash-value basis unless HO 23 74 is attached, applies the deductible shown in policy records without stacking deductibles unless required, and limits adjuster communications by prohibiting alteration of coverage, waiver of conditions, or binding beyond authority.",
-      "evidence": [
-        {
-          "resource": "repo://forms/DP/MS/DP-3/2026-01.md#L161-L166",
-          "version": "repo-lines-v1:sha256:15c08c3efbb661cb02a25b7c06d547b7a5192a72097100a8339a5255c4413e13:eyJzZWxlY3RlZExpbmVDb3VudCI6NiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZjg3ZWE5NWIwMzhhMGRmYjZhZjVkMzI1MzMwY2FkYTQyNjJiODBjYjRkM2U0YzZmOWJhNTY4MDBmNTIxNmRjOCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNGM4YzY5NWU2MjUxYTZmZTQwNmY5N2I4ODExYjM1OWIzYjJlZWI5MWM0OTUxZGYxNjk1YjUzMDBiZmE2NjM5NyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNzc2OTUxMDJlNjA1NDNlNmFjNGY3MTM1YTBlOTg1NjhjOWI2NWNiODJiMjc2ZGJlMzJlMGM5MDA0MjliZGRkMyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiOTQ5MGEwYjg0NmY5YWVjOGFhZTE0NGI1NzU1NmY0ZGEwNmIzZGFjNGMwZTEzN2E4NWMzZjgyZjlhZTJhMDE2ZCJ9"
-        },
-        {
-          "resource": "repo://forms/DP/MS/DP-3/2026-01.md#L1796-L1815",
-          "version": "repo-lines-v1:sha256:1531f2e842b6639403562daabe963be921efe63f25c76ce0da61667f64e90ccf:eyJzZWxlY3RlZExpbmVDb3VudCI6MjAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijc1Y2Y0OTIwMzY1Y2M3NjZlZWJjNmVmYWFmZTYyNTI4YmMxNzRiMzFkOTE1ZWYyNzAwZjk3MzZiZmU4Yzg4ODIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImRiNmI5NjM2NTExZGQxODlkNjg4ZmE5NzJlYzgwMDcwOGQ5NDJjOTI0MGYzNzQzZmMzOGQ4ODgxNDJmMTcxZWIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjMyNDQxNWVmNjc0NTNlOGY5MGEzODAzZmY2ZjA1Y2E0ZjkxMmRiYmRmZGM1MmFhYTFkMmE5MDdjMGIxMjQzYjgiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjhiZjZhZDgxMTBjNzcyZmRkZWIwNzIzNzk0NDA5YzhkZmU4MjViNGY4OTVmODA4Y2E0NmEyZWI2NDM5NjQ1N2UifQ"
-        },
-        {
-          "resource": "repo://forms/DP/MS/DP-3/2026-01.md#L1817-L1823",
-          "version": "repo-lines-v1:sha256:31c693ac79513eba91fcf568f54187460ab89dd2ce9a574a7116810b326f0e11:eyJzZWxlY3RlZExpbmVDb3VudCI6NywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZmRhYzhjNWEyYjM2NDJlNGQ3YjYwYjY0MmI3MTg2ODYzODA3NjFhMmEwYmM1ZWI0NDU3MGEyMDI4YjRhYjc5YiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNmU3YjlkZWNiMjYxNDExYTU4ZGIyODllZjU5ZDU0MTUyOThkYzM3MTZkOTg4Njk1ODg5NzNiNzJjYzEwMDVhNiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiOTUwNTg5ZWM1MTFmZWY3NzdhNGE1NDRhMDhiMzg2ZmJkZTc4MjA5Njk3M2U2NmY2ZjFiMmFjNDEzMjFhZGMxNCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMzg3MWRlYzllNGZlODAxNjcyNjc5M2RlYTE1ZjAyNTcwNWMyMTM3ZmI5NmY3ZDhlMTcxNTA5MDFhMjQzYzMwZSJ9"
-        },
-        {
-          "resource": "repo://forms/DP/MS/DP-3/2026-01.md#L62-L76",
-          "version": "repo-lines-v1:sha256:3429506530d2b3e869ec84ca9589661c71351ec9d6e950f17376e4081b4a0dc2:eyJzZWxlY3RlZExpbmVDb3VudCI6MTUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImIyZjBhMWU3OTUwZWQwMWNhMzA3YTExOTRiN2E1N2RjZDZhNzYzNzI5ZTY5NzBhNWRlMDUxNzEzMWZmZGFiNjciLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImM4OWU1OWVmMmU1Yjk0NjU3ZTkyMTg0NTk4ZGE2MTA5MjYzM2U0ZjAwZDk0YmUxY2MzMmFkN2YwZTU4YjUyNTMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjA2MTM3MmVjYjY5MzU5Y2MwMTlkNWRmNWJhNDczYTQzN2M3MWNkOTQxNzU1MWJiODEyZDg4MzgzYjBkNGY4OGQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjA1ZTAxOWI2NmJhYTliYTBmMTgwYzFhMWQ5M2I3OTQ5NzM0ZDhlZjgxYTNmYWI2OWMxYjFkNzY3OGFlYzg1MjEifQ"
+          "resource": "repo://manuals/claims/manual.md#L6286-L6628",
+          "version": "repo-lines-v1:sha256:a1fac5ef5e29488b5cde0550aec70f4c4801c8ed51f9948425e156fc336f3625:eyJzZWxlY3RlZExpbmVDb3VudCI6MzQzLCJmaXJzdFNlbGVjdGVkTGluZUhhc2giOiIwMWJhNDcxOWM4MGI2ZmU5MTFiMDkxYTdjMDUxMjRiNjRlZWVjZTk2NGUwOWMwNThlZjhmOTgwNWRhY2E1NDZiIiwibGFzdFNlbGVjdGVkTGluZUhhc2giOiIwMWJhNDcxOWM4MGI2ZmU5MTFiMDkxYTdjMDUxMjRiNjRlZWVjZTk2NGUwOWMwNThlZjhmOTgwNWRhY2E1NDZiIiwicHJlY2VkaW5nQ29udGV4dExpbmVDb3VudCI6MywicHJlY2VkaW5nQ29udGV4dEhhc2giOiIzOTI4ZTA1YTlhYjYxZTBjOWM2MDI2MDUyOTQ2ODhmZGRiYjA3YmMzMTBhMTIzMTM0ZDY5NmU1MGFmNzdlOWE1IiwiZm9sbG93aW5nQ29udGV4dExpbmVDb3VudCI6MywiZm9sbG93aW5nQ29udGV4dEhhc2giOiJmZDg4YjUzYjc1MThlMWVlOWU2MWQyYmUwOWFhM2VjMjIwMDFkNzg0OTBlZjAwNDlkMmFhYjMzMTIyMDIzYjkwIn0"
         }
       ]
     }
   ],
   "verification": {
-    "by": "openwiki/0.5.2",
-    "at": "2026-09-19T07:29:25.602Z"
+    "by": "openwiki/0.10.0",
+    "at": "2026-12-18T16:58:07.486Z"
   }
 }

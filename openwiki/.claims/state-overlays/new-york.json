@@ -1,226 +1,248 @@
 {
   "schemaVersion": 1,
-  "pageVersion": "sha256:4634b1a0e38c77a27d4cf331e6db9bf9183ed64de47b05b58783479f804572fa",
+  "pageVersion": "sha256:815623195f68dda05cbba70d0c609ee8e6445591cf19dcf99202317a79a9e58f",
   "claims": [
     {
-      "id": "claim_abbbcea2c04f43058fbbf252a5b19150",
-      "statement": "HO 01 31 applies when New York law governs, becomes part of the policy, controls over conflicting policy language, preserves nonconflicting terms, and does not create coverage unless it expressly provides it; the underwriting manual is internal carrier direction that cannot alter coverage.",
+      "id": "claim_8d979ec8e1354781b31ed022c527d05d",
+      "statement": "DFS-2010-09 is the legacy New York nonrenewal bulletin: the source marks it superseded by DFS-2016-02 for policies effective on or after 2016-02-22 while retaining it for policies written under the earlier regime; DFS-2016-02 applies prospectively to notices issued on or after its effective date.",
       "evidence": [
         {
-          "resource": "repo://forms/HO/NY/HO-01-31/2016-04.md#L13-L29",
-          "version": "repo-lines-v1:sha256:eb6d2f8105b9f89c716730bcd9db704ca7abef3a08b698bcf17c85c69db5fab3:eyJzZWxlY3RlZExpbmVDb3VudCI6MTcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImU0Y2E3NjA1NzBhNDViMDllYzU0MGMzZWE2NzhhNWI2ODM2M2NiNzM1YTA4Y2Y4MmRiZGQxZGJjNjVjMjliODEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijg0MDZlNjc5YzZmNzYyZjJhMGM4YjQ3OTcyZGViNmRkZWNiN2Y5YjUyYjZiMzg3NjI5N2M5MTgwMjI1OTM4MjgiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjZhM2NmNTE5MjM1NGY3MTYxNWFjNTEwMzRiM2U5N2MyMGVkYTk5NjQzZmNhZjViYmU2ZDQxYWQ1OWJkMTIxNjciLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjdkOTMyYTJkYWNkNDJlOGU3OWYwNGI1ZDczY2U4YTRjY2QxNGMxMmEyMjU0NmI3OTc1YWM1N2Y3ZWY4NjQ5YWYifQ"
+          "resource": "repo://bulletins/NY/dfs-2010-09-nonrenewal.md#L1-L10",
+          "version": "repo-lines-v1:sha256:cd7228bd95aa2a58c2bec5302a315df3c6a2b0925e62d4656254716d058d0c50:eyJzZWxlY3RlZExpbmVDb3VudCI6MTAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImY1MmQ3MTExMDNkNTBhNDM3ODMwYzZmYmNkMDRmYjRiYWI0OWEwZjgyZjZkMjZkMWM3OTFjNmU4NDg4ZGQwOTAiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjowLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6Ijc4MjY5YWE0MmM5ZDRlZmI2M2FjYmQ3MjBmOTUwNDk5YzNjMjA5MWM4Yzc5NzQzMzgyNWFkODk0M2U3YmFjMTcifQ"
         },
         {
-          "resource": "repo://manuals/underwriting/manual.md#L21-L43",
-          "version": "repo-lines-v1:sha256:9018a70de2c0ab9c44552cbb7019b684a9c5c4824599f98e825faff3b5d59997:eyJzZWxlY3RlZExpbmVDb3VudCI6MjMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjViZmQyMWZkYTcwYmI1YzQ4YjE4OGI1ZWVjZDJlYzdhYjFmMjRlNjhmOThlNzM2MTE5ODk4YThhMmZjYjAzOTUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImFmNDlmZDY3Mzg4YzFjM2NmZmVkMDFjZDU4Zjc4Yzc3NDA4ZTIyMGQ1ZmMxZjgyMjQ2NWQ3ODc0MTVhNTEzNmMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjY4YjFhZWQ4YjE2MGFkYzlmNGZjZjhjYjc1NzcxOTI5ODBhYmUwMTQ2MzMxMWMxMDg2YzI2Nzk3YThiYmU5ZTkiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjI1Njk3Y2ZiYWI1NDU4OGQwMjliYWM3Mjg4ZDMxYTU2MjJhZjM5YjJmMWY3YjE0ODExMGUyNjU4MjY1YTRmZTYifQ"
+          "resource": "repo://bulletins/NY/dfs-2016-02-nonrenewal.md#L25-L28",
+          "version": "repo-lines-v1:sha256:9ba043741bc39a74c316c8c0b772c96b49179243fa5a044ec431d68f56806c85:eyJzZWxlY3RlZExpbmVDb3VudCI6NCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiM2Q0MjNkYWQ1OTE5ODYwNDY0NzMwZWE4NWYyYzA0NWQzYmFiZTg2ZGZkZWIxMDM3MjJmODczNTMwNWI5Njg0NSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMDFiYTQ3MTljODBiNmZlOTExYjA5MWE3YzA1MTI0YjY0ZWVlY2U5NjRlMDljMDU4ZWY4Zjk4MDVkYWNhNTQ2YiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYmM5NWUzOTgzYjI5N2YwMzFkOGNkNDM5YzAwMGI3ZDU2OThlMzczNjc0NTA3N2Q1OTVhMWRhMzU5ZDZkNDkwNiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZjQzZDJhZDVlY2MxZGExZTY2MjNiZjI5ZGE3NGZlOWYxMjVhNDQ3MDc4MTAzOWYyYzIwNTUxNGRhMWJiMTM3NCJ9"
+        },
+        {
+          "resource": "repo://bulletins/NY/dfs-2016-02-nonrenewal.md#L295-L297",
+          "version": "repo-lines-v1:sha256:e169903cc580dc1261cc091f515ae3867bb94da7e45c6afbcf1f124997249c47:eyJzZWxlY3RlZExpbmVDb3VudCI6MywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiOWYxMGMxOTc3ODNhZTY5NWRhNjUxYmJiMTI0ZjIzMmMzZTNjNWUzOTRmM2MwMDkyM2FlMWJlNzZmYWQ2MzExYyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMWMzMjY5NTZjYWY4Y2RhM2I2NWJkMjI4NWJhNzE1NGE4MWIxYjljNmRkMDQzNWIzMTBhMzc0MzRjNGJiNDQwOCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZGRkNDI2NGYwYjc2ZDEyYzBjYWIyNDdiNzk0NDZhMjYzYmJhNjU3NzBjYjlmMzY0MTA4NGNlMjNlYjg3ZmUwYiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjAsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSJ9"
         }
       ]
     },
     {
-      "id": "claim_80f11f96249b41609c18a9129eda1c20",
-      "statement": "DFS-2010-09 is effective 2010-09-01 and is superseded by DFS-2016-02 for policies effective on or after 2016-02-22, while remaining in force for policies written under the earlier position; DFS-2016-02 is effective 2016-02-22 and applies prospectively.",
+      "id": "claim_b76421526d7c409c9aeea59752572299",
+      "statement": "The supplied current New York notice regime requires at least 60 days before nonrenewal, 20 days before cancellation for reasons other than nonpayment, and 15 days before cancellation for nonpayment; the notice must identify the affected policy and applicable effective date or unpaid premium obligation.",
       "evidence": [
         {
-          "resource": "repo://bulletins/NY/dfs-2010-09-nonrenewal.md#L1-L9",
-          "version": "repo-lines-v1:sha256:4e71b50f4652a0cd3d1c220e53f6ae4f72840ba2ae0d78071e320ee864384ea9:eyJzZWxlY3RlZExpbmVDb3VudCI6OSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZjUyZDcxMTEwM2Q1MGE0Mzc4MzBjNmZiY2QwNGZiNGJhYjQ5YTBmODJmNmQyNmQxYzc5MWM2ZTg0ODhkZDA5MCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZTIyZjM1NzRhNmNmYmNlYzM4M2UwOTkxOWZmOTJjOTcwYmZmYmQ1NmYwOTZkNTUxZjEwNjFkZTE0ZjA4ZDI1NCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjAsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNmEzY2Y1MTkyMzU0ZjcxNjE1YWM1MTAzNGIzZTk3YzIwZWRhOTk2NDNmY2FmNWJiZTZkNDFhZDU5YmQxMjE2NyJ9"
-        },
-        {
-          "resource": "repo://bulletins/NY/dfs-2016-02-nonrenewal.md#L1-L7",
-          "version": "repo-lines-v1:sha256:f7d5cec0f85a6d63cefeb4a7dd1c83d054e530dc2d9e71081f686510b2693093:eyJzZWxlY3RlZExpbmVDb3VudCI6NywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZjUyZDcxMTEwM2Q1MGE0Mzc4MzBjNmZiY2QwNGZiNGJhYjQ5YTBmODJmNmQyNmQxYzc5MWM2ZTg0ODhkZDA5MCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZjUyZDcxMTEwM2Q1MGE0Mzc4MzBjNmZiY2QwNGZiNGJhYjQ5YTBmODJmNmQyNmQxYzc5MWM2ZTg0ODhkZDA5MCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjAsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZjExMGYyZDY2YTk1YTNiMTRiYWRlMDZjMTk5MzZkOTFkNjY5OTQ3ZTMwZTQ0YjliNmQ2N2JhMGJjMWMyYzJiOSJ9"
-        },
-        {
-          "resource": "repo://bulletins/NY/dfs-2016-02-nonrenewal.md#L51-L67",
-          "version": "repo-lines-v1:sha256:0e5a84b9e60cc4d547b3adc31bb8f9f2d46b7d81c9090efa2604831988e7ef4f:eyJzZWxlY3RlZExpbmVDb3VudCI6MTcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjUyN2Y3MjFiNGYyODA1ODhhYTJhYjAyYWVhZDBmNTljMzkwMzVmMmQwMTg2Mjk0MzUzODBmMTg1YjYwYTlhZDYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImJiZDFiMGIwNGY1ZjRlM2MxYmI5M2ExMmQyNDE0ZjQ0ODRkYTA1YTUwZjg0OTc4OWZkOGJlMjBkOWMxNDJmYTgiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjllM2YwNGY0NjA1YjQ3YmFlNTZkMTU3NGQ0MmRkMTQ3MzA3NTE0YTFhNDdmMjZiMmQxNDdkMmRmNzM4MjljNGEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjdmMzk4YTg0ZGRlZmQ2ZjAzMmU4MzJiOTk5M2EyN2FiODBjMjAyYjk1NDI1YWI5ZDA4MzU2OGI5MzRhYjNlZDUifQ"
+          "resource": "repo://bulletins/NY/dfs-2016-02-nonrenewal.md#L145-L155",
+          "version": "repo-lines-v1:sha256:d136cb84afc3deccacaf2ff206fc861e384a5918fa5412014961551231cc3077:eyJzZWxlY3RlZExpbmVDb3VudCI6MTEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImU5ZjE1OGI2Y2MxNmYzOTVmNGZjN2Q3ODhmNjJmMTM1ODBkNWMwNjhmMDA5Y2ZjYjVmMTRkYTk4MTllMjhkMDYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImQ1OTcxOTlkMDJmY2EzZjE3ZjA0NDYzOTViNzAwYjgxZTYzODhhNzZlMTA2N2I5MDMyNGFkMjA0MGZjMTk0MWQiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImQ3YTk2MTA3ODVjZjdhNDc2MzIwODRmZDUyYWRlOTk5MDk4Y2RhNjU1ODI2ZTY1M2YzYjVhMjVlZmExOGIwYjIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImFkYzNmMmE4MWNmNzc3MjliNTEyYzY1NmViYjRmNjZjNTBiYzI3MjVhNWRlYTJkYWQwYWY3MzI0YzY0ZTBlOGYifQ"
         }
       ]
     },
     {
-      "id": "claim_acf5f073213e483f861d8ab17c30333f",
-      "statement": "Under the historical DFS-2010-09 position, nonrenewal notice was due at least 45 days before the policy end date and cancellation for a reason other than nonpayment was due at least 20 days before the cancellation effective date; the bulletin also required specific written reasons, delivery evidence, supporting records, and filing and approval of notice forms before use.",
+      "id": "claim_3fabf73cfa284ad58d9b3b5611b35efe",
+      "statement": "New York cancellation and nonrenewal notices must be written, use the correct action classification, state a sufficiently specific reason and required policy information, and retain delivery/content evidence; claims-based actions require verified, specific claims circumstances rather than generic loss-history language.",
       "evidence": [
         {
-          "resource": "repo://bulletins/NY/dfs-2010-09-nonrenewal.md#L161-L201",
-          "version": "repo-lines-v1:sha256:da51a69017a129eac9c12d956b767a946ccec519ebde589af29bdc747f39d701:eyJzZWxlY3RlZExpbmVDb3VudCI6NDEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImU5ZjE1OGI2Y2MxNmYzOTVmNGZjN2Q3ODhmNjJmMTM1ODBkNWMwNjhmMDA5Y2ZjYjVmMTRkYTk4MTllMjhkMDYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjJiNjhjNjk5MTA5YTBmNzUyNDMyNGU4YTZjN2M5YmJiNmE5OTA1NTk0MDAxYmMxNTM4OWEwNjNmZTM4YjUxZWIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImQxNjkxMTlkMmZlY2MzZTVhMDBiYmU5MmRhNTRjOWQ0Y2YxY2Q4MjEwZWNiMWQxZmIxNTYyMTZiMGFmNzBmYWQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjZjYmFkZDc0YjFjZWRiYzBlMmM0NDVlZTJmODExOTBhODk1YzdjYzI2ODY3MzEyZDYwZGExOWEwOWE1MzQxMTMifQ"
+          "resource": "repo://bulletins/NY/dfs-2016-02-nonrenewal.md#L145-L185",
+          "version": "repo-lines-v1:sha256:97378b3cd8a6e7dbd4d9c8e724cc16b70bbf5e469ba7ebfbf3fc25c2ad9ae1df:eyJzZWxlY3RlZExpbmVDb3VudCI6NDEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImU5ZjE1OGI2Y2MxNmYzOTVmNGZjN2Q3ODhmNjJmMTM1ODBkNWMwNjhmMDA5Y2ZjYjVmMTRkYTk4MTllMjhkMDYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjlhZmY2Njk2OGFlMDM0ZjQ2MzFlZTM3ZmFiMWU4NWJhM2Y5NWU1ZjVhNjY0NzdlNTY0NTNhNWMxMTg1NmQ4NTgiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImQ3YTk2MTA3ODVjZjdhNDc2MzIwODRmZDUyYWRlOTk5MDk4Y2RhNjU1ODI2ZTY1M2YzYjVhMjVlZmExOGIwYjIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjZmNGFhOGNmY2EyOWQ5MDhhMjE2MTI2NjQ5MTY2MDc0MDczMDdmMmMwNmY3ODUyYjc3ODg2MjAzZmM5ODI2OGMifQ"
         },
         {
-          "resource": "repo://bulletins/NY/dfs-2010-09-nonrenewal.md#L293-L325",
-          "version": "repo-lines-v1:sha256:3251961a73b7f3d1b32c6e7959ea4edba5cfdb9bfd2d8ed3fca4b88ecfc14585:eyJzZWxlY3RlZExpbmVDb3VudCI6MzMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjExNDEyM2QxZDI5NzJhNmUzODM3OWM5NGNmMDI4NDIwODQ4YThjY2M0MWEwNmYwYzFmMTdlMDMwNDA5NTMwODkiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjFhYzcyYjgzNTM1NzBlNDlhY2I5NTVlY2EzNWIwNzAwYzhhMjA5ZWVkYzEwNzhkMTI5OGZlZDE2MTQ5MjI5NWEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjUwZWE4NDNkNzVkZjIwMjRiZjIzNzk2YWRkYTk0NmZkMjFkNDM3NGY0MTk0MWU1Y2VkNmQ5MDkxZWZlNDJiM2IiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjowLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUifQ"
+          "resource": "repo://bulletins/NY/dfs-2016-02-nonrenewal.md#L187-L210",
+          "version": "repo-lines-v1:sha256:50eac831d42149310d0f109b2dda29a1393684b70ad2e5cb5c08e49ef16430e0:eyJzZWxlY3RlZExpbmVDb3VudCI6MjQsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImY3YWVhMzNjYzY4OTc1YTNjMGVjMjZhMThkNGJhY2IyYmQ2ZWY2MDMxOGI2N2Y0ODM2OTdmMGNhYWFlZGI2NGUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjdiNjYxMWRjMjAzMjU4YWMxM2UxNGEzZTg5ODk4MWY3NDdjMmE4ODA2NGE3Njg1ZDlkMzQ0ODkwYzgyZDMyOTYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImEyNzliNjdhNWY1ZWE2NjdkNTc4MmQ5MjhhN2QwMThjZTI0NzJmZTBiZmFmNWVkZjEzMTE4Zjk1NWE3YzFhODgifQ"
         },
         {
-          "resource": "repo://bulletins/NY/dfs-2010-09-nonrenewal.md#L61-L79",
-          "version": "repo-lines-v1:sha256:16a6f6a19059fda7e6fdf979ed7951c9ffcbd5481609d917108a96da1f7b25e2:eyJzZWxlY3RlZExpbmVDb3VudCI6MTksImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjEyZjVmZjU3YzNiNzI5ODc0ODhjODY3MjQ1MDI5ZmIxNjZjMGUyOTcwNTg3ODNjMDVmNjBkOGU1YjZjMTgxZmYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImE3ZDRmYTliY2U3NDgyYmE1ODRhYzU3MjNkNDNiNzBjODRjMDBiMmZhOWQxZGE5ZmM3ZjQ2NGMxMTk0MmIwNmMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjJlZDdhYTE2Y2U0ZDhkNzFhZjc5NzY0M2EyMDdkZjEwZGRiNjc2ZTRkMGUxYTQ3MjQ2N2E3YTkzYjkyODhiNjQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjhmOWJkMWZmOWRmNmRjM2U2NmI0NTJjNTRhNDVlYTVjMmVkMzA2MzE0MjgyNGYyMzVlMWI0Yzk5ZmM2YWQ5NzUifQ"
+          "resource": "repo://bulletins/NY/dfs-2016-02-nonrenewal.md#L7-L16",
+          "version": "repo-lines-v1:sha256:2dff87335af4dbeb62fcaddbc0c31583080b45843b4969c64a3077feabe71b3d:eyJzZWxlY3RlZExpbmVDb3VudCI6MTAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImY1MmQ3MTExMDNkNTBhNDM3ODMwYzZmYmNkMDRmYjRiYWI0OWEwZjgyZjZkMjZkMWM3OTFjNmU4NDg4ZGQwOTAiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjBiYzBhOTZmZThkNzA0NzRkNmQxODhmMmYyMGNjMjZhYTRjMzkyNTBhMzVmMWQ5MDFiNjQzOWRhN2I4Y2I2MTYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImViOTg0MjUzNGZkZGRmZmRkZjU3MDI5YWE4OTFhMmVjZWY0YTQ1YmRkOWNkNjVlNDQwMDBlYTQxMmQ1NGU2N2MifQ"
         }
       ]
     },
     {
-      "id": "claim_8b94a96a422c4366b1143f9b1d193bfa",
-      "statement": "DFS-2016-02 requires at least 60 days' notice before nonrenewal, 20 days before cancellation for a reason other than nonpayment, and 15 days before cancellation for nonpayment, with written, policy-specific, accurate, sufficiently specific notices and retained delivery evidence.",
+      "id": "claim_ba82530d0b664446a834d1d038f2d5e3",
+      "statement": "DFS-2018-11 applies to admitted insurers authorized to write New York homeowners insurance that write, renew, service, administer, or otherwise maintain in-scope business, and delegation to affiliates, managing agents, administrators, or vendors does not remove the insurer's responsibility; reporting is generally legal-entity based.",
       "evidence": [
         {
-          "resource": "repo://bulletins/NY/dfs-2016-02-nonrenewal.md#L145-L179",
-          "version": "repo-lines-v1:sha256:bed891239e64574209dcc5d7df9b5b847cafa2451ac9a0ff90442d0c2685bd4c:eyJzZWxlY3RlZExpbmVDb3VudCI6MzUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImU5ZjE1OGI2Y2MxNmYzOTVmNGZjN2Q3ODhmNjJmMTM1ODBkNWMwNjhmMDA5Y2ZjYjVmMTRkYTk4MTllMjhkMDYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImY5MTI1MWEwZjEzNjJkNDFlYTg2YjRmMmQ2ZjYxYjY5Zjc2MzA0MWU5NDVkZTc4YTZhYTUxZjdmYzlkOWRlNWEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImQ3YTk2MTA3ODVjZjdhNDc2MzIwODRmZDUyYWRlOTk5MDk4Y2RhNjU1ODI2ZTY1M2YzYjVhMjVlZmExOGIwYjIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjAwNjI3YzQxODhhNzc5NzdhZTc0ZDUwMGQwZTk5MzA0NzA0MDY2ZGUzMDQzYzEyODM4OGQwYTg3MzMyMTFkYjkifQ"
-        },
-        {
-          "resource": "repo://bulletins/NY/dfs-2016-02-nonrenewal.md#L181-L219",
-          "version": "repo-lines-v1:sha256:1010c89edf44e54644f9b89719cbf0444454262652f88b334ccecbb9f7d99bb8:eyJzZWxlY3RlZExpbmVDb3VudCI6MzksImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImViYWY2OTIwZjQ3ZmIyMTZhZGY4ZWYzNzVmOTMyYzVlODAzMTg1MDRjNmM0NDc0NjhiN2QxMTZjYjJiMzk2MDgiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjczMDkwY2UwY2NjZTc0Yjc3MWJiNjBlYzMyMzQ0MmZlOGI2MzM3MzhjMTI4NmY3MjA4OWNmZTJmZDlkMzExY2QiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImJjODA5YTk4Mjg3MDJkZGZiYTA3ZTgxNTNkODZmNzA1ZjM5ZjRiMTM5NmE3ODQyMGIyMGFjZjA4MWFjMTE0YjQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjJmMDFmNzhlYWU3NTBkYWVmNjUyNmY0MWRhYWVkYzA1YTA0NzFiYTU4Y2YxOTkyNWEyMDdiMDEzNTZkNDgxZjQifQ"
+          "resource": "repo://bulletins/NY/dfs-2018-11-data-call.md#L7-L22",
+          "version": "repo-lines-v1:sha256:fa12b7e2a1b2209ae916f7e4a84a10f915644a09bbf3ef70ac6451dc7ba857a5:eyJzZWxlY3RlZExpbmVDb3VudCI6MTYsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImY1MmQ3MTExMDNkNTBhNDM3ODMwYzZmYmNkMDRmYjRiYWI0OWEwZjgyZjZkMjZkMWM3OTFjNmU4NDg4ZGQwOTAiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjNmZjI0NGE0YjI4MTcyY2M4NzczM2I4MDMwNWFmMWU1OWRiNGRjNzVmZmI4MTI3ZTBhMGU4Nzk5NDk3NzFlOWIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImQ3MzRkZDRmOGE5NWE2M2M5OTM2ZWMyZTk0NTJhNGUxNDc5ZTQ3NjRhMGE0OTk5ZDJkYzNiYTdkMDYxZWNhYzUifQ"
         }
       ]
     },
     {
-      "id": "claim_e749960ccde743ae92d1756305f3dc24",
-      "statement": "For cancellation or nonrenewal based on claims information, DFS-2016-02 requires written standards and relevant, accurate, verified claims information, distinguishes claims from inquiries, requires a specific claim-related notice reason, and requires investigation and correction when the insured disputes inaccurate information.",
+      "id": "claim_56f76607a1914528bbf81ffb24033304",
+      "statement": "The New York homeowners data call requires source-system reconciliation and consistent Department classifications, and can require reporting of policy status and termination, underwriting, property and mitigation characteristics, deductibles, forms and endorsements, proof-of-loss and special-assessment provisions, exclusions, geography, premium, exposure, claims, losses, reserves, expenses, recoveries, and catastrophe information.",
       "evidence": [
         {
-          "resource": "repo://bulletins/NY/dfs-2016-02-nonrenewal.md#L223-L251",
-          "version": "repo-lines-v1:sha256:cb2846480f59a36ff4def5c72b801559f4fd8a9d14bfd6373bf9be95ca577fe3:eyJzZWxlY3RlZExpbmVDb3VudCI6MjksImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjBhYzQ5NjVhNzU5ZWQ5MzIzNWY3M2UxYWJmZWFjNzcyZTkyOGZiNTRkNDFjNmEyNThmZGZlMGQ4OGUzNjcxYTkiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjgzM2UxYjI1ZDhjYWZhNzIyZWY4ZDQyYThmYWFiNDlkNmIxZTkwYzBiZDUwMTYxMmFmM2NmZTY1NGQyOThiZDQiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjJmMDFmNzhlYWU3NTBkYWVmNjUyNmY0MWRhYWVkYzA1YTA0NzFiYTU4Y2YxOTkyNWEyMDdiMDEzNTZkNDgxZjQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUxZTZlMzIxMTc0ZDAzYTllZWMxMTYwNDk1ZTU0Mjg0MWYxZTVjMzQzNGEyMmI0Mzg4MmNjNGQ3NzA4M2JlNDAifQ"
+          "resource": "repo://bulletins/NY/dfs-2018-11-data-call.md#L129-L183",
+          "version": "repo-lines-v1:sha256:b34150a3a430b3423539e659dcf3a5874cb2477cc4a7ad3428c0e61bac4c5773:eyJzZWxlY3RlZExpbmVDb3VudCI6NTUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjI4YTI4MGQwMzQ3NzNlNzZkMzhiNDBjZWZmZWY4NTRjNWUyZWIzZDhkOGJlMzEyYTk2ZmVmNTY0NTgzYWRmNjEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjVjNjJmMjMwNjIxNWFiYTE1MGZlNGYzN2U3MjZlOTM4YTIxNGMxMDk4ZGYyZmM2MDRhNWYyYTFjMTIwMzcyY2UiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImFkODJlZWMzMTY4ZGI3OGYxMWRlZTI5NGI2MWI4MTM1MTMwMWY4ZjMxMWVjNDY1MDQ2NjE0MThhMGU1N2ViNDUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjAzYzNlZTMwNWIwMGZjYTYwNWQzMzRjYjU2Njg4MGNmNjYyMGRhZWJlMDE2ZjI2ZGM3Y2JmMzZjYjc3MzQ1NjYifQ"
+        },
+        {
+          "resource": "repo://bulletins/NY/dfs-2018-11-data-call.md#L59-L86",
+          "version": "repo-lines-v1:sha256:563fe8288f2e5e02372147c064767faa746e7a5536c2e0111ca2a183ad96b1ba:eyJzZWxlY3RlZExpbmVDb3VudCI6MjgsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImY0YWU2YzIzZTRiNTYzYWZiMGJmZjUzYmI3OTc4NDVkZWExZWMzN2Y3OTEyOTlkY2FjNzA3OTM0MmRhNzZkYTAiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjYyOTNmOGZlMTJhNWY3YjdkNmMzMWM0NTE5OTI3NzY5YzUxNWM3ZmI3ZWQ1ZDQ4NDZiMWIzYzBhOWZkYWIzZGYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjQ2YjRlOGI1MzdhMGI0NDk1ODRiY2Q5MTFhMTNmMDBmMGU1MWYzM2FkZjA4ZGIzNDBiMWY0MjI2MTJlN2ZiMjYifQ"
+        },
+        {
+          "resource": "repo://bulletins/NY/dfs-2018-11-data-call.md#L86-L129",
+          "version": "repo-lines-v1:sha256:705fa4c2c5380851f0c26965900cea61dc487196092bbc562398abb981f00a62:eyJzZWxlY3RlZExpbmVDb3VudCI6NDQsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjI4YTI4MGQwMzQ3NzNlNzZkMzhiNDBjZWZmZWY4NTRjNWUyZWIzZDhkOGJlMzEyYTk2ZmVmNTY0NTgzYWRmNjEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjYxNTA5NDhiZTg5NDQ2NjRjMWQ2YTNmMWNjOGM3ZDU3OGYzNDI2MTZhNDVmYmVkOGEyOWUwMmU5Nzk5NmUxNTMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjJkNTlmMzlmYmU3ZTU1YmQxMDJmODkxM2VlZGRiMzQyYTA3NzU0OTZiMWIyNWRlY2VjZTBhNWJhODNmZjFjZjYifQ"
         }
       ]
     },
     {
-      "id": "claim_bc82f51feebf4678abde8e425aa6d0ef",
-      "statement": "HO 01 31 applies a separate windstorm and hail deductible of no less than 1% and no more than 5% to covered direct physical loss, uses one such deductible for related damage from one occurrence, permits separate deductibles for separate occurrences, and applies the deductible only after coverage limitations to covered loss.",
+      "id": "claim_36b2454dd94a4efdb136f55de70185bf",
+      "statement": "A DFS-2018-11 submission must disclose its responsible contact, preparer or third party, material limitations and practice changes, estimates or unavailable values, restatements, affiliate or excluded business, policy and claim treatment, methodology, external data or system changes, and material reconciliation differences; it must be certified by an authorized person and corrected when material errors are found.",
       "evidence": [
         {
-          "resource": "repo://forms/HO/NY/HO-01-31/2016-04.md#L111-L129",
-          "version": "repo-lines-v1:sha256:ee30add050aef9b778d7c8581614e09e39f2563c476aef446fc99daaedd24835:eyJzZWxlY3RlZExpbmVDb3VudCI6MTksImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImFjOTlhMmRlYzZlOWVjZmVhNWFiYzk3ZTBlYTkxOTk0M2YyMDEwODI3MzIxOTE5MGU2YTJjOTFjMGFlMjFmNDAiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjYyNDY2ODkzODFkODY3NDBjMTU1N2ZjOTg0MGY1M2YwMjVmNWZiZDk2OTg3ZmE5YWU4YjkzMmRhYjVhMmNmMDUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImNkZTBlMjE2MzZhYjFjMmJhOTVkZTYxZDJiODgyNzgzZWZkZGE5ZGVkY2NiYTg1M2FlMDc1NjBkNzZlNDQ4NmEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImU5ZWFiNjc2MjNjM2Y5MzY3OTE0ODZkNTZkYjJjZmRkNGMwNDIyOTlkYjEzMzRmNzE1Mzg2MDNmYmYyNWE2NWEifQ"
-        },
-        {
-          "resource": "repo://forms/HO/NY/HO-01-31/2016-04.md#L59-L75",
-          "version": "repo-lines-v1:sha256:d04b327ae660e0ac115f76b546e89a43f19821fcea8462a1756448b567e8ce88:eyJzZWxlY3RlZExpbmVDb3VudCI6MTcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjExYWVhYTc5ZmE2OTFlNWJlYTA0YjYzNWQ3MDI5MTBhNzllYTY4NGQxOWNhNWQxMmI4ODQzMzVjYzRmZmI0ZDciLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImZiYjYwZTcxMTRmNmU1MjMwYmFmMGJkOWY0MDg2MDA4OWI5ZTc3NWE0NGQxNmYwYzM0YWJiYWRhMzIwNmZlNjMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImZlYmZmODA4N2Y5Y2I5ZGYxMmE1OGFiMzFjOWQwNDQxMWM4MzA1MzVhOWM0YWQ2MjE0NWM4MWQ2NTA2NWZlMTUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6Ijk3OTFkY2IyZGZiZWJlNzM2YTg1NzU2NDU0N2E5MzJkOThlYWE1MmFmM2VjOTNhMzhiZDEzZGE5MzNjMGY4MDcifQ"
+          "resource": "repo://bulletins/NY/dfs-2018-11-data-call.md#L185-L281",
+          "version": "repo-lines-v1:sha256:428ac0cc7a41650635bb9fbc169f3118c5f7baf7bad72f7d1db5e32329af772c:eyJzZWxlY3RlZExpbmVDb3VudCI6OTcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjRlMDM0ZTZlNmVlOWU0ZDhjNjBlMTdlNzU2Yzg2Y2VlMWQwM2M1NmUwY2JkMDY0YTgyZjE4YzEzNmFkZDk5NzYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjI3NDg5ZmIxMzc5MzEyNmJjNmNiNDRkOTZkYjllZDJjNzJmNTg3NzI5NGRmM2I2MTdkNTZhN2QwMjZkMWYyYzQiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImJhYjFlMDQ3ODA0MDI4NGYxN2IxYTNhMDBiMzBjY2VjYjIxNjg1MjVjMGUzZDIyNTQ2NWQwZmNkYTRlZWFlNTciLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjdiOWUwMjVhN2ZjOGFlZDM0ZmRmMmU5YzYxZTc5MzllMTg5NDRhZWMwMDU3MGI2MmE0N2I5NDg4ZjQzZmYyNjkifQ"
         }
       ]
     },
     {
-      "id": "claim_79e5a516b1f44694b4ae0abbb0a6cbd3",
-      "statement": "HO 01 31 requires written deductible-change notice identifying the new deductible, affected coverage, and circumstances, permits application only to losses after the notice's effective date, supplies no numeric advance period, and does not permit an oral statement to change the deductible; its named-storm period is a fact-based investigation mechanism rather than an automatic coverage or deductible trigger.",
+      "id": "claim_80501821fb6843b2bb1453b0bc3394dc",
+      "statement": "DFS-2018-11 supplies no single universal calendar due date in the source; a filing is timely only when received by the Department by its specified filing date and in the prescribed manner, and an insurer with no reportable data must still submit a filing clearly stating that condition.",
       "evidence": [
         {
-          "resource": "repo://forms/HO/NY/HO-01-31/2016-04.md#L211-L259",
-          "version": "repo-lines-v1:sha256:d7aef717990df51aa8068c47c4eb0ac722cb64bf9ba75a2fcbfacbe7bd2dfb21:eyJzZWxlY3RlZExpbmVDb3VudCI6NDksImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImNjMzU0MjM2NTljNTk5NGIyMDE2MDg3ZGQ3ZjE1NGY1YmJiODgzNjYzMmMwOTEyZGJiOWVkMWU3ZjIzYzcxYjQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImJhZWQyNWJiYjJkZTg5ODAyZjRiY2I3ZjE4Y2UxZDk5ODhkNWRlMWYyMjljODhhNjIyN2JhNDAwNDVmZWQ0YTgiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjAzMTJiNDA5YTI4N2NjZmY5NzhmODUzNTc5N2Y4YzRjYTRlZWM4ZGM5YWJmZjViNDM4ZDliMTEzODk2ODY2N2MiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImM2ZDE2YjQyYWI3MTRlMmIxYWZlZTExOWEwMjdhMmVkMjdmOWUwZDc4NTM2MDEyNzgwZTQwYzVlMWQ0NDM0NGUifQ"
-        },
-        {
-          "resource": "repo://forms/HO/NY/HO-01-31/2016-04.md#L261-L281",
-          "version": "repo-lines-v1:sha256:28d7f4ecd7c30bd849835759ea10feb4c19023d875c45d9de72f1efd48a8f082:eyJzZWxlY3RlZExpbmVDb3VudCI6MjEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjM4OTczNDMxODQwMzczZmUyOWY1NWJlN2M2OWJmZGNkOTJkOWI2NjkwZTk3MjBiODg3MzNhY2MyMGI2YWI3OWYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijk4NmYzMTM0ZTRlOGQ3YzA4ZjViZDc5ZmM3Nzc4MjU4NjQ2YzUxNjRhZDFmZWZmOWU3Mzc5M2ViMTcxMmM1MTUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImVhNTVlOTU5OTI3YWNkOWE2MDcyYjIxMDFiY2JkMDYwMTE5N2NmNzFkMTVlYzBkNjk2ZGYwOTNhYTgyN2Q0N2UiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjM3MjBkMThlZDhlMDk3MWMzMmUxOTAwNmJlMzlhOTJmYzdjMjAwZmNjMjVhYTg5Y2VjYWVhMmQ4MWIwMjk0NjYifQ"
+          "resource": "repo://bulletins/NY/dfs-2018-11-data-call.md#L301-L325",
+          "version": "repo-lines-v1:sha256:61d6136185d3aa1afb55561a3f47f0d813e016472ca28b1db4f5da3def619a0e:eyJzZWxlY3RlZExpbmVDb3VudCI6MjUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjVmZTA2ZjNlYzA0ZTliMzMxOWFlYWY2ZGIzZTgyMzQzODkwZjFmNzJjMGE5ODMyMDFjMmQ5ZjM5MDYzZDZhMjgiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImQzZTM1M2JhNTBlZGVkYWNhOGJlYzRhY2U2NjVjNjc1OTY5Y2UwMzBhN2Q3OTIzMDljM2IwOTE3NWE2NjE3YmMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjZiOTM5MDg3ZGU2ZmJlYWM2NWFjOTQzNjRhYWIzNjAwNmNmZTJhMWM4NDUzNDkyYTliMTE4NmNlMmMwYzEwMGQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjIzMDNjOTg0MDkzNzYzM2Q5M2NlYWM3MTM4OTBmOTU5ZTc0ZWY5YzMzMDllOWJmZWMxYjgxMDExYmE3M2MyNjQifQ"
         }
       ]
     },
     {
-      "id": "claim_dc768e4c8d2448ea8cdc7e9823331d51",
-      "statement": "HO 01 31 contractually defines cancellation and nonrenewal and repeats the 15-day nonpayment cancellation, 20-day other-cancellation, and 60-day nonrenewal periods, with policy identification, effective-date, reason, payment, mailing, and continuation-offer rules.",
+      "id": "claim_ac80a2ed63dd4a3e87b0b8d7e7b40135",
+      "statement": "When attached to a New York HO-3 policy, HO 01 31 edition 2016-04 controls over conflicting policy language, and its cancellation/nonrenewal clauses carry out the DFS-2016-02 periods: 15 days for nonpayment cancellation, 20 days for other cancellation, and 60 days for nonrenewal.",
       "evidence": [
         {
-          "resource": "repo://forms/HO/NY/HO-01-31/2016-04.md#L329-L371",
-          "version": "repo-lines-v1:sha256:86b35aec5d9aae3f1ca9525a77a475dfdf76ca6c1cdab7e6934797321fea4c1c:eyJzZWxlY3RlZExpbmVDb3VudCI6NDMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijc5NzJjZDRkNWIxMzlhOTYwYWMyZDRjZDJmM2Y4MzA3YzAyYzNkMTA5MWRlYjRjYmYxMDYxMmRiZjc2ZTBkNGYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjA5MDI3ZTFlMDA2MDYzYmNkMzg5MzZjZTk3ZTJjMjJjZGMyMTA2YzEzYTU4ZmZkN2RmODg1NjgyODA1MjliYzIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImEwMjY2ODZlMTc5OGE0YjU5ZWE5YTMzNTQyMmJhNGQ0YTYyMzcyMjFhYmQ0NTBhYjM2NDZjNjdkM2NkYzEyY2EiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjJlYjk5ZDUyNTNhZWM3ZjJjYTg3YTkwNmMyZWVlYzcxY2EyYjgwODhhMWM2YTUxODU5YTAyOTgyMjEwZGNmZmIifQ"
+          "resource": "repo://bulletins/NY/dfs-2016-02-nonrenewal.md#L145-L155",
+          "version": "repo-lines-v1:sha256:d136cb84afc3deccacaf2ff206fc861e384a5918fa5412014961551231cc3077:eyJzZWxlY3RlZExpbmVDb3VudCI6MTEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImU5ZjE1OGI2Y2MxNmYzOTVmNGZjN2Q3ODhmNjJmMTM1ODBkNWMwNjhmMDA5Y2ZjYjVmMTRkYTk4MTllMjhkMDYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImQ1OTcxOTlkMDJmY2EzZjE3ZjA0NDYzOTViNzAwYjgxZTYzODhhNzZlMTA2N2I5MDMyNGFkMjA0MGZjMTk0MWQiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImQ3YTk2MTA3ODVjZjdhNDc2MzIwODRmZDUyYWRlOTk5MDk4Y2RhNjU1ODI2ZTY1M2YzYjVhMjVlZmExOGIwYjIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImFkYzNmMmE4MWNmNzc3MjliNTEyYzY1NmViYjRmNjZjNTBiYzI3MjVhNWRlYTJkYWQwYWY3MzI0YzY0ZTBlOGYifQ"
         },
         {
-          "resource": "repo://forms/HO/NY/HO-01-31/2016-04.md#L395-L445",
-          "version": "repo-lines-v1:sha256:3910022b14287c3c253835f563029e9143b9798b0d3994c95957937551d4c033:eyJzZWxlY3RlZExpbmVDb3VudCI6NTEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjYyYThjMmI0NDQyMzZjOTNjODY1ZDRjYzY2NTdhMDU3ZWUzNTVjYTc3NWJiNDg5YzdhY2FiODIwOWMxYWMyNmMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImQ4M2I2M2VjZDkwYzZlOTU1MDIyODg1NWFjMWU0NDkyYWY2ODdhNzBiMzg1Y2M3NjM4OTZlMWU1Y2NkY2E2ODkiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6Ijk1ZjgwYWYwYjQwYTEyODdhYmY1OTljNDc0Zjg2M2QxYjdhNjA1MDY1YWFlMjA2YjM2OGFjZWIyNzJkYzgzNTgiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6Ijk3ZWU2YTA0MDQxMTI4MGQ5NmNiZWQ2ZmFiMWU5OGI3YTg0MTU1YzYxNDljY2ZjNzM2NmRjZGMwMGM2NGUxMmUifQ"
+          "resource": "repo://forms/HO/NY/HO-01-31/2016-04.md#L331-L345",
+          "version": "repo-lines-v1:sha256:ce6bfb152fce8f108c0f05d1807adbcf77fe8eed2b231f8b028ec97a73a4a95b:eyJzZWxlY3RlZExpbmVDb3VudCI6MTUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjhlYzk3ZWE1NDgzZTlmMzk0NWY2MGFlZjBjMmY1OWEwNDMxNmE5MDk0MjEyYWRiY2E3ZDAwMzZiY2EzZGUzNjYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjA2NmFmNzI1ZWRkZjIwZGQ2YzNhNDMyMjE4ZDdmMjEzZmFiYzRjODA1YWE5Y2NmZDk4NDQ3MDUyNDJmYjAzMWUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjNmMDkzNTk0YTRlZjkzZTUwNzlmNTMyMzM0ZWQ5MWU3MGU5ODEyNzI5YjgzZGQyZWRhMTFlNTE3NzI3NGZhZmMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImQzM2I2M2Y1NWVlMzYzZTIzZDExNmM4NWRlMTVkMDY3YzMzNmNmZGMxMTBhYjMzZTBiYTA2MDMzYjVjODNhMjcifQ"
+        },
+        {
+          "resource": "repo://forms/HO/NY/HO-01-31/2016-04.md#L7-L14",
+          "version": "repo-lines-v1:sha256:92e14aa61805827f5471f6691d34c9a849d45d55cda3cc0025ac63a0f652581c:eyJzZWxlY3RlZExpbmVDb3VudCI6OCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNmJjNzdkYWM0NTA0MDRkNWM3MzhjYTZlZWZhOTFiN2VjODI3NDNjNGNjMzg1MmFhNWE4MzA2MWNmMjVlMmExOCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMDFiYTQ3MTljODBiNmZlOTExYjA5MWE3YzA1MTI0YjY0ZWVlY2U5NjRlMDljMDU4ZWY4Zjk4MDVkYWNhNTQ2YiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiODgyMjBlZWU4NTkwYjY2MTY5M2UzY2M1N2JkYjIwNDg4NWFlM2I2ZGJiZDkyMjVhOThjZTdiZGVjOGEwNTU2YiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZTUwYTJkNzk2Y2FhNzU1NjM3YmRkYmE5ODBmMWI2M2UyODQyYjVkNTgzNzQ3YmJlYzE1NTRhYThhYTAxZGViMSJ9"
         }
       ]
     },
     {
-      "id": "claim_a4550c39111146489b34e642345c3cf8",
-      "statement": "HO 01 31 requires claim acknowledgment within 15 days, acceptance or rejection within 15 business days after requested information and documents are received, payment of an accepted claim within 5 business days, and suit within 2 years after the date of loss; it also requires prompt notice, cooperation, protection and preservation of property, evidence and records, examination under oath when requested, and preservation of recovery rights.",
+      "id": "claim_5006a24d980a4061b8a187864f01d0e0",
+      "statement": "HO 01 31 edition 2016-04 provides a contractual windstorm-and-hail deductible range of 1% to 5% for covered windstorm or hail loss, applies one deductible to the same occurrence and separate deductibles to separate occurrences, and subtracts the deductible after determining covered loss and before payment; the deductible does not create coverage for excluded loss.",
       "evidence": [
         {
-          "resource": "repo://forms/HO/NY/HO-01-31/2016-04.md#L447-L501",
-          "version": "repo-lines-v1:sha256:8a7297baca568e690073b742b056b99386226c53001acdb7a2364cfc0418b3ef:eyJzZWxlY3RlZExpbmVDb3VudCI6NTUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijk3MGUxMjNhZWRlZDFmZjllNGY1N2ZjMDk0NTFkZGYxZmI1Zjg1NzVmZDJjYjhmMjY4Mjk5NWZiOTljNTVhOGEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImQ1NDFkMzU2MmJkNmRmNTBlZDMzMjQ4YzA2ZjU1MDA4MzI2NmM3MmY2YWEzNGNmZmM1ZGQ1OTNhZmFjZDQ3MmMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImQzMjRlNTQ0NTBhZmNiZTAxOWFkYjAwYjBkYWM3YmNlYjNjMjEzYzg4ZWEyOWJkYmI1NGJlZWI3Mjc3ZjU0YzgiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjMxZmRhZjk2ZDhmNGNjMTA3ZTA0MmViZmIyYzk4MTQ4YTA5ZjUzNjE4ZWY4OWQ3NDczMjUxMTk5NGIwMTgxYjkifQ"
+          "resource": "repo://forms/HO/NY/HO-01-31/2016-04.md#L137-L161",
+          "version": "repo-lines-v1:sha256:6b79b2badf9058de9522680fdcf99e1bd0de04522541a7b6304f459d15c416ee:eyJzZWxlY3RlZExpbmVDb3VudCI6MjUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImQ0NTY4MjRkOGRkMWZhZTdlMTdiNmU4MTRmYjcyYzgzZjZiZGY4MjhlNjAzZDBjZDI4NTk2ZWQ1MTUyMWFkMDQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImZmODcyNzEwMWFiZjE3OGMwMDAzYmMwM2Y3MWQ0MDFiYWRkZTFhYTAxMWEzYjFhN2FiMjJmYjFlM2FjNDA3MjAiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjJjNDA5YTc1MGRhNDY5Zjg4YzA2NzYwNDk1Yjg1NjIzNWUzNmJhNGJhMmY1OGJhZmMyODYwN2I2OGNjMGIwY2QiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImFhOTFjOGY1ZWFiMWY2OTliMjA1OTFlYWRiZTE4MWJkMmFkMjRhZGZjMWUwNjc1MTUwOThjMGZlYThiZTIxOTMifQ"
         },
         {
-          "resource": "repo://forms/HO/NY/HO-01-31/2016-04.md#L505-L509",
-          "version": "repo-lines-v1:sha256:06f157d0a394ae6843e0de4a3d8ced069ca4bd117dc1a73b88cbc4146904059a:eyJzZWxlY3RlZExpbmVDb3VudCI6NSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZjZmMzIwMDVhYTVkMGFmMjQ2YWExNzI1N2MzZDM3NTY1YTZhZTY5OWMwNzNhMTgxNjhiODhiNzBkYTc1YTVmYiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNzUyYjAwMjMyNDU3ZWM4ZWY3ZDRmMjFkMGRjNmY4MzU0YzBiMGU4Y2IzMzVjZDE3YzVjNzVlYjI5YTE2ODZhNSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMzFmZGFmOTZkOGY0Y2MxMDdlMDQyZWJmYjJjOTgxNDhhMDlmNTM2MThlZjg5ZDc0NzMyNTExOTk0YjAxODFiOSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiODEyMGFlMTI2YWU3NjdjMDA2ZGQ1YjRkYTkwYmI0M2IzZmVmMjhkMjAwMjUwMmMxMzJhODExZjQ2NDgwMWNiMSJ9"
+          "resource": "repo://forms/HO/NY/HO-01-31/2016-04.md#L55-L75",
+          "version": "repo-lines-v1:sha256:cd11ce2b62a49c4164b5f9872cd83095d8218207e70502c65024ee64c32d5e8f:eyJzZWxlY3RlZExpbmVDb3VudCI6MjEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjExZGMwNjI1OTE3ZWM3MzIyZjU2NGU5MWM1MTQyNWE3NTdmN2Y2YjNlMGY2ZTljNmZkMDZjZjk5NTNiYWIwZGMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImZiYjYwZTcxMTRmNmU1MjMwYmFmMGJkOWY0MDg2MDA4OWI5ZTc3NWE0NGQxNmYwYzM0YWJiYWRhMzIwNmZlNjMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjU5YzVhMDU2YjNmZmU2YjM1M2Y4MThiNWJiZmNhM2ExYWE5OTNiOTE4MzkxNmY5N2I4ZjdlY2Q1NDNkMWRjYzkiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6Ijk3OTFkY2IyZGZiZWJlNzM2YTg1NzU2NDU0N2E5MzJkOThlYWE1MmFmM2VjOTNhMzhiZDEzZGE5MzNjMGY4MDcifQ"
         },
         {
-          "resource": "repo://forms/HO/NY/HO-01-31/2016-04.md#L577-L587",
-          "version": "repo-lines-v1:sha256:61a63ff2c9016ef7ae887ca5ff2944811eefdd09a7d692fd63adf03481cabdde:eyJzZWxlY3RlZExpbmVDb3VudCI6MTEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImZjMDFkY2QwZGQ4YzhmZDdhOGFlYjBjMDUwNmQ4OGQ2MjA5ZmM3MDFjNzg0MWRjMDBlZTM1YzU1NjM3MDZlNWYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjVkMmYwOTExYjdlMWMwY2NkODJlMWU1OTAxN2NiYWIyMzYwMDViMzU1MjU3Njc0ZGEyMjc4ZGVlYjYxMjgyODciLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImI5YmUxMjJkYjNhMTZjMzdhMWU3ZDhmNjQ3YWNkMTEzNjdiZmNmZDRhNTRhMzliMDBmNjg3ZmI3MTM3Yzg1NzciLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6Ijk4ZTJhZTM4MDNhZjhmZTE2Zjc0ZjIwMGY0NTJiMzdjZTczODQ2MWI4ODJkNjBkYTAwMDZhZTNjNzI3OTEzODUifQ"
-        },
-        {
-          "resource": "repo://forms/HO/NY/HO-01-31/2016-04.md#L657-L691",
-          "version": "repo-lines-v1:sha256:d1a24c8bf1832bf4cef40997ecf9afd8572a7d62014963309684a7a5ff2524a5:eyJzZWxlY3RlZExpbmVDb3VudCI6MzUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImJkZjFiNTBjNTNlMWFmYWQxNTgzNDk3Yzk4N2IxYjNiYTBiNzNjMmQ4N2U0MWM2NjI0MmRkNzBjZGMyZDdlOWIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImI0Njg3ODRhN2MwZjBlNDQ4ZTEyYjE4MTkzNTU1Mzc4NjVkOGVmNGJkNzQwYjJiZWZlNWYwMmUxZmMzNDU1MjIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjU2MDI2YjY3NGRhNWQzMzcxNzY4NzZjMGI1MzY1NmRhZjM5ODBjYmJkODA2YTZkOTQxMjAxNmRlMGRlNjJjNTciLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImFiZWQ4YWU3MzkzMDkxMGI3MTNiZTI1ZDQ0ZmYxNTU1YTJhNGU5NzM3MDk2NGMxNDRhMTU0MzA4ODBjMjRlMTYifQ"
+          "resource": "repo://forms/HO/NY/HO-01-31/2016-04.md#L85-L171",
+          "version": "repo-lines-v1:sha256:a4fb9b3f338e6f885906b7d82278955e8d4d678e060017112edc049eaadaee47:eyJzZWxlY3RlZExpbmVDb3VudCI6ODcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImNjNDYwZjgyOWZkM2Q5OTQxNjY1YWVkM2I0ZTdjMGIxMjM2MTg5NjQ5NThlZDUxNDhhZDE5NDUwOGFiMGNmNGEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjcxZTEyMTFlZjZkNWVmNWNmNGRlM2NmZTVmMTU2NDAyNjMyYzhjYTgyMWZhNDUwZjJhODM4ZjRkOWE1OWQ3ZjQiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjRiOTNhZmU4YWJhY2EyYjRmNTI4NmY3ZDc4ZGYzY2FlNWUzNDkxNWIwZmJjMTQwZjBjOTUzOWUwMDA0NGQ0OTkiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjI4N2FmNjQyODUxZThkYTE1YjAyMWIzYzBiOTNkNzcyNzAwZTFiOWEyZGU5NDc2Y2Q4OWIzOTM5ODdlYjAwMGEifQ"
         }
       ]
     },
     {
-      "id": "claim_7ed504465f7d4aea8cb92f7d53ed2683",
-      "statement": "DFS-2018-11 applies to admitted insurers that write, renew, service, administer, or maintain New York homeowners business, requires legal-entity identification, complete and accurate source-based data, reconciliation, authorized certification, and filing by the Department-specified date, and retains insurer responsibility when third parties prepare the filing.",
+      "id": "claim_7dabe7855f6a4b99b9ccff33d428761b",
+      "statement": "The New York bulletins do not establish the form's 1%-5% windstorm-and-hail range as a statewide all-other-perils deductible rule: DFS-2016-02 disclaims establishing or revising the all-other-perils deductible minimum, coinsurance threshold, or ALE percentage, and DFS-2018-11 disclaims establishing a Section I deductible minimum, 80% condition, or ALE limit.",
       "evidence": [
         {
-          "resource": "repo://bulletins/NY/dfs-2018-11-data-call.md#L13-L29",
-          "version": "repo-lines-v1:sha256:5e4e23b9f35c5ef73d1ec9150dcb821647dcafff6360746744b1e5a0a668ce98:eyJzZWxlY3RlZExpbmVDb3VudCI6MTcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjZmMGZkYzM1M2ExZmNmMjcwNzk2NDNkNTQ0MjVkYmRkNDI2MmY3ZWQxOTAxOGI0YzQ0N2E3ZThhNzAxMzQzYTIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImQ2ZjA2ODIzMjgwNDIzMjI5ZWQ0N2U5MjNlMzFkZTY4ZWUxMGI0N2E0MWRiNWE5YzY3YzJmMGUzYmFkMDJjMDgiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjZhM2NmNTE5MjM1NGY3MTYxNWFjNTEwMzRiM2U5N2MyMGVkYTk5NjQzZmNhZjViYmU2ZDQxYWQ1OWJkMTIxNjciLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjcxY2Y3NTViMmY2ZjAyNTU3YTczNTg0MzQwNzMxNTQwMjgwNjI3MTU0MzM1MmIwZTcxNzAwOWNiMzBlMDAzOTMifQ"
+          "resource": "repo://bulletins/NY/dfs-2016-02-nonrenewal.md#L17-L23",
+          "version": "repo-lines-v1:sha256:daad893db14a55822a202e226f7e11052b532d4ebb1c77744c25aadd344c6cd3:eyJzZWxlY3RlZExpbmVDb3VudCI6NywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZDQ2ZTFlMjc2NjY4MTBmMWRlODQxYThmM2EwNDIzNzRjNWJhZTQyMGI4NDZiOTE2MTc4Mjk3MWQwNWRmYTcyZiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiOWM5OWJmNDJjYTExNGYzODk3ZmRiM2U4Nzc2NGVkOWI1NGJiMWEwNzA4Y2Y2M2NiZDI5ZjI1NmVjNzRlZTIzOCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYjFiNzRlNjcyZjAxNjA4YzA2YzA0MmRiYTlkNWI5YjQ0NzA5NTFiODQ1NmUyOTBjOGQ0MzAzNmUyMmQxNDFjMSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMWQ2ZDRlNzRhZWI2MWQzNmYyZjNiMThkMTVkODI5ZWJhYjkwNjNjNmVmYzY5NWJjN2JjMjk1ZDE1ZGJjM2JkOCJ9"
         },
         {
-          "resource": "repo://bulletins/NY/dfs-2018-11-data-call.md#L303-L333",
-          "version": "repo-lines-v1:sha256:470c9f56d32fd582b863caed53a2e98d1dbd8a67c2fe8254993cda01d23e681c:eyJzZWxlY3RlZExpbmVDb3VudCI6MzEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjExNDEyM2QxZDI5NzJhNmUzODM3OWM5NGNmMDI4NDIwODQ4YThjY2M0MWEwNmYwYzFmMTdlMDMwNDA5NTMwODkiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjEzYjlkMjk5NzczM2RiZTVlOWNkNzI0ZDg2NTE1OTU2YzFhNjRhYmFmYmUwOGU4NzJiZGQwNDY0ZWUyZmY4MzEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImM5MmZmNWU1YjAwZWFhOTMwZDQxZThhYjU5OTg4MDZmNWYyNjJiNjBjNjZjMDM4MzJkZmUzZDJhNjE5NTJmM2QiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjoyLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjAyM2M1YjYzMjVjNWIyY2FiOGZkNmEzNjRhZTU4OTRjYzdiMjVhNDBhNTlhYjliOWFlNWI2MWIxYWZmYzFlMGMifQ"
+          "resource": "repo://bulletins/NY/dfs-2018-11-data-call.md#L17-L22",
+          "version": "repo-lines-v1:sha256:72b5a335503cb8d746cd86b7514376d7ab785680b3d25a8df4dbbc4caf11740e:eyJzZWxlY3RlZExpbmVDb3VudCI6NiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZWRkM2UzMTEyZDlhYzJlMzM1ZDkzZjk3MjJlZDk5YWI4ZTQxYjY4ODdjOWJlNDAxYjIwYTdmMzQ0YWM3Zjg4MCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMDFiYTQ3MTljODBiNmZlOTExYjA5MWE3YzA1MTI0YjY0ZWVlY2U5NjRlMDljMDU4ZWY4Zjk4MDVkYWNhNTQ2YiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiM2EyZjY4MThhYTk1ZjNhMTMwNTBmMGQ3OTZhNmNjNmRmYWI3MmJiZTcyMzAzYzk1Y2FjODFmYjYzM2E2ODQ0MyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZDczNGRkNGY4YTk1YTYzYzk5MzZlYzJlOTQ1MmE0ZTE0NzllNDc2NGEwYTQ5OTlkMmRjM2JhN2QwNjFlY2FjNSJ9"
         },
         {
-          "resource": "repo://bulletins/NY/dfs-2018-11-data-call.md#L47-L61",
-          "version": "repo-lines-v1:sha256:fa931c2914487f2a389bff71c4d995fb34b0b561b25ec0f44b9437cb33fabff8:eyJzZWxlY3RlZExpbmVDb3VudCI6MTUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjI2MmIwODMxZjc5NGExZTFlYWFhMTVmODNkOWYyYTRkMTNhYmQwMWQxYTNhMTY3MDYxY2Y1NDc0ZWMzNjczYmYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjczMGE3ZjllN2QwMjYzODI0MGZkMDAzZjUyMDE0MWY3MjkwMDNjMDgzMGE1NDIyMTc3NWFlMjk5ZWRkMjVmNzAiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjEwOWViOGY5NzJkOTQ0ZmZkMzczYWZhZDM3ODY0YTBlYzZlOGRlNzMxNjdmOGRiNTdmMjFkMWUwZWRlZGVjODEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImZjNzY2NTU3ZDJjNmRiNTA3ZDgwMTdmNmI0ODFiMjFjYTU1ZWFhMjViMjc5MzM5ZDQ5NzZjY2Y3MWExNGNjYzMifQ"
+          "resource": "repo://forms/HO/NY/HO-01-31/2016-04.md#L33-L40",
+          "version": "repo-lines-v1:sha256:e01e133ec1d257c569262ea1792eae8fe23f21f8739a23233e3a220d65bf8398:eyJzZWxlY3RlZExpbmVDb3VudCI6OCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMTdjZTY5ODAxYmUwNDBjYjQ5ZDgzYzE0ZGNhMDg1NmVjMTY2OWQ0MmQ5ZDBkZjIxYzlmZDgyYTgwNjIzM2I4NiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMDFiYTQ3MTljODBiNmZlOTExYjA5MWE3YzA1MTI0YjY0ZWVlY2U5NjRlMDljMDU4ZWY4Zjk4MDVkYWNhNTQ2YiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiN2Q5MzJhMmRhY2Q0MmU4ZTc5ZjA0YjVkNzNjZThhNGNjZDE0YzEyYTIyNTQ2Yjc5NzVhYzU3ZjdlZjg2NDlhZiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMjQxOTRjZmFjZTQyY2UyNTNhYjVkMzVkZTRlMWMwNTg1ZWM2ZThmZDk5NTEzMTA0YjQ4Mzk0MGE1ZjUwMzYxZCJ9"
         }
       ]
     },
     {
-      "id": "claim_5b1143590b374764a81924aa65eece5f",
-      "statement": "The DFS-2018-11 data call can require policy, exposure, premium, deductible, form and endorsement, termination, underwriting, property, geographic, and claims data, including claim notice and closure dates, policy status at loss, location, cause, coverage components, payments, expenses, reserves, dispositions, reopenings, catastrophes, and service-provider-handled claims.",
+      "id": "claim_5dd2f5d00e8b49008d0fad9a8220ee2b",
+      "statement": "HO 01 31 requires written deductible-change notice identifying the new deductible, affected coverage, circumstances, and effective date; the change applies only to losses after that effective date, and the form does not supply a numeric advance-notice period in its deductible-change provision.",
       "evidence": [
         {
-          "resource": "repo://bulletins/NY/dfs-2018-11-data-call.md#L247-L301",
-          "version": "repo-lines-v1:sha256:1aa7642ccf72f26789d2eabcbf0fec24141f3b85812a06b3363c7aa5cf0c1fbe:eyJzZWxlY3RlZExpbmVDb3VudCI6NTUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjBhYzQ5NjVhNzU5ZWQ5MzIzNWY3M2UxYWJmZWFjNzcyZTkyOGZiNTRkNDFjNmEyNThmZGZlMGQ4OGUzNjcxYTkiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjVmZTA2ZjNlYzA0ZTliMzMxOWFlYWY2ZGIzZTgyMzQzODkwZjFmNzJjMGE5ODMyMDFjMmQ5ZjM5MDYzZDZhMjgiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImYwMDExYWI4OTZjYjU3MTk3OTEwOGMwMmU1ZjY4MGMyMGYwNTdlOTM5NTVkMTZkZTRhZWE2NzNhZDZjNzE2NDkiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjU3ZGZlNDFiMDBlOGJhYWFiNDI4YmM1NGExZjFkOGFiMzcwOWFkNTE1NTk2Zjc5NzYwMzBlY2QzZjI0NTFlMGEifQ"
-        },
-        {
-          "resource": "repo://bulletins/NY/dfs-2018-11-data-call.md#L63-L127",
-          "version": "repo-lines-v1:sha256:f26952207bfe9fe8dd13b56af062463bcb5af497e65b4579e0e8393d7acacbf7:eyJzZWxlY3RlZExpbmVDb3VudCI6NjUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjI3MWQyODgyMzQ3MTAyMzYzMzA5NDMxN2E5YWJhZGNkNDA5NGJlNDIwNzEwYzZhZGI5ZWMzMGE0ZTg2OWU2N2QiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjViMjI2MzM2OWU5NDFlNGNmMjMzMzY3N2QxN2IzZjFiNzRlYzEwNTdlZjU4YmU0NTVmMTdmYTJhNjRkM2NmYzgiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjQ1YTIzZjY3NmU1OWE5YjkzZGU0ZTQ0MjA2N2VlMmI0YjM5NWNiMWE3OThmYWE2ZjIwYjE2ODcwOGE0YjY4ZjIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImM1ZGIyNzc5NTllNWI4MWMxYmUxNzRjNjFlNDY2MGQ1NDRhOGQ3ODM2NGRlODNlZGJjNTA3MmZkMTliZDc4MTgifQ"
+          "resource": "repo://forms/HO/NY/HO-01-31/2016-04.md#L210-L240",
+          "version": "repo-lines-v1:sha256:4b5909d67b7d1e00e0ebeb3af7c07aa3d7a1758ef245a19c1b99d9ed971c9469:eyJzZWxlY3RlZExpbmVDb3VudCI6MzEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImQxYmQ2YTZmNDBlODQ0YTg1MjE0M2VjOTBiY2QwYWRiZTQwYzA1MDkyOTJlZmYyMzliZGFkMDNjYjVjMGU5N2UiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImRjMTVlMDg0ZGY1MmFhNDQyY2FkZDJmODYxZWJhNzEyNDQ4OTFkZjhhYTBlYjZmY2NmZjEwYTBmMjI1M2YzNWUifQ"
         }
       ]
     },
     {
-      "id": "claim_45ef4e60b43b4a8fa366b219ba5494a3",
-      "statement": "DFS-2018-11 requires disclosure of material limitations, practice or system changes, estimates and derived values, unavailable or restated information, affiliate and service-provider treatment, claim and recovery bases, classification and location methods, external data, conversions, and reconciliation differences, followed by retention, certification, prompt correction, inquiry response, and confidentiality controls.",
+      "id": "claim_6f0bab53ceda4a3696e283a089d15b02",
+      "statement": "Under HO 01 31, the insurer acknowledges a claim within 15 days, accepts or rejects it within 15 business days after receiving requested information and documents, pays an accepted claim within 5 business days, and requires an action against the insurer to be brought within two years after the date of loss; the cited form provisions do not provide a standalone numeric proof-of-loss period.",
       "evidence": [
         {
-          "resource": "repo://bulletins/NY/dfs-2018-11-data-call.md#L169-L245",
-          "version": "repo-lines-v1:sha256:9b71e2ac28c273cdd15a3b7d69647dd4fe07c8509b168bc4822eb99b9d4db8fd:eyJzZWxlY3RlZExpbmVDb3VudCI6NzcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImU5ZjE1OGI2Y2MxNmYzOTVmNGZjN2Q3ODhmNjJmMTM1ODBkNWMwNjhmMDA5Y2ZjYjVmMTRkYTk4MTllMjhkMDYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImVlM2RlZWZhYzE3MTdjODc5ODRlNjdlMWZhZDg3Y2ZiZDUxYzc3NDk0YjdhMDFkNzVmNDA0NGIwYjc5NmM0YTMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImQ0NmI1NWFhYzNiOTljMzIwZmMyMTY1NzQ2YTA2ZDI4YmEzMWYzOGE4ZTA5YmJjOTg1OTdkZGI3ODdiM2JiZWYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImQ5YjU5ZWJjNGE0ZThkZjBhYzAzOGJkZGQ4NmJkOTFiZjcxOWVmNzYwZDBmNGJmYWYwNGQ0MjhlYmY0OTdkZTUifQ"
+          "resource": "repo://forms/HO/NY/HO-01-31/2016-04.md#L33-L40",
+          "version": "repo-lines-v1:sha256:e01e133ec1d257c569262ea1792eae8fe23f21f8739a23233e3a220d65bf8398:eyJzZWxlY3RlZExpbmVDb3VudCI6OCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMTdjZTY5ODAxYmUwNDBjYjQ5ZDgzYzE0ZGNhMDg1NmVjMTY2OWQ0MmQ5ZDBkZjIxYzlmZDgyYTgwNjIzM2I4NiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMDFiYTQ3MTljODBiNmZlOTExYjA5MWE3YzA1MTI0YjY0ZWVlY2U5NjRlMDljMDU4ZWY4Zjk4MDVkYWNhNTQ2YiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiN2Q5MzJhMmRhY2Q0MmU4ZTc5ZjA0YjVkNzNjZThhNGNjZDE0YzEyYTIyNTQ2Yjc5NzVhYzU3ZjdlZjg2NDlhZiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMjQxOTRjZmFjZTQyY2UyNTNhYjVkMzVkZTRlMWMwNTg1ZWM2ZThmZDk5NTEzMTA0YjQ4Mzk0MGE1ZjUwMzYxZCJ9"
+        },
+        {
+          "resource": "repo://forms/HO/NY/HO-01-31/2016-04.md#L450-L460",
+          "version": "repo-lines-v1:sha256:4fdb138f0738fa4a7a095adda37900bec871f77b0aae604e0f5f754a75d42f3d:eyJzZWxlY3RlZExpbmVDb3VudCI6MTEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImFjMzY3ZTYzOTc1YzVkM2M3OWY5OTgwMTlmZGRlOWZhNmE2NzJhNGViMmVjMjIxNDE0ZGI5ZTgzOGU5NjFkZDEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjU1YTVkOGIwY2Y0YTA5YTg2MmYyYjViNjRiZDg4ZmI2ZWI4ZjBhYzc5ZGNlNTE3ZWU1YTIyNjViM2IwMzE2MWUifQ"
+        },
+        {
+          "resource": "repo://forms/HO/NY/HO-01-31/2016-04.md#L479-L487",
+          "version": "repo-lines-v1:sha256:dbe29a9baf26095ad8bfd25f90f58c4a032f3117b9bee75d1edc78ce68b65c6b:eyJzZWxlY3RlZExpbmVDb3VudCI6OSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYThiOTM3YmEzYjFjZTM3YTcyNTYyNmRhMWE0NjcxNzNmNzE4MjlmZjMxYjViNjU3ZDMwN2FkNzU4NWI4MDQ4ZSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiODY3YjZlYmZlMTRjODg4MTk5NWM4ZjY5NzZmNDk2ZGY3YjUzYWNlYWJkNGRhNGYwN2FhMGMyMmQ4OTc1M2I4NyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMTczMjdhZjc0NGViNDAxNTZlYzM2N2NmYTkxOWI2YTk3MjlmNmFlNzExOGYxMTRiYzZhZWQ3NDQwMDRkMjY2NCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZGM2YzY4ODhjMGVmMDhiMTNiYjM3NDA5MGMzNDNmMDMyYjY5ZThlMmM5NzkzMWY1MjZhYjQyYmY4NDNmZjllYiJ9"
+        },
+        {
+          "resource": "repo://forms/HO/NY/HO-01-31/2016-04.md#L659-L667",
+          "version": "repo-lines-v1:sha256:b43439810d00faee38d7e5f9f700a2e033a358e234a00f64d41ff2bd4b62f1db:eyJzZWxlY3RlZExpbmVDb3VudCI6OSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYjNkMDg3MmU1MDY3YTBmNjFmYzVkZWJjMTU3YjY5NTEzZDJiY2UzYThlZmUyZTc0MTQ1NTAyMGQwNTMyZjFlMyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiYjBkYWQ4MTZkYmE4OTJjNDJlZDNkNzY5NzQyMjJkNzM2MjlkYjNlN2FmMzg5NjZjOWFmNGY4ODIwZDBlNDU1NCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNDY4MzA0NGRlZTFhYTgzM2EzNTc0YmIxNjY5OTcwN2MwMjJiNjlmNWM4YzE3NTY0YTZhYWM0MDNkYTI3ZGQ2YSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZTQ3ZTgxN2M2MDczMDRjZjAzYWZhYTZmMzI2MDJhNWI1YmRkOTEyZDU4NGU3MjEwNmNhNGY3ZmQ5ZWQwYTJmYSJ9"
         }
       ]
     },
     {
-      "id": "claim_3697c83b03544dbfa95fdb0efee670a4",
-      "statement": "Internal Rule 530 sets New York carrier controls including a $750,000 Coverage A binding authority threshold, referral for three paid property claims and unresolved damage, eligibility confirmation before credits, and recorded underwriting direction before issuing a nonrenewal notice; these are internal referral and authority rules, not DFS requirements or policy limits.",
+      "id": "claim_cbb88dcd15024923ac9e03b9787eb275",
+      "statement": "The internal New York underwriting manual permits binding Coverage A up to $750,000 and refers higher requests, while the appetite guide states a broader $1,500,000 appetite ceiling; the manual also refers risks with three paid property claims, unresolved damage, or vacancy, so the $750,000 figure is an internal delegated-authority threshold rather than a New York regulatory limit.",
       "evidence": [
         {
-          "resource": "repo://manuals/underwriting/manual.md#L21-L43",
-          "version": "repo-lines-v1:sha256:9018a70de2c0ab9c44552cbb7019b684a9c5c4824599f98e825faff3b5d59997:eyJzZWxlY3RlZExpbmVDb3VudCI6MjMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjViZmQyMWZkYTcwYmI1YzQ4YjE4OGI1ZWVjZDJlYzdhYjFmMjRlNjhmOThlNzM2MTE5ODk4YThhMmZjYjAzOTUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImFmNDlmZDY3Mzg4YzFjM2NmZmVkMDFjZDU4Zjc4Yzc3NDA4ZTIyMGQ1ZmMxZjgyMjQ2NWQ3ODc0MTVhNTEzNmMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjY4YjFhZWQ4YjE2MGFkYzlmNGZjZjhjYjc1NzcxOTI5ODBhYmUwMTQ2MzMxMWMxMDg2YzI2Nzk3YThiYmU5ZTkiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjI1Njk3Y2ZiYWI1NDU4OGQwMjliYWM3Mjg4ZDMxYTU2MjJhZjM5YjJmMWY3YjE0ODExMGUyNjU4MjY1YTRmZTYifQ"
+          "resource": "repo://guidelines/appetite/ny-homeowners.md#L45-L53",
+          "version": "repo-lines-v1:sha256:aafe795fdb8f26f206af24011b8a462771b67c3a6d51caafc6c4ed8104579161:eyJzZWxlY3RlZExpbmVDb3VudCI6OSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNDY3YTYwZTYxZTI2YTlmOTQwODUyZmRmZjY3MDBjMGY2M2JhZjk1NThiY2YxMjAwNWIyMDkxZDQxMWJkYTNiMiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiOGVhYWM0Y2VhYzU4YjQxZWYwZDkyZDM3ZTcyZTk1YjQzYTI1ODY5MDU4ZTJjNDcwMzUxMTQxNzI3YzdjZWI0YiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYmRmNGI1YTM5NjkzNmRlMjY4MzUxYzBlMzhkZDQ5ZDJkMTZkYTEwMTMyYjQ1NzA4YjM3NmJlYmY2Yjg0MzRjZSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZDFlZWYzYmFkZTVkOTU0MjQzMzk3NzgxYzZjNzkxOTkzN2JiMGJjZDNjNjYzZjZjNGE3NDVlMDk1ZWIwMmRlYyJ9"
         },
         {
-          "resource": "repo://manuals/underwriting/manual.md#L6855-L6879",
-          "version": "repo-lines-v1:sha256:f54e64c5882fd9eb93c623a60ef83a91fdecfc6303560f0c5871ff79e5a7f309:eyJzZWxlY3RlZExpbmVDb3VudCI6MjUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijk5NzNiNmQwM2Y2ZGI2NTFhNWM0ZDc5NTc5ZDU2NzgxMjgzNThmNzM4NWNkMGJhYTVlM2U4MDhmNzc0NjdmNGYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjFkNjQ3YTE2YWE0N2Y2N2YxZGI1ZWMxMzU4MmU1NzIzNTg3Nzg4ZWM1N2M1Y2E0YjZlZTc5OWQyYzI0YjkzOTIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjZkNzk0YjE2MWJjZWI0NzkyMjE1ZWJiOWEwOGE3ZTUzZDEwNmM1ZDY4NmIxYWFmNDg5YjIwNDJiYTZkMjBhOWEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjkyYjhiNDlkMzBjNjA1OGFmZDA3MzE4ZDU3MWVjMDE5NTUyYTZkZTgxM2UzMjQ2YTlkYTk0ODI4OGI0OWM2Y2MifQ"
+          "resource": "repo://guidelines/appetite/ny-homeowners.md#L9-L19",
+          "version": "repo-lines-v1:sha256:6d35f1b7fe544f8cc7a7f06d1e47fbf45280afccc6145b50b0ea4ea05a0516a9:eyJzZWxlY3RlZExpbmVDb3VudCI6MTEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImQ3NjU0NTQ0YzY2YzAwNGUzYWY3OTkxZTMzMDhjYTVhYjRkZTk0N2Y3NmFhY2JhOThjMTZiMTVjNzE3NWE1NmEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjYxY2U4ZTRmMDE5MTc5ZjI4ZDQ1MDU1Y2MzMTAzZmM2YmQ4NjJlNThlMzIwYWVmMDk5N2ZjZDY3Njk5NjU1ZTkiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjVjMzhmYmFlNDVmZDVjNDVmZTU5YjFlODUxZmY5ZTRhNTNjMzk5ODI0ODhjZGYwZGExZjM3YWUzN2VlY2Q4ZTEifQ"
         },
         {
-          "resource": "repo://manuals/underwriting/manual.md#L7181-L7185",
-          "version": "repo-lines-v1:sha256:1d53da7cbf8d66322237c2e36d4224c8824623e4bccf249051a8d417714d31c0:eyJzZWxlY3RlZExpbmVDb3VudCI6NSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiOTBjYjBmOGUyNmE3NDgwYWZmZDExZDU1OGM2ZjFjY2Q4MjQzMGIxY2RkYjE1YTk0YjhhYzY5ZWQwZDFkYTQ0ZiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMTkxOTk3OTAzMzdjYzQ2MTJiOTg0MWM3NGZmZmRiNGQzMDRmZTlhN2IzMzgyNThlNjAxYjg3ZjBlMTA2MTM1MyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiM2EyNzZiMTcxYTlmNGUzMjY3MWEzOWNmMjI5NjIyMTFlOWU0NTA0MGZkZDdkZjZjZTY1Mjk0M2FiNzlhMzM2NCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZGFhYWFlZjI3ZjBlNzU1OGVjYzc3ZjJkMGQyZTczNWIzOTg3M2U0YTI2MTAzYzBlMWRlNjVmYjBmYjgyYjJmNSJ9"
+          "resource": "repo://manuals/underwriting/manual.md#L6855-L6891",
+          "version": "repo-lines-v1:sha256:c34d7e6dfd62d44e592552d6e05dbf11da7d41601d339db4933c65f9d6792f33:eyJzZWxlY3RlZExpbmVDb3VudCI6MzcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijk5NzNiNmQwM2Y2ZGI2NTFhNWM0ZDc5NTc5ZDU2NzgxMjgzNThmNzM4NWNkMGJhYTVlM2U4MDhmNzc0NjdmNGYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjNlZmUyMjM5MzUwZGE5Y2IxODM2YWM3YjNlNDA5ZThjMTVkOTY1ZTNjZWYzODkzODljNTE4ZjcxOTYxOTI0NTAiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjZkNzk0YjE2MWJjZWI0NzkyMjE1ZWJiOWEwOGE3ZTUzZDEwNmM1ZDY4NmIxYWFmNDg5YjIwNDJiYTZkMjBhOWEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjkxZTczYmI0NGVhNzg4NmI2NjFiNzg4YWIxMGQ5Mjk0OGIxOGY5ZjJjNjQxNTkyOWYyZTQ2ZmZlMjUzZDBlYmQifQ"
         }
       ]
     },
     {
-      "id": "claim_5eeb5aa90f6f4452bbc9d96178989cd1",
-      "statement": "Internal Rule 800 requires action classification, status and basis verification, and documentation, but its internal 10-day premium-default and 45-day nonrenewal instructions do not replace the current external 15-day nonpayment and 60-day nonrenewal requirements in DFS-2016-02 and HO 01 31.",
+      "id": "claim_18f0493bce0d4e7ea96718d0b7ec1314",
+      "statement": "Internal New York renewal controls require review of eligibility, exposure, valuation, occupancy, loss activity, repairs, and inspection conflicts, including referral of renewal risks with two paid property claims or material unresolved conditions; the guide separately requires a renewal deductible notice when a deductible change requires notice and documentation of delivery.",
       "evidence": [
         {
-          "resource": "repo://bulletins/NY/dfs-2016-02-nonrenewal.md#L147-L155",
-          "version": "repo-lines-v1:sha256:5f2e70a305f3dc9fad97507077c23d0861a9cc70fce6ba11d3f631118b8545b2:eyJzZWxlY3RlZExpbmVDb3VudCI6OSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMjU1OWNhYWYxOTkzZDExZGRiMmIzZDY1N2JkN2EwOWEwNGFlYTYzNzlhYWI0MmE1OWJhOTM1NjNmMTQ5YmUzOCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZDU5NzE5OWQwMmZjYTNmMTdmMDQ0NjM5NWI3MDBiODFlNjM4OGE3NmUxMDY3YjkwMzI0YWQyMDQwZmMxOTQxZCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMTNiNmY1MjM4NTU0YzUxNzQ2YTkyN2E3YmFlZmRjMDg4YzQ3N2IwNmQyN2VmODIzZmI2YjA2MWY4OWRkM2JlNCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiYWRjM2YyYTgxY2Y3NzcyOWI1MTJjNjU2ZWJiNGY2NmM1MGJjMjcyNWE1ZGVhMmRhZDBhZjczMjRjNjRlMGU4ZiJ9"
+          "resource": "repo://guidelines/appetite/ny-homeowners.md#L575-L581",
+          "version": "repo-lines-v1:sha256:89d854a593942103e94379c71c15eaea09c136d074d6d91b99575d83a32d432b:eyJzZWxlY3RlZExpbmVDb3VudCI6NywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNGUyYTA0ZjM5Zjc2MjZlMDI4ZjkxMzMxYWM0YThiNTc2NjEyYzg4NDZlZGQyOGJmNTRlODk1N2VjZjQ5Nzk4ZSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNjM5ZWVkM2U5YjU4MmM5MGQ4YmIwYWJmMTczOTE2NTllZjE4MThjN2IzODUyNDI4NzAzNGRhYTBhNTU5MmEyMyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMGZiNWUxOTI2NGMwMmYxM2U4ZjQ3MmUzOGE0ZmVkOGM2NDA2ZTViMzg4ODRmZWEzZjA2MWExODA3OTk4N2M0MCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNTg5OGQ4ZGNiNzJjMzU3ZTlmMDIyMTgzZjg2M2IyOWI1ZmI1OTM0ZTAyNTU2OTBkNzY4MTJkODI1MWNmMjkwNiJ9"
         },
         {
-          "resource": "repo://forms/HO/NY/HO-01-31/2016-04.md#L331-L341",
-          "version": "repo-lines-v1:sha256:4ca4acceb1a0e23264f26e772eccb5cd27c61fed9007011dfa1d2ac44dc14511:eyJzZWxlY3RlZExpbmVDb3VudCI6MTEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjhlYzk3ZWE1NDgzZTlmMzk0NWY2MGFlZjBjMmY1OWEwNDMxNmE5MDk0MjEyYWRiY2E3ZDAwMzZiY2EzZGUzNjYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjI4NTAyMmZlMGVhMjJhODgyNmE5MTc1MzYyZTk1OTE0MWJmMmM5NGZkYTkzNGE3ODEzNjYzMzZhYjdjZTEyMmEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjNmMDkzNTk0YTRlZjkzZTUwNzlmNTMyMzM0ZWQ5MWU3MGU5ODEyNzI5YjgzZGQyZWRhMTFlNTE3NzI3NGZhZmMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6Ijc0Mjc4ZTJiMDdlODk0MzFhMTZkZjI5NjZjODdiZmYxNGE2ODEzYzYxODkyMGZmMmVlYWFiYTBkMTY5ODc1MDQifQ"
+          "resource": "repo://guidelines/appetite/ny-homeowners.md#L770-L778",
+          "version": "repo-lines-v1:sha256:607bf9f2c1481d80072e0c8760fe146fe48f0a3d674ed76f4cd66fd31711f372:eyJzZWxlY3RlZExpbmVDb3VudCI6OSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZWNjOTFiNDdhMzVjZjZiNDM1YjJmMWE2NTUyZjU4MTA4MTRmN2I2MzU3ZWQyOGI0YmY4NDhjNjAyMzY3MWRmNCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMDFiYTQ3MTljODBiNmZlOTExYjA5MWE3YzA1MTI0YjY0ZWVlY2U5NjRlMDljMDU4ZWY4Zjk4MDVkYWNhNTQ2YiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMTdiZTZmNTYzODY0YzAxZGUwYWY3YWZkYWM2MGYzZDExNjEyMzAzYjFkOGY4YzJkM2RmYjA2YjAxMDJhMGVkZiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMTRhMmI5NzE4NDZhOGE4NTc0OWU1MWM0MWMwOWE4OWU2OWE0MDhhOGFhZjM5MDE2NTFmNTAzYjllZGVmNWYxZiJ9"
         },
         {
-          "resource": "repo://manuals/underwriting/manual.md#L9497-L9539",
-          "version": "repo-lines-v1:sha256:91f7601c6a0ad1589b77a633df43370fee22e4117f946919995111642eea96cf:eyJzZWxlY3RlZExpbmVDb3VudCI6NDMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImU4MjMyM2JhMjZkOWM2MTFlZDhmZGI2ZDJlNzhjNmVmMDUwNzViNWRjYThjNzFjNmNhOGE2ZWQ5Zjk3M2EzN2UiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImE5YTllOWRlMzI0ZmQwYjFjOTE1ODk2YTc0YWE3MzgwNDI0ODlmYzkxYTk0ZTc2ZjYyZDU2YzU1MDBjN2NmMDciLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjM4MGIwMGE1Mzc2MzVhOGZiYTYwYjhlZWVhNGE0M2ViZTY2MDk3ZjUxYWM5ZjE0NDIzMTEyMTIyNzk3ZTA0MzEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjE3YjY0YjI3M2Y3NGYwMWQ2NDk3NjE4NzgxNjZiNmU0MzRjMzYxZmExOTM1MDY1N2Y5NjUwNWQzMGMzYTFlYjMifQ"
+          "resource": "repo://manuals/underwriting/manual.md#L9131-L9301",
+          "version": "repo-lines-v1:sha256:4f656ab15214af21d392068450b731b38de741d0b9afbb6f0eba95f56eacda1e:eyJzZWxlY3RlZExpbmVDb3VudCI6MTcxLCJmaXJzdFNlbGVjdGVkTGluZUhhc2giOiJjMDUwNjAwNWQ2MDc4OWFmOThjMDZiNTM5MWFhYWI0MDY0YmFiZTljYWU5NzVlNmNhMzExYjg3MDI3MWY0MzEyIiwibGFzdFNlbGVjdGVkTGluZUhhc2giOiJjMjNhM2Q5MTJkMTE1YzU4YjEyODBlM2U4NzViZWM3ZTE5ODc4YTVjZTI0NWQ3YWI3YzkxZDIyYmNjNDRiYmRkIiwicHJlY2VkaW5nQ29udGV4dExpbmVDb3VudCI6MywicHJlY2VkaW5nQ29udGV4dEhhc2giOiIxOGZmNjkzYzk2NWIyNGU2ODNhYjc0NmM5ZDM0YzBjYTgxMTIxY2ViMTU2NmY3ZDY1ODBiZjdiNmQ0MzVmYjIxIiwiZm9sbG93aW5nQ29udGV4dExpbmVDb3VudCI6MywiZm9sbG93aW5nQ29udGV4dEhhc2giOiJkMTdjM2I1ZjAwZGVmMTEzMGRlMWMzNTIxMDA2MmNiYWY2ZTJjNzEwOWQzNTJhNzhhNjJmNDQ0ZTA0YmYzMjc2In0"
+        }
+      ]
+    },
+    {
+      "id": "claim_a6668e7538e2490d844d44a0114cd8cf",
+      "statement": "The internal adverse-action workflow requires completed underwriting review and approval before a nonrenewal notice, while its Rule 800 contains 10-day premium-default and 45-day nonrenewal workflow values that conflict with the supplied current New York 15-day and 60-day bulletin/form periods; the internal values must not replace the applicable legal or contract deadlines.",
+      "evidence": [
+        {
+          "resource": "repo://bulletins/NY/dfs-2016-02-nonrenewal.md#L145-L155",
+          "version": "repo-lines-v1:sha256:d136cb84afc3deccacaf2ff206fc861e384a5918fa5412014961551231cc3077:eyJzZWxlY3RlZExpbmVDb3VudCI6MTEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImU5ZjE1OGI2Y2MxNmYzOTVmNGZjN2Q3ODhmNjJmMTM1ODBkNWMwNjhmMDA5Y2ZjYjVmMTRkYTk4MTllMjhkMDYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImQ1OTcxOTlkMDJmY2EzZjE3ZjA0NDYzOTViNzAwYjgxZTYzODhhNzZlMTA2N2I5MDMyNGFkMjA0MGZjMTk0MWQiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImQ3YTk2MTA3ODVjZjdhNDc2MzIwODRmZDUyYWRlOTk5MDk4Y2RhNjU1ODI2ZTY1M2YzYjVhMjVlZmExOGIwYjIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImFkYzNmMmE4MWNmNzc3MjliNTEyYzY1NmViYjRmNjZjNTBiYzI3MjVhNWRlYTJkYWQwYWY3MzI0YzY0ZTBlOGYifQ"
+        },
+        {
+          "resource": "repo://forms/HO/NY/HO-01-31/2016-04.md#L331-L345",
+          "version": "repo-lines-v1:sha256:ce6bfb152fce8f108c0f05d1807adbcf77fe8eed2b231f8b028ec97a73a4a95b:eyJzZWxlY3RlZExpbmVDb3VudCI6MTUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjhlYzk3ZWE1NDgzZTlmMzk0NWY2MGFlZjBjMmY1OWEwNDMxNmE5MDk0MjEyYWRiY2E3ZDAwMzZiY2EzZGUzNjYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjA2NmFmNzI1ZWRkZjIwZGQ2YzNhNDMyMjE4ZDdmMjEzZmFiYzRjODA1YWE5Y2NmZDk4NDQ3MDUyNDJmYjAzMWUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjNmMDkzNTk0YTRlZjkzZTUwNzlmNTMyMzM0ZWQ5MWU3MGU5ODEyNzI5YjgzZGQyZWRhMTFlNTE3NzI3NGZhZmMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImQzM2I2M2Y1NWVlMzYzZTIzZDExNmM4NWRlMTVkMDY3YzMzNmNmZGMxMTBhYjMzZTBiYTA2MDMzYjVjODNhMjcifQ"
+        },
+        {
+          "resource": "repo://manuals/underwriting/manual.md#L9399-L9405",
+          "version": "repo-lines-v1:sha256:4f996703b50a588bdc8ca36a7e7893cdca316e7fbf862fa60c6580e2d36e4d71:eyJzZWxlY3RlZExpbmVDb3VudCI6NywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMmVkYTI0M2E1ZjU5NzM0OWYzNGNmODM0ZDNlNGVjNTIxNzBhY2E4OTA0MWYyNGU4NjUwNmQ1MTg5YzJmZTRjZSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZGZiZDRlNmE1YWVlODU2NTY4M2VhNjFkMzBlMjFlM2U5YTBmYzNjN2Y5OTZjYmVlYWJlMDJmNTJjZGIzM2YyNyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYzlkNzQxMTk3ZmQ2YzExNGNhNTE2MmM3YWYxN2U3ZWY3MWI4MDRlNWM0NWQyNjMxNzUxMjZkZTYzYTRmMTg2NCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMTA5MjdmMzYyZDI5MmVkMWJkMjk2ZDFkMWNjNWI1ZTlmZTJkM2FkZjY1NmFjN2EzYmI5MWFiNjVhMTQwYTkwMyJ9"
+        },
+        {
+          "resource": "repo://manuals/underwriting/manual.md#L9510-L9539",
+          "version": "repo-lines-v1:sha256:7c9d36715c3cff7e55b2e006259f1cf440323e9f480edaa02f8113d6d990e7cb:eyJzZWxlY3RlZExpbmVDb3VudCI6MzAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijg4NTVjNjExOTY2MGM2MTRkMjg1NTU0ZTUxNzY5MDY2ZTk0ZmNiNzVmZjIxNWNjYzJmYTZiNDgzOGIxODc1NmIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImE5YTllOWRlMzI0ZmQwYjFjOTE1ODk2YTc0YWE3MzgwNDI0ODlmYzkxYTk0ZTc2ZjYyZDU2YzU1MDBjN2NmMDciLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6Ijg0ZmVlNTRlOTZhNzE4Nzg4Mzg1OWZjN2FhNTQwMmM4YjUyMjJkMGFmYTc5MDMyMjU5ODFhNDg1MTFjYmMzNmYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjE3YjY0YjI3M2Y3NGYwMWQ2NDk3NjE4NzgxNjZiNmU0MzRjMzYxZmExOTM1MDY1N2Y5NjUwNWQzMGMzYTFlYjMifQ"
         }
       ]
     }
   ],
   "verification": {
-    "by": "openwiki/0.5.2",
-    "at": "2026-09-18T05:47:51.376Z"
+    "by": "openwiki/0.10.0",
+    "at": "2026-12-18T16:58:07.486Z"
   }
 }

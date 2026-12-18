@@ -1,206 +1,125 @@
 ---
 type: underwriting-guidance
-title: Florida Appetite
-description: Internal Florida underwriting controls for roof age and condition, authority, evidence, inspections, wind and hail, water, prior losses, renewal, and adverse action. Separates carrier appetite and manual gates from OIR requirements and the contractual Florida homeowners and dwelling-fire forms.
-tags: [underwriting, Florida, homeowners, dwelling-fire, appetite, authority, evidence, inspections, roof-risk, hurricane, wind-hail, water-risk, deductibles, renewal, nonrenewal]
+title: Florida Homeowners Appetite
+description: Internal Florida underwriting criteria for homeowners risks, including roof age and condition, wind and hail, water backup, occupancy, prior losses, referral, handling, and delegated authority. Use this page to distinguish routine binding from conditions requiring evidence or escalation.
+tags: [Florida, homeowners, underwriting, roof, wind-hail, water-backup, authority]
 verified:
-  - by: openwiki/0.5.2
-    at: 2026-09-19T07:29:25.602Z
+  - by: openwiki/0.10.0
+    at: 2026-12-18T16:58:07.486Z
 sources:
   - id: openwiki-source-bd188977e852f2ea442dcec3
     resource: repo://bulletins/FL/oir-2019-11-roof-age.md
   - id: openwiki-source-cf3bdf4919dc01656b85cad5
     resource: repo://bulletins/FL/oir-2022-01-hurricane-deductible.md
-  - id: openwiki-source-3e56fc05a722b22e22786e30
-    resource: repo://bulletins/FL/oir-2023-04-roof-age-nonrenewal.md
-  - id: openwiki-source-3c9f3e7c3b76f6a61601b18d
-    resource: repo://forms/DP/FL/DP-01-09/2021-03.md
   - id: openwiki-source-a8c95d71a2a2351aaf8e360c
     resource: repo://forms/HO/FL/HO-01-09/2023-07.md
   - id: openwiki-source-243115596013c4ec281c4a90
     resource: repo://guidelines/appetite/fl-homeowners.md
   - id: openwiki-source-2b86de67275893a8b33d953b
     resource: repo://manuals/underwriting/manual.md
-generated: { by: "openwiki/0.5.2", at: "2026-09-19T07:29:25.602Z" }
+generated: { by: "openwiki/0.10.0", at: "2026-12-18T16:58:07.486Z" }
 ---
-# Florida Appetite
 
-## Scope and authority boundary
+# Florida Homeowners Appetite
 
-This page is **internal carrier underwriting guidance**. It controls risk selection, evidence collection, referral, file documentation, and delegated authority; it is not a policy term, coverage grant, claim determination, or substitute for the Florida overlay. The issued policy, declarations, applicable endorsement, controlling law, and OIR requirements govern coverage, notices, and claim payment. A risk can be acceptable to underwriting while a particular loss is not covered, and a referral is not a declination or approval. [Florida guide H.0.4–H.0.7](repo://guidelines/appetite/fl-homeowners.md#L28-L45) [Florida guide H.0.17–H.0.22](repo://guidelines/appetite/fl-homeowners.md#L91-L115) [Manual Rule 500.AX](repo://manuals/underwriting/manual.md#L6219-L6225)
+## Status and scope
 
-Use the form actually attached to the policy and the policy effective date when answering a coverage, deductible, settlement, notice, or claim question. Keep the **HO line** and **DP line** separate: the HO 01 09 2023-07 and DP 01 09 2021-03 provisions below are contractual examples, not appetite rules. An internal note cannot change either form. [HO 01 09 2023-07, endorsement status and scope](repo://forms/HO/FL/HO-01-09/2023-07.md#L53-L55) [DP 01 09 2021-03, endorsement status and scope](repo://forms/DP/FL/DP-01-09/2021-03.md#L45-L57)
+This page summarizes **internal carrier underwriting criteria** for Florida homeowners risks. It is not a policy term, binder, endorsement, coverage grant, claim position, or regulatory bulletin. The Florida appetite guide itself says that it is internal guidance and does not alter the policy, while the manual describes its Florida rule as internal carrier guidance rather than part of a policy contract (`repo://guidelines/appetite/fl-homeowners.md#L7-L22`; `repo://manuals/underwriting/manual.md#L6215-L6223`).
 
-## Evidence, inspection, and file lifecycle
+The policy form controls coverage, exclusions, deductibles, and settlement. The internal criteria **constrain application** of those terms during selection, quoting, binding, and referral; they do not expand coverage or authorize a different contract. For policy-facing interpretation, use the [wind and hail deductible page](../../coverage/perils/wind-hail-deductibles.md), [roof settlement page](../../coverage/settlement/roof-settlement.md), and [Florida state overlay](../../state-overlays/florida.md).
 
-The Florida workflow has an evidence gate before an appetite decision. Manual Rule 600 requires an inspection when underwriting information is incomplete, inconsistent, or unreliable, and prohibits binding until the issue is resolved or an authorized exception is recorded. The Florida roof trigger is separate and stricter in application: require a roof survey before binding at **15 years**, with enough evidence to identify condition, materials, installation quality, and visible deterioration. [Manual Rule 600.A](repo://manuals/underwriting/manual.md#L8501-L8507) [Manual Rule 600.B](repo://manuals/underwriting/manual.md#L8509-L8513)
+## Decision path
 
-Use evidence that is property-specific, usable, and attributable. Manual Rule 600 requires a reliable source with sufficient authority and relevant expertise and rejects altered, incomplete, or unverifiable inspection material. Rule 610 requires the file to record the source, receipt and verification dates, material discrepancies and their resolution, operational decision status, referral reason, conditions, eligibility findings, and authority used. An applicant or representative statement remains attributed and unverified until supported; do not turn a favorable assumption into a verified fact. [Manual Rule 600.AP](repo://manuals/underwriting/manual.md#L8749-L8753) [Manual Rule 610.A–610.I](repo://manuals/underwriting/manual.md#L8803-L8857) [Manual Rule 610.Y and 610.AN](repo://manuals/underwriting/manual.md#L8949-L8959) [Manual Rule 610.AN](repo://manuals/underwriting/manual.md#L9039-L9043)
-
-A material finding is not cleared by a verbal assurance. Require reliable completion evidence, refer a hazard outside delegated authority, and close the inspection record only when each material finding is resolved, referred, or accepted within authority. These are internal evidence and lifecycle controls; they do not prescribe a repair method or decide coverage. [Manual Rule 600.AQ–600.AX](repo://manuals/underwriting/manual.md#L8755-L8801)
-
-```mermaid
-stateDiagram-v2
-    [*] --> PendingEvidence
-    PendingEvidence --> Referred: material issue or authority boundary
-    PendingEvidence --> EvidenceReviewed: usable evidence received
-    EvidenceReviewed --> PendingEvidence: conflict or missing support
-    EvidenceReviewed --> ApprovedWithConditions: condition is actionable
-    EvidenceReviewed --> Bound: no material issue and authority confirmed
-    ApprovedWithConditions --> Bound: reliable completion evidence
-    ApprovedWithConditions --> Referred: condition cannot be met
-    Referred --> PendingEvidence: authorized review requests more evidence
-    Bound --> RenewalReview: renewal or material change
-    RenewalReview --> PendingEvidence: material change or stale evidence
-    RenewalReview --> Bound: current evidence and approval recorded
-```
-
-*This lifecycle shows the internal evidence and authority states; it does not determine coverage or guarantee renewal.*
-
-### Control flow
+Use current, property-specific evidence. A missing, conflicting, or material change in the information below is a hold or referral—not a reason to assume eligibility.
 
 ```mermaid
 flowchart TD
-    start["Receive new business renewal or material change"] --> facts["Collect occupancy condition roof wind water loss and valuation facts"]
-    facts --> evidence{"Material facts supported by reliable evidence"}
-    evidence -->|"no"| hold["Hold request evidence or refer"]
-    hold --> evidence
-    evidence -->|"yes"| appetite["Apply Florida appetite thresholds and triggers"]
-    appetite --> route{"Within appetite and delegated authority"}
-    route -->|"yes"| bind["Record basis and bind approved terms"]
-    route -->|"no or unclear"| refer["Refer or decline with neutral reason"]
-    refer --> approval{"Authorized disposition recorded"}
-    approval -->|"no"| hold
-    approval -->|"yes"| terms["Check approved conditions and terms"]
-    terms --> bind
-    loss["Receive loss notice"] --> claimfile["Open claim file and verify policy in force"]
-    claimfile --> claimfacts["Investigate cause timing scope and evidence"]
-    claimfacts --> claimdecision["Apply controlling form and deductible"]
+    Start["Collect location, occupancy, condition, value, and loss information"] --> Eligibility{"All material information complete and consistent?"}
+    Eligibility -->|"No"| Refer["Hold and refer with discrepancy documented"]
+    Eligibility -->|"Yes"| Roof{"Roof age and condition within Florida appetite?"}
+    Roof -->|"No or unclear"| Refer
+    Roof -->|"Yes"| Occupancy{"Occupancy and use fit the product?"}
+    Occupancy -->|"No or nonroutine"| Refer
+    Occupancy -->|"Yes"| Water{"Water backup request and history acceptable?"}
+    Water -->|"No or above internal limit"| Refer
+    Water -->|"Yes"| Losses{"Prior losses resolved and within referral rules?"}
+    Losses -->|"No or unclear"| Refer
+    Losses -->|"Yes"| Authority{"Limit and action within delegated authority?"}
+    Authority -->|"No"| Senior["Obtain authorized approval before action"]
+    Authority -->|"Yes"| Bind["Bind only after required evidence and records are complete"]
+    Senior --> Bind
 ```
 
-*This flow separates pre-bind risk selection from post-loss claim investigation and settlement.*
+*This flow shows the internal screening and escalation sequence; it does not determine policy coverage or claim payment.*
 
-## Florida appetite gates
+## Baseline eligibility and occupancy
 
-### Coverage A and authority
+- **Coverage A floor and ceiling.** The internal Florida floor is **$200,000**; do not bind below it. The internal appetite ceiling is **$900,000**; requests above it are outside this appetite and must be referred or declined under the applicable placement process. (`repo://guidelines/appetite/fl-homeowners.md#L107-L118`; `repo://manuals/underwriting/manual.md#L5869-L5891`)
+- **Valuation.** Use a completed, supportable replacement-cost estimate. Refer unsupported assumptions, material data gaps, or a value inconsistent with the property. Coverage A authority is determined from the completed estimate, not an informal limit or split structure. (`repo://guidelines/appetite/fl-homeowners.md#L1390-L1401`; `repo://manuals/underwriting/manual.md#L5877-L5888`)
+- **Owner and seasonal use.** Owner occupancy is eligible when the named insured resides at the location. A seasonal residence may be considered only with regular personal use and responsible care. However, the Florida state-exception rule requires referral for vacant, seasonal, unoccupied, or irregularly occupied characteristics so care and loss-prevention controls can be confirmed; seasonal use is therefore a referral condition, not automatic routine authority. (`repo://guidelines/appetite/fl-homeowners.md#L119-L143`; `repo://manuals/underwriting/manual.md#L5953-L5965`)
+- **Nonroutine use.** Refer rental, short-term lodging, income-producing activity, undisclosed business use, or any occupancy classification inconsistent across records. Do not classify income-producing occupancy as owner occupancy. (`repo://guidelines/appetite/fl-homeowners.md#L327-L340`; `repo://manuals/underwriting/manual.md#L5963-L5981`)
+- **Core property condition.** Do not bind with an active leak, unresolved water damage, unsafe system condition, active construction, substantial renovation, or incomplete repair that prevents a reliable condition assessment. Florida’s state rule requires referral for active construction, substantial renovation, and incomplete repairs. (`repo://guidelines/appetite/fl-homeowners.md#L238-L252`; `repo://manuals/underwriting/manual.md#L5859-L5867`)
 
-The Florida homeowners guide permits Coverage A from **$200,000 through $900,000**. The line underwriter may bind through **$600,000**; a senior underwriter may bind through **$900,000**. Do not write above $900,000, and do not use split risks, valuation changes, or coverage structures to evade a referral. Use the completed, supportable replacement-cost estimate when testing both appetite and authority. [Florida guide H.1.1–H.1.2](repo://guidelines/appetite/fl-homeowners.md#L119-L127) [Manual Rule 500.I–500.M](repo://manuals/underwriting/manual.md#L5891-L5929) [Florida guide H.7.1–H.7.7](repo://guidelines/appetite/fl-homeowners.md#L1360-L1390)
+## Roof age and condition
 
-The general Manual Rule 300 limits are not a replacement for the more specific Florida Rule 500 limits. When authority instructions conflict, stop the transaction and escalate before quoting, binding, changing, reinstating, or making a verbal commitment. Record the underwriter, approval, limit, conditions, and evidence used. [Manual Rule 300.A–300.D](repo://manuals/underwriting/manual.md#L3991-L4015) [Manual Rule 500.L–500.M](repo://manuals/underwriting/manual.md#L5915-L5929) [Florida guide H.7.8–H.7.16](repo://guidelines/appetite/fl-homeowners.md#L1392-L1430)
+### Internal Florida thresholds
 
-### Roof age and condition
+1. Obtain roof age from credible evidence such as installation records, contractor documentation, or an inspection report. An unsupported applicant estimate is not sufficient where records conflict or the age cannot be verified. (`repo://guidelines/appetite/fl-homeowners.md#L404-L425`)
+2. Obtain a roof inspection **before binding at 15 years or greater**. The inspection must identify the roof condition and remaining serviceability; unclear or conflicting findings require referral. (`repo://guidelines/appetite/fl-homeowners.md#L416-L429`; `repo://manuals/underwriting/manual.md#L5843-L5851`)
+3. The internal Florida appetite does not bind a roof **at 20 years or greater**. The Florida state-exception rule states the same decline threshold and says discretionary pricing cannot override it. (`repo://guidelines/appetite/fl-homeowners.md#L421-L429`; `repo://manuals/underwriting/manual.md#L5851-L5857`)
+4. Regardless of age, refer visible deterioration, missing or damaged covering, active leakage, interior staining or moisture damage, temporary or incomplete patching, impaired drainage, damaged flashing or penetrations, unresolved storm repairs, or material discrepancies among records. Do not use cosmetic appearance or an aerial image alone to establish acceptable condition. (`repo://guidelines/appetite/fl-homeowners.md#L429-L495`; `repo://manuals/underwriting/manual.md#L5853-L5861`)
+5. Record the age source, inspection findings, repair or replacement evidence, and the decision. A claimed replacement must be supported by evidence that distinguishes full replacement from repair. (`repo://guidelines/appetite/fl-homeowners.md#L449-L499`; `repo://manuals/underwriting/manual.md#L2261-L2275`)
 
-Apply three different roof-age concepts without substituting one for another:
+### Regulatory and form constraint
 
-| Function | Florida internal control | Authority that controls |
-|---|---|---|
-| Pre-bind eligibility | Obtain a roof inspection at **15 years or older**; do not bind at **20 years or older**. | Internal Florida appetite and Rule 500 |
-| Regulatory roof practice | At **15 years**, obtain and disclose the inspection requirement; consider credible age, repair, replacement, material, and condition evidence. Roof age alone is not a condition finding. | OIR-2023-04 |
-| Contractual settlement | The cited HO and DP forms use an actual-cash-value roof schedule at **10 years or older**, subject to the form's wording. | The form attached to the policy |
+The OIR roof-age bulletin is not this carrier’s appetite rule. It requires fair and consistent standards, permits consideration of credible installation and condition information, and says an insurer must not take adverse action **solely** because a roof reached an internal guideline age when reliable evidence shows serviceable condition (`repo://bulletins/FL/oir-2019-11-roof-age.md#L15-L35`). The bulletin also requires the actual cash value roof schedule at 15 years or greater and reliable age records (`repo://bulletins/FL/oir-2019-11-roof-age.md#L49-L69`).
 
-The internal 15/20 eligibility controls are not a coverage denial, and the contractual 10-year schedule is not an automatic underwriting decline. [Florida guide H.2.1–H.2.7](repo://guidelines/appetite/fl-homeowners.md#L406-L432) [Manual Rule 500.C–500.G](repo://manuals/underwriting/manual.md#L5843-L5881) [OIR-2023-04 B.2.5–B.2.10](repo://bulletins/FL/oir-2023-04-roof-age-nonrenewal.md#L67-L79) [HO 01 09 2023-07](repo://forms/HO/FL/HO-01-09/2023-07.md#L629-L633) [DP 01 09 2021-03](repo://forms/DP/FL/DP-01-09/2021-03.md#L1148-L1162)
+The 2023-07 Florida form separately says that when roof age reaches 10 years the actual cash value roof schedule applies and that settlement uses the roof’s pre-loss condition (`repo://forms/HO/FL/HO-01-09/2023-07.md#L629-L641`). The internal rule therefore **constrains application**: verify the roof age and condition for eligibility, apply the form’s settlement treatment when the policy is issued, and escalate any situation in which an age-based action would conflict with the bulletin, filed standards, or reliable serviceability evidence. Underwriting notes cannot rewrite the settlement basis.
 
-Obtain roof age from installation or replacement records, contractor documentation, permits, or an inspection report. Review the primary surface and attached roof areas, material, drainage, flashing, penetrations, patching, staining, sagging, missing material, vegetation, and water-entry indicators. Refer when evidence conflicts, is property-mismatched, is solely an unsupported applicant statement, or leaves visible deterioration, leakage, temporary covering, prior damage, or repair quality unresolved. Preserve the inspection, photographs, source, date, and disposition. [Florida guide H.2.2–H.2.10](repo://guidelines/appetite/fl-homeowners.md#L411-L454) [Florida guide H.2.13–H.2.23](repo://guidelines/appetite/fl-homeowners.md#L464-L513) [Manual Rule 500.E–500.G](repo://manuals/underwriting/manual.md#L5859-L5881)
+## Wind and hail
 
-For a roof-age adverse action, use the current OIR standard rather than the superseded OIR-2019-11 standard. OIR-2023-04 requires reliable and relevant age information, consideration of credible replacement or repair evidence, a meaningful opportunity to submit information, and a specific written reason. Before binding a 15-year roof, disclose that inspection may affect eligibility, terms, premium, or the decision not to offer coverage. [OIR-2023-04 B.1](repo://bulletins/FL/oir-2023-04-roof-age-nonrenewal.md#L13-L43) [OIR-2023-04 B.2.2–B.2.7](repo://bulletins/FL/oir-2023-04-roof-age-nonrenewal.md#L61-L73) [OIR-2023-04 B.3.2–B.3.10](repo://bulletins/FL/oir-2023-04-roof-age-nonrenewal.md#L163-L181) OIR-2019-11 is marked superseded for policies effective on or after 2023-04-11; do not use its 15-year settlement rule in place of the current form or bulletin. [OIR-2019-11 supersession and B.2.3](repo://bulletins/FL/oir-2019-11-roof-age.md#L8-L9) [OIR-2019-11 B.2.3](repo://bulletins/FL/oir-2019-11-roof-age.md#L47-L55)
+- Obtain a wind-mitigation inspection when Coverage A exceeds **$500,000**. Accept credits only when the report is complete, legible, property-specific, and supports each credited feature; refer conflicting construction details, mixed or unsupported opening protection, prior wind damage, or incomplete repairs. (`repo://guidelines/appetite/fl-homeowners.md#L634-L679`)
+- Verify roof geometry, roof-to-wall connections, opening protection, and any changed features before relying on a mitigation credit. Do not carry a credit forward when current evidence no longer reflects the dwelling. (`repo://guidelines/appetite/fl-homeowners.md#L651-L679`)
+- Keep the internal deductible election consistent across the application, quote, declarations information, and underwriting file. Refer a post-loss or known-storm change request and any request inconsistent with approved deductible handling. (`repo://guidelines/appetite/fl-homeowners.md#L660-L684`)
+- The 2023-07 form applies the Windstorm and Hail Deductible to covered windstorm or hail loss, sets a **2% minimum** and **15% maximum**, and says the deductible applies only where coverage otherwise exists (`repo://forms/HO/FL/HO-01-09/2023-07.md#L61-L89`). The OIR hurricane-deductible bulletin separately requires clear disclosure, policy-consistent trigger language, and a stated hurricane deductible between **2% and 10%** (`repo://bulletins/FL/oir-2022-01-hurricane-deductible.md#L61-L85`). These are not interchangeable labels or internal authority limits. The internal rule **constrains application** by requiring the correct policy/endorsement term, disclosure, and escalation when the selected deductible or storm designation is unclear.
+- Do not bind known unrepaired hail or wind damage without authorized approval and a documented basis. Preserve relevant inspection, weather, photograph, and repair evidence. (`repo://guidelines/appetite/fl-homeowners.md#L678-L704`)
 
-For a 15-year roof, the OIR disclosure must precede premium payment or acceptance, identify who arranges and pays for the inspection, and give the applicant a reasonable opportunity to submit a qualified inspector's report. An inspection is not a guarantee of eligibility. If binding is adverse, communicate the principal roof-related reason in writing and record how submitted information was considered. [OIR-2023-04 B.3.2–B.3.10](repo://bulletins/FL/oir-2023-04-roof-age-nonrenewal.md#L163-L181) [OIR-2023-04 B.3.13–B.3.15](repo://bulletins/FL/oir-2023-04-roof-age-nonrenewal.md#L187-L191)
+## Water backup
 
-### Wind and hail
+Water backup is a bounded endorsement exposure, not broad water-damage coverage. The internal criteria require a clear source and a controllable, sudden backup or overflow exposure; surface water, flood, storm surge, tidal water, longstanding seepage, and maintenance deterioration must not be presented as water backup. (`repo://guidelines/appetite/fl-homeowners.md#L745-L770`; `repo://forms/HO/FL/HO-01-09/2023-07.md#L661-L679`)
 
-Require a wind-mitigation inspection when Coverage A exceeds **$500,000**. Accept a mitigation credit only when the report is complete, legible, property-specific, and supports each credited feature; do not rely on an applicant statement, listing, temporary panel, or unverified shutter claim. Refer conflicting roof, opening-protection, geometry, connection, construction, or repair information. [Florida guide H.3.1–H.3.14](repo://guidelines/appetite/fl-homeowners.md#L603-L658)
+Apply these controls:
 
-Treat deductible rules as three separate layers:
+- Confirm the source is an interior backup through a sewer, drain, or sump system and that the property is otherwise acceptable. Record the requested limit and the system described. (`repo://guidelines/appetite/fl-homeowners.md#L748-L784`)
+- **Florida internal trigger:** refer any requested water-backup limit **above $10,000**. Also refer recurring sump discharge, repeated sewage or drain blockage, an inoperative backwater device, neglected or damaged drainage, unresolved sanitary-system concerns, or an unclear source. (`repo://guidelines/appetite/fl-homeowners.md#L762-L814`)
+- Review prior backup cause, duration, source, cleanup, repair, and mitigation. An isolated event can be considered only after completed corrective work is supported; incomplete, temporary, cosmetic, or unsupported repairs require referral. (`repo://guidelines/appetite/fl-homeowners.md#L810-L870`)
+- For water-backup loss history, obtain private sewer, septic, drainage-connection, check-valve, and sewer-lateral information when relevant. Refer unresolved defects, septic backup or discharge near the structure, or damaged, collapsed, obstructed, or root-intruded laterals. (`repo://manuals/underwriting/manual.md#L2731-L2779`)
 
-1. **Internal selection:** use the approved Florida deductible handling and record the selection; do not change it after a reported loss or known storm condition without authority. [Florida guide H.3.15–H.3.22](repo://guidelines/appetite/fl-homeowners.md#L660-L689) [Manual Rule 500.AC](repo://manuals/underwriting/manual.md#L6051-L6057)
-2. **OIR disclosure:** a hurricane-deductible disclosure must identify the trigger, calculation basis, relationship to other deductibles, and the selected percentage. OIR-2022-01 requires the named-storm deductible disclosure to state at least **2%** and the hurricane deductible disclosure to state no more than **10%**; it does not set a generic Section I deductible minimum. [OIR-2022-01 B.1.12–B.1.18](repo://bulletins/FL/oir-2022-01-hurricane-deductible.md#L37-L49) [OIR-2022-01 B.2.2–B.2.10](repo://bulletins/FL/oir-2022-01-hurricane-deductible.md#L61-L79)
-3. **Contract adjustment:** apply the wind or named-storm deductible under the form in force at the loss. A disclosure does not amend the policy. [OIR-2022-01 B.1.12 and B.1.18](repo://bulletins/FL/oir-2022-01-hurricane-deductible.md#L37-L49) [HO 01 09 2023-07 windstorm deductible](repo://forms/HO/FL/HO-01-09/2023-07.md#L57-L91) [DP 01 09 2021-03 windstorm deductible](repo://forms/DP/FL/DP-01-09/2021-03.md#L95-L115)
+The general Water Exposure rule in the manual separately says to refer requests above **$25,000** and not issue the requested limit without authorized approval (`repo://manuals/underwriting/manual.md#L2731-L2741`). That is a broader manual authority trigger; it does not supersede the Florida appetite’s lower $10,000 referral threshold. When a product, state overlay, or system presents a conflicting limit, hold the request and obtain underwriting authority rather than quoting the higher limit as available.
 
-Do not infer that the HO endorsement's **15% windstorm-and-hail ceiling** is the OIR hurricane-deductible disclosure ceiling, or that OIR's **10% hurricane maximum** caps every contractual windstorm-and-hail deductible. The DP endorsement states a **2%–10%** windstorm-and-hail range, while the HO endorsement states **2%–15%**; identify whether the policy term is a windstorm-and-hail or hurricane/named-storm deductible, then escalate any conflict between the form, filed operation, and current requirement. [HO 01 09 2023-07](repo://forms/HO/FL/HO-01-09/2023-07.md#L57-L77) [DP 01 09 2021-03](repo://forms/DP/FL/DP-01-09/2021-03.md#L95-L115) [OIR-2022-01 B.2.6–B.2.8](repo://bulletins/FL/oir-2022-01-hurricane-deductible.md#L69-L75)
+## Prior losses and referral
 
-When a hurricane deductible is offered, selected, changed, or renewed, deliver the clear disclosure before binding or renewal and before premium or final electronic acceptance. If the application requires selection or acceptance, retain the acknowledgment and disclosure version; provide a revised disclosure before a deductible change takes effect. The bulletin also requires at least **45 days** before an increase in a windstorm deductible takes effect. These are disclosure and operations controls, not authority to apply a deductible unsupported by the attached policy. [OIR-2022-01 B.2.1–B.2.20](repo://bulletins/FL/oir-2022-01-hurricane-deductible.md#L59-L101) [OIR-2022-01 B.3.1–B.3.18](repo://bulletins/FL/oir-2022-01-hurricane-deductible.md#L165-L203)
+Review available loss information before binding, generally for the preceding **five years**. Refer when there are **two paid property claims**, an unresolved cause, incomplete repair or mitigation, repeated damage to the same feature or system, unclear roof or water loss facts, or loss information that cannot be obtained or reconciled. (`repo://guidelines/appetite/fl-homeowners.md#L985-L1038`)
 
-### Water exposure and backup
+A closed or unpaid claim is not automatically immaterial. Obtain the cause, damaged property, repair scope, final disposition, supporting records, and applicant explanation; consider whether the underlying hazard remains. Refer cosmetic, temporary, incomplete, unrelated, suspected fraudulent, or otherwise unsupported repairs. Do not alter or omit loss information to avoid referral. (`repo://guidelines/appetite/fl-homeowners.md#L989-L1111`)
 
-Water underwriting is source-driven. Distinguish interior sewer, drain, or sump backup from surface water, flood, storm surge, tidal water, exterior entry, repeated seepage, leakage, and maintenance conditions. Obtain the source, location, duration, repair status, remediation evidence, and any drainage or backwater-device information. Refer repeated discharge, unresolved source, temporary or cosmetic repair, neglected drains, damaged plumbing, or an inoperative protective device; refer a requested water-backup limit above **$10,000**. [Florida guide H.4.1–H.4.18](repo://guidelines/appetite/fl-homeowners.md#L747-L825) [Florida guide H.4.20–H.4.29](repo://guidelines/appetite/fl-homeowners.md#L831-L871) [Manual Rule 500.P and 500.Q](repo://manuals/underwriting/manual.md#L5947-L5961)
+Submit a referral with the loss description, cause, repair status, evidence, and relevant explanation. Do not tell the applicant that referral guarantees approval or declination, and do not bind until underwriting communicates approval to proceed. (`repo://guidelines/appetite/fl-homeowners.md#L1111-L1178`)
 
-Do not promise that water-backup coverage insures flood or converts faulty workmanship, defective design, seepage, or maintenance loss into covered loss. The policy endorsement, if selected, controls. [Florida guide H.4.30–H.4.54](repo://guidelines/appetite/fl-homeowners.md#L873-L983) [HO 01 09 2023-07 water exclusions](repo://forms/HO/FL/HO-01-09/2023-07.md#L635-L649) [DP 01 09 2021-03 water provisions](repo://forms/DP/FL/DP-01-09/2021-03.md#L1228-L1249)
+## Handling limits and file controls
 
-### Prior losses and referral
+The handling rules below are operational limits, not coverage promises:
 
-Before binding, review available loss information for the preceding **five years**. Refer when there are **two paid property claims**, an unresolved or unclear cause, incomplete repair or mitigation, repeated damage to the same feature or from the same cause, unclear roof or water repair, open damage, or a material discrepancy between applicant disclosure, reports, inspection, and current condition. Record source, review date, cause, damaged property, repair status, disposition, and the neutral referral reason. [Florida guide H.5.1–H.5.12](repo://guidelines/appetite/fl-homeowners.md#L987-L1038) [Florida guide H.5.19–H.5.23](repo://guidelines/appetite/fl-homeowners.md#L1068-L1089) [Florida guide H.5.35–H.5.43](repo://guidelines/appetite/fl-homeowners.md#L1141-L1178)
+- Open the file on notice, preserve the report source, and confirm the insured, location, cause, and contact information before directing further handling. (`repo://guidelines/appetite/fl-homeowners.md#L1179-L1203`)
+- Explain the duty to protect property from further damage, request photographs and invoices, arrange inspection when covered direct physical loss is possible, and preserve damaged evidence when practical. (`repo://guidelines/appetite/fl-homeowners.md#L1191-L1228`)
+- Begin reasonable mitigation within **7 days after discovery**; distinguish emergency stabilization from permanent repair. Reasonable emergency services may be authorized only within claim-handling authority. (`repo://guidelines/appetite/fl-homeowners.md#L1199-L1237`)
+- Do not promise coverage, payment, or repair scope before the required investigation. Identify competing causes, separate covered damage from excluded or pre-existing conditions, and escalate unusual coverage, valuation, fraud, or litigation concerns. (`repo://guidelines/appetite/fl-homeowners.md#L1214-L1251`; `repo://guidelines/appetite/fl-homeowners.md#L1347-L1355`)
+- Retain the chronology, requests, inspections, evidence, communications, decisions, and payment support. For water backup, preserve source evidence before disposal or permanent repair when feasible; coverage remains controlled by the form and endorsement. (`repo://guidelines/appetite/fl-homeowners.md#L1230-L1265`; `repo://guidelines/appetite/fl-homeowners.md#L1337-L1355`)
 
-The general Manual Rule 240 describes a three-year claim review and the same two-paid-claim referral, while the Florida homeowners guide specifies five years. For this Florida homeowners workflow, use the more specific five-year guide control; do not shorten it to the general manual baseline. [Manual Rule 240.A–240.D](repo://manuals/underwriting/manual.md#L3321-L3345) State-specific controls and the Florida guide also require review of water, wind, hail, roof, weather, fire, liability, occupancy, and remediation patterns, not merely the number of paid claims. [Manual Rule 240.E–240.H and 240.M–240.N](repo://manuals/underwriting/manual.md#L3347-L3369) [Manual Rule 240.AQ–240.AX](repo://manuals/underwriting/manual.md#L3575-L3621)
+## Delegated authority
 
-### Renewal-specific controls
+- A line underwriter may bind Coverage A at or below **$600,000** only when all underwriting requirements are met. A senior underwriter may bind through **$900,000**. Above senior authority, obtain approval before quoting, binding, or changing coverage. (`repo://guidelines/appetite/fl-homeowners.md#L1358-L1378`; `repo://manuals/underwriting/manual.md#L5877-L5891`)
+- Use the completed replacement-cost estimate to test authority. Do not split a risk, manipulate valuation, restructure coverage, or omit information to avoid referral. (`repo://guidelines/appetite/fl-homeowners.md#L1382-L1407`)
+- Refer unresolved discrepancies, unavailable or unsupported inspection evidence, material prior-loss information, open claims, unrepaired damage, deferred maintenance, nonroutine occupancy/use, and requested exceptions. An exception requires approval from an authorized referral source; record the approving underwriter, basis, conditions, and communications. (`repo://guidelines/appetite/fl-homeowners.md#L1389-L1433`; `repo://manuals/underwriting/manual.md#L6177-L6191`)
+- Approval must exist before binding; anticipated approval, silence, or another underwriter’s undocumented authority is not approval. Re-refer when material facts change or approval conditions cannot be met. Apply the authority requirement to new business, changes, reinstatements, and other actions that create or increase exposure. (`repo://guidelines/appetite/fl-homeowners.md#L1441-L1522`)
 
-Renewal is a fresh underwriting action, not an automatic carry-forward of the bind decision. Manual Rule 700 requires review of changes in eligibility, exposure, valuation, occupancy, and loss potential; review of current-term loss activity; referral of a renewal risk with **two paid property claims**; and resolution of material roof, exterior, water, inspection, or missing-information concerns before finalizing terms. [Manual Rule 700.A–700.F](repo://manuals/underwriting/manual.md#L9131-L9165) [Manual Rule 700.N–700.W](repo://manuals/underwriting/manual.md#L9209-L9267)
-
-For a renewal, Rule 700 states that an inspection report remains valid for **12 months** and must be refreshed when it is older or conditions may have changed. This renewal-specific period is distinct from the generic Rule 610.AA text that says “valid for 18 from its completion” without a unit. Record the completion date and current status; if the missing unit changes whether evidence may be used, escalate the unclear Manual direction rather than inventing days or months. [Manual Rule 700.Q–700.S](repo://manuals/underwriting/manual.md#L9227-L9243) [Manual Rule 610.AA](repo://manuals/underwriting/manual.md#L8961-L8965) [Manual Rule 100.P](repo://manuals/underwriting/manual.md#L105-L109)
-
-A renewal or roof-related adverse action must use the completed review, not an anticipated correction or an old approval. Before releasing terms, confirm current conditions, approval authority, restrictions, and any required notice workflow. [Manual Rule 700.AT–700.BI](repo://manuals/underwriting/manual.md#L9401-L9491) [Florida guide H.7.30–H.7.36](repo://guidelines/appetite/fl-homeowners.md#L1490-L1520)
-
-## Claims handoff and separation from underwriting
-
-The internal claim workflow opens the loss file on notice, preserves the report source, verifies insured and location, confirms the reported cause, records contacts and authority, explains reasonable mitigation, requests available photographs and invoices, arranges inspection when indicated, preserves evidence, and avoids promising coverage or repair scope before investigation. The Florida guide requires reasonable mitigation to begin within **seven days** after discovery; the contract still controls the insured's actual duties. [Florida guide H.6.1–H.6.12](repo://guidelines/appetite/fl-homeowners.md#L1182-L1234)
-
-Claims must identify competing causes, obtain weather, maintenance, repair, and prior-loss information, document wear, deterioration, seepage, faulty workmanship, and maintenance conditions, separate covered from excluded or preexisting damage, apply the applicable deductible after the covered amount is determined, and record the form provision supporting the decision. Do not close while a material information request remains unresolved; reopen when credible new information may affect coverage, valuation, or payment. [Florida guide H.6.13–H.6.26](repo://guidelines/appetite/fl-homeowners.md#L1236-L1300) [Florida guide H.6.30–H.6.39](repo://guidelines/appetite/fl-homeowners.md#L1314-L1356)
-
-A prior roof-age, inspection, nonrenewal, or underwriting referral is evidence to review—not a claim outcome. OIR-2023-04 requires a reasonable loss investigation and states that roof age alone cannot deny, limit, or delay a claim; claim determination and underwriting determination must remain distinct. [OIR-2023-04 B.4.2–B.4.11](repo://bulletins/FL/oir-2023-04-roof-age-nonrenewal.md#L239-L261) Preserve the underwriting record, but decide the loss under the policy and endorsement in force when the loss occurred. [HO 01 09 2023-07 claim timing and investigation](repo://forms/HO/FL/HO-01-09/2023-07.md#L405-L439) [DP 01 09 2021-03 claim investigation and decision](repo://forms/DP/FL/DP-01-09/2021-03.md#L770-L898)
-
-## HO and DP contractual controls must remain distinct
-
-These are form controls, not carrier appetite thresholds. Always retrieve the form edition and endorsements actually issued before communicating terms.
-
-| Contract control | HO 01 09 Florida 2023-07 | DP 01 09 Florida 2021-03 |
-|---|---|---|
-| Roof settlement trigger in the cited endorsement | Roof age **10 years or older** moves covered roof damage to the actual-cash-value schedule; condition immediately before loss matters. | Roof age **10 years or older** is settled on an actual-cash-value basis unless another provision is broader. |
-| Windstorm and hail deductible | **2% minimum, 15% maximum** in the cited endorsement; applies to covered windstorm or hail loss and is calculated from limits applicable to damaged property. | **2% minimum, 10% maximum**; applies separately and is calculated from insurance applicable to the damaged property. |
-| Increase in windstorm deductible | Written notice at least **60 days** before the increase takes effect. | Written notice at least **45 days** before the increase takes effect. |
-| Named-storm period | Continues **72 hours** after official designation ends; timing and cause remain fact questions. | Same 72-hour continuation; timing and cause remain fact questions. |
-| Claim decision/payment timing in the cited form | Accept or reject within **85 business days** after requested items; pay an accepted claim within **20 business days**. | Accept or reject within **90 business days** after requested items; pay accepted covered amount within **20 business days**. |
-| Nonrenewal notice in the cited form | At least **135 days** before the current period ends. | At least **120 days** before expiration. |
-
-[HO 01 09 2023-07 roof provisions](repo://forms/HO/FL/HO-01-09/2023-07.md#L629-L633) [HO 01 09 2023-07 claim provisions](repo://forms/HO/FL/HO-01-09/2023-07.md#L403-L471) [HO 01 09 2023-07 deductible, named-storm, and notice provisions](repo://forms/HO/FL/HO-01-09/2023-07.md#L57-L77) [HO 01 09 2023-07 notice and nonrenewal](repo://forms/HO/FL/HO-01-09/2023-07.md#L167-L191) [HO 01 09 2023-07 named-storm period](repo://forms/HO/FL/HO-01-09/2023-07.md#L217-L245) [HO 01 09 2023-07 cancellation and nonrenewal](repo://forms/HO/FL/HO-01-09/2023-07.md#L285-L297) [DP 01 09 2021-03 roof provisions](repo://forms/DP/FL/DP-01-09/2021-03.md#L1148-L1187) [DP 01 09 2021-03 claim provisions](repo://forms/DP/FL/DP-01-09/2021-03.md#L770-L898) [DP 01 09 2021-03 deductible provisions](repo://forms/DP/FL/DP-01-09/2021-03.md#L95-L115) [DP 01 09 2021-03 notice and nonrenewal](repo://forms/DP/FL/DP-01-09/2021-03.md#L316-L338) [DP 01 09 2021-03 named-storm period](repo://forms/DP/FL/DP-01-09/2021-03.md#L432-L451) [DP 01 09 2021-03 cancellation and nonrenewal](repo://forms/DP/FL/DP-01-09/2021-03.md#L530-L551)
-
-The table does not resolve conflicts between a form, an endorsement, current law, or an OIR requirement. In particular, OIR-2023-04 requires at least **120 days** for a roof-related nonrenewal notice, while the cited HO form states 135 days and the cited DP form states 120 days. Use the controlling legal and filed-form workflow for the policy and action date, and escalate before sending an adverse notice. [OIR-2023-04 B.3.16–B.3.27](repo://bulletins/FL/oir-2023-04-roof-age-nonrenewal.md#L193-L215)
-
-## Renewal, adverse action, and documentation
-
-A roof-related adverse action must state the actual principal reason, use supported roof age and condition information, consider timely replacement or repair evidence before finalizing, and preserve the notice, delivery proof, inspection, source records, communications, and decision record. Do not describe an action as roof-age-only when other underwriting facts are material, and do not use a generic “does not meet guidelines” explanation where the OIR requirement calls for specificity. [OIR-2023-04 B.1.19–B.1.33](repo://bulletins/FL/oir-2023-04-roof-age-nonrenewal.md#L19-L33) [OIR-2023-04 B.2.12–B.2.27](repo://bulletins/FL/oir-2023-04-roof-age-nonrenewal.md#L81-L115) [OIR-2023-04 B.3.16–B.3.31](repo://bulletins/FL/oir-2023-04-roof-age-nonrenewal.md#L193-L223)
-
-Keep these lifecycle states separate in the file:
-
-- **Pending evidence:** material information is incomplete, inconsistent, stale, or unsupported; do not bind or finalize the adverse action.
-- **Referred:** the risk is outside routine appetite, authority, or evidence standards; record the issue and route to an authorized reviewer.
-- **Approved with conditions:** record the approving underwriter, exact conditions, effective date, and evidence; bind only the approved terms.
-- **Bound:** confirm the form line, effective date, selected deductible, Coverage A, required inspections, and all material information before committing exposure.
-- **Claim opened:** preserve the report, identify policy and form in force, investigate cause and timing independently, and do not treat prior underwriting as a coverage decision.
-- **Closed or reopened:** document the form basis, deductible, payment or denial, material requests, and any credible later information that changes the evaluation.
-
-The file must contain the source and date for roof age and loss history, inspection and photographs, valuation, occupancy and use, protection features, deductible selection, referral communications, approval conditions, and the final action. Never remove, minimize, or rewrite material facts to make a risk appear eligible. [Manual Rule 500.AF–500.AJ](repo://manuals/underwriting/manual.md#L6075-L6113) [Manual Rule 500.AX](repo://manuals/underwriting/manual.md#L6219-L6225) [Florida guide H.7.17–H.7.36](repo://guidelines/appetite/fl-homeowners.md#L1432-L1520)
-
-## Exception, version, and operational controls
-
-Treat an exception as a controlled state, not an informal accommodation. Rule 500 requires referral for any exception from Florida eligibility requirements and prohibits granting it without appropriate underwriting authority; Rule 610 requires the exception, reason, approval authority, limitation, and material departure from documented direction to be recorded. A risk outside authority remains referred until the authorized disposition and conditions are recorded. [Manual Rule 500.AS](repo://manuals/underwriting/manual.md#L6179-L6185) [Manual Rule 610.S](repo://manuals/underwriting/manual.md#L8913-L8917) [Manual Rule 610.BB](repo://manuals/underwriting/manual.md#L9123-L9127) [Florida guide H.7.9–H.7.10](repo://guidelines/appetite/fl-homeowners.md#L1397-L1404)
-
-Use the version governing the action date and policy context. OIR-2023-04 requires a roof-age practice to distinguish new, renewal, and in-force policies and requires a revised practice to be filed and approved or otherwise effective before implementation when filing is required. OIR-2022-01 likewise requires the applicable hurricane-deductible disclosure version to be retained and prevents use of an unfiled or superseded disclosure. Do not silently substitute an older bulletin, form, disclosure, or manual practice. [OIR-2023-04 B.5.1–B.5.12](repo://bulletins/FL/oir-2023-04-roof-age-nonrenewal.md#L295-L319) [OIR-2022-01 B.5.1–B.5.16](repo://bulletins/FL/oir-2022-01-hurricane-deductible.md#L299-L331)
-
-Operationally, keep the evidence request, inspection, referral, approval, conditions, notice, and final action traceable. Rule 500 requires a complete Florida file for accepted, declined, and referred risks; OIR-2023-04 requires retention of roof information, inspection material, notices, delivery evidence, and decision records for roof-related adverse action. [Manual Rule 500.AX](repo://manuals/underwriting/manual.md#L6219-L6225) [OIR-2023-04 B.3.26–B.3.28](repo://bulletins/FL/oir-2023-04-roof-age-nonrenewal.md#L213-L219)
-
-## Binding checklist
-
-Before binding a Florida HO or DP submission, confirm:
-
-1. The correct line and form/endorsement path are identified; Coverage A is $200,000–$900,000 and within the acting underwriter's authority.
-2. Roof age, material, condition, attached areas, repairs, and water-entry evidence are reliable; the 15-year inspection and 20-year no-bind controls are satisfied.
-3. Wind-mitigation evidence supports any credit and is obtained above $500,000 Coverage A; storm protection and deductible selection are consistent.
-4. Water source, backup exposure, repair/remediation, and requested limit are understood; recurring or unresolved conditions are referred.
-5. Five-year loss history is reviewed, two paid property claims are referred, and every material open, repeated, unexplained, or unrepaired loss is documented.
-6. Occupancy, ownership, construction, valuation, effective date, and required protective features are complete and consistent.
-7. Every referral has an authorized disposition before bind; approval conditions are carried into the transaction without undocumented accommodation.
-8. The evidence ledger identifies each material source, receipt and verification date, reviewer, conflict resolution, condition, referral reason, authority, and final status. [Manual Rule 610.A–610.I](repo://manuals/underwriting/manual.md#L8803-L8857)
-9. For renewal, inspection freshness and current-term loss activity are checked; use the **12-month** renewal inspection period and refer **two paid property claims** as required by Rule 700. [Manual Rule 700.D and 700.Q–700.S](repo://manuals/underwriting/manual.md#L9149-L9153) [Manual Rule 700.Q–700.S](repo://manuals/underwriting/manual.md#L9227-L9243)
-10. The applicable roof or hurricane disclosure version, delivery evidence, and any required notice timing are retained before the transaction or adverse action is released. [OIR-2023-04 B.3.2–B.3.6](repo://bulletins/FL/oir-2023-04-roof-age-nonrenewal.md#L165-L173) [OIR-2022-01 B.2.13–B.2.20](repo://bulletins/FL/oir-2022-01-hurricane-deductible.md#L83-L101)
-
-These controls support a defensible underwriting decision; they do not alter the policy, OIR overlay, filed forms, or the claim process.
+For the detailed manual controls, see the [property and water risk manual](../manual/property-and-water-risk.md) and [state exceptions manual](../manual/state-exceptions.md). If a source, policy form, bulletin, or state overlay appears inconsistent with this internal summary, stop the action and escalate; do not resolve the conflict by treating internal appetite language as contract language.

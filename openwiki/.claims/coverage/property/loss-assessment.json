@@ -1,432 +1,170 @@
 {
   "schemaVersion": 1,
-  "pageVersion": "sha256:02b147a03fc1cfbf3114572053bc9df9093c1aeae563773464da91180a53085f",
+  "pageVersion": "sha256:93bb26f9a57ec30bec1cd0dd99970ef529282239bc74161658b4a998f4260930",
   "claims": [
     {
-      "id": "claim_adacb86d3f2640fba98f4dd96cfe7b96",
-      "statement": "HO 04 35 is an attachment-dependent endorsement whose provisions control conflicting policy provisions while nonconflicting policy terms remain applicable; the supplied 2014-04 edition is superseded by 2023-02 for policies effective on or after 2023-02-01, while the older edition remains applicable to policies written under it, and both source files identify the endorsement line as HO-6.",
+      "id": "claim_6034c19caa7340cfb7fd8dd45f668e0a",
+      "statement": "The HO-04-35 2014-04 loss-assessment endorsement applies only while attached, defines association assessments arising from covered association property loss or association liability, and expressly covers an association deductible when it results from a covered loss to which the association's property insurance applies.",
       "evidence": [
         {
-          "resource": "repo://forms/HO/MS/HO-04-35/2014-04.md#L1-L9",
-          "version": "repo-lines-v1:sha256:f804271327b71ec6645dd4658a47b3e49b8ed93db37b85708cfe8b4ca214ed89:eyJzZWxlY3RlZExpbmVDb3VudCI6OSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZjUyZDcxMTEwM2Q1MGE0Mzc4MzBjNmZiY2QwNGZiNGJhYjQ5YTBmODJmNmQyNmQxYzc5MWM2ZTg0ODhkZDA5MCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZWZmM2QwMDJjMDJiOWM0MTc2Y2EyNGFkYTg0YTI2OGM1YjNmNWU0MTlmMmE3MWQ1ZDE5YWY2ZDE4YjZlNjIwOCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjAsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNmEzY2Y1MTkyMzU0ZjcxNjE1YWM1MTAzNGIzZTk3YzIwZWRhOTk2NDNmY2FmNWJiZTZkNDFhZDU5YmQxMjE2NyJ9"
+          "resource": "repo://forms/HO/MS/HO-04-35/2014-04.md#L15-L30",
+          "version": "repo-lines-v1:sha256:a625bf6e3bcf5ff482b379fc285b26297428691134d7aa876eeeea0bbbbacc5e:eyJzZWxlY3RlZExpbmVDb3VudCI6MTYsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjExMDNmMjJjZDkxMzBhZjU5NGJiYjAyMjc5NzE2Y2M1YjM4OTQwYjZjOTRkY2Q3NGQ4MjlkZjNkYmUzMDdiYzUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjI4NjViMjZiOTk5MTI0MDRmZDhjZjkzNGM0NDIzMTJjYmJiMDZlNjhmMjY3ZTgyOTE5NTY0MGIwNzNkNDhkMzkiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImE2ZmY2N2UyM2M2NDcyMjkxNTVjMDcwMGYwM2U4ODQxNDY0ZDRlM2FkMmI2ZDFjMjAwMmM0YzY0NTMzZGY1M2EifQ"
         },
         {
-          "resource": "repo://forms/HO/MS/HO-04-35/2014-04.md#L13-L33",
-          "version": "repo-lines-v1:sha256:54e340a40063ba9e14369e0ec380cda3d567dd90967815cb13a4bae1e92ce87c:eyJzZWxlY3RlZExpbmVDb3VudCI6MjEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImQxYTUyM2NiZWZhY2Y4MGFlNjQ1MTYzNjk5MDMwMzkxMjMyM2QxZWNjMzU3ODhlOWQ4ODQ5MjFlYmRhOWRkZjEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImNiYzgwODFiNWM3YzgyYmFjZWZjZTQ5ZmVlZjMzMmQxYmYyMmY3OWJmOWNhM2NiNGI5NGQ0Y2RlZTkxM2FkM2UiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjZhM2NmNTE5MjM1NGY3MTYxNWFjNTEwMzRiM2U5N2MyMGVkYTk5NjQzZmNhZjViYmU2ZDQxYWQ1OWJkMTIxNjciLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjljZGVhZjkwYWRjZTAxM2VjMTlhMDQ1ZTRiZWE2ZGVkYTA5Zjc0YWQwNjgyNDhhZTlmZWRmMTFlMDQ5NTkyYmYifQ"
-        },
-        {
-          "resource": "repo://forms/HO/MS/HO-04-35/2023-02.md#L1-L7",
-          "version": "repo-lines-v1:sha256:0a9e3e0a17a59096981dec74172cd1e8dcafcea972d0fd63c49ea9332fde03fd:eyJzZWxlY3RlZExpbmVDb3VudCI6NywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZjUyZDcxMTEwM2Q1MGE0Mzc4MzBjNmZiY2QwNGZiNGJhYjQ5YTBmODJmNmQyNmQxYzc5MWM2ZTg0ODhkZDA5MCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZjUyZDcxMTEwM2Q1MGE0Mzc4MzBjNmZiY2QwNGZiNGJhYjQ5YTBmODJmNmQyNmQxYzc5MWM2ZTg0ODhkZDA5MCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjAsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMDM5NjFjMWJjMDc5MDI2NDUxOWVkY2Y3MmVhMTY5MWExZjkxNjhhZTc4MDRkNGE4NDU0MDMwZGE1ZWY5NDNlNCJ9"
-        },
-        {
-          "resource": "repo://forms/HO/MS/HO-04-35/2023-02.md#L14-L35",
-          "version": "repo-lines-v1:sha256:0c859abd6a626fe4c5a0603009c640e6db9ece57f9bb1545a6761b53d5b48059:eyJzZWxlY3RlZExpbmVDb3VudCI6MjIsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImQxYTUyM2NiZWZhY2Y4MGFlNjQ1MTYzNjk5MDMwMzkxMjMyM2QxZWNjMzU3ODhlOWQ4ODQ5MjFlYmRhOWRkZjEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImY4OTAwNDQ0MjQ0YTlhMjYxYjRjOTc3Y2Q4YTY1OGUzY2FhZTA2M2M5ZjRiMjgxOTFkYjE0MDI1ZmZiNDlhNTMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjM5NTFhMzUzYWQwZWM5YWQ4OTZhODIxNjBlNDI5MzgzYjFkZjBkMDhjODc1ZTRlODVmYTcxZjYyZTA2YzIwNmEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImRmMTQyNjhjN2Y3YWE5OTgxMDZhYjYwZjQyNmY5NjliNTlmZGYwNTk2MTBkNDUwMTg4Yzc1MDA5MzFkZWQwMWYifQ"
-        },
-        {
-          "resource": "repo://forms/HO/MS/HO-6/2014-04.md#L595-L601",
-          "version": "repo-lines-v1:sha256:da9e240ad4b64e344dfda0e237c1bd7c43132bba383460e9d322c7a6b1d5eaef:eyJzZWxlY3RlZExpbmVDb3VudCI6NywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMGU2MzcwNmZmYzBlOTlkNzE4MGM4NGRhNjBhNmVjOThiZGZiNThmMzlmNjNkNmRkZDE1NzY2ZDU3MjVmMDYzNSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiOTU1YWFlZWMzZDE4NWM5NzMyOTViN2ZjOGMwYjExMjZjOWQ2MDczZmJkNWQ1NDIyODlhZjM5NWQ4MGY1ZTA5MyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNWI1YzQzMjk4MjkzMmYwZGUyNTNkMDIzOWNjOWE1MTQxMTQ5NWU3NDdmYjE3YjY1NzUyMTRkOTMxMzkyMTFhMyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMDAwZDI1NmU1ZDEzNDljNjFlMWY1N2Y5NGZmNGE4YTU0NTg4NDQ1ZDNjNjIwZGMxZjc5MGE1NTZkMWJhYjdkOCJ9"
-        },
-        {
-          "resource": "repo://forms/HO/MS/HO-6/2023-02.md#L448-L456",
-          "version": "repo-lines-v1:sha256:1d1a2dc375fcbff945b5773f946dd8d14b3a6f0a623cd38178ea5974f015c3b4:eyJzZWxlY3RlZExpbmVDb3VudCI6OSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNWJhZWIzYTliMzlmNTY3M2MwMzQ3ZGQ3NjFhODc2Y2Y4YjFkYjg4MjNjNzZhYzMwZThmMjc4YTQyMWNhMTkwNyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiYjk3NjE2MTQ1MDBiNmI5YTI3MjRlYTlmNjc3N2M2NjdmZWYwZDgxODBhNzBmNGQ4NmUxNDczNDlmMjIxYWFhYSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMDVmMjAyMTg0MjhmNGU0MThmMThlYTRiMzUwNTAzM2VlZTc4N2QxYzFkZWRkNzk1YjlmZDYwMTljNjQ2NTg2OSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiN2Q1ZmExNzM2MTIwMjUxNjcxNDdiYTJkMjAwYmQyZjlmYTg5ZmRhOWY2NzhmMDA3YjI3N2ZlNzg3NDc0ZDE1YiJ9"
+          "resource": "repo://forms/HO/MS/HO-04-35/2014-04.md#L37-L65",
+          "version": "repo-lines-v1:sha256:fde1e2e2a6a59a3ced5725c560b4705ff1cf766806501379710583a3952265cc:eyJzZWxlY3RlZExpbmVDb3VudCI6MjksImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImYxOTE5ZGMyM2MyNTI3OTIzM2I1MmM0YjU3NTEzZDYzMzcwYjIwMWQxZmU5ZjEyYTk2NmM0NDAxNzI0NDEwMDIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImRmOWJmNWNkNjFmZWFhYTAxM2E5MDQxZmQ3Mjc4YTJlZDIzMjRhZDU3MTg4YWMxZmRjY2Q5NTU5MWRlNmM0MmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjljZGVhZjkwYWRjZTAxM2VjMTlhMDQ1ZTRiZWE2ZGVkYTA5Zjc0YWQwNjgyNDhhZTlmZWRmMTFlMDQ5NTkyYmYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImFkY2ZmMzgyYWQ4Mzc5Yjc0MzQ4MmE2MzRmN2U2ZDIxNGRhY2JkN2IwMTMxYmQ3ODJkZmM5YjA1ODk2MDljYTgifQ"
         }
       ]
     },
     {
-      "id": "claim_b6676e54c34b4bddb444667ce0ff0d14",
-      "statement": "HO 04 35 (2014-04) covers an insured's allocated assessment from an authorized association when it results from covered direct physical loss to association property or from a liability claim against the association, and it can cover an association deductible arising from a covered loss when the association's property insurance applies.",
+      "id": "claim_edec472fb4124bb3b1f7b7d009830da7",
+      "statement": "The HO-04-35 2014-04 endorsement states a $10,000 maximum for all covered assessments, limits payment to the insured's share of the covered assessment, and applies the deductible only once to an assessment arising from the same covered loss or liability claim.",
       "evidence": [
-        {
-          "resource": "repo://forms/HO/MS/HO-04-35/2014-04.md#L35-L67",
-          "version": "repo-lines-v1:sha256:5a966270a0c0ff6ec8bdf5dc158cc3e4ec7860bf0c48dc3e4d32b32aef83da24:eyJzZWxlY3RlZExpbmVDb3VudCI6MzMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjFjNzc3ZDYxZGE4N2VkZGMwYjIxZGQ3YmExYmI0ZjlkYWZmOTA1MjYzNGRkOWZlN2UxYjBiODIyNWE1ZGEyYTUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjNlYmY1OGI5ODgwM2MwMzRmM2Q4MDIxYzVkY2U2MzE0NWRjY2Q1MjY2YTkyN2ExMjU4N2MzYjMyMTBjODc4MjgiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjU3YTRkOWM4Zjk4YmNiYzZlOWJlNjFlMTA3MzFjNzMxOWFkMmUyZTg1ODJhNmQwZjFhYjJkNzI5ZDllOWExNzAiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImJlMThkMTRlYTkyMzEyNzUzNzA5MmY2ZGI0N2NjYWE4MjFkYjgyNzI4YjI2MTZlNTZlNWI1ZDZmNTQ4ZDQwN2YifQ"
-        }
-      ]
-    },
-    {
-      "id": "claim_0057c8cff6af4611afaed0d961c87cf9",
-      "statement": "HO 04 35 (2023-02) covers an assessment legally charged to an owner or tenant for covered direct physical loss to Collective Property, an Association Master Policy deductible tied to covered loss, or Property Damage for which the association is legally liable and that results from a covered occurrence.",
-      "evidence": [
-        {
-          "resource": "repo://forms/HO/MS/HO-04-35/2023-02.md#L70-L127",
-          "version": "repo-lines-v1:sha256:b376a5a24603f743b43bd2fb2afc0f679e4c210fa2b3d25c5569cffae3c5209e:eyJzZWxlY3RlZExpbmVDb3VudCI6NTgsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijc1MTJiMjkxMjk1OWEwMDg0NThiY2I4MzkxN2YyOTVlODE1ZDQ0NjZjZDkwMTQ1NTUwNmY0Mzg3NzMwNDA0ZGYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImY5ODQyYzIyZTRjYTI3MTFlYzI1MzI3OGQ5MjRkZGI3NWRmNWI5NmQ3ZjMyMjA4MmM5YzY4OThhZWExZjAxZjIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjM4NjUwZTk5ZDNjZWYzMzNmMDVmY2JlMDAyOTVmZWUzNzdlYjE0MmJiZGE5MzRmYzZjODg0NGJhNmFiZjYzZjgiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjAwYWZiMDM4NDE0N2M1MGU4NjEyM2JiM2M2ZGY0MGQ5NWZkYzVlOWIzZTA4YTA1MjgzN2MwZWY1ZTRlMWMxZDEifQ"
-        }
-      ]
-    },
-    {
-      "id": "claim_92b2a99a58224510a7db5c3b621877eb",
-      "statement": "The maximum Loss Assessment Coverage limit is $10,000 under HO 04 35 (2014-04) and $25,000 under HO 04 35 (2023-02); payments do not increase the applicable limit, and the limit is not increased by multiple insureds, claims, assessments, or associations.",
-      "evidence": [
-        {
-          "resource": "repo://forms/HO/MS/HO-04-35/2014-04.md#L137-L151",
-          "version": "repo-lines-v1:sha256:068be321e3eb54bd272aae4802fd845ccbeff06b7487f8eabc92b256467ea436:eyJzZWxlY3RlZExpbmVDb3VudCI6MTUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjdmZGNlOWY3MzNjODM3ZTM3NDk5Y2E1ZmUwNjZmOGRiYjIzOWY4YjczMmY1YTI3NGJmMzMwMWI2YjU4M2Q2ZjQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjJiZTc3OWZlYjZlNzE2MTY0NTQxN2I3ZGZhOTgzNWZhZmJhYmM5Y2ZiNDZlYmE4OTJmZTM2NWM5NDQyZDRiMGYiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImYyODc2NGM1M2QzMzFlY2IwMjM2NzY1NTAwY2MwODg4YTI1NmVmZTYwNWYxMjlmNDNkZDE0ZjFlYTk5Y2MyZjkiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjM2MjM2MjljOTMzODc4YTBiMGExNTY2NzhmYzk1YWIyODFmNDI2MjA5MGFiYWNjYWQ4YTJkNmE5M2NhMDZiN2IifQ"
-        },
-        {
-          "resource": "repo://forms/HO/MS/HO-04-35/2014-04.md#L69-L69",
-          "version": "repo-lines-v1:sha256:b49449885270452724b65da0d9a22ae942b8f6329758a2a3edea978f83f78d3a:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYjQ5NDQ5ODg1MjcwNDUyNzI0YjY1ZGEwZDlhMjJhZTk0MmI4ZjYzMjk3NThhMmEzZWRlYTk3OGY4M2Y3OGQzYSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiYjQ5NDQ5ODg1MjcwNDUyNzI0YjY1ZGEwZDlhMjJhZTk0MmI4ZjYzMjk3NThhMmEzZWRlYTk3OGY4M2Y3OGQzYSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYWRjZmYzODJhZDgzNzliNzQzNDgyYTYzNGY3ZTZkMjE0ZGFjYmQ3YjAxMzFiZDc4MmRmYzliMDU4OTYwOWNhOCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZDgxYWI1YTc5ODdhM2M1ZWNkOGIxNjgwMGQ1ODg0Zjc0MzY3OWMyZDUzOGVmYzQ2ZjkxYzA4MzJlZGVhYTA1YSJ9"
-        },
-        {
-          "resource": "repo://forms/HO/MS/HO-04-35/2023-02.md#L254-L257",
-          "version": "repo-lines-v1:sha256:2da7d39772ab28834d3dfe925961faa63d1d15cb05a5810d6b744d85612b8bc8:eyJzZWxlY3RlZExpbmVDb3VudCI6NCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMTJjOGUyZTIzOWI3NDMyZTAwYjQzZDI5YWFmYmUyYzkyOWMzYmU4NmFmMjRkOWEwOTM0NDA5YzMwY2YxYjc2ZiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiYTFhOWMyN2QyN2Y3Y2U2MzYyN2FiMzAwOWViYzZkNGFjZDQ1MzVjNjQ2OGZlYzljYWQyNDEzMzVhNmUzODkzOSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiM2ZhNmJlY2EyZWJkYjBhNTUyZjcyZTEwZGM3NTQyZjRjNjlmNzU5MDJkYmFjYTgxZGYxMTRlOTJiNDk0OGYwYyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiYjNhZDI1Y2I0MWI0OTVlMWU2M2IzYzE5ZWNjYTE5ZmNiMTEyOWFjNzY4ZTk3NDkzODM5NGI2NDBhMDllNWE2MSJ9"
-        },
-        {
-          "resource": "repo://forms/HO/MS/HO-04-35/2023-02.md#L292-L304",
-          "version": "repo-lines-v1:sha256:259d12841e1b2bca5b0d0671f4754e6492bb9901c0e0fe0709b382970b3b58b7:eyJzZWxlY3RlZExpbmVDb3VudCI6MTMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImIyMjE5MTczNGU0Y2ZhODE2OTU0ODRjZjQ1YWM3MjhiZWJiYTI3OTc4YjUwOWU5NjljNGFiZmYyODJjNzljMDIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImUxMjUwYTlmYzk1ZjBiZTBhN2RiZTk1NjU1NWMwZjZiMDgwMGY5MWZmMTllZDI4NWNlNmY1NjYzYTM0MjExNjUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImFhZDFkZTcwMzdlYmMzMzczMTlkZTMyMzljNTZmNGQyMTYwM2Q1MDNiOWUxMmY4ZTY3OTk3NmIwMDYyMjNjZTEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImFiM2NiMjgyNjU0YTE3YmVkZWY4ZWZmZTBhNDE3YWU0NDhiMDkzNDc4NTk4ODIxMmM2ZmExNDM4MzEwNjg1ZjcifQ"
-        }
-      ]
-    },
-    {
-      "id": "claim_123b1193a50b47338e7a110d1041c2f6",
-      "statement": "Neither HO 04 35 edition states a numeric deductible: 2014-04 applies the applicable policy deductible to a covered assessment and once to the same covered loss or liability claim, while 2023-02 applies the applicable deductible only to the covered assessment amount before payment and does not apply it to uncovered charges.",
-      "evidence": [
-        {
-          "resource": "repo://forms/HO/MS/HO-04-35/2014-04.md#L185-L193",
-          "version": "repo-lines-v1:sha256:ffa6d8d20d940fd32e1c3cda82cd6da368170fd93a89b2a349a411c73e1e92d1:eyJzZWxlY3RlZExpbmVDb3VudCI6OSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiN2E2Yjc4NWU1ZTVkZmViYmJhZDk0Mjg1YjI3NzY5YWM4YTE5ZWMxZjZiZTI2MjZhZWZlZWZmYTQ0NGQyYjlmYSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNjZhNzU4MTBjMDAyNmM2ODdmYjYyNzVjZmYyZGZkMDRjNmM0MTg5ODI3NTJjNzViZGFiYTY3ZjU2YWU5MTkyYiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiM2ZmMGViOTVhMmI1NjQ5NzUxOGI4NTZkNTcyZDRkZjNkYTFhMmUwYmM0OTJhNTdkNWE3OGY1ZDJiZDJkMGJjMSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZjY0NTkzMzVmNGY2OGY2MTc2YmU2NGQzOTJhYjAzYzlhNWNhMTRlNjA4MjQwZjFhYjdiNWIwOTIyYTcwZDgwYiJ9"
-        },
-        {
-          "resource": "repo://forms/HO/MS/HO-04-35/2014-04.md#L97-L101",
-          "version": "repo-lines-v1:sha256:c9351d7ef7abe62f5d94e4cc5f092a7602430d77c4407016b38bb9ad9d25db77:eyJzZWxlY3RlZExpbmVDb3VudCI6NSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNzUzMDFmNWY4NTgzMjJkODRlZjczNDAzMTllODE0NjY5ODNmNjFkYTYxMmU3NmMwY2NjZGY4N2NiYWI4NThhNSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNjQ2MjUzYWI3YWM5ZDUxZTI3M2VlOTdhZDdlNWY4NjZjZDg4MWQzN2U0YzUyYmJmZDYxYzM1ZTIzZmZkODcwMyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiODU1MjczMmE0MWFjZWM5MmVmM2YwZGE5NzE0NzdiOGI5ZmJlOWNiZjAyOGYxOTcxMjgzYTVhMmU1ZTZiZTdlMCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNmQ5YTk4MWEzZTUzMTdlZmRkMTA1OGVmMTE0NTQ5MjgzZjQ5MzkwNDUzOTBmMDJjOTI4ODM4NGFjZDQ4ODI1NSJ9"
-        },
-        {
-          "resource": "repo://forms/HO/MS/HO-04-35/2023-02.md#L410-L428",
-          "version": "repo-lines-v1:sha256:09d3f7f1f229d9d01b746287757246894f12bea568bdbf9f82b7203f785ec864:eyJzZWxlY3RlZExpbmVDb3VudCI6MTksImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjMzM2I3MTdkNzRlYTI0NDdjYjMyZWRjZmQ4OGNlZDY1ZjAyYTA1ZDEyOTg5ZGNlN2ZiYjc0MWI3YTAzYzZjYjEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjU1MGI2NzRlNWE2NmQ3OTBhN2NlMjUwZWVmNjRhOGMyYjM3NGZlZWIyNDA5Nzg1MTQ0NDM5NDM4ZjNhZTg5NDgiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjNmZjBlYjk1YTJiNTY0OTc1MThiODU2ZDU3MmQ0ZGYzZGExYTJlMGJjNDkyYTU3ZDVhNzhmNWQyYmQyZDBiYzEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImZjNGZiNmNmMmNjYjlhNjc2ZmRmNTQyMmY0NTQxMzM5ZGVjODhjM2U4MmZkNjVmOGIyZjc4YWU2OWI5YTNmZjIifQ"
-        },
-        {
-          "resource": "repo://forms/HO/MS/HO-04-35/2023-02.md#L434-L450",
-          "version": "repo-lines-v1:sha256:f8b426e77935ee5fa0d8eeaa724d3a21ee414a6710f11dc267d7daceabdf3da2:eyJzZWxlY3RlZExpbmVDb3VudCI6MTcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjIyMTE0NThiMDhkODQ2NzJhOTA0OWMzMDkzMmFmMjI1ZDllOTVmYjhmM2ZkYjA1MWY3NzVhNjU3OThmYTQ0NDciLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImUwOTczMmQyMmE1YjdmM2ZmN2RmNjBjMjk2MjhhYWQ2ZjIwMDExZjU3ZjQ3ZTFmYmJlNjA3MTAyNDJjMzQwMzAiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6Ijg2ZTJlYWExMGIzNWMyM2E2ZWQ1MjUxMGM4ZDI5YjE5YzNjZmFjYjJjYzBlODE1YzYxMWFlN2FhOWQwZDA4N2EiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjlkOGNkZTg5MmM3YzJhMGZjY2UyM2VmOGM5MDM5YTcxZmQ5M2QxYmRjMWY4ZDljMDlhNjc1MmNmNGI2ZmU4YTgifQ"
-        }
-      ]
-    },
-    {
-      "id": "claim_17c21bc34db1470fb3f8b5ef3720c4aa",
-      "statement": "Both editions require a valid, enforceable, properly allocated assessment and prompt notice with supporting records; the 2023-02 edition additionally requires notice of changes such as revision, withdrawal, reduction, increase, or reallocation.",
-      "evidence": [
-        {
-          "resource": "repo://forms/HO/MS/HO-04-35/2014-04.md#L491-L517",
-          "version": "repo-lines-v1:sha256:e9087efdbb2d57236d7759b077bc07d42084b43da98a1ddc11c065e1e20ef6c7:eyJzZWxlY3RlZExpbmVDb3VudCI6MjcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImQ3YTI5Njg3ODEzMDFhYjM1OTdlOTY5ZWIwZGEwMDdkNzk1OTBiZDUxMTRkYmZkZWEwMzFlMDFiYzljMTU5YjIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImZkYmVjMzcxNDkxOTA2ODcxZjZlMzNiYzcyYTg2MTAyYTc2NGFmNTVjN2JjZTNhM2VjYWVhNWNjOTllNDNlNDUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjljNjgxMDQ0ZmIzN2JlZGIyYWU5ZTJmMzc3MWViOGY5OGIwYmY4MmRmYWFmZmE4Y2ZlM2NkYzZlNTA5ZjQwN2MiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6Ijg5ZGU0ZGJlYjJkZGIzNmVjZTg1NWE3OTI1MmI5NzQ0MDQzM2ZjMjI3M2M0ZWZmYWE2NzkyYzM1NjdjZjI4MmUifQ"
-        },
-        {
-          "resource": "repo://forms/HO/MS/HO-04-35/2014-04.md#L71-L81",
-          "version": "repo-lines-v1:sha256:eee5628c75a39f5ab08d3761d9eba7cb54ae73c478808d26baf175be04312525:eyJzZWxlY3RlZExpbmVDb3VudCI6MTEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImY3NWMwMGE4ODhlNjVmODQ3MzZlZjQzNTI2YjMxZWEzMTI5YjliMmIwOGJkY2Y2ODM0ZDIxZGViMTU2ODYzYjYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQwNzM5ZDhlODk5OWVmZWIyN2Y4YzVmMTM2ZTg5YmJhNzU3MTlhMGMwNzUxNWQ0NDUwZmYxZTI4Y2NjMjI1NzEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImJlMThkMTRlYTkyMzEyNzUzNzA5MmY2ZGI0N2NjYWE4MjFkYjgyNzI4YjI2MTZlNTZlNWI1ZDZmNTQ4ZDQwN2YiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjZiNmQyMThjZTdkNTI0MmE3MWIxMDFmZmUzMzIxZmRjMWE1ZGQyNzczYTFhMDA2OTgxNGExZGQ2MzE3OTMwYmIifQ"
-        },
-        {
-          "resource": "repo://forms/HO/MS/HO-04-35/2023-02.md#L215-L226",
-          "version": "repo-lines-v1:sha256:1c08e97d0327ce37b5a21fd0db8884c19eb506e617d3b2591f67b4255f0f9fc0:eyJzZWxlY3RlZExpbmVDb3VudCI6MTIsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjFiMDAzZGViZjlmYTdhNzYzYTRkZGIzNzBkMmNiNWNlYjRiNzhkYmNlZjljMDcxMDRmODY0ZTE5MGIyMWU2YTUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImMyZjE5MjkwYWNiMmQyZDhkYTI4MjdkNTY5MDlhZTk3MDQ5OWI0YjQ3NmFmNTVhMWI5NzY3NzhjNTY1NmY2ZTYiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjE3NTI4OWRjZTVhYjRiZDI2ODNiOTdjYmQ1OWNkMzExMWRkMmYyZjU0NTllYTRjZmViMDc3N2RlNjBiNjgyYTkiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImNmZjhlYzNiZjE1OWZhZDQxMTVmZjIyMzc3YWExMTYxNGEyOGIzNTUwOTEyZjc3Y2FkOTI3ZGI3MDRlODY2NDYifQ"
-        },
-        {
-          "resource": "repo://forms/HO/MS/HO-04-35/2023-02.md#L243-L245",
-          "version": "repo-lines-v1:sha256:54732f059714372048edc640cb8387353ec222a4ad0abdf52a8733e66d8f53d1:eyJzZWxlY3RlZExpbmVDb3VudCI6MywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYmE1MjI3YjNhNjUzZmYzYmQ5ZDg0YmQ3MzZmNDE0NWYzMjA5Y2FhZmRlNmVkZDA0MjBkNjg3NjQ3OWMyNDFkYSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZmM5ODNkZjc4ZmZkOTc5ZmI0OGE5ZTM1MTQyOWFiOWUxMWY2YTNhNTYxYTdkN2UyNDAzYTk2ZjVjNTMwZjBlNiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMDQwN2IyNjRlNzljYTU2NmNhM2E5ZTRmODRiZGY4ODAzOGQ2MzUyZWY0ZGM0ZTUzODY2Y2ZiMGQwZDNlZDViMCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNmQ2YWUxMzZkMThiM2M1Y2U5ODZiNjMwMmY0NmE5M2ZkZGNmN2MyNzM0MDJiYTcxZmI5NDUxYjhjMmM5OWVjZCJ9"
-        },
-        {
-          "resource": "repo://forms/HO/MS/HO-04-35/2023-02.md#L403-L425",
-          "version": "repo-lines-v1:sha256:50e60eee3f13d668410fc81d005c80ed1c158b073afca2ef113e9f85fc28c4c3:eyJzZWxlY3RlZExpbmVDb3VudCI6MjMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImI5NDlmYzFhNzk2MmEwOWI5MmEzMzE2MDRjNmM5MGJlZDFmMjY3ZmRmMDcwMjRmNTJhN2MzOWVkNGE4MmJjOTMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjhkMzEyODI3YzE1YmMzN2ZkZjM3NGIyYmM0M2UzZjQyM2UzMjdiMmFiODQ1ZGM1MzI4YjBkMmU2YTBiZGY2MDEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImRlMmY5ZTg3NDJmMWFiNTBlZjBmYTIyODYwYjNkOTYwOTE2OTI4MDJhZDUwYmFmZmZjZWY1YWI2M2Y2ZGU2YjkiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjlmZjc1NDQ1ZDRjNDIzY2IzYjI1MDdlM2MwMDNjMGRlYmIyNzE0ZDYxMzViYWY1ZDQ0NTc0Nzk1MmE0ZjMyNGQifQ"
-        }
-      ]
-    },
-    {
-      "id": "claim_3564212e1a164008879f9c46a25c78ae",
-      "statement": "HO 04 35 payment is limited to the insured's covered allocated share and is reduced by duplicate or legally available recovery; both editions preserve duties to cooperate, protect property, preserve evidence, and avoid unauthorized voluntary payments or settlements.",
-      "evidence": [
-        {
-          "resource": "repo://forms/HO/MS/HO-04-35/2014-04.md#L355-L399",
-          "version": "repo-lines-v1:sha256:cd40cc1c72576a3b364f5f10c117669e10a058431aafdfc1d58b2cf043d7daa7:eyJzZWxlY3RlZExpbmVDb3VudCI6NDUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjBlMjEwZWI3Mzc5NmNiMTQyMWRlNDg5NmM1ZjA0NjE3NGJiNGQ4OTg5ODU3MWQ0OGVlMDBjNWEwM2YzM2JlOTYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImIwMjIwNDQwMTVmYmE0NWM0OWI4NTg3ODIyOTE2ZmYxZDdiYjQxNzY2ZTMyNWY0YTQ1ZDFhYzM3YjQzOGU1NjQiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjYwYWFjYmQ4ODBmNDEwODg3NmNiZTc1MjBjNzhjZTZkOWNlYmVmOGEzMWZkOTNkMDU1NGE2NmUzMTA1ZGI4NzYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjMzMDJkYTNlZWRlN2IzZjUwYWEwMDQ3ZTVjN2IyNjkzNGQ0MzFmNWU0YTNmZWRiZGUxNjliM2E3OGY0MzM2OWYifQ"
-        },
-        {
-          "resource": "repo://forms/HO/MS/HO-04-35/2014-04.md#L83-L101",
-          "version": "repo-lines-v1:sha256:1937daf22dbdfa22d0d5977c850f212132cb867b996e37a5da6395374f0683b8:eyJzZWxlY3RlZExpbmVDb3VudCI6MTksImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjY2YWU5NjYzMjkwOTkyZDQ3MGNjZmFhZmFlNTUyNTI5ZGY0NWJiOGE3MWRmOTY0MmZjOWQ3OGVkYjdhNzE2ODgiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjY0NjI1M2FiN2FjOWQ1MWUyNzNlZTk3YWQ3ZTVmODY2Y2Q4ODFkMzdlNGM1MmJiZmQ2MWMzNWUyM2ZmZDg3MDMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImQ5NmQ0ZTM2MWJlYzg4NDVlYTYzYjExNTY4M2VjMzdjYjM4NjUwNjRlZmRlMjI1YWY1YjAxMzNkOWViNmU2YWYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjZkOWE5ODFhM2U1MzE3ZWZkZDEwNThlZjExNDU0OTI4M2Y0OTM5MDQ1MzkwZjAyYzkyODgzODRhY2Q0ODgyNTUifQ"
-        },
-        {
-          "resource": "repo://forms/HO/MS/HO-04-35/2023-02.md#L367-L370",
-          "version": "repo-lines-v1:sha256:543ff67864e167c9ba4f8c4012467e8779c2f827128ad3266e07d6a9761993b2:eyJzZWxlY3RlZExpbmVDb3VudCI6NCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNmMxZDdiYjIyNTZjYWIyN2U4NGMwNTNlOWQ3MWUzOGUwZjIzYjNkMTRiMGY4M2E2MzRmODA3YTkxYjM1NWY0OSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMDE2ZjQ2M2RlM2YwOGM5ODFjMGI4N2E5NGUxZDZiYTg1MWFlZmZiMWU4MWY1YzA0MDJlNjQyYTg5OTJhNDI0MiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZjUyOTI2MDFlZWFjNjZlNDdhZGM4NmY0ZTM3M2Y2NjI2YjU0ZGM3N2U5YzI2MTZlOGM4OGNhMjUxZTQ0MzE4YiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNDM1MDdjYmJmYTg0NTVlNzI2N2I2M2JhNTJkZjFhZjg1M2UyZWExZTdiNTVmY2U4MmQwOGYyY2ZmNzE3NTJmOSJ9"
-        },
-        {
-          "resource": "repo://forms/HO/MS/HO-04-35/2023-02.md#L387-L389",
-          "version": "repo-lines-v1:sha256:67c5cc4a8015c7d317532aa329604fdb1e58def6c4b40c3969d5a7770c91ba61:eyJzZWxlY3RlZExpbmVDb3VudCI6MywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNGMwMWE3MjZhZGZhZGNmM2Q3NGFkOTVmZTQzYTE4ZDliZjdkNWFhN2JhYzdlZjA1NDBhMTA1NjIzYzFmNWVjZSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZDU2MGMyYzRiZmFhNGU2YzU5Nzk0MDQxZjI4MTIxNzFjZmIwZjY4MzRjNjc1MDdjZTM5MTlkMGE4YmZkMzJmOSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZDlkYzdkMmQzZjBkYjkwYjcxOWY3NDAwZWZlNmQ4YjJlYTcxZjYyNjFkNGRmYmYxNTNkZGRkNjNkYTdiOWU1YyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiY2Q5YzRhYjdhZTc3ZThmNDY0ODgwNzgxYTE2NzM4OGFkYzI3M2Y5ZGVkM2JlNzhkYjg5OWMxYzE3NTY4NTMzOCJ9"
-        },
-        {
-          "resource": "repo://forms/HO/MS/HO-04-35/2023-02.md#L403-L419",
-          "version": "repo-lines-v1:sha256:8d3017a324ab9403857293395043e73be6e15978cfa7d60a2fc094683094eaf6:eyJzZWxlY3RlZExpbmVDb3VudCI6MTcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImI5NDlmYzFhNzk2MmEwOWI5MmEzMzE2MDRjNmM5MGJlZDFmMjY3ZmRmMDcwMjRmNTJhN2MzOWVkNGE4MmJjOTMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImRlMmY5ZTg3NDJmMWFiNTBlZjBmYTIyODYwYjNkOTYwOTE2OTI4MDJhZDUwYmFmZmZjZWY1YWI2M2Y2ZGU2YjkiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjdkYmFiOTczNmQzNzQ4MDJlZTM3MzI1MTE4ODVhODRhZjhhYmViMTRkYzFhNDM0OWFhYjIxOGZjMjY0M2Q1YzMifQ"
-        }
-      ]
-    },
-    {
-      "id": "claim_678cfacf3667421f84bfaa7e4885cefc",
-      "statement": "The editions exclude assessment charges for ordinary maintenance or improvement, wear or deterioration, defective design or workmanship, intentional or criminal conduct, fines or penalties, contractual-only obligations, and excluded causes of loss; they also preserve applicable policy exclusions unless the endorsement expressly provides otherwise.",
-      "evidence": [
-        {
-          "resource": "repo://forms/HO/MS/HO-04-35/2014-04.md#L103-L121",
-          "version": "repo-lines-v1:sha256:49bcbc6cdc366344ef2423a34d53243c9218688d2d3baeeb9622454cdcaa0e20:eyJzZWxlY3RlZExpbmVDb3VudCI6MTksImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImE3MTA3NjU3ZmM1MzllN2JlNDRjYzU2YzcyMzgzNzY3ZjU1N2MxOWM4YTEyMGRhZGEwZjY1NjdmZDU1NDhhOWQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjkxZmU3YjY5MWE0MGJkYzE0MTkzZjlkYmNiY2YzMGU4NzE0YTlkMTMzYmE4YmVkYjIwNDFhNjI4MTE4NDg4NjciLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6Ijc0MTUwMTU1OTU3NjNiMjI4MzE3ODJjZTBmMWJiZWJmYWRkYzQzZGExZDRhZmY2YzY3ZmJiZDJiYmM0NGQ1N2MiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjUyNjI1NjkzNDIxMjM4N2U2ODYxYTI2MmZlNjcxZmE1ZGIzYWI4OTM5YmNmMWI4NmM1MTgyOWQyZWQ5MWZmNTAifQ"
-        },
-        {
-          "resource": "repo://forms/HO/MS/HO-04-35/2014-04.md#L235-L353",
-          "version": "repo-lines-v1:sha256:e1181029292ce919584242863492d14c923207f7fea2bc2da2addad7ba35c112:eyJzZWxlY3RlZExpbmVDb3VudCI6MTE5LCJmaXJzdFNlbGVjdGVkTGluZUhhc2giOiJiNDcyMDBmMWYyYTAxZjRjMWUxNmNmYmFiZTIyMTU2OTI5MzhjMzU4NDYxMzdlMWYyNmUyZDZlMDQ4NGI4OWFlIiwibGFzdFNlbGVjdGVkTGluZUhhc2giOiIwZTUyN2U4ZThkZTg0N2Y5NzEzODhkZWE0OThmNjFmMmIyMDFlYTU3MDc2OTRiMTJmY2M5MjFiMjY5NjRkNTQxIiwicHJlY2VkaW5nQ29udGV4dExpbmVDb3VudCI6MywicHJlY2VkaW5nQ29udGV4dEhhc2giOiJiZjFjZWQxYzIxYmNhMDM5Y2IzODVkMzRkZTcyNTVjYjM0ZDkzYjgzODc5MjNlMjBkNWZlOGJhMGEwYmRhYzUwIiwiZm9sbG93aW5nQ29udGV4dExpbmVDb3VudCI6MywiZm9sbG93aW5nQ29udGV4dEhhc2giOiI0MzI1ZjdhNGRlY2UzMmEwMTk1MzUyM2YyODU5OTFmMTYwZjVjYTM0OWZmYjJkMjYzN2VkMTgzOGRmZTJjMTg1In0"
-        },
-        {
-          "resource": "repo://forms/HO/MS/HO-04-35/2023-02.md#L133-L180",
-          "version": "repo-lines-v1:sha256:9d9b0136b2ad2b0d7142fb4164e0647f99ed02af078240e70a0b2a26a5031166:eyJzZWxlY3RlZExpbmVDb3VudCI6NDgsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjczNmE0NDI2NDZlN2IyYTNlMGU4ZmFlZjg5Y2ZlYTcxYmFjYWE2ZGE4YmJiZjc5MjkyMDk0MDdjMDdlNDU2YzIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQ3MWIxMzZiZTQyNmQ4MGM1YjAwM2FiMWM5YTY5ZDI4MTVkYTU0MGQ4OTRkNTIzZjU5NjRmNmU2ZmU2N2IyNjEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImRkYWNiYzU2NDUxNzY1ZjZkNDA4YTMxOTRhMTJkYjEyNzUzOGQxYzM5Y2U1Y2YwMGQzNjE4ZjYwNWQxYmNhMTMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImQ0YTAzNTEyMWRjNjlkNzVkNjJkODZlMTJjYWIwYzhiMGJjYjJlOGJhMjE5NjMxNjA4NzhkMTc1YzdmZmM0NmMifQ"
-        },
-        {
-          "resource": "repo://forms/HO/MS/HO-04-35/2023-02.md#L14-L35",
-          "version": "repo-lines-v1:sha256:0c859abd6a626fe4c5a0603009c640e6db9ece57f9bb1545a6761b53d5b48059:eyJzZWxlY3RlZExpbmVDb3VudCI6MjIsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImQxYTUyM2NiZWZhY2Y4MGFlNjQ1MTYzNjk5MDMwMzkxMjMyM2QxZWNjMzU3ODhlOWQ4ODQ5MjFlYmRhOWRkZjEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImY4OTAwNDQ0MjQ0YTlhMjYxYjRjOTc3Y2Q4YTY1OGUzY2FhZTA2M2M5ZjRiMjgxOTFkYjE0MDI1ZmZiNDlhNTMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjM5NTFhMzUzYWQwZWM5YWQ4OTZhODIxNjBlNDI5MzgzYjFkZjBkMDhjODc1ZTRlODVmYTcxZjYyZTA2YzIwNmEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImRmMTQyNjhjN2Y3YWE5OTgxMDZhYjYwZjQyNmY5NjliNTlmZGYwNTk2MTBkNDUwMTg4Yzc1MDA5MzFkZWQwMWYifQ"
-        },
-        {
-          "resource": "repo://forms/HO/MS/HO-04-35/2023-02.md#L545-L707",
-          "version": "repo-lines-v1:sha256:b7d2a9168e6de413794d9f211062369c1c5099a8b45eb1d46da0abc72cbb66dd:eyJzZWxlY3RlZExpbmVDb3VudCI6MTYzLCJmaXJzdFNlbGVjdGVkTGluZUhhc2giOiI4YjAzNWQxZDkzYmY0MjQ4NGFiOTExOWUwZTUxNDZjOTM1ODkwNTdjMTE4ODNiYzhlYzY0M2RkN2UwZjBhMDg2IiwibGFzdFNlbGVjdGVkTGluZUhhc2giOiI5YmI4NWU0M2NkN2ZjYTgzZmQzZDNjODM3YzZkYjA5NTgzNTg3NmZmYzJkNDUyNGM5NzM3ZmU2NTk0ZGMwYWMwIiwicHJlY2VkaW5nQ29udGV4dExpbmVDb3VudCI6MywicHJlY2VkaW5nQ29udGV4dEhhc2giOiJhMjAzNzM4MjA1NjJmMzkwYThkMDliODUwMzQ5OTI2MjIwMjgyMjViMTE5M2QwYTE3ODg3OWYxNThmOTllZTc3IiwiZm9sbG93aW5nQ29udGV4dExpbmVDb3VudCI6MywiZm9sbG93aW5nQ29udGV4dEhhc2giOiI2OTUwNGUxZTMyYTk0YzkyZDYzMmY1ZjI0MmQzOWQzMjhmZDZjZGU4ZmYwMmQ0Mjg4NDBjYTAyZTY1ZWU5YjQ1In0"
-        },
-        {
-          "resource": "repo://forms/HO/MS/HO-04-35/2023-02.md#L731-L789",
-          "version": "repo-lines-v1:sha256:9403e214664b1584d42a87c59bf1488fff4580a589dde1b97dc1bed47b7f26a7:eyJzZWxlY3RlZExpbmVDb3VudCI6NTksImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImQxYzYyZmZiYmQ2YzVhZWZkNjAzY2Y2ZmI0YTMyYjIzMTA3NDg5YWJiMzcyYzgxNWRiYmM4MjY2ZGM2Yjk4NGMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijg1MTU2OWQzZTE4ZGZhYzU5ZTNkNjE3MzFhZmQ0ZGE1ZmRlMmM4NjJhMzViMjUzN2FjMDA2ZWJiM2YwZmY1OWEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImQwYjRiMTYwOWYxNDMxZjYxOTFjZmQ0ZmU5YmQ5OWU1MWI0NDMzOWM1NDU0MWZjMjU3MDRkZGZlM2M3NjYyZGEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImQ2MGYyYTA4ODgyMTQzNjljYzYxNmRmODVlNjY3YjZiOWU3MDYxZmQ5OGVlM2QyOWY1YTc4NDRhMWJlMzUyYzcifQ"
-        },
-        {
-          "resource": "repo://forms/HO/MS/HO-6/2014-04.md#L595-L601",
-          "version": "repo-lines-v1:sha256:da9e240ad4b64e344dfda0e237c1bd7c43132bba383460e9d322c7a6b1d5eaef:eyJzZWxlY3RlZExpbmVDb3VudCI6NywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMGU2MzcwNmZmYzBlOTlkNzE4MGM4NGRhNjBhNmVjOThiZGZiNThmMzlmNjNkNmRkZDE1NzY2ZDU3MjVmMDYzNSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiOTU1YWFlZWMzZDE4NWM5NzMyOTViN2ZjOGMwYjExMjZjOWQ2MDczZmJkNWQ1NDIyODlhZjM5NWQ4MGY1ZTA5MyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNWI1YzQzMjk4MjkzMmYwZGUyNTNkMDIzOWNjOWE1MTQxMTQ5NWU3NDdmYjE3YjY1NzUyMTRkOTMxMzkyMTFhMyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMDAwZDI1NmU1ZDEzNDljNjFlMWY1N2Y5NGZmNGE4YTU0NTg4NDQ1ZDNjNjIwZGMxZjc5MGE1NTZkMWJhYjdkOCJ9"
-        },
-        {
-          "resource": "repo://forms/HO/MS/HO-6/2023-02.md#L448-L456",
-          "version": "repo-lines-v1:sha256:1d1a2dc375fcbff945b5773f946dd8d14b3a6f0a623cd38178ea5974f015c3b4:eyJzZWxlY3RlZExpbmVDb3VudCI6OSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNWJhZWIzYTliMzlmNTY3M2MwMzQ3ZGQ3NjFhODc2Y2Y4YjFkYjg4MjNjNzZhYzMwZThmMjc4YTQyMWNhMTkwNyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiYjk3NjE2MTQ1MDBiNmI5YTI3MjRlYTlmNjc3N2M2NjdmZWYwZDgxODBhNzBmNGQ4NmUxNDczNDlmMjIxYWFhYSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMDVmMjAyMTg0MjhmNGU0MThmMThlYTRiMzUwNTAzM2VlZTc4N2QxYzFkZWRkNzk1YjlmZDYwMTljNjQ2NTg2OSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiN2Q1ZmExNzM2MTIwMjUxNjcxNDdiYTJkMjAwYmQyZjlmYTg5ZmRhOWY2NzhmMDA3YjI3N2ZlNzg3NDc0ZDE1YiJ9"
-        }
-      ]
-    },
-    {
-      "id": "claim_b100524ba37d4ed1b627c14877757f95",
-      "statement": "HO-6 2014-04 Section I Additional Coverages provides $1,000 for a loss assessment arising from covered loss to property owned collectively by association members and separately provides up to $500 of approved defense costs for a covered assessment claim; its separate Section II contains assessment coverage for covered claims or direct physical loss, with its own exclusions including an association deductible or retained amount. Attaching HO 04 35 (2014-04) controls conflicting provisions and provides a $10,000 Loss Assessment Coverage limit for its stated scope.",
-      "evidence": [
-        {
-          "resource": "repo://forms/HO/MS/HO-04-35/2014-04.md#L13-L33",
-          "version": "repo-lines-v1:sha256:54e340a40063ba9e14369e0ec380cda3d567dd90967815cb13a4bae1e92ce87c:eyJzZWxlY3RlZExpbmVDb3VudCI6MjEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImQxYTUyM2NiZWZhY2Y4MGFlNjQ1MTYzNjk5MDMwMzkxMjMyM2QxZWNjMzU3ODhlOWQ4ODQ5MjFlYmRhOWRkZjEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImNiYzgwODFiNWM3YzgyYmFjZWZjZTQ5ZmVlZjMzMmQxYmYyMmY3OWJmOWNhM2NiNGI5NGQ0Y2RlZTkxM2FkM2UiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjZhM2NmNTE5MjM1NGY3MTYxNWFjNTEwMzRiM2U5N2MyMGVkYTk5NjQzZmNhZjViYmU2ZDQxYWQ1OWJkMTIxNjciLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjljZGVhZjkwYWRjZTAxM2VjMTlhMDQ1ZTRiZWE2ZGVkYTA5Zjc0YWQwNjgyNDhhZTlmZWRmMTFlMDQ5NTkyYmYifQ"
-        },
         {
           "resource": "repo://forms/HO/MS/HO-04-35/2014-04.md#L137-L149",
           "version": "repo-lines-v1:sha256:7944f3e58f18257be87de7e82920eb32582fb237d39ced16912bea069b472c40:eyJzZWxlY3RlZExpbmVDb3VudCI6MTMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjdmZGNlOWY3MzNjODM3ZTM3NDk5Y2E1ZmUwNjZmOGRiYjIzOWY4YjczMmY1YTI3NGJmMzMwMWI2YjU4M2Q2ZjQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjBhYWNjNjg0Y2NiY2UyYzMyMmZlNjM4MzY2MTBiMDY0ZDBkNDljMTAwZDExNzliM2NjNGRkZTY0ZmEzY2I4MmQiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImYyODc2NGM1M2QzMzFlY2IwMjM2NzY1NTAwY2MwODg4YTI1NmVmZTYwNWYxMjlmNDNkZDE0ZjFlYTk5Y2MyZjkiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjhlNTVlNjFiYTNiZWYxNmU4MWNlYzJjNWE3MjJlMWI4ZGNkZWJkNGRiMGZiMDc0YzJkNjBmNzdlZmRiN2Q0ZWMifQ"
         },
         {
-          "resource": "repo://forms/HO/MS/HO-6/2014-04.md#L1463-L1487",
-          "version": "repo-lines-v1:sha256:5e2082731c1a6462d4dd8d59cae202e7f2f478e2b6b0adf0c94962218e691bcf:eyJzZWxlY3RlZExpbmVDb3VudCI6MjUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjhiOTkzNDZiZWVjOGE2M2I3Mzg4ODMwZTgyMWJmNjEwNjY3MmYzMmU2MjZiYmZiYTljYzU0NWYzODhkOWM4ZjQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijk5NjEwNGExMmYyMjkxZDlkZGE0MDk3NGU4ZjAwYzMxOGVhODUwYmU1ZjY5Yjg3NzgwMjI0OWE4OTg5NjI0MmUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjliZTEzOWMwMGQ5Mjk3NjE5N2EzNmU1YjQ4MmUxMjY2OTAyNjhhOGQ3NzU2ZDhmMzIyYzU1YmMwYWI4NzgyNWIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjRmNzM0ZjJjZjAwZDkzMTExZmE2OWE2ZWU3NDU1MGU5YzQzYjkxYzExNmM5MGFhZWZkNzZjYzZkYzczOThlZjEifQ"
-        },
-        {
-          "resource": "repo://forms/HO/MS/HO-6/2014-04.md#L595-L601",
-          "version": "repo-lines-v1:sha256:da9e240ad4b64e344dfda0e237c1bd7c43132bba383460e9d322c7a6b1d5eaef:eyJzZWxlY3RlZExpbmVDb3VudCI6NywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMGU2MzcwNmZmYzBlOTlkNzE4MGM4NGRhNjBhNmVjOThiZGZiNThmMzlmNjNkNmRkZDE1NzY2ZDU3MjVmMDYzNSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiOTU1YWFlZWMzZDE4NWM5NzMyOTViN2ZjOGMwYjExMjZjOWQ2MDczZmJkNWQ1NDIyODlhZjM5NWQ4MGY1ZTA5MyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNWI1YzQzMjk4MjkzMmYwZGUyNTNkMDIzOWNjOWE1MTQxMTQ5NWU3NDdmYjE3YjY1NzUyMTRkOTMxMzkyMTFhMyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMDAwZDI1NmU1ZDEzNDljNjFlMWY1N2Y5NGZmNGE4YTU0NTg4NDQ1ZDNjNjIwZGMxZjc5MGE1NTZkMWJhYjdkOCJ9"
+          "resource": "repo://forms/HO/MS/HO-04-35/2014-04.md#L161-L187",
+          "version": "repo-lines-v1:sha256:a8533fb61619f6f87a0407f8edcc8e77e28a929600873b3f9baee0a9aca4964f:eyJzZWxlY3RlZExpbmVDb3VudCI6MjcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImY4YWIyNDAwODAzODE1NTM2ZjY1ZmUxNTJjMWFmNzZkMjU1YTBjM2E4Nzg4ZjQzMDIxMjM2ODJhNWJkNjczMmEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjFhMjY0ZDAzNGM1ZTlmMGEyNDY0ZjEyYWI2MGE4NjZkYWNlODJlNWNiZDg0MDVkMjIzZDUwZmZlZjdhMmIxMjIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjExY2QzYjkwOTQ3MDVlZmQ1MWFjZTdiZjFkZDNhNmQ5ZjI2YzAxNGFkNzUxMmFjYzBjZDVjYTE0MTVkMmRkMTYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjAwYzQyNThlZmJkZGNlODljNTljY2ZmMDA1MzFhNzIzZDE3NzJlZGFmMmRhNmYzMjFlMmY2OTJmYTI3NjdkNmIifQ"
         }
       ]
     },
     {
-      "id": "claim_a9e05fb2a92d4a84801273aadef4ffc6",
-      "statement": "HO-6 2023-02 Section I Additional Coverages provides $2,000 for a loss assessment arising from covered loss to collectively owned property and separately covers an association deductible assessed for covered damage when allocated under the governing documents; Section II separately addresses a loss assessment arising from covered property damage for which an insured is liable. HO 04 35 (2023-02) provides a $25,000 maximum for its assessment coverage when attached.",
+      "id": "claim_aa624c344d2345798e89e2b13dd73569",
+      "statement": "Under HO-04-35 2014-04, the assessment must be authorized, based on an actual association loss, expense, obligation, or liability, and allocated to the insured's ownership or tenancy interest; the endorsement requires prompt notice, supporting records, cooperation, and preservation of recovery rights.",
       "evidence": [
         {
-          "resource": "repo://forms/HO/MS/HO-04-35/2023-02.md#L283-L304",
-          "version": "repo-lines-v1:sha256:ad0c1230b3099833268822a56f0d9ee993fe2f21fd239c4f54ecc56885185bb3:eyJzZWxlY3RlZExpbmVDb3VudCI6MjIsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjJhYWNhNzI1MjE3MWUyMzc5ODdhZDFhMGU1MjY4NGNhNjBiMWM0MTZiYjc2OThjMjk3ZjQ4M2MxNDY0MzQyMDEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImUxMjUwYTlmYzk1ZjBiZTBhN2RiZTk1NjU1NWMwZjZiMDgwMGY5MWZmMTllZDI4NWNlNmY1NjYzYTM0MjExNjUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjA4YjUxMjVhNjc3NDM3Y2UwYWQ1YWNkNTk5MTZlNDg0NmM3MGJhOTRkNjg5NTIyNWYzMDUwYzI3ZGFhMjk0YmMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImFiM2NiMjgyNjU0YTE3YmVkZWY4ZWZmZTBhNDE3YWU0NDhiMDkzNDc4NTk4ODIxMmM2ZmExNDM4MzEwNjg1ZjcifQ"
+          "resource": "repo://forms/HO/MS/HO-04-35/2014-04.md#L51-L83",
+          "version": "repo-lines-v1:sha256:358120a3d3579eb3cd5f5b2180cae37f2e6558c49acabf23a41551ee4661ee7f:eyJzZWxlY3RlZExpbmVDb3VudCI6MzMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQ1M2VlYjdmNjM5OGE3NGExOGQxNGFlNDUyZGU3Y2FiY2ZmY2U2MDhjYjJkYmJlYWM3ZWIwMDU4ZTE0YjcwY2IiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjY2YWU5NjYzMjkwOTkyZDQ3MGNjZmFhZmFlNTUyNTI5ZGY0NWJiOGE3MWRmOTY0MmZjOWQ3OGVkYjdhNzE2ODgiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjA3NWVkYWZjMTRlZDk4OTcxNDk3NzZlOWM4MjkzNjBiNjFjYTQ2ZjdkMjEwMWI3Y2ZjN2M0NTM5NTQxYjY1MDgiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjFjZmRiZjk5ODIwZDg5MTgzZmNjYjNjMGRkODQ2NWJhZDUwYTgzZDk1NmVhYmM3MTQ0ZDk1ZTdlMDJkOTNiOTQifQ"
         },
         {
-          "resource": "repo://forms/HO/MS/HO-6/2023-02.md#L1268-L1294",
-          "version": "repo-lines-v1:sha256:d0372b85282618ecd9963882e028661149898083a3cebb69ea7f907620b43d2b:eyJzZWxlY3RlZExpbmVDb3VudCI6MjcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjdjYzhlZmNlZjE0OGJmMDYzZDNlOTkxN2Y3M2Q3MTI2MjRlMWFlOTkxMDQ3ZjM0NmY4Y2FjYjE4MzM4ZmUxNjQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImVkZGQyNjVmM2EyNmJiOWM1YTk1NmFmNjdmMjZjY2FjOWY2MzM0ZWYxNWJmNmQ2MTQ0MmM2YWIzYmNjZjFkNDIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImYxYTZiMWQ5YzQ1OWJkN2Y5MmJhYjdhNWRhZjkxMmU5MjJkNGI4ZjQ3ZDQyOGZiNDIyOTgwOTNkM2JjMzUwM2QiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6Ijg5MjhhZGQwNjk3Mjk1MTdiZGM2ZTBlM2NiNWIwYTY1Zjk0NjA0OGRmOTZhMjIzNmM1ZTg1ODNjZDVlOWNhMzgifQ"
-        },
-        {
-          "resource": "repo://forms/HO/MS/HO-6/2023-02.md#L448-L456",
-          "version": "repo-lines-v1:sha256:1d1a2dc375fcbff945b5773f946dd8d14b3a6f0a623cd38178ea5974f015c3b4:eyJzZWxlY3RlZExpbmVDb3VudCI6OSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNWJhZWIzYTliMzlmNTY3M2MwMzQ3ZGQ3NjFhODc2Y2Y4YjFkYjg4MjNjNzZhYzMwZThmMjc4YTQyMWNhMTkwNyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiYjk3NjE2MTQ1MDBiNmI5YTI3MjRlYTlmNjc3N2M2NjdmZWYwZDgxODBhNzBmNGQ4NmUxNDczNDlmMjIxYWFhYSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMDVmMjAyMTg0MjhmNGU0MThmMThlYTRiMzUwNTAzM2VlZTc4N2QxYzFkZWRkNzk1YjlmZDYwMTljNjQ2NTg2OSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiN2Q1ZmExNzM2MTIwMjUxNjcxNDdiYTJkMjAwYmQyZjlmYTg5ZmRhOWY2NzhmMDA3YjI3N2ZlNzg3NDc0ZDE1YiJ9"
+          "resource": "repo://forms/HO/MS/HO-04-35/2014-04.md#L95-L125",
+          "version": "repo-lines-v1:sha256:7774f50d07cb02cb4c88460571982a2e526936fa76767c3489c30ae2d13478c3:eyJzZWxlY3RlZExpbmVDb3VudCI6MzEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjNmOGY0ZmE5MzQ5OTNlYjJjNjE0ODMyMzE4MDY1ZGQ5NDZiNTQ4ZTJhYmU5OTA0YWJmZTZkYjM0Mjc4YWQ5M2UiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImI5ZTc4M2FmYzExOWQwNWJjN2EyNjM0MmI2MTQ3YWU4NjAyYTMwYWU5ZGMwZWU3Mjg0ZmIwM2IzN2I5ZmQ3ZmMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImQyNjc0ZDdiMzc3YmU0MGFmOWQwMGVlN2FjZjFiMmQyOTNlNzM4MDZkYmJiNGVhY2U4MGYwNzk3ODYzYzY3NmYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjViZGUxYTFmZjQxMTE5ODEzZTc2ZWMzZThhMTg0OTE5N2UxYmU5ZjA1MjAxNWE2Mzk0MTk1ZjA3YjhlMTE4YWYifQ"
         }
       ]
     },
     {
-      "id": "claim_2cb378c831d44f999f51a1758abc3bc7",
-      "statement": "HO 04 35 assessment coverage is distinct from ordinary Section II Coverage E: Coverage E pays an insured's legally owed bodily-injury or property-damage damages and provides a defense for a covered suit, while HO 04 35 pays an association assessment; the 2023-02 endorsement may defend an action brought against the insured concerning an assessment but does not create a duty to defend the Association itself.",
+      "id": "claim_e8c91b9168d2449e9000b2099d559a12",
+      "statement": "The HO-04-35 2023-02 endorsement covers a Loss Assessment charged by an Association only when it arises from a covered cause of loss or covered liability; it defines collective property, direct physical loss, and covered cause by reference to the loss that would be covered if the collective property were owned by the insured.",
       "evidence": [
         {
-          "resource": "repo://forms/HO/MS/HO-04-35/2023-02.md#L367-L380",
-          "version": "repo-lines-v1:sha256:01a8379ea05beabed1f0457b1b1aaade82f73465a5b01e8cf41ae28161f2dc8d:eyJzZWxlY3RlZExpbmVDb3VudCI6MTQsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjZjMWQ3YmIyMjU2Y2FiMjdlODRjMDUzZTlkNzFlMzhlMGYyM2IzZDE0YjBmODNhNjM0ZjgwN2E5MWIzNTVmNDkiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjYwYWJkZDg0NzdhN2JlN2FiMmFhY2Q5ZGQyZTUzYTlhNjhjYjdkMWI5ZDM5ZDUxMDEwMWE0NzljNjNiYmY4ZGQiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImY1MjkyNjAxZWVhYzY2ZTQ3YWRjODZmNGUzNzNmNjYyNmI1NGRjNzdlOWMyNjE2ZThjODhjYTI1MWU0NDMxOGIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjZiMGUyZWYxMjk0NjBkMjVkNWZhOWZhMzE0NjQ3OGNlNzhjOTRhYTA2ZjJmOTAxZjM0ZDAzYTdkZTNjNzU2MzUifQ"
-        },
-        {
-          "resource": "repo://forms/HO/MS/HO-6/2014-04.md#L1189-L1199",
-          "version": "repo-lines-v1:sha256:ce62a4464aef05173682bc30976839db9a90e27b2fbd8bd0b85d5da7f28839ca:eyJzZWxlY3RlZExpbmVDb3VudCI6MTEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjBiMzdmNWMyN2JmN2VkZGY4Njk4MTUxYTNlYjM1ZjhmYzliNzUyZTRmMDFhYWY0MTYxMDU1OWVkMTcwOTVhMGUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjMzMzRlYTM3OWEwYWEwNTQ5MTg5NDU5YjE2YWUzNThjMDRlN2JlYTQ2MTM0NDdhNzMyNGM1NjhlMzBiYjRlNDUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjJiY2MyZTg1Zjk4MmNiNWQzMDFkMjM2YzEyNmVkZDZlODM4ZDAzMWY2ZDQyNmQyNTc3MzJjMTAwMzRkM2E1M2MiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImIxYjg0MjhlOTdkNWFhZDVhZDk5YWVkMzJlMDc3ZTI5ZTQ4M2I4YmM5N2Y3YzQwYmUwMTliNDRjYzc2MWE1MDgifQ"
-        },
-        {
-          "resource": "repo://forms/HO/MS/HO-6/2023-02.md#L1016-L1028",
-          "version": "repo-lines-v1:sha256:6da07d7adcc2a5036a2a51c3f349624cd36cfb2bec9905c9d9cff5f6422b9804:eyJzZWxlY3RlZExpbmVDb3VudCI6MTMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjBiMzdmNWMyN2JmN2VkZGY4Njk4MTUxYTNlYjM1ZjhmYzliNzUyZTRmMDFhYWY0MTYxMDU1OWVkMTcwOTVhMGUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjJmZTQ1NWZlMzBmY2UzNGU1NzI4MmExYWM2OWFjNTFmOGZjOWQ2YTYxN2MzYmEyNWYzOTU1N2JmMjY5MThmZDMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImU4MmM1MmMzODRmZGUwYzA0YjljNzJmYzAzMDlhZTBkNGFmZjcxMTFhZWI3NTYxNWJmOTdmM2U0M2NmZGQ0NDgiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjgwYmY3NGRkMzUxZjJkMTdmOTVhZWE4Mzc3Y2UxMDliNTQ5Njg0ZGFjZmQyZDg0OTYyMWNkNjEzMGRiZWU3ZDgifQ"
+          "resource": "repo://forms/HO/MS/HO-04-35/2023-02.md#L70-L108",
+          "version": "repo-lines-v1:sha256:992a88116778af8d4255675acd36d07fa3882d17b23d2a520bd60215a1d24bf2:eyJzZWxlY3RlZExpbmVDb3VudCI6MzksImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijc1MTJiMjkxMjk1OWEwMDg0NThiY2I4MzkxN2YyOTVlODE1ZDQ0NjZjZDkwMTQ1NTUwNmY0Mzg3NzMwNDA0ZGYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjczMTc1ZTEwNTdlZDk2MTQ3MDBlZmI1YTBiOTBjMGM1NmVhMjFjOTAwZTk3OGVmYzM2NjQ4MzIzZTM1YmE2YWIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjM4NjUwZTk5ZDNjZWYzMzNmMDVmY2JlMDAyOTVmZWUzNzdlYjE0MmJiZGE5MzRmYzZjODg0NGJhNmFiZjYzZjgiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjVkNzE1YjgwZTg0NmE4YzdlZjZjZTU5NzU2MWNiMGQ4YmU3ZjU3Y2I2MGI2YjY3MDUxZjAwZTVmZjIzZmVmOTgifQ"
         }
       ]
     },
     {
-      "id": "claim_f65ad6aec58c4a61af2cce459b238c83",
-      "statement": "The supplied HO-3 2024-03 base form's Section I Additional Coverages provides $2,000 for an assessment arising from direct physical loss to collectively owned corporation or association property caused by a covered cause of loss; the applicable Section I deductible applies to covered loss unless modified by endorsement. Its separate Coverage E pays legally owed bodily-injury or property-damage damages and provides a defense for a covered claim or suit, but is not itself the Section I assessment grant.",
+      "id": "claim_4e5a76432bd142a1b996ef96ede141a8",
+      "statement": "HO-04-35 2023-02 expressly covers an assessment arising from a deductible applicable to a Master Policy insuring Collective Property when the underlying direct physical loss is caused by a Covered Cause of Loss and the deductible is charged to the insured by the Association.",
       "evidence": [
         {
-          "resource": "repo://forms/HO/MS/HO-3/2024-03.md#L433-L441",
-          "version": "repo-lines-v1:sha256:6b5c6f86ee9cd81df1a0c20f39ede70e097b37b9d12d12214e071793dbb815f7:eyJzZWxlY3RlZExpbmVDb3VudCI6OSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZDFiYTZhNDM3ZDU1MDRiNDI3MzFkYWFmMGJjNGI4ZGQyYWU1ZTZiOWU3NmZhYTI1ZDNhYWZhYjZjYTY2OGYzNiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZWU1ZTQ1N2E4MGRhZDllZjYxOTI0NmRkZTQ4MzhmNzgyZGNiYzc0OTI4M2U2ZmViMTk4ZWViNTk0ZjNiNGMzMSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMWFkYzZmOGU3NGNkYmE2MzJhZWFhMGQ2ZDk5YTJjOTQ1MWYwYTk1YWE1NTA4MWM2NTgxZjA0NTE3NDkwNzVjOCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZDIzYzJhZjQyNWMwNTU5NDkxYWY5M2VhYjc1NjJiNzk2NzRmYzcyNzBhMmQxMWJmZGY5NWRjZGE1NzAxZDVkMSJ9"
-        },
-        {
-          "resource": "repo://forms/HO/MS/HO-3/2024-03.md#L769-L779",
-          "version": "repo-lines-v1:sha256:b9092cde36c8abc7956f59fd2710438e8d0a7ea523575fd888534069b8eec449:eyJzZWxlY3RlZExpbmVDb3VudCI6MTEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImQ4M2U0ODIyNmU4ZmIxYWZkYWMzOGM5ZDk0MGVkZWM3MzhkNWNmNTY0NDZiZTgxMThlMjQzNjcyZjQwY2IyN2YiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImYzZmU3NDZlNWU3ZmU4NTAzZmU3OGEzOTRlYzE0ODQ0MDQ0YWIwNDZiNmI2OWJkOTU0NmQ5MmY0YWY0M2EwZGUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjFlM2QyYTc0ZmU0ZDA2NTBmOWJkMWNlZmRhYjVjYjg5YTEwZGRkNzUzM2U1NTdkZWFlNmMxYjZjYTVjNGZmNzEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImZhZWM0MzU3Nzk0ZTM5ODM5MzA4ZmRlNTY0Y2E4ZjhiMGVmYWYxYjdhNzYyMDZlMjY1YzFiOGMzY2U1NmZiY2EifQ"
-        },
-        {
-          "resource": "repo://forms/HO/MS/HO-3/2024-03.md#L933-L939",
-          "version": "repo-lines-v1:sha256:ea3949532e7e3d8fc3e987877e4f1775b10354a5fe8c357d5c68badaf0a9c4d3:eyJzZWxlY3RlZExpbmVDb3VudCI6NywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMGIzN2Y1YzI3YmY3ZWRkZjg2OTgxNTFhM2ViMzVmOGZjOWI3NTJlNGYwMWFhZjQxNjEwNTU5ZWQxNzA5NWEwZSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMmM1YTVjZjk4MjkxOTVmNTYwOGU1MTIxZTc0NjFiMjc5OWY1MzZiY2UwZWVhOWE0ZmJmYTc0M2U3ZjBkNDYyNyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNjEzMzBhODE5MmU3ZWEzZDU2OTMzYjA4YjdmMDU2NDJjZTI1MzI1MGJkZGYxNzFmMTc5OTUwNDhhYTllNzgwZiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZTQ3ZGY2M2I3ODBiOTgyOGUxM2YyNjU0N2JmYzAxYWU4MWE2YzZlNWU0NzIyNjkyY2M3OTIyZTUyYjY2OGM3NCJ9"
+          "resource": "repo://forms/HO/MS/HO-04-35/2023-02.md#L88-L105",
+          "version": "repo-lines-v1:sha256:b8beca20c69ff0b84255b92626f570b494ecff2f6ee437c4cd1d6e20c2837268:eyJzZWxlY3RlZExpbmVDb3VudCI6MTgsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImM5ZTQ0NDZiM2ZiZTg0ZjRjZTYyZGEzYmViNmRkNWQ0YmE0MDFiMWMyNGYwMGI3NTRiMDhlN2EwYmUzNTNkY2IiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImMzMmI4ZjM1OGJjMDJkYTlmMjQwNDdhNDIxMTQ3ZjY1MTJlZGNiNGJhOTU1MTA0M2FjZDZlNTNlMmY3NzMwMGQiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjczYjhlM2Y4MzJlMTU5MTk5MGYxYzg4ODE0MzhkYjgzNmU1NTU1ODNiNDlkMDdlNTVmZmIyODg3MmMxOTcxNTYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjVjYTYxNzBlMmQ4ODE3NTAwMDBjMTU3YmMzMWMwMWYzMjI1ZjkyOGQ4Yzc2ZTIwNTAwNzczYmQ2ODg3NDMwOTgifQ"
         }
       ]
     },
     {
-      "id": "claim_e1233d6c93424db78197feba0bde00ea",
-      "statement": "The supplied state amendatory forms are separate HO-3 documents and use state-specific assessment labels or documentation rules without stating a standalone HO 04 35 dollar limit: Florida refers to a loss assessment additional coverage limit, California, Texas, Illinois, and North Carolina refer to a special assessment limit, and Louisiana and Colorado refer to an association assessment limit.",
+      "id": "claim_f093847659d8408084b8d3b4e96768ee",
+      "statement": "HO-04-35 2023-02 separately covers an insured's allocated share of an assessment arising from property damage for which the Association is legally liable, including a qualifying judgment, settlement, or expense, and excludes amounts allocated to another person.",
       "evidence": [
         {
-          "resource": "repo://forms/HO/CA/HO-01-04/2021-06.md#L1-L9",
-          "version": "repo-lines-v1:sha256:ca106ff7b6906cebc4691a1b983b88203932c133681d82c3a07fb034a2fcd2f8:eyJzZWxlY3RlZExpbmVDb3VudCI6OSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZjUyZDcxMTEwM2Q1MGE0Mzc4MzBjNmZiY2QwNGZiNGJhYjQ5YTBmODJmNmQyNmQxYzc5MWM2ZTg0ODhkZDA5MCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNWNhNGNlM2ZlNTJiOTdkMGE2ODU3NzdkNDRjMjc0NzQ5ZWMwNzUyMWZjYTk4YTEyNTU5Y2M0MWViYzc1MjU2NSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjAsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNmEzY2Y1MTkyMzU0ZjcxNjE1YWM1MTAzNGIzZTk3YzIwZWRhOTk2NDNmY2FmNWJiZTZkNDFhZDU5YmQxMjE2NyJ9"
-        },
-        {
-          "resource": "repo://forms/HO/CA/HO-01-04/2021-06.md#L749-L757",
-          "version": "repo-lines-v1:sha256:594dcc23cf9b4fe5e319fa6ceeeb2c25bb857f4b96f3011124942b35ce1bd52a:eyJzZWxlY3RlZExpbmVDb3VudCI6OSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNTIzZmFmNjlhZDc1YmE0MWYwMThkNTQ5YWEwMTkzOTY0YjgxMDlkOTZhYWI2OTU3MWE0N2RkYzY5OGE4N2NhMiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiODliNzQ5NGMxZTM0NGNmOWM1MjJjMzA5ZmM3ZTNlNmRiNjc5NDI4OTIzY2FmNjdlNWEwMGVhMjk2ODkwOWMwOSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNTc1OWRlODMyMGQ4ZDdlNzZkN2I3MjZjYTJiNjg4NWYyMjgyYzk1MDU0ZTY3NDlkM2QxMTk0OWNhOGZkYWMyNCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNmYyOGQ4MmFkZmIwNmM0ZGMyY2UwYTI2NWNhNzM3NzkzYWFkOGMzODk4ZTU1MmI2MDA4NDk5ZTViOWVkYjJiZiJ9"
-        },
-        {
-          "resource": "repo://forms/HO/CO/HO-01-05/2022-10.md#L1-L9",
-          "version": "repo-lines-v1:sha256:08f7a65d5132c51c15053f28fa4764a00a65e942193ddd77fff870f0dd694b66:eyJzZWxlY3RlZExpbmVDb3VudCI6OSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZjUyZDcxMTEwM2Q1MGE0Mzc4MzBjNmZiY2QwNGZiNGJhYjQ5YTBmODJmNmQyNmQxYzc5MWM2ZTg0ODhkZDA5MCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZDJkZmI1MGUyYWQ5MDNiNWYzMTZhOTA0ZDcxM2M2ZTU4YTM4MzAzZGRjOTE1YTAyNjYyZGYyNWY5ZWNiZjk3YyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjAsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNmEzY2Y1MTkyMzU0ZjcxNjE1YWM1MTAzNGIzZTk3YzIwZWRhOTk2NDNmY2FmNWJiZTZkNDFhZDU5YmQxMjE2NyJ9"
-        },
-        {
-          "resource": "repo://forms/HO/CO/HO-01-05/2022-10.md#L771-L783",
-          "version": "repo-lines-v1:sha256:76684e1516bdd3d2cf9cd6672cc5d1cd1761ce44ff9ff0c6164bf7492be8bf7b:eyJzZWxlY3RlZExpbmVDb3VudCI6MTMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImYxYzFhMDcwMzA1YjI4YTU2MzlhMGE5YzdhYzUyMmE3MTYyOThiMjAwOTMyYTM1NWY3ZmQ3N2YyNmI0YjMyYmUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQyMjgxMjYzZmJkNDkwMDgxZWMwMDE1MTdlMzI5MzVlY2M5NzI1ZGUwOWRkZmUyZDYwM2E4MDUwNzQ1ODgwZjUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjVlNThkMjExMDYzZDZkZWI2NTgzZDQ5NWIwZmUzNTg3YWMxODJlNDQxNDY2OGEwZTM0OTIwZDUwMTZlMDQ2OWQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImI3NWY3ZTQ4ODI2ZjM0Nzc0ODY0MWQ3NmU0YWMyYmQwZWU2ZWExODZkNzQ1MzE1ZTgwZjk2MzFmMjI2YzlmNDMifQ"
-        },
-        {
-          "resource": "repo://forms/HO/FL/HO-01-09/2023-07.md#L1-L9",
-          "version": "repo-lines-v1:sha256:51c015b489791dc2151e6970970abd67d04ed554eee7932fb34831b002eceb73:eyJzZWxlY3RlZExpbmVDb3VudCI6OSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZjUyZDcxMTEwM2Q1MGE0Mzc4MzBjNmZiY2QwNGZiNGJhYjQ5YTBmODJmNmQyNmQxYzc5MWM2ZTg0ODhkZDA5MCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMWRhNzE3MzAwMjIyNTZmMDgxYTVmMjg1YTI5MDYzMDg5MTBkN2JhZGU5MTIxMzg2YmE1Y2MyYTE1ZDkxMTgwZiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjAsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNmEzY2Y1MTkyMzU0ZjcxNjE1YWM1MTAzNGIzZTk3YzIwZWRhOTk2NDNmY2FmNWJiZTZkNDFhZDU5YmQxMjE2NyJ9"
-        },
-        {
-          "resource": "repo://forms/HO/FL/HO-01-09/2023-07.md#L695-L703",
-          "version": "repo-lines-v1:sha256:d65d9f10e1c394498592f9204b48a013dd6723a9277febece954a21cec55fb9c:eyJzZWxlY3RlZExpbmVDb3VudCI6OSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiM2Y0NTg4ZmY4NGM0MzQ4MmM0YjFmY2ZhMDI0ZDJiY2QxZWQ2YzMyZDNlZDViZThjZWQwNTBkOGIyMGU5MDJlNSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMDI5YTQ0ZjZkNWFjNzk4MDVhYmZlNGJhZmE5MTA5OWFiMmUzMTBlYzgxYmM4MTU3NzViNzIzZTFjZjk3ZDhlYyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNjUwYTY5OWRiMTA2ZGE1ODRhZmQyMTQ3NWQ3ODNiZWY2N2UzMWU2NTVmYWJlYTBmODU2OGUwNzNhNTk2YjI3MCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiYjI4MmQwYjVkNWMzYThhYmE3MjRhZmNmYTE4MjhjZWIwMjQ1MzI5NjU3YTJjMTUwYmM3MmQ4NzQ3NjU0N2JkMSJ9"
-        },
-        {
-          "resource": "repo://forms/HO/IL/HO-01-12/2015-02.md#L1-L9",
-          "version": "repo-lines-v1:sha256:0ff5db7a1e1f2329e37f9d6d32e4aaaddef23f405f9ae450dfe6b41c405114b7:eyJzZWxlY3RlZExpbmVDb3VudCI6OSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZjUyZDcxMTEwM2Q1MGE0Mzc4MzBjNmZiY2QwNGZiNGJhYjQ5YTBmODJmNmQyNmQxYzc5MWM2ZTg0ODhkZDA5MCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNzY4N2VhNDVlMWQxNjUzM2Y1Y2E2MTdjYzgyM2E5NTRjNzA0MTFlYTIxNWVjMWQ5NWM2MWM4YjgyN2RlZTI4MyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjAsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNmEzY2Y1MTkyMzU0ZjcxNjE1YWM1MTAzNGIzZTk3YzIwZWRhOTk2NDNmY2FmNWJiZTZkNDFhZDU5YmQxMjE2NyJ9"
-        },
-        {
-          "resource": "repo://forms/HO/IL/HO-01-12/2015-02.md#L675-L687",
-          "version": "repo-lines-v1:sha256:7d40b93bae669f3a8fb3a419010405a0dfaa0ccede968e13c98e3467f82b5bc5:eyJzZWxlY3RlZExpbmVDb3VudCI6MTMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImIyNmYxM2I4Yjg1NDJjZTBiMzE1MDNhNjVjYzQwNGQ0Nzg3ZmYzZTVlMTVhNThjYTAwMzQ2NWNiZGZkMzcxMTQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjIwOGFiODczMDk0NTBlMjQ2OTc0MGNlNGRjMmVlMWI1NzA0N2FkYmZjM2FiMzk1YTg1ZTNmNGQzZTE1ZTg1M2QiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjY1NTk1M2NiZmMxN2QxZmIzYWNjZWYxZTc3MWQyMDg2ODEzNjE1NDdiZDdkZWNlYzJkNDFhMjY2MDA5Nzg1NTUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUwOGU2ZjcyMTNlMGJjMGMyNTBlMjA4YWE4NzQ1OTM1NzUxMTIwOTc2MWQxNjUxNTZjYTExZjhkY2YyNTVlZWEifQ"
-        },
-        {
-          "resource": "repo://forms/HO/LA/HO-01-17/2020-09.md#L1-L9",
-          "version": "repo-lines-v1:sha256:5ac412accf88d4ac7b066b68b164e44647fff3588ae064c2e649de35c6f05b77:eyJzZWxlY3RlZExpbmVDb3VudCI6OSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZjUyZDcxMTEwM2Q1MGE0Mzc4MzBjNmZiY2QwNGZiNGJhYjQ5YTBmODJmNmQyNmQxYzc5MWM2ZTg0ODhkZDA5MCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNGMxOWE0ZjgwYjY2YTNkNTM1NmI4MjE1Mzc5OGYyODE3NWI4YWQyMDY0MzY3MDBjMGQwOGZjNWE1ZjQwZWNlNCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjAsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNmEzY2Y1MTkyMzU0ZjcxNjE1YWM1MTAzNGIzZTk3YzIwZWRhOTk2NDNmY2FmNWJiZTZkNDFhZDU5YmQxMjE2NyJ9"
-        },
-        {
-          "resource": "repo://forms/HO/LA/HO-01-17/2020-09.md#L733-L745",
-          "version": "repo-lines-v1:sha256:bfeb6f71cfe47f0c1fb353ce1096116b8e929c0cbecd6ce465ffdac581e40cad:eyJzZWxlY3RlZExpbmVDb3VudCI6MTMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijc2ZWU3NjE1MzFkN2FhNzRkYWU2NmNjMGViNDc4ZTlmZTZjMmMxM2IwYzc1MzVjZmViZDRjMjUzYmU2NTkxMzMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImEzMWI1ZjczYWU3NzQ5MzhkZWI3ZmJmMWFhM2I5ZGNlYzAyYjdiZWJjY2Y1OTk1ZTU0NGU1MjM4NDVhZjMyNzQiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjkyYzI4MjdmMWNlMzdhYjcyM2VmOWQ3YjI4YjExYjFiYmIzZTJhZTIwOTM0NzNiNTJlOWJmMTVkZGIyMTcwMTAiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjBkZGNmYjJlNjQ2ZDk3M2I0ZjMwNzRjMmM3OGU3ZGMxNDFiYTQyM2E2MmMxNmY4ZTQzZjNlNzljYWI2NjBjNzYifQ"
-        },
-        {
-          "resource": "repo://forms/HO/NC/HO-01-32/2018-05.md#L1-L9",
-          "version": "repo-lines-v1:sha256:a05cf571495415a495beaad20549fdd1232e68e23088511e34570dda3b326eac:eyJzZWxlY3RlZExpbmVDb3VudCI6OSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZjUyZDcxMTEwM2Q1MGE0Mzc4MzBjNmZiY2QwNGZiNGJhYjQ5YTBmODJmNmQyNmQxYzc5MWM2ZTg0ODhkZDA5MCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZDUzMTA0Mzc5NjNhMmE0YmMwZDhmNDgwMzk1NjhiYTYzMjZiOTIzMGNiMzEwZDVhYWYxODU3YmE1YjI0Zjk0OSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjAsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNmEzY2Y1MTkyMzU0ZjcxNjE1YWM1MTAzNGIzZTk3YzIwZWRhOTk2NDNmY2FmNWJiZTZkNDFhZDU5YmQxMjE2NyJ9"
-        },
-        {
-          "resource": "repo://forms/HO/NC/HO-01-32/2018-05.md#L733-L745",
-          "version": "repo-lines-v1:sha256:33e53fa513a495513e1a09f84271893a15c08e68337bf9360443eb2df979072c:eyJzZWxlY3RlZExpbmVDb3VudCI6MTMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjllODRjZmE5YTdmYThkODI0MDRhZWIwMzIwYjQ5ZGRjMzkwMGQzNDc3MGI3MWI5OWQ1MDNkNTEzY2I4MDc4ZDUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImRhMDg2ZjdmYWU5MTAyYmVhMTg3YzJlYTEzZDhlNDA5YzhmOTQxNzgxOTM4Njg1ZDYyM2FkOGIwMTIwN2MxN2YiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImI2MmExMWJkY2FiMWI1MGYzM2Y3ZTJiMjRhYjU0NjJlZTcxYjZiYTQ4OGZjNmViM2Y0YjhiNzJjZjk5YTY2ZjciLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjVhY2JiNGExNDE5Y2YxYjExZWFmYTUxYWQ0YWViN2MzNGRhZWYzZDFiNmZjZTg5ZDRmNGUwODAyNWQ5NTM0MGQifQ"
-        },
-        {
-          "resource": "repo://forms/HO/TX/HO-01-45/2022-01.md#L1-L9",
-          "version": "repo-lines-v1:sha256:e7d90fae558c9c73b5fb2f6187fd69de1966af43fe0662893c4972a6f3a97949:eyJzZWxlY3RlZExpbmVDb3VudCI6OSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZjUyZDcxMTEwM2Q1MGE0Mzc4MzBjNmZiY2QwNGZiNGJhYjQ5YTBmODJmNmQyNmQxYzc5MWM2ZTg0ODhkZDA5MCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMmU1NjViYjdlZDVjMzZmZmRhMWQ1ZjBlNzg4OThjZGM5ZjU0NWFhZWFlN2Y5MzM4NTViNzY4NmY5MDE1MzI4YyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjAsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNmEzY2Y1MTkyMzU0ZjcxNjE1YWM1MTAzNGIzZTk3YzIwZWRhOTk2NDNmY2FmNWJiZTZkNDFhZDU5YmQxMjE2NyJ9"
-        },
-        {
-          "resource": "repo://forms/HO/TX/HO-01-45/2022-01.md#L719-L727",
-          "version": "repo-lines-v1:sha256:ce977523be5345dd98adc6383f6d1a85ece6ffc292e1b68896f6235aa2b0b1f6:eyJzZWxlY3RlZExpbmVDb3VudCI6OSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNmEyZDQxMmU4NzcyNzZmMTZhYzhhZTJhMjRhMTA0ZjlmYmIwNzQ3MmNkNTg4M2I0NjE4N2Y0MjE2ZWEyNTRiNyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMmM3YmI0Mjk4MjIzYWRlMWM2NGI1MWIzODA4YmM1OTJhYjMyNjU5YzNmMWZmYzc1Yjk3YjM0YjZmYmM2MmE3NiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMDkyMDE5OTQ0ZWJlMWI2MDkxNDYzM2E3NTAxOWVlNDlhZTYwNDllNmIxMWU2ZTk2ZTY3ZTliMWIzZTMwYzFmZSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiYTFhYjc4YTIwYTk0Mjk1ZDU5ZDZlMmRiNWY0MmU2YTBiYzdhMDRhZWQ2YTVmYjIwNmIyYTAzMDZlMmMyOTg1YyJ9"
+          "resource": "repo://forms/HO/MS/HO-04-35/2023-02.md#L105-L121",
+          "version": "repo-lines-v1:sha256:11c5d1bdc1ed73656c037871e8c027fcb5843cdefd90cf9f28d1711f2d1b1d00:eyJzZWxlY3RlZExpbmVDb3VudCI6MTcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImMzMmI4ZjM1OGJjMDJkYTlmMjQwNDdhNDIxMTQ3ZjY1MTJlZGNiNGJhOTU1MTA0M2FjZDZlNTNlMmY3NzMwMGQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjRmMDUxMjZmN2NiZmMwZmU5YjVlY2E2OWQxOGUwZmUyODA1N2I4Y2JjZTEzMGRiNzE5YTliNGI0NTJlNDM5ZjEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjJiZjExNzVmMzE5YTIyZmY1OTEzNmM5ODY5ZmQ1ZmFmZWQwZTQ3ZmUxMzllYTYxMGQ0NzkzZTJiNjU2Y2VkMDciLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjcxYTVkMGZlODc0YjQyYjg5NzVlOTkwNzE5YzNlNmU0ZDhmOGUwZTI3NTM2OGYwOWQxYTk2NDdjYThiMDI1ZjYifQ"
         }
       ]
     },
     {
-      "id": "claim_78a23449f56f4ad5b1eb308400edfe53",
-      "statement": "The customer FAQ instructs staff not to assume an association assessment is covered and to identify why it was issued and what property or loss it concerns before discussing payment.",
+      "id": "claim_b522f2fed75c4dd694b3b4372e3ace37",
+      "statement": "The HO-04-35 2023-02 endorsement has a $25,000 maximum, will not pay more than the amount legally assessed for the covered loss, applies one aggregate limit to covered Loss Assessments from the same occurrence regardless of the number of insureds or assessments, and reduces payment by legally available recoveries from other sources.",
       "evidence": [
         {
-          "resource": "repo://training/customer-faq-homeowners.md#L729-L735",
-          "version": "repo-lines-v1:sha256:bad5eeae39c18c681a2af97ca4497489c144c25560d314e2be6ede8c99862010:eyJzZWxlY3RlZExpbmVDb3VudCI6NywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZTlkZmQwZGRhNzdkODBmMGRhMTkwYmZiODJkZjhlY2IyMTU0ZjE4ZjExZTFkMGFlN2VlYzQyMDBhODY5ZTI1YyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMDY1YjgwNmYxZmE4MDUzMDE2N2FkZGZlZWE2ODk4ODc2YTI3NzUxMDY3YWUyOGY1OWI4ZjNlMTgxNWZkODQzNyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMzIyODZiNjEwNjNiODEwNmIzMmZkOTdmNzExZDNkOWI1NDk3ZjBlNGY0NWIzNjJjNThkMGZlODAzNTI5MmY2NyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNTIyZTY3NGYzMWQ0MWFlYmI1YzEwODJjMzVmZTMwMDcwOTQ5MGQ4ODA5ZjhiMWE4Y2I5YWYwYTg3ZjNiNWQ1ZSJ9"
+          "resource": "repo://forms/HO/MS/HO-04-35/2023-02.md#L253-L260",
+          "version": "repo-lines-v1:sha256:b7dbb2776424427473887d073c660f65fc4d2a95e108b00c4ccdae3b1a4f2a5a:eyJzZWxlY3RlZExpbmVDb3VudCI6OCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMDFiYTQ3MTljODBiNmZlOTExYjA5MWE3YzA1MTI0YjY0ZWVlY2U5NjRlMDljMDU4ZWY4Zjk4MDVkYWNhNTQ2YiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZTcxNzgzMWU2M2Q5YThhYjE2NzdjM2IyNDI4MzMyOTExMWJhMGYwNGNiZmNiNjBkYzY4ZTljYTllNGQ0OWZiZiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNDgwYzhkMDllNmU5ODFjYWUwNGFlZmU5MDI3OGNkNjFiMGEyNDhjNGJkMDMxYWM2OTg5M2UzNjNiMzYzMGZjMyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNDhiNGYxMTU5ODAzYTdlOTMwNGJkNjBjMzUyMWNlNTM1N2FlMGQ3YWFjMTg3MGQyZDVjNzhjZjNiNmQwZTlkZSJ9"
+        },
+        {
+          "resource": "repo://forms/HO/MS/HO-04-35/2023-02.md#L281-L300",
+          "version": "repo-lines-v1:sha256:5ecba21920647a13bc661577b456ea7d333e9ff7fe74a3c6ca55b4d73f339547:eyJzZWxlY3RlZExpbmVDb3VudCI6MjAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImZiYjg0MDZmN2M3MjM4M2M5ZGQ2MjE1Y2Q4NTMyY2IzMjJjMGU5MDlhZjE1NjQ0OThjM2ZlYWI4MDgzZDZhMmIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjUxOTMxZDY0MWYwOTY3Y2I5YTc1MTNjOGViNjFlY2M3YTkyZmU3NzRlZWNkYzZmNzA0MGExYzJkNDcwMDU1MzQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjNiNGVmNzE0Y2FkNTg1ZGEyZGQ5MTBjZDkzZDVlODRmMjAwZmZiYzczOTVmOWEyYjdiNjI0N2RkZGE4MmNmNGIifQ"
         }
       ]
     },
     {
-      "id": "claim_82bf64c2422d45bfa60a2cbc563469a7",
-      "statement": "A condominium master-policy gap requires separate review of association responsibility, unit-owner property, covered cause or liability, and the owner's legally allocated assessment obligation because the declaration, master policy, and unit-owner policy may assign different responsibility for the same loss; an assessment notice or master-policy response does not itself establish unit-owner coverage.",
+      "id": "claim_61e0835e09a746c68aeef50c5793ea19",
+      "statement": "HO-04-35 2023-02 applies its deductible only to the covered portion of a Loss Assessment, after applicable exclusions and limitations, and the insured remains responsible for the deductible even when payment is made to another person.",
+      "evidence": [
+        {
+          "resource": "repo://forms/HO/MS/HO-04-35/2023-02.md#L410-L440",
+          "version": "repo-lines-v1:sha256:73f79cd755e215efbed8cae8cae6ebccbb27ce4e4d067c34a8d28d95dd624900:eyJzZWxlY3RlZExpbmVDb3VudCI6MzEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjMzM2I3MTdkNzRlYTI0NDdjYjMyZWRjZmQ4OGNlZDY1ZjAyYTA1ZDEyOTg5ZGNlN2ZiYjc0MWI3YTAzYzZjYjEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjU2MGJmMzFlY2FkMTM3OTQ5MGE0YzAyMTY1YzY5YTQwY2UwNmVlMmQyNDJlNzllMmUzMTIyYmNiNmJhNWY3ZWEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjNmZjBlYjk1YTJiNTY0OTc1MThiODU2ZDU3MmQ0ZGYzZGExYTJlMGJjNDkyYTU3ZDVhNzhmNWQyYmQyZDBiYzEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjhhMWQxZTY3NmQ0NTVhYzgxMzk0YTRhMGRmNGI1ODVhMGRhZGQ1N2U5MTAzOGM1MTYwMzk5ZWZkN2U0OWY2YzQifQ"
+        },
+        {
+          "resource": "repo://forms/HO/MS/HO-04-35/2023-02.md#L459-L481",
+          "version": "repo-lines-v1:sha256:23ea740988d23062d9e81e690d5c49276ffcca6b82840f4cfc956b32dcaa4f82:eyJzZWxlY3RlZExpbmVDb3VudCI6MjMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjM5MWUyNjgxN2MyNTU5ODQzYWJkZTMxN2M3YmU5MWYyMzgxNjUxNGFiMTk2Y2M0ZWJjNTkyYzNjZTA2NjAzOTkiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImI1ODhkZjZlZTRjOWFiZDU2M2Y2MTlkODM4MDA1NTg5NmE1YzdiZDU0NjMyOGI5ZmEzZWU2ZGE3NDQ0MDY2NjkiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImE3NDU0MDE5ZThkNjk2NTUwNDlkOTgxZjNjYTAzYzQ4ZmM3MWRlNDVmN2YyZmVlMjcxMjg1MDJhOTM5Y2FiODgiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImU0NTJmMDUxMTEyNGU5NTQ4ZjY4MmMwMjU0MjRjYmQyM2QyOTE4OTNjMjIxODU3YjBjNDY5OTM5ZWVkM2U3ZWMifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_75699ba1768f4179b2b7133bb4bfb431",
+      "statement": "The HO-6 2014-04 property Additional Coverage pays a loss assessment resulting from a covered loss to collectively owned association property, excludes maintenance, construction, and improvement assessments, provides a $1,000 maximum in addition to the applicable limit, and covers qualifying defense costs only when approved in advance.",
+      "evidence": [
+        {
+          "resource": "repo://forms/HO/MS/HO-6/2014-04.md#L595-L603",
+          "version": "repo-lines-v1:sha256:087c59f3f770104c431c6399c0a0e19bfc97609f86852b3238a2de944994fb50:eyJzZWxlY3RlZExpbmVDb3VudCI6OSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMGU2MzcwNmZmYzBlOTlkNzE4MGM4NGRhNjBhNmVjOThiZGZiNThmMzlmNjNkNmRkZDE1NzY2ZDU3MjVmMDYzNSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMmU5OTY0YzE1MDkxYjQ5NTIwMDk5NmE2MzUyYmEyZTBiMjk2NWZjNjgyM2Y1NDFhZDg0ZjhiYjdhZjdhYjY0MyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNWI1YzQzMjk4MjkzMmYwZGUyNTNkMDIzOWNjOWE1MTQxMTQ5NWU3NDdmYjE3YjY1NzUyMTRkOTMxMzkyMTFhMyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNThlNzE2ZTZmNjE4NjUwOTM0MmNiNmEyOTg1NmVhMWVkNjIxZDdlZTUyYWFjZjE4MGJlMjY2ZjAzN2M4YjY5OCJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_609e0cc3eab84898b97a1b382ae090af",
+      "statement": "The HO-6 2014-04 Section II loss-assessment provisions cover assessments arising from covered claims or direct physical loss to collectively owned property when enforceable under the association's governing documents, but exclude maintenance or operating expenses, association deductibles or retained amounts, business-related assessments, intentional or dishonest conduct, and fines or penalties.",
+      "evidence": [
+        {
+          "resource": "repo://forms/HO/MS/HO-6/2014-04.md#L1463-L1480",
+          "version": "repo-lines-v1:sha256:4fffc1a91f78c9cd6f0dbdc62dd62a6be1e7d0dadf29383e222fb7ff082fbc44:eyJzZWxlY3RlZExpbmVDb3VudCI6MTgsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjhiOTkzNDZiZWVjOGE2M2I3Mzg4ODMwZTgyMWJmNjEwNjY3MmYzMmU2MjZiYmZiYTljYzU0NWYzODhkOWM4ZjQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjliZTEzOWMwMGQ5Mjk3NjE5N2EzNmU1YjQ4MmUxMjY2OTAyNjhhOGQ3NzU2ZDhmMzIyYzU1YmMwYWI4NzgyNWIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6Ijc0MDcxMTRiODVlYjkxNzdiOWQzNzhkODcyNjk1NDdjZDgwOTM1N2RmMjY1Mzg1MmFiNTA3OGQ0NmQ2MDkzZTUifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_347f7f3504ad4a41ba4b6165c1009083",
+      "statement": "The HO-6 2023-02 property Additional Coverage covers a legally imposed assessment arising from covered loss to collectively owned unit-owner property, caps payment at $2,000, excludes non-covered damage and non-loss maintenance, repair, or replacement, and separately covers an association deductible allocated under the governing documents unless imposed because of the insured's conduct.",
+      "evidence": [
+        {
+          "resource": "repo://forms/HO/MS/HO-6/2023-02.md#L452-L456",
+          "version": "repo-lines-v1:sha256:0d2e26a5350e7c88a7f7720b0b6c436bd80ad28728921fd69826ca435a597368:eyJzZWxlY3RlZExpbmVDb3VudCI6NSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiOTkwY2MxN2E0ODFiNjdkZDUyNTIzNGIzMWVlNzJkNzYxNWEwNGVhZDZjZDY5NDAyOTgwZGE2MzY2Mjc3NWE0MCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiYjk3NjE2MTQ1MDBiNmI5YTI3MjRlYTlmNjc3N2M2NjdmZWYwZDgxODBhNzBmNGQ4NmUxNDczNDlmMjIxYWFhYSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMmUyOWM2NGEyYWVlODNhZjNmZGJhZWVmNmIxOTA1Y2Y2YTI5N2MzZWQxMTBjZDI5ZWNjZmUwMzUzOWNkM2ZlMiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiN2Q1ZmExNzM2MTIwMjUxNjcxNDdiYTJkMjAwYmQyZjlmYTg5ZmRhOWY2NzhmMDA3YjI3N2ZlNzg3NDc0ZDE1YiJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_979f2065ee5c48eaa9e6365cfbc59b5d",
+      "statement": "The HO-6 2023-02 Section II loss-assessment provision covers an assessment resulting from covered property damage for which an insured is liable when made under the association's governing documents, requires prompt notice and supporting records, permits record inspection and cooperation, and excludes assessments arising from damage to property owned by the insured or the association, business use, rule violations, and fines or delayed-payment interest.",
+      "evidence": [
+        {
+          "resource": "repo://forms/HO/MS/HO-6/2023-02.md#L1268-L1292",
+          "version": "repo-lines-v1:sha256:9b3db9d8fea3ed9f5285fd091d49e2addf92603fea83361d9d569b283e551b4e:eyJzZWxlY3RlZExpbmVDb3VudCI6MjUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjdjYzhlZmNlZjE0OGJmMDYzZDNlOTkxN2Y3M2Q3MTI2MjRlMWFlOTkxMDQ3ZjM0NmY4Y2FjYjE4MzM4ZmUxNjQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjI1MjI5YTM0NzBlZjM2ODc2ODg4YjE1Yzg3MzM0N2JjYjIwMzRlYTE0OWEyNjdiZDBmOThiZWFjZTQ4NDYxOGEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImYxYTZiMWQ5YzQ1OWJkN2Y5MmJhYjdhNWRhZjkxMmU5MjJkNGI4ZjQ3ZDQyOGZiNDIyOTgwOTNkM2JjMzUwM2QiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjFhMThjMGYwYjNlNTE2YjA1OTQwNjg1ZWEyYjMzOGRjNDY5YjEwNDE5MGNiZDYzNGQzYTZlYTNiNjdjNmVhZjYifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_af29f993e0f04152a863580374e68c5b",
+      "statement": "The claims manual directs claim handlers to confirm the assessment's basis, purpose, damaged property interest, and applicable loss-assessment limit before discussing payment, and to document the limit and handling decision.",
+      "evidence": [
+        {
+          "resource": "repo://manuals/claims/manual.md#L4865-L4887",
+          "version": "repo-lines-v1:sha256:a5408c3399647e56a470725b1763665b8e75363dbeb5803a02a45b40276cbd81:eyJzZWxlY3RlZExpbmVDb3VudCI6MjMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImI2ZmUzMDgzOGRjNzFlYzliNGY4YzRhNWVlODIwYmVkZmEzNjlhMDMzMGEzNjA4Y2I1ODg4ZTdjOWUwYmI2ZTIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImVhYjkxNjBjMmE3OGY2OWQxM2RkZjg1MzdlMGZkNzUzMDlmY2YyMmRiMjY5Y2QwOWQ2MTQ5MDUyMGQ2OTcxZTAiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImY4ZjRhN2Q1MDJmYzNjMjk4ZGFkODc2MDY2ZWYxZDdiNTliNWIzY2ZiNDM2NDEzYjI2NmMyNzlhZjVhMmM3M2QiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjYyMDVjZDY5MjJiYzVkYjUxNTdlY2I4NmNmMWI3NzkxMGRhMzM2ODIxNWE0ZTI5ZjYxYTk5MmQwZDU4ZTY0YWUifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_65d492fa5a6f4ffbbc962974cb847730",
+      "statement": "The condominium master-policy-gap training treats a deductible assessment as a separate coverage question: an association may charge unit owners for a share of a master-policy deductible, but the assessment itself does not establish unit-owner coverage and the reason, damaged property, and applicable wording must be verified.",
       "evidence": [
         {
           "resource": "repo://training/condo-master-policy-gap.md#L141-L159",
           "version": "repo-lines-v1:sha256:9237fbccb063336dc17f5e026f6ccebcccc6c206047e81b4307f2345c7389432:eyJzZWxlY3RlZExpbmVDb3VudCI6MTksImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjYzOWFhYzBlNDVhMTczYWM3N2QzYWIzMmVkY2M3NjlmYzIzMTM5YTIxN2UxZWQ4YTU2N2IwNWU3ZWZkMTRhODgiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjM1YTlmZmVkYTgyMTIwMTI2NjZhN2MyOGZmMTcwOWRlMWY5NjFmYTUxYTE2MjI1N2E0OGI3OTBjZGNiYmU3ZmYiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImRmNjMzOGJhNTY0MzY5NWJhM2JlNjNhZmQ1YmYzOGJkMGYwYzJlMTA5OGIxNWQ2MWZiYWExYjhmMmExYmJkNjIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImY3MmVjM2MyMWNmZGJhMmFmODAzNGRiYWI5ZGY3NTVmYzczNWEzZjRiYjdiNTI1NTQxMmM2YjY5MDY1ZGI0MGUifQ"
-        },
-        {
-          "resource": "repo://training/condo-master-policy-gap.md#L61-L71",
-          "version": "repo-lines-v1:sha256:cc2df77698c3610da8209b340fba94dcf2de30a6fd36a2b3a5830844b4660efc:eyJzZWxlY3RlZExpbmVDb3VudCI6MTEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjkwZGY1MjIyODhhMDkwMjc2NzJhNDBjZmI4MjcxNTdjNTNhOWE0OWRjZTZmMmVkMWM3Zjk3NzE2YTM3NzM5OGYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjgzOTM2YTY1ZDNhMmMxYjZlYzg2Zjg4NGMyOGYxNjI1ZjRiMGZkZDQzYzdiZjRkYjQzMDViYzVmYTU3MDA2M2QiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjIxNDc3YTczZGExM2U2YjRmZThkZDBiMGI2OGE5ZTRkZWUzNjg3Y2IxNTgxMmVkMzllNDdjNGJkMjk1MmM0MjciLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjFiYjZhYTQzZmY2ODE5NWJlYjVlZTRiYTI5OTI4NDA4OGZkN2I1ZTI2NDAwYjhlYTIwMmMxYjQ3ZDk4ZjMyOGQifQ"
-        },
-        {
-          "resource": "repo://training/condo-master-policy-gap.md#L914-L924",
-          "version": "repo-lines-v1:sha256:26a432f431dc27543c6b677a7bd632b0028747a9cfb18c4fa7ae776984c9d1b7:eyJzZWxlY3RlZExpbmVDb3VudCI6MTEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjUzY2E0ZGQ2ZDYzODVmMDlmYTgzMGY5YWQ5MjI2NzI4MGEyY2JmMTgyMjMxMDhlNzZjNjhiZjk1NWI4NTRiOTEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImYyNjk5N2ViNjU5YmYzYmMwYTk3ZTIxNmY4MmNiMTMzYmY1MzViZjE2Y2MyZDdkZmU5N2U0MGNiMzAzYjE1ODIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjJmYmE5MjFmMDZhYTIxNWVhNGZlMDA3Yzk5ODc1ODFkMzhkNWNiNWFiZDliNTNkMTVhM2RmZGU3NTQzNGMxNDMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImY2ZDM5MzIwMzExZjkwM2YwOGUxMTI3N2I5NzliMDM1YjUxYjJmZjhhMGQyMmQyNWFmODg0ZWNlZTBkMWUyMWMifQ"
-        }
-      ]
-    },
-    {
-      "id": "claim_ef9c923a4fb749c28e233aeeb4966bc8",
-      "statement": "Training and other guidance may organize fact gathering and identify coverage questions, but cannot add, remove, or revise coverage; the applicable policy and attached endorsement language controls the coverage position and assessment limit.",
-      "evidence": [
-        {
-          "resource": "repo://forms/HO/MS/HO-04-35/2023-02.md#L14-L35",
-          "version": "repo-lines-v1:sha256:0c859abd6a626fe4c5a0603009c640e6db9ece57f9bb1545a6761b53d5b48059:eyJzZWxlY3RlZExpbmVDb3VudCI6MjIsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImQxYTUyM2NiZWZhY2Y4MGFlNjQ1MTYzNjk5MDMwMzkxMjMyM2QxZWNjMzU3ODhlOWQ4ODQ5MjFlYmRhOWRkZjEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImY4OTAwNDQ0MjQ0YTlhMjYxYjRjOTc3Y2Q4YTY1OGUzY2FhZTA2M2M5ZjRiMjgxOTFkYjE0MDI1ZmZiNDlhNTMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjM5NTFhMzUzYWQwZWM5YWQ4OTZhODIxNjBlNDI5MzgzYjFkZjBkMDhjODc1ZTRlODVmYTcxZjYyZTA2YzIwNmEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImRmMTQyNjhjN2Y3YWE5OTgxMDZhYjYwZjQyNmY5NjliNTlmZGYwNTk2MTBkNDUwMTg4Yzc1MDA5MzFkZWQwMWYifQ"
-        },
-        {
-          "resource": "repo://training/guidance-versus-contract.md#L15-L23",
-          "version": "repo-lines-v1:sha256:3b2a66e8e45f161214ddd2ff811b976dda5d8a25158afa0bb94703ad3ca371fe:eyJzZWxlY3RlZExpbmVDb3VudCI6OSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMGNkMmEwN2RiMTBlNTlkODJiZGU4ODA4YmY5Nzk3YjU0MTdlYzQ3M2I0YmRjYjRhNGM1MGM2MDRkNWY1MmMyOSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMGM4OWJlZDMyYzRmZjZjYzc2OTZiMjJlMWJiNjBjNzIzZWE2ZGJhZDVmYzQ2NTJjOTE2ZWM5MzFlNzJjZDk0ZiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiY2Y3MDE1MTBiNWY3YjIwNWUzNzUxMWMzNjg5MjMzZjllOWNmYjc2NDQ5NTAwNDZjZjMzNmYwYjg4MWMwMTQzMiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiYjgyZjAyMjA2ZjAwOGU0YjgxNDkwOTdhZmE2YTAzODBmZjY3MGI4ZjYxNzIzY2ZjYmNmN2VjZmQ5NTk2YjRiMCJ9"
-        },
-        {
-          "resource": "repo://training/guidance-versus-contract.md#L73-L103",
-          "version": "repo-lines-v1:sha256:3b95e245d60092f9f58b97337a284178fea5fcd5b751d8f383492c37707c52b0:eyJzZWxlY3RlZExpbmVDb3VudCI6MzEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjVkMTllYzg4YWEwODY3NWM2NDdmNWEyOGI4MWI1ZmJiOGRlZDgzMWQyZDg0MjIxOTYyMTE1ZGQyYWVkMTlhZTEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImMxNjRkNDhhMmJkNDQyNjkwNzViZDA4ZWQyZWVhMTZjOTQ0MzQwMWJlMmEwNTgxNmU2Nzc2ZGU1N2QxYjg5MmUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjhiMzRmNGU3ZWFhNWE2OWU2Nzc4NWQwNmVhN2NkOWY0ZWU2ZTJiMjFmN2FmNmFiZTY2ZjZkNWQ1ZDZiYzFiZDgiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjhlNTJjYzA5OWQyNWE3MzdiZmViZDdkNGNkNGEwY2U4ZDZiNWM5ZDkxYzMwZDNjMjM2MDI1ODI1YWZiMDQ3ZDgifQ"
-        }
-      ]
-    },
-    {
-      "id": "claim_40239f2f2ee345c49f662dbbbed52023",
-      "statement": "Under HO 04 35 (2023-02), an association Master Policy deductible can be a covered assessment component only when the Association charges it to the insured for covered Direct Physical Loss to Collective Property, while the applicable policy deductible is separately applied to the covered Loss Assessment amount before payment.",
-      "evidence": [
-        {
-          "resource": "repo://forms/HO/MS/HO-04-35/2023-02.md#L410-L428",
-          "version": "repo-lines-v1:sha256:09d3f7f1f229d9d01b746287757246894f12bea568bdbf9f82b7203f785ec864:eyJzZWxlY3RlZExpbmVDb3VudCI6MTksImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjMzM2I3MTdkNzRlYTI0NDdjYjMyZWRjZmQ4OGNlZDY1ZjAyYTA1ZDEyOTg5ZGNlN2ZiYjc0MWI3YTAzYzZjYjEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjU1MGI2NzRlNWE2NmQ3OTBhN2NlMjUwZWVmNjRhOGMyYjM3NGZlZWIyNDA5Nzg1MTQ0NDM5NDM4ZjNhZTg5NDgiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjNmZjBlYjk1YTJiNTY0OTc1MThiODU2ZDU3MmQ0ZGYzZGExYTJlMGJjNDkyYTU3ZDVhNzhmNWQyYmQyZDBiYzEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImZjNGZiNmNmMmNjYjlhNjc2ZmRmNTQyMmY0NTQxMzM5ZGVjODhjM2U4MmZkNjVmOGIyZjc4YWU2OWI5YTNmZjIifQ"
-        },
-        {
-          "resource": "repo://forms/HO/MS/HO-04-35/2023-02.md#L99-L105",
-          "version": "repo-lines-v1:sha256:280f8151d12e3c0a6c4abd7cc945ddf5f374b8484e328de36b1f9f3088f28b0c:eyJzZWxlY3RlZExpbmVDb3VudCI6NywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiOTE1MzA1MzYyZGM5NzdiZTA1OWI1ZDEzOGUzYTlkOTZjZGE1OTYyNmFiYThhZDZiOTNjZWMxMGM1ZTUwODc2MSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiYzMyYjhmMzU4YmMwMmRhOWYyNDA0N2E0MjExNDdmNjUxMmVkY2I0YmE5NTUxMDQzYWNkNmU1M2UyZjc3MzAwZCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZDA1NTYyZmMyZGZhODc1NTAzYjIwNDJiNjFhZDE1ZWIxOTg0ZDIzNjNlNWQzZTIzNjljMzVhYjBjOWE5YmMyMiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNWNhNjE3MGUyZDg4MTc1MDAwMGMxNTdiYzMxYzAxZjMyMjVmOTI4ZDhjNzZlMjA1MDA3NzNiZDY4ODc0MzA5OCJ9"
-        }
-      ]
-    },
-    {
-      "id": "claim_d7e1bf33cc734169b0f1d8a4dce493d6",
-      "statement": "The HO-6 2023-02 filing memorandum explains the revised $2,000 base loss-assessment limit and related drafting rationale, but it is explanatory context rather than operative contract wording; the attached HO 04 35 endorsement and operative HO-6 provisions control attachment, coverage, and payment.",
-      "evidence": [
-        {
-          "resource": "repo://forms/HO/MS/HO-04-35/2023-02.md#L14-L35",
-          "version": "repo-lines-v1:sha256:0c859abd6a626fe4c5a0603009c640e6db9ece57f9bb1545a6761b53d5b48059:eyJzZWxlY3RlZExpbmVDb3VudCI6MjIsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImQxYTUyM2NiZWZhY2Y4MGFlNjQ1MTYzNjk5MDMwMzkxMjMyM2QxZWNjMzU3ODhlOWQ4ODQ5MjFlYmRhOWRkZjEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImY4OTAwNDQ0MjQ0YTlhMjYxYjRjOTc3Y2Q4YTY1OGUzY2FhZTA2M2M5ZjRiMjgxOTFkYjE0MDI1ZmZiNDlhNTMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjM5NTFhMzUzYWQwZWM5YWQ4OTZhODIxNjBlNDI5MzgzYjFkZjBkMDhjODc1ZTRlODVmYTcxZjYyZTA2YzIwNmEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImRmMTQyNjhjN2Y3YWE5OTgxMDZhYjYwZjQyNmY5NjliNTlmZGYwNTk2MTBkNDUwMTg4Yzc1MDA5MzFkZWQwMWYifQ"
-        },
-        {
-          "resource": "repo://forms/HO/MS/HO-6/2023-02.md#L448-L456",
-          "version": "repo-lines-v1:sha256:1d1a2dc375fcbff945b5773f946dd8d14b3a6f0a623cd38178ea5974f015c3b4:eyJzZWxlY3RlZExpbmVDb3VudCI6OSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNWJhZWIzYTliMzlmNTY3M2MwMzQ3ZGQ3NjFhODc2Y2Y4YjFkYjg4MjNjNzZhYzMwZThmMjc4YTQyMWNhMTkwNyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiYjk3NjE2MTQ1MDBiNmI5YTI3MjRlYTlmNjc3N2M2NjdmZWYwZDgxODBhNzBmNGQ4NmUxNDczNDlmMjIxYWFhYSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMDVmMjAyMTg0MjhmNGU0MThmMThlYTRiMzUwNTAzM2VlZTc4N2QxYzFkZWRkNzk1YjlmZDYwMTljNjQ2NTg2OSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiN2Q1ZmExNzM2MTIwMjUxNjcxNDdiYTJkMjAwYmQyZjlmYTg5ZmRhOWY2NzhmMDA3YjI3N2ZlNzg3NDc0ZDE1YiJ9"
-        },
-        {
-          "resource": "repo://memoranda/HO-6-2023-02.md#L13-L75",
-          "version": "repo-lines-v1:sha256:3ee483c15f0cecc4c359b43af0d646c060f1e218ee24e29fde82d6166d3c257d:eyJzZWxlY3RlZExpbmVDb3VudCI6NjMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjRmM2UwMmMyNmNiMGQyZGQ2MjMyZDE0ODI5ZGZkNzgwZmJjNDY5ZDM4ZDJkY2NiMjcyMjRiMjcyMzUzMDBhZjIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjMwNDEwMWZmOWY3NGM1NzJjNzBjZTUyNDZkY2ZmZGEyMjM0MDEwNjhlYTUxMTc4MzBhMzI1OTM2YjQ0NWJhNmMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjZhM2NmNTE5MjM1NGY3MTYxNWFjNTEwMzRiM2U5N2MyMGVkYTk5NjQzZmNhZjViYmU2ZDQxYWQ1OWJkMTIxNjciLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjE4MGQ3M2FjOTMxN2UxOThiMzVjN2Q5YjUwZGZmYzU3MjdhMDc0MmM0ZjJjN2U0YWM4ZTU2YTQ4OWM0ODAwYWMifQ"
-        },
-        {
-          "resource": "repo://memoranda/HO-6-2023-02.md#L145-L165",
-          "version": "repo-lines-v1:sha256:491235b3bf57b1dc9648ff3a6173a4c8b5c7eacc6c1f065582b7ff84984d3045:eyJzZWxlY3RlZExpbmVDb3VudCI6MjEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjhjZDI0MjBkNzkzNGMyOTBjODY0YTM5NjYwM2YyYzg0ZGJjZDZhOTkwOTg5NjNlOGI0MzU3OGNjNTQ5MWRhMWMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjNhMzVkNDY5NTA5ODkzMTk2MmExNjFhNWJmNTFjOTg0NzViYzcwMDA0NTg3ZmNkN2Y4N2Q4NmQzMTYxYjgzYmMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjBjMDY2OTMzYmQxMTY0YzlkYzA1MTEzYTg1NDYwZDc0N2U5NjliNmQ0ZWNiZmVhNjU5OWVmOWMxM2QyMGE3Y2UiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjA2OWE1NzFmOTA0YjliZDEyN2I1NzA0MGY1NDhkNzI4NTQxMTEwM2FlYzcyN2ZlOTBmZDI3ZWQyNzViZjE3N2EifQ"
-        }
-      ]
-    },
-    {
-      "id": "claim_eaf7833d3b094c2d8b73e225d7798d65",
-      "statement": "The Property Claims Handling Manual treats association-assessment review as an internal workflow: it does not alter coverage, requires policy terms to be applied to verified facts while separating coverage analysis from damage evaluation, and directs the reviewer to confirm an assessment's basis, purpose, damaged property interest, applicable limit, and endorsement amount before discussing payment and to document the result.",
-      "evidence": [
-        {
-          "resource": "repo://manuals/claims/manual.md#L13-L19",
-          "version": "repo-lines-v1:sha256:19cab75035eda145d42ba9bed3783e6f8fe371fbdb6b167fb1d11820fb422a9b:eyJzZWxlY3RlZExpbmVDb3VudCI6NywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMmIyZGQzNzgxNmRiYjcyMTY3ODhkNzU3OTBhOGMyYTJhZDJmYzkwMWFmYmFmYmNhNmZlODY5ZjhmNTc4ODcyNyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMzhmMTBhNWM4NGY2ODM4MDI1Yzc1MjAwNDk3M2E2ZGZhMTUxMmY2MDc2ZTRlNGU0Zjk4OWI2MTY2NWFmMmRiNyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNmEzY2Y1MTkyMzU0ZjcxNjE1YWM1MTAzNGIzZTk3YzIwZWRhOTk2NDNmY2FmNWJiZTZkNDFhZDU5YmQxMjE2NyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiODBiY2M0MDE2MjA3ZjhmNWI1YTE0NTgxMTcxMTEwZWNiOGNlYzJlNGEwMzJiN2MwNTg1MjcxN2IyYzhhMWY3NyJ9"
-        },
-        {
-          "resource": "repo://manuals/claims/manual.md#L45-L73",
-          "version": "repo-lines-v1:sha256:9c916f909d7f598b9cbb505cfa000874ce90a30b5f84cbc98bddd980609c33e0:eyJzZWxlY3RlZExpbmVDb3VudCI6MjksImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImE1ZjE4ZDJkODFlYTVmYzZhZjNjMmVmMDYxNjI1M2E4NGM0MTc0NTNlYTkzYmQ4MTI1ODg1MWYwZTdhOGIyYmEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQ0YmJjM2MyMjg2YjVlNmQ4MjcyNGY5YzZkODY5YWY3ZTNjM2ZlOGM2OGZmNmJkNjlhNDljZDEwNGRhOTkxYzUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImM1ZGQzNDA2MjA4MDVmYWYzYjhiMWE5ZjVmMmQ0OTkyOTA0N2M5ZWRlOTBiNjcyZjgxNTdlOTRhOGYzMDhjYzciLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImM0NTFhZmI5YjdhZTc1OTg0YWVhMjVlNDE5YzFlNmE3MjJiMTBjYmIwYjJkYzIxOWVkOTlkMDEzNzg4NTI0N2MifQ"
-        },
-        {
-          "resource": "repo://manuals/claims/manual.md#L4865-L4881",
-          "version": "repo-lines-v1:sha256:b1ca762104ef7af277f2f25c3c350bf0bd83edfc14bfde069ce721b02df7a2f8:eyJzZWxlY3RlZExpbmVDb3VudCI6MTcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImI2ZmUzMDgzOGRjNzFlYzliNGY4YzRhNWVlODIwYmVkZmEzNjlhMDMzMGEzNjA4Y2I1ODg4ZTdjOWUwYmI2ZTIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjU3OThkMmRhODRmZWY2N2YwZTRiOTllNDMyYjNiOTFlYmViODU2MDc2ODBiOTFiNTQzYTBiNWRjYjdiNGI1MDgiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImY4ZjRhN2Q1MDJmYzNjMjk4ZGFkODc2MDY2ZWYxZDdiNTliNWIzY2ZiNDM2NDEzYjI2NmMyNzlhZjVhMmM3M2QiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImE5Y2M0MTVhZTYwZmE3ZjZhMzc0ZTVkNjQ3MDU1OTM3NTM4ZWU2NWU3YWU3OGMwYjFhZjFkMDc3YjI3NGM1NWUifQ"
         }
       ]
     }
   ],
   "verification": {
-    "by": "openwiki/0.5.2",
-    "at": "2026-09-19T07:29:25.602Z"
+    "by": "openwiki/0.10.0",
+    "at": "2026-12-18T16:58:07.486Z"
   }
 }

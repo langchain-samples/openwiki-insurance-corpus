@@ -1,197 +1,189 @@
 ---
 type: underwriting-guidance
-title: Inspection and Records
-description: Rules 600 and 610 define when underwriting must obtain inspection evidence, how findings are verified, resolved, referred, and closed, and what an audit-ready underwriting record must preserve before binding or referral. This page keeps internal inspection and file controls separate from post-loss duties and policy coverage terms.
-tags: [underwriting, inspections, documentation, evidence, referrals, audit-readiness]
+title: Inspection and Underwriting Records
+description: Guidance for deciding when underwriting inspections are required, assessing roof, water, drainage, and structural evidence, resolving discrepancies, and maintaining a defensible underwriting file. Separates underwriting inspections from claim investigation and policy coverage interpretation.
+tags: [underwriting, inspections, property-risk, documentation, roof-risk, evidence]
 verified:
-  - by: openwiki/0.5.2
-    at: 2026-09-19T07:29:25.602Z
+  - by: openwiki/0.10.0
+    at: 2026-12-18T16:58:07.486Z
 sources:
-  - id: openwiki-source-662caafdca8e6cd719c848e2
-    resource: repo://bulletins/CO/doi-2022-08-roof-settlement.md
-  - id: openwiki-source-3e56fc05a722b22e22786e30
-    resource: repo://bulletins/FL/oir-2023-04-roof-age-nonrenewal.md
-  - id: openwiki-source-5802aac0ff04777c19a4717f
-    resource: repo://forms/HO/MS/HO-23-74/2025-05.md
   - id: openwiki-source-1a7fd187295c6f9ef57d73cb
     resource: repo://guidelines/appetite/ca-homeowners.md
   - id: openwiki-source-243115596013c4ec281c4a90
     resource: repo://guidelines/appetite/fl-homeowners.md
-  - id: openwiki-source-b4a32c6164f88c97824a6cfb
-    resource: repo://guidelines/appetite/nc-homeowners.md
   - id: openwiki-source-2b86de67275893a8b33d953b
     resource: repo://manuals/underwriting/manual.md
-generated: { by: "openwiki/0.6.1", at: "2026-10-07T07:41:42.292Z" }
+generated: { by: "openwiki/0.10.0", at: "2026-12-18T16:58:07.486Z" }
 ---
-# Inspection and Records
 
-## Scope and boundary
+# Inspection and Underwriting Records
 
-This page groups **Rule 600 — Inspections** and **Rule 610 — Documentation Standards** of the Personal Lines Underwriting Manual. They are internal controls for risk selection, referral, corrective-action follow-up, and the underwriting file. They do not grant, remove, or interpret policy coverage. Rule 100 says the Manual is internal carrier direction and must not be used as a coverage grant; coverage remains governed by the issued policy terms and attached contract documents ([Rule 100.A–100.D](repo://manuals/underwriting/manual.md#L13-L37)).
+This chapter turns inspection information into a documented underwriting decision. It covers inspection triggers, evidence quality, report currency, discrepancy resolution, and file records under **Rule 600 — Inspections** and **Rule 610 — Documentation Standards**. It applies to risk selection and review; it does **not** grant, remove, or interpret policy coverage.
 
-<!-- openwiki: broken internal link [/openwiki/underwriting/guidelines/binding-authority.md] link "/openwiki/underwriting/guidelines/binding-authority.md" is root-absolute, which no real consumer resolves against the repository root (not a coding agent reading the page, not GitHub's Markdown renderer, not a local viewer); use a path relative to this file instead. Fix the href or restore the target, then delete this comment. -->
-<!-- openwiki: broken internal link [/openwiki/underwriting/manual/authority-referrals-and-clearance.md] link "/openwiki/underwriting/manual/authority-referrals-and-clearance.md" is root-absolute, which no real consumer resolves against the repository root (not a coding agent reading the page, not GitHub's Markdown renderer, not a local viewer); use a path relative to this file instead. Fix the href or restore the target, then delete this comment. -->
-<!-- openwiki: broken internal link [/openwiki/underwriting/guidelines/referral-authority.md] link "/openwiki/underwriting/guidelines/referral-authority.md" is root-absolute, which no real consumer resolves against the repository root (not a coding agent reading the page, not GitHub's Markdown renderer, not a local viewer); use a path relative to this file instead. Fix the href or restore the target, then delete this comment. -->
-An inspection is evidence for an underwriting decision, not a rating instruction or a coverage determination. Rule 600 does not state a premium, deductible, settlement, or coverage consequence from an inspection finding. Apply the applicable product, appetite, authority, renewal, and adverse-action controls separately. In particular, use [Binding Authority and Exceptions](/openwiki/underwriting/guidelines/binding-authority.md) and [Manual Binding Authority, Referrals, and Unclearable Conditions](/openwiki/underwriting/manual/authority-referrals-and-clearance.md) when a finding exceeds delegated authority, and [Underwriting Referral and Authority Guidance](/openwiki/underwriting/guidelines/referral-authority.md) for the broader referral lifecycle.
+## Operating boundary
 
-## Operating lifecycle
+An underwriting inspection evaluates the risk presented for binding, renewal, restriction, referral, or other underwriting action. It is not a claim investigation and does not establish coverage, causation, indemnity, repair scope, or claim value. For loss handling, use [Intake, investigation, and mitigation](../../claims/manual/intake-investigation-and-mitigation.md). Rule 600.AW expressly says to use inspection findings as underwriting evidence rather than as professional repair advice, and Rule 610.AY limits coverage-related material in the record to underwriting instructions rather than coverage interpretation.
 
-The control starts when material underwriting information is incomplete, inconsistent, or unreliable, or when an observed condition needs independent verification. It ends only when material findings are resolved, referred, or expressly accepted within authority and the final disposition is recorded. Rule 600.A requires the issue to be resolved or an authorized exception recorded before binding; Rule 600.AX requires a clear final status before the inspection process is closed ([Rule 600.A](repo://manuals/underwriting/manual.md#L8503-L8507) [Rule 600.AX](repo://manuals/underwriting/manual.md#L8797-L8801)).
+A favorable inspection is evidence supporting an underwriting decision, not a representation that the property is free of defects or that a future loss will be covered. Keep eligibility findings, inspection observations, and any later claim investigation separate in the file.
+
+## The inspection decision flow
 
 ```mermaid
 flowchart TD
-    start["Receive material risk information"] --> assess{"Complete consistent and reliable"}
-    assess -->|"no"| order["Order inspection or obtain reliable verification"]
-    assess -->|"yes but trigger exists"| order
-    assess -->|"yes"| record["Record facts sources dates and reviewer"]
-    order --> evidence{"Evidence usable and current"}
-    evidence -->|"no"| cure["Obtain usable evidence or refer"]
-    cure --> evidence
-    evidence -->|"yes"| record
-    record --> findings["Review material findings and discrepancies"]
-    findings --> concern{"Material concern remains"}
-    concern -->|"no"| decision["Record underwriting disposition"]
-    concern -->|"yes"| action["Set corrective requirement or refer within authority"]
-    action --> complete{"Reliable completion evidence"}
-    complete -->|"no"| hold["Keep condition open and record hold"]
-    hold --> complete
-    complete -->|"yes"| decision
-    decision --> close["Retain complete file and close inspection status"]
+    Start["Review underwriting information"] --> Trigger{"Incomplete, inconsistent, unreliable, or adverse condition?"}
+    Trigger -->|No| Record["Record facts, sources, and decision"]
+    Trigger -->|Yes| Order["Order or obtain reliable inspection evidence"]
+    Order --> Quality{"Usable, current, property-specific evidence?"}
+    Quality -->|No| Hold["Hold, request clarification, or refer"]
+    Quality -->|Yes| Findings["Evaluate material findings"]
+    Findings --> Conflict{"Material discrepancy remains?"}
+    Conflict -->|Yes| Resolve["Resolve and document the discrepancy"]
+    Resolve --> Authority{"Resolved within authority?"}
+    Authority -->|No| Refer["Refer or record authorized exception"]
+    Authority -->|Yes| Record
+    Conflict -->|No| Action{"Acceptable after review?"}
+    Action -->|Yes| Record
+    Action -->|No| Refer
+    Hold --> Record
+    Refer --> Record
 ```
 
-*This flow shows the Rule 600 inspection lifecycle and Rule 610 record controls; it does not determine coverage or authorize an action outside delegated authority.*
+*This flow shows the Rule 600 inspection and Rule 610 documentation lifecycle from trigger through disposition.*
 
-### Entry points and triggers
+The operational sequence is:
 
-Order or require inspection evidence when any of these conditions is present:
+1. Identify the trigger and the specific fact that is missing, inconsistent, unreliable, or adverse.
+2. Obtain evidence that is current enough, property-specific, legible, complete, and from a reliable source.
+3. Review the material condition and compare it with the application, loss information, photographs, property data, and prior underwriting records.
+4. Resolve material discrepancies before completing the underwriting action, or refer the matter or record an authorized exception.
+5. Record the evidence, decision, authority, conditions, follow-up, and closure status. Do not treat an unresolved issue as cleared merely because a report was received.
 
-- **Information quality:** underwriting information is incomplete, inconsistent, or unreliable. Do not bind until the issue is resolved or an authorized exception is recorded (Rule 600.A). [Rule 600.A](repo://manuals/underwriting/manual.md#L8503-L8507)
-- **Roof timing:** a roof survey is required before binding when roof age reaches **15 years**, with evidence sufficient to identify condition, materials, installation quality, and visible deterioration (Rule 600.B). Record reported age, request, findings, and action. [Rule 600.B](repo://manuals/underwriting/manual.md#L8509-L8513)
-- **Condition and occupancy:** deferred maintenance, apparent vacancy or unoccupancy, inadequate security, structural movement, foundation distress, material cracking, damaged exterior finishes, water intrusion, staining, rot, mold, or moisture damage require the inspection or evidence specified by Rule 600. Refer when the material condition, source, extent, or remediation status remains unresolved (Rules 600.C–600.G). [Rule 600.C–600.G](repo://manuals/underwriting/manual.md#L8515-L8543)
-- **Systems and site:** apparent electrical or heating defects, solid-fuel equipment, plumbing or drainage concerns, ponding, erosion, water flow toward the structure, retaining walls, steep slopes, unstable soil, or ground movement require current inspection evidence or referral as directed by Rules 600.H–600.M. [Rule 600.H–600.M](repo://manuals/underwriting/manual.md#L8545-L8579)
-- **Premises hazards and use:** vegetation hazards, debris or stored materials, unsafe stairs or elevated structures, pools and other water features, recreational hazards, ineffective barriers, animals, business activity, commercial storage, construction, renovation, demolition, or incomplete repairs are inspection and/or referral triggers under Rules 600.N–600.W. [Rule 600.N–600.W](repo://manuals/underwriting/manual.md#L8581-L8639)
-- **Discrepancy, occupancy pattern, and prior loss:** material differences between the structures and the application, unreported improvements or converted areas, seasonal or intermittent occupancy, apparently unrepaired prior damage, recurring property conditions, fire evidence, pest activity, or compromised openings require inspection, verification, or referral under Rules 600.X–600.AE. [Rule 600.X–600.AE](repo://manuals/underwriting/manual.md#L8641-L8687)
-- **Roof and utility evidence:** damaged roofing accessories or drainage components, unusual detached structures, fuel storage, exterior utility installations, damaged service connections, code notices, restricted access, conflicting third-party or aerial information, unresolved prior recommendations, and unusable photographs are covered by Rules 600.AF–600.AO. [Rule 600.AF–600.AO](repo://manuals/underwriting/manual.md#L8689-L8747)
-- **Specialized technical questions:** use inspection findings as underwriting evidence, not as repair advice; refer questions requiring specialized evaluation under Rule 600.AW. [Rule 600.AW](repo://manuals/underwriting/manual.md#L8791-L8795)
+Rule 600.A requires an inspection when underwriting information is incomplete, inconsistent, or unreliable and prohibits binding until the issue is resolved or an authorized exception is recorded. Rule 600.AQ requires prompt review and a disposition within authority; Rule 600.AX closes the process only after material findings are resolved, referred, or accepted within authority.
 
-A trigger is not cleared merely because an applicant has supplied an explanation. The explanation, inspection, supporting records, and reconciliation belong in the file. The applicable appetite or product rule may impose an earlier or stricter control.
+## When to inspect
 
-### State and product overlays
+### General triggers
 
-Do not generalize the Manual’s 15-year roof-survey trigger into a universal state threshold. Apply the state and product position that governs the submission alongside Rule 600; an appetite threshold or inspection requirement is an underwriting control, not a coverage determination.
+Order or require inspection evidence when any of these conditions prevents a reliable underwriting decision:
 
-- **California:** Before binding at **20 years or greater**, obtain an acceptable roof inspection that identifies the covering, visible condition, and material defects; review available roof photographs; require documented completion of active-leak repairs; and do not bind incomplete roof work unless underwriting approves after reviewing scope and expected completion. Retain the inspection, photographs, and repair evidence supporting the decision. A wind-mitigation inspection is separately required above **$1,000,000 Coverage A** ([California appetite H.2.1–H.2.5](repo://guidelines/appetite/ca-homeowners.md#L304-L327) [California appetite H.2.31](repo://guidelines/appetite/ca-homeowners.md#L445-L454) [California appetite H.3.3–H.3.4](repo://guidelines/appetite/ca-homeowners.md#L518-L529)).
-- **Florida internal appetite:** Obtain credible roof-age information and a roof inspection before binding at **15 years or greater**; do not bind at **20 years or greater**. Use a qualified inspector when condition cannot be established from credible records, review the primary and attached roof areas and visible water-entry indicators, and resolve conflicts rather than relying on an applicant estimate. A wind-mitigation inspection is required above **$500,000 Coverage A** ([Florida appetite H.2.1–H.2.10](repo://guidelines/appetite/fl-homeowners.md#L404-L454) [Florida appetite H.2.21–H.2.23](repo://guidelines/appetite/fl-homeowners.md#L500-L513) [Florida appetite H.3.1–H.3.7](repo://guidelines/appetite/fl-homeowners.md#L601-L630)).
-- **North Carolina:** Evaluate roof age, surfacing condition, and maintenance evidence; obtain a roof inspection before binding at **18 years or greater**; clarify conflicts among the application, inspection, photographs, and public records; and refer when condition cannot reasonably be determined or when leakage, widespread deterioration, or unrepaired storm damage remains. Retain the inspection, photographs, and supporting roof records. A wind-mitigation inspection is required above **$500,000 Coverage A** ([North Carolina appetite H.2.1–H.2.6](repo://guidelines/appetite/nc-homeowners.md#L457-L484) [North Carolina appetite H.2.24–H.2.28 and H.2.40–H.2.43](repo://guidelines/appetite/nc-homeowners.md#L564-L586) [North Carolina appetite H.2.40–H.2.43](repo://guidelines/appetite/nc-homeowners.md#L644-L659) [North Carolina appetite H.3.3–H.3.4](repo://guidelines/appetite/nc-homeowners.md#L675-L682)).
+- **Incomplete or conflicting information:** Rule 600.A covers incomplete, inconsistent, or unreliable underwriting information. Rule 600.AM adds conflicts between aerial imagery, third-party data, or reports and applicant information.
+- **Exterior or maintenance concerns:** Rule 600.C covers deferred maintenance; Rule 600.F covers materially damaged siding, trim, soffit, fascia, or finishes; and Rule 600.O covers debris, stored materials, abandoned property, or poor housekeeping that may impair hazard control.
+- **Water and plumbing:** Rule 600.G covers water intrusion, staining, rot, mold, and moisture damage; Rule 600.K covers leaks, damaged or corroded plumbing, and water-supply concerns; and Rule 600.L covers ponding, erosion, or drainage toward the structure.
+- **Structural or site concerns:** Rule 600.E covers structural movement, foundation distress, and material cracking. Rule 600.M covers retaining walls, steep slopes, unstable soil, and ground movement.
+- **Occupancy and access:** Rule 600.D covers apparent vacancy, unoccupancy, or inadequate security; Rule 600.Z covers seasonal or intermittently monitored dwellings; and Rule 600.AL requires inspection when access is limited, obstructed, or unsafe.
+- **Safety and systems:** Rules 600.H–600.J cover unsafe electrical and heating conditions, including solid-fuel equipment. Rules 600.P–600.T cover unsafe stairs, decks, elevated structures, water features, recreational hazards, and ineffective barriers.
+- **Use and construction changes:** Rules 600.V–600.Y cover apparent business or commercial storage, construction or renovation, structures that differ from the application, additions, converted areas, detached structures, and unreported improvements.
+- **Prior damage and prior recommendations:** Rules 600.AA–600.AC cover unrepaired or improperly repaired prior damage, recurring property conditions, and fire or smoke evidence. Rule 600.AN requires follow-up when a prior inspection recommendation remains unresolved.
+- **Visual and source reliability problems:** Rule 600.AO covers unclear, outdated, incomplete, or inconsistent inspection photographs. Rule 600.AP requires a reliable source with sufficient authority and relevant expertise and rejects altered, incomplete, or unverifiable inspection material.
 
-- **Florida regulatory overlay:** OIR-2023-04 requires reasonably reliable and relevant roof-age information, identification of covering material and configuration, separate consideration of age and condition, evaluation of credible repair or replacement evidence, and meaningful consideration of information submitted before a final roof-age action. Before binding a roof that is **15 years old**, obtain and retain a roof inspection consistent with filed standards and provide the required inspection disclosure; the inspection is not a guarantee of eligibility. Preserve the roof information, inspection materials, decision record, notices, and delivery evidence for a roof-age-based adverse action ([OIR-2023-04 B.1 and B.2.2–B.2.7](repo://bulletins/FL/oir-2023-04-roof-age-nonrenewal.md#L13-L43) [OIR-2023-04 B.2.12–B.2.20](repo://bulletins/FL/oir-2023-04-roof-age-nonrenewal.md#L81-L103) [OIR-2023-04 B.3.2–B.3.15](repo://bulletins/FL/oir-2023-04-roof-age-nonrenewal.md#L163-L191) [OIR-2023-04 B.3.26–B.3.28](repo://bulletins/FL/oir-2023-04-roof-age-nonrenewal.md#L213-L219)).
+An inspection trigger is not itself a coverage decision. It identifies an underwriting information gap or risk characteristic that must be evaluated before the permitted underwriting action.
 
-These overlays control evidence, appetite, notice, and escalation handling. They do not authorize a claim denial, convert an inspection into a warranty, or replace the policy and attached endorsement governing a loss.
+### Roof triggers and threshold overlays
 
-## Evidence validity and reliability
+The manual's general roof-survey trigger is **15 years**: Rule 600.B requires a roof survey before binding when roof age reaches 15 years and requires information about condition, materials, installation quality, and visible deterioration. Rule 210.A likewise requires roof inspection findings at 15 years or older, while Rule 210.B sets a separate manual appetite limit that declines a risk at 25 years or older. Rule 210.C requires reliable evidence for roof age and referral when age remains uncertain.
 
-### What makes inspection evidence usable
+Do not collapse jurisdiction-specific appetite into the manual baseline. For example:
 
-Rule 600 requires inspection evidence from a reliable source with sufficient authority and relevant expertise. Altered, incomplete, or unverifiable inspection material cannot support acceptance. Rule 600 also requires review of the source, verification performed, evidence reviewed, and action taken (Rule 600.AP). [Rule 600.AP](repo://manuals/underwriting/manual.md#L8749-L8753)
+- The California guide requires an acceptable roof inspection before binding at **20 years or greater** (CA H.2.1), requires the inspection to identify covering, visible condition, and material defects (CA H.2.2), and requires clear images when the available evidence cannot establish condition (CA H.2.16).
+- The Florida guide requires a roof inspection before binding at **15 years or greater** and says not to bind at **20 years or greater** (FL H.2.3–H.2.4). It also requires a qualified inspector when credible documentation cannot verify condition (FL H.2.6).
 
-Use these controls before relying on a report or visual record:
+Apply the controlling state, product, and authority rules for the risk. Where a stricter overlay applies, use it; where the sources appear to conflict, do not invent a reconciliation—hold or refer the risk and document the rule applied.
 
-1. **Identify the property and scope.** Confirm that the inspection addresses the insured location and the material condition under review. If the report is from an alternate source, record the source and any reliability limitation (Rules 610.AC and 610.Z). [Rule 610.AC](repo://manuals/underwriting/manual.md#L8973-L8977) [Rule 610.Z](repo://manuals/underwriting/manual.md#L8955-L8959)
-2. **Check completeness and clarity.** Unclear, outdated, incomplete, or inconsistent photographs require usable replacement evidence before reliance. Record the deficiency and replacement material (Rule 600.AO; Rule 610.AD). [Rule 600.AO](repo://manuals/underwriting/manual.md#L8743-L8747) [Rule 610.AD](repo://manuals/underwriting/manual.md#L8979-L8983)
-3. **Separate observation from report and inference.** Record whether a condition was observed, reported, or inferred; do not turn an applicant statement or visual impression into a verified fact (Rules 610.AE and 610.AN). [Rule 610.AE](repo://manuals/underwriting/manual.md#L8985-L8989) [Rule 610.AN](repo://manuals/underwriting/manual.md#L9039-L9043)
-4. **Reconcile conflicts.** When inspection, application, aerial imagery, third-party data, loss history, or other sources conflict, record each version, the verification attempted, the resolution, and the responsible reviewer. Resolve a conflict before completing action when it affects eligibility, classification, or terms (Rules 600.AM and 610.E). [Rule 600.AM](repo://manuals/underwriting/manual.md#L8731-L8735) [Rule 610.E](repo://manuals/underwriting/manual.md#L8829-L8833)
-5. **Record timing.** Rule 610.C requires both the receipt date and verification date when timing affects the action, including any material gap. Rule 600.AO also treats stale inspection photographs as a reason to obtain usable evidence. [Rule 610.C](repo://manuals/underwriting/manual.md#L8817-L8821) [Rule 600.AO](repo://manuals/underwriting/manual.md#L8743-L8747)
+## What acceptable evidence must establish
 
-### The report-validity wording needs controlled handling
+### Roof evidence
 
-Rule 610.AA says to record inspection status and to “treat an inspection report as valid for 18 from its completion.” The source text does not specify a unit. Record the inspection completion date and the action taken, but do not silently convert “18” into days, months, or another period. If the missing unit changes whether the report may be used, escalate the unclear Manual direction before acting rather than inventing a validity period (Rule 610.AA; Rule 100.P). [Rule 610.AA](repo://manuals/underwriting/manual.md#L8961-L8965) [Rule 100.P](repo://manuals/underwriting/manual.md#L105-L109)
+A roof report or survey is useful only when it is specific enough to support the decision. At minimum, the evidence should identify:
 
-This controlled treatment is important: a completion date is not the same as a receipt date, a report that is clear is not necessarily current, and a report that is current is not necessarily sufficient to clear a material finding. Continue to record the report’s source, scope, limitations, findings, and underwriting effect under Rules 610.A, 610.D, 610.AB, and 610.AC. [Rule 610.A–610.D](repo://manuals/underwriting/manual.md#L8805-L8827) [Rule 610.AB–610.AC](repo://manuals/underwriting/manual.md#L8967-L8977)
+- the inspected dwelling and all roof structures serving it;
+- roof age and the source used to establish it;
+- roof covering material, installation quality, and visible deterioration;
+- the primary roof surface and attached roof areas;
+- covering integrity, flashing, drainage, vents, penetrations, seals, mounted equipment, and signs of water entry; and
+- repairs, replacement, or storm damage, including whether the work is complete and supported.
 
-## Review, corrective action, and closure
+These requirements follow Rule 600.B; Rule 210.C–210.D; and Florida H.2.7–H.2.8. The condition review must look beyond cosmetic appearance. California H.2.4–H.2.8 and H.2.17–H.2.21 call for referral of active leakage, incomplete or damaged surfacing, sagging, defective flashing or penetrations, damaged roof-mounted features, ponding, or blocked drainage. Florida H.2.10, H.2.13–H.2.15, and H.2.34–H.2.36 similarly identify patching, staining, mixed or inconsistent materials, temporary coverings, roof drainage components, vegetation, sagging, and apparent structural movement as conditions requiring review or referral.
 
-### Review findings before action
+Do not rely on a general property observation, an applicant's statement, an estimate, or unclear aerial imagery as a substitute for roof-specific evidence. California H.2.9–H.2.10 allows a meaningful contractor statement to support review but requires referral when it recommends replacement, substantial repair, or further investigation; H.2.22 says a replacement estimate is not evidence that replacement is complete. Florida H.2.20 rejects aerial imagery alone when it is unclear or inconsistent, and H.2.17–H.2.18 calls for repair records and confirmation of completed work where available.
 
-Review inspection findings promptly and determine whether the risk remains acceptable. A material hazard outside normal underwriting authority must be referred; a material condition must not be waived without authorized approval (Rule 600.AQ–600.AT). [Rule 600.AQ–600.AT](repo://manuals/underwriting/manual.md#L8755-L8777)
+For wind-mitigation evidence, keep the separate distinction between condition evidence and credited construction features. Florida H.3.1–H.3.3 requires a wind mitigation inspection above $500,000 Coverage A, requires a complete and legible report supporting each credited feature, and requires referral of conflicting descriptions, photographs, or construction details. Do not carry a credit forward when the evidence no longer reflects the dwelling (FL H.3.8), and obtain updated evidence after work that may change credited features (FL H.3.9).
 
-Record the finding and its effect on eligibility, conditions, restrictions, or referral. Rule 610 requires a clear operational status—acceptable, declined, referred, restricted, or subject to condition—and a recorded basis and follow-up. It also requires material eligibility findings before the decision and the authority level used for material action (Rules 610.F, 610.I, and 610.AG). [Rule 610.F–610.I](repo://manuals/underwriting/manual.md#L8835-L8857) [Rule 610.AG](repo://manuals/underwriting/manual.md#L8997-L9001)
+### Water, drainage, and structural evidence
 
-### Corrective requirements
+Treat moisture and structural observations as underwriting evidence requiring scope and source, not as a conclusion about a claim. For water conditions, document what was observed or reported, the apparent source, affected areas, whether the condition is active, and remediation or repair evidence. Rule 600.G requires inspection for intrusion, staining, rot, mold, or moisture damage and referral when source, extent, or remediation is not established. Rule 600.K addresses plumbing leaks and deterioration; Rule 600.L addresses ponding, erosion, and flow toward the structure.
 
-Issue a corrective requirement only when the inspection identifies a material condition affecting acceptability. State the required outcome clearly, avoid speculative repair direction, and document the condition, outcome, due status, and verification method (Rule 600.AR). [Rule 600.AR](repo://manuals/underwriting/manual.md#L8761-L8765)
+For structural or site conditions, document location, appearance, proximity to insured structures, and the evidence supporting stability or correction. Rule 600.E requires inspection for movement, foundation distress, or material cracking and referral when stability or habitability may be affected. Rule 600.M covers retaining walls, slopes, unstable soil, and ground movement. Rule 200.AL–200.AM additionally requires evaluation of retaining walls, steep slopes, erosion, drainage, ponding, grading, blocked gutters, and discharge toward the foundation when structural stability or recurring accumulation may be affected.
 
-A condition imposed on an otherwise acceptable risk must be actionable. Record its purpose, the party responsible for follow-up, and whether it was completed or failed (Rule 610.H). Do not present a risk-control recommendation as a mandatory underwriting condition unless it is separately imposed as such (Rule 610.AH). [Rule 610.H](repo://manuals/underwriting/manual.md#L8847-L8851) [Rule 610.AH](repo://manuals/underwriting/manual.md#L9003-L9007)
+Do not prescribe construction methods from an underwriting inspection. If the issue requires engineering, specialist repair advice, or another technical determination, request the appropriate professional evidence and refer within authority under Rule 600.AW.
 
-### Completion evidence and disposition
+## Report currency and validity
 
-Confirm completion through reliable evidence. An unsupported verbal statement does not close a corrective requirement. Record the evidence received, reviewer determination, remaining concerns, and closure action (Rule 600.AS). Rule 610.AI separately requires completion evidence and any remaining limitation to be recorded. [Rule 600.AS](repo://manuals/underwriting/manual.md#L8767-L8771) [Rule 610.AI](repo://manuals/underwriting/manual.md#L9009-L9013)
+Record both **when the report was received** and **when the inspection was completed**. Rule 610.C requires receipt dates when timing affects the action and requires receipt information to be distinguished from later verification.
 
-If access, requested evidence, or material information is withheld, document what was requested, the attempts made, the response, and the action taken. Any decline or cancellation consideration must be applied only as permitted by applicable underwriting procedures; withholding does not create an automatic outcome in this page (Rule 600.AU). [Rule 600.AU](repo://manuals/underwriting/manual.md#L8779-L8783)
+The source contains more than one timing instruction, which must not be silently merged:
 
-Close the inspection process only after each material finding is resolved, referred, or accepted within authority. The closure record must state final inspection status, outstanding conditions if any, authority applied, and final underwriting action (Rule 600.AX). [Rule 600.AX](repo://manuals/underwriting/manual.md#L8797-L8801)
+- Rule **100.AJ** says to treat an inspection report as current for **12 months after receipt** and to refer when it cannot support the decision.
+- Rule **610.AA** says to record inspection status and to treat a report as valid for **“18 from its completion.”** The rule, as written, does not state the unit and does not align expressly with the 12-month-after-receipt instruction.
+- For renewal, Rule **700.R** states that an inspection report remains valid for **12 months** and requires updated information when it is no longer valid or conditions may have changed.
 
-## Rule 610 file standard
+Because the Rule 610.AA wording is incomplete and the timing anchors differ, do not infer a unit, substitute completion for receipt, or extend a report based on habit. Record the report's receipt date, completion date, age calculation used, and controlling authority. If the applicable direction cannot be established, place the matter on hold or refer it under Rule 600.A and Rule 610.AL rather than treating the report as current by assumption. An otherwise recent report is still unusable when it is incomplete, stale relative to changed conditions, property-mismatched, or unable to support the underwriting question.
 
-The case record should let a later reviewer reconstruct what was known, when it was known, where it came from, what conflicted, who acted, and why the final disposition followed. At minimum, preserve the following:
+## Discrepancy resolution
 
-| File element | Required control |
-|---|---|
-| **Fact and source ledger** | Record facts when received, identify the source, receipt method, reviewer action, and related material. Use approved terminology and record any clarification. **Rules 610.A–610.B.** [Rules 610.A–610.B](repo://manuals/underwriting/manual.md#L8805-L8815) |
-| **Timing and attribution** | Record receipt and verification dates, material gaps, source name or type, information supplied, and known source limitations. **Rules 610.C–610.D.** [Rules 610.C–610.D](repo://manuals/underwriting/manual.md#L8817-L8827) |
-| **Conflict record** | Record conflicting information, attempted verification, resolution, resolution basis, and responsible reviewer. **Rule 610.E.** [Rule 610.E](repo://manuals/underwriting/manual.md#L8829-L8833) |
-| **Decision and referral** | State the operational status, basis, follow-up, referral trigger, information supplied, and resulting direction. **Rules 610.F–610.G.** [Rules 610.F–610.G](repo://manuals/underwriting/manual.md#L8835-L8845) |
-| **Conditions and eligibility** | Record every material condition, purpose, responsible party, completion or failure, eligibility facts, and any exception authority. **Rules 610.H–610.I.** [Rules 610.H–610.I](repo://manuals/underwriting/manual.md#L8847-L8857) |
-| **Risk profile** | Record verified occupancy, ownership, construction, protection, losses, maintenance, hazards, assumptions, changes, adverse information, and favorable information that materially offsets an adverse fact. **Rules 610.J–610.U.** [Rules 610.J–610.U](repo://manuals/underwriting/manual.md#L8859-L8929) |
-| **Inspection package** | Record completion date, status, findings, effect, corrective-action completion, source, limitations, photographs, visual observations, and property-condition basis. **Rules 610.AA–610.AE.** [Rules 610.AA–610.AE](repo://manuals/underwriting/manual.md#L8961-L8989) |
-| **Authority and adverse action** | Record prior decisions when relevant, authority level, risk-control recommendations versus requirements, decline or withdrawal rationale, restrictions, cancellation or nonrenewal rationale, and quality-review corrections. **Rules 610.AF–610.BB.** [Rules 610.AF–610.BB](repo://manuals/underwriting/manual.md#L8991-L9127) |
+A discrepancy is material when it can affect eligibility, classification, valuation, terms, conditions, authority, or the credibility of the underwriting basis. Common examples include:
 
-### Recordkeeping invariants and failure checks
+- application roof age or repair history versus inspection findings;
+- inspection photographs versus the written report;
+- roof or structural evidence versus prior loss history;
+- aerial or third-party data versus the applicant's description;
+- a report that identifies a different property, structure, or roof area; and
+- an applicant or representative statement presented as verified fact.
 
-- **No unsupported fact:** an applicant statement, informal description, or favorable assumption remains attributed or unverified until supported. Rules 610.A, 610.AN, and 610.Y require source, attribution, attempted verification, and treatment of unavailable verification. [Rule 610.A](repo://manuals/underwriting/manual.md#L8805-L8809) [Rule 610.Y](repo://manuals/underwriting/manual.md#L8949-L8953) [Rule 610.AN](repo://manuals/underwriting/manual.md#L9039-L9043)
-- **No silent conflict resolution:** do not choose the favorable version when sources disagree. Record the conflict and resolution before completing action when material. [Rule 610.E](repo://manuals/underwriting/manual.md#L8829-L8833)
-- **No implied eligibility:** record the material facts supporting eligibility, along with any exception authority. [Rule 610.I](repo://manuals/underwriting/manual.md#L8853-L8857)
-- **No undocumented hold:** a hold must identify the pending matter, information or action required, and release decision. [Rule 610.AP](repo://manuals/underwriting/manual.md#L9051-L9055)
-- **No retrospective reconstruction:** record material actions promptly, include the time of entry, and explain a material delay. [Rule 610.AV](repo://manuals/underwriting/manual.md#L9087-L9091)
-- **No informal or speculative notes:** underwriting notes must be professional, factual, and limited to the decision or required follow-up. [Rule 610.AU](repo://manuals/underwriting/manual.md#L9081-L9085)
-- **No hidden correction:** preserve the prior entry, corrected item, reason, and reviewer for a material data correction. [Rule 610.AS](repo://manuals/underwriting/manual.md#L9069-L9073)
-- **No silent departure:** obtain authority before departing from documented direction and record the direction, departure, reason, approver, and disposition. [Rule 610.BB](repo://manuals/underwriting/manual.md#L9123-L9127)
+Use this resolution sequence:
 
-Protect inspection reports, photographs, communications, and related evidence in the underwriting file, restrict access to legitimate underwriting purposes, and record what was retained, its source, review status, and any access limitation (Rule 600.AV). [Rule 600.AV](repo://manuals/underwriting/manual.md#L8785-L8789)
+1. Preserve both sides of the conflict; do not overwrite, edit, or normalize the original inspection information. Rule 100.AM requires clarification to be documented separately with its source.
+2. Identify the specific conflicting facts, sources, dates, and limitation. Rule 610.D requires the provider or source to be identified; Rule 610.E requires the conflict, resolution, basis, and responsible reviewer to be recorded.
+3. Obtain property-specific clarification, a corrected or supplemental inspection, clear photographs, repair records, contractor or specialist evidence, or other reliable information appropriate to the issue. Do not resolve a material conflict with an unsupported assurance.
+4. Reassess the underwriting decision. Rule 600.X requires resolution of material differences between the structures and the application; Rule 600.AM requires reliable inspection evidence for conflicts with aerial, third-party, or underwriting data.
+5. Before final action, accept, restrict, refer, decline, or hold only within authority. Rule 610.F requires clear operational disposition; Rule 610.G requires the referral reason; Rule 610.S requires authority for exceptions.
 
-## Underwriting evidence versus policy and state obligations
+California H.2.30–H.2.31 and Florida H.2.31–H.2.32 reinforce this approach for roof evidence: refer conflicting findings, resolve differences before binding, clarify whether records belong to the covered structure, and retain the support used for the decision.
 
-Do not merge this page’s pre-bind or continuing-underwriting controls with post-loss contract duties or state claim-disclosure obligations. Rule 600 and Rule 610 govern internal risk selection, verification, referral, closure, and file integrity. The policy and applicable state sources govern what must be communicated or preserved when a loss is adjusted. An inspection result is evidence for the applicable decision; it is not, by itself, a coverage determination or claim denial.
+## Documentation and retention standard
 
-### Roof age and condition evidence is not roof settlement wording
+The underwriting file should allow a later reviewer to reconstruct what was known, when it was known, how it was verified, and why the final action followed. At a minimum, retain or record:
 
-The **HO 23 74 2025-05** endorsement is a contract document for attached HO-3 policies, not an underwriting rule. It applies to covered roof surfacing, defines Roof Age as the age of the damaged surfacing at the time of loss, and permits age evidence from installation records, permits, invoices, inspections, photographs, statements, or other reliable evidence. It applies actual-cash-value settlement when Roof Age is **12 years or greater** and determines age from the directly damaged portion; a limited-area replacement does not establish the age of surrounding surfacing without evidence of one installation ([HO 23 74 W.0](repo://forms/HO/MS/HO-23-74/2025-05.md#L15-L43) [HO 23 74 W.1.4–W.1.8](repo://forms/HO/MS/HO-23-74/2025-05.md#L103-L114)). Those provisions may make a reliable age and condition record relevant to a later claim, but they do not change Rule 600’s 15-year pre-bind survey trigger, create a coverage grant, or turn an underwriting finding into a claim result.
+- **Trigger and scope:** the condition or information gap that caused the inspection, the questions the inspection was meant to answer, the requested scope, and any access limitation (Rules 600.A, 600.AL, 610.AP, and 610.AM).
+- **Source and timing:** report provider or source, relevant expertise or authority, receipt date, inspection completion date, verification date, property identity, and any source limitation (Rules 600.AP and 610.C–610.D, 610.AC).
+- **Evidence reviewed:** the complete report or survey, photographs and visual evidence, roof or structural records, repair or replacement support, loss information, and clarifications. Rule 600.AV requires protection of inspection records, photographs, reports, and related communications; Rule 610.A and 610.AD require preservation and neutral description of source material. California H.2.31 specifically requires retaining the inspection, photographs, and repair evidence supporting a roof bind decision.
+- **Findings and evidentiary status:** material observations, whether each fact is observed, reported, inferred, or verified, and any unresolved limitation (Rules 610.AB, 610.AE, 610.Y, and 610.AN). Applicant statements must remain attributed statements, not silently converted into verified facts (Rule 610.AN).
+- **Discrepancy and follow-up trail:** conflicting information, requests, contact attempts, responses, correction or completion evidence, remaining concerns, and reviewer determination (Rules 610.E, 610.W–610.X, 610.AI, and 610.AQ).
+- **Decision and authority:** eligibility findings, adverse and favorable facts, decision status, conditions, restrictions, referral reason, exception approval, authority level, and final rationale (Rules 610.F–610.I, 610.S, 610.T–610.U, 610.AG, 610.AJ, and 610.AX).
+- **Closure:** the inspection status, outstanding conditions, evidence used to verify completion, and final underwriting action. Rule 600.AS rejects closure based only on an unsupported verbal statement; Rule 600.AX requires all material findings to be resolved, referred, or accepted within authority.
 
-The endorsement separately states that its payment is subject to applicable policy terms, limits, exclusions, conditions, and deductibles, and that inspection, estimating, or payment does not change the endorsement terms ([HO 23 74 W.0](repo://forms/HO/MS/HO-23-74/2025-05.md#L61-L80)). Keep the underwriting file’s reported age, source, verification status, condition observations, and disposition separate from the claim file’s policy edition, covered-damage analysis, valuation, and settlement calculation. If a later claim uses the evidence, the claims reviewer must apply the attached contract and facts of loss rather than importing an underwriting threshold.
+Protect access to inspection material and use it only for legitimate underwriting purposes (Rule 600.AV). Record material actions promptly and keep notes factual and professional (Rules 610.AU and 610.AV). The cited rules require preservation and audit-ready records but do not provide a single general retention period in this chapter; follow the applicable records-retention schedule and any jurisdictional or product requirement rather than inventing one.
 
-### State roof obligations are a separate control layer
+## Practical review checklist
 
-- **Colorado:** DOI-2022-08 applies to roof-related claim settlement, estimates, payments, and coverage communications. It requires clear explanation of the settlement method, roof age basis, condition or material limitations, depreciation, labor and materials, deductibles, and exclusions; it also requires consideration and documentation of inspections, records, photographs, receipts, and other reliable sources. The bulletin requires retention of the disclosure substance and delivery record and claim records supporting the valuation and payment determination ([Colorado DOI-2022-08 B.1.1–B.1.8](repo://bulletins/CO/doi-2022-08-roof-settlement.md#L16-L45) [Colorado DOI-2022-08 B.2.6–B.2.13 and B.2.25–B.2.27](repo://bulletins/CO/doi-2022-08-roof-settlement.md#L132-L162) [Colorado DOI-2022-08 B.2.25–B.2.34](repo://bulletins/CO/doi-2022-08-roof-settlement.md#L211-L252) [Colorado DOI-2022-08 B.3.33–B.3.34](repo://bulletins/CO/doi-2022-08-roof-settlement.md#L436-L442)). Its **15-year** schedule language and **25%** replacement floor are bulletin obligations for the applicable claim communications and must not be silently substituted for Rule 600’s internal evidence threshold or an attached policy form ([Colorado DOI-2022-08 B.2.6 and B.2.30](repo://bulletins/CO/doi-2022-08-roof-settlement.md#L132-L138) [Colorado DOI-2022-08 B.2.30–B.2.34](repo://bulletins/CO/doi-2022-08-roof-settlement.md#L231-L252)).
-- **Florida:** OIR-2023-04 governs roof-age underwriting and nonrenewal practices as well as separate claim handling. It requires a reasonable claim investigation and says roof age alone may not deny, limit, or delay a claim; claim and underwriting determinations must remain distinct ([OIR-2023-04 B.4.1–B.4.8](repo://bulletins/FL/oir-2023-04-roof-age-nonrenewal.md#L239-L255)). Retain the underwriting evidence and adverse-action record required by the bulletin, but do not use the internal 15-year inspection trigger or a roof-age record as a claim outcome. The policy form attached to the loss controls any settlement schedule ([OIR-2023-04 B.4.9–B.4.13](repo://bulletins/FL/oir-2023-04-roof-age-nonrenewal.md#L257-L265) [OIR-2023-04 B.2.8–B.2.11](repo://bulletins/FL/oir-2023-04-roof-age-nonrenewal.md#L75-L81)).
+Before finalizing an underwriting action, confirm:
 
-When internal guidance, a state bulletin, an inspection report, and a contract use different age or condition concepts, preserve the competing sources and escalate the unresolved legal, filing, compliance, or authority question. Do not reconcile them by changing a record, assuming a coverage result, or treating a settlement disclosure as an underwriting standard.
+- [ ] The trigger and inspection question are recorded.
+- [ ] The report identifies the correct dwelling and all relevant structures or roof areas.
+- [ ] Receipt and completion dates are recorded and report currency is addressed under the applicable rule.
+- [ ] The source is reliable, qualified where required, and the evidence is complete, legible, current, and unaltered.
+- [ ] Roof evidence covers material, condition, installation, drainage, flashing, penetrations, attached components, repairs, and visible water-entry or structural indicators.
+- [ ] Water, drainage, foundation, slope, retaining-wall, and structural concerns have a stated scope and disposition.
+- [ ] Photographs and supporting records match the written findings and property.
+- [ ] Material discrepancies are preserved, investigated, resolved, referred, or held; none is silently disregarded.
+- [ ] Applicant statements, observations, inferences, and verified facts are distinguished.
+- [ ] The file states the operational decision, conditions, referral or exception authority, follow-up, and closure evidence.
+- [ ] Inspection records and related communications are protected and retained under the applicable schedule.
 
-## Related control points
+## Source rule map
 
-<!-- openwiki: broken internal link [/openwiki/underwriting/guidelines/binding-authority.md] link "/openwiki/underwriting/guidelines/binding-authority.md" is root-absolute, which no real consumer resolves against the repository root (not a coding agent reading the page, not GitHub's Markdown renderer, not a local viewer); use a path relative to this file instead. Fix the href or restore the target, then delete this comment. -->
-- [Binding Authority and Exceptions](/openwiki/underwriting/guidelines/binding-authority.md) — delegated authority, referrals, exceptions, and file controls before binding.
-<!-- openwiki: broken internal link [/openwiki/underwriting/manual/authority-referrals-and-clearance.md] link "/openwiki/underwriting/manual/authority-referrals-and-clearance.md" is root-absolute, which no real consumer resolves against the repository root (not a coding agent reading the page, not GitHub's Markdown renderer, not a local viewer); use a path relative to this file instead. Fix the href or restore the target, then delete this comment. -->
-- [Manual Binding Authority, Referrals, and Unclearable Conditions](/openwiki/underwriting/manual/authority-referrals-and-clearance.md) — mandatory referral and conditions that cannot be cleared.
-<!-- openwiki: broken internal link [/openwiki/underwriting/guidelines/referral-authority.md] link "/openwiki/underwriting/guidelines/referral-authority.md" is root-absolute, which no real consumer resolves against the repository root (not a coding agent reading the page, not GitHub's Markdown renderer, not a local viewer); use a path relative to this file instead. Fix the href or restore the target, then delete this comment. -->
-- [Underwriting Referral and Authority Guidance](/openwiki/underwriting/guidelines/referral-authority.md) — referral package, approval status, and pending-action controls.
-<!-- openwiki: broken internal link [/openwiki/underwriting/manual/eligibility-and-product-lines.md] link "/openwiki/underwriting/manual/eligibility-and-product-lines.md" is root-absolute, which no real consumer resolves against the repository root (not a coding agent reading the page, not GitHub's Markdown renderer, not a local viewer); use a path relative to this file instead. Fix the href or restore the target, then delete this comment. -->
-- [Manual Eligibility by Product Line](/openwiki/underwriting/manual/eligibility-and-product-lines.md) — product-line entry criteria and pre-bind controls.
-<!-- openwiki: broken internal link [/openwiki/underwriting/manual/property-and-water-risk.md] link "/openwiki/underwriting/manual/property-and-water-risk.md" is root-absolute, which no real consumer resolves against the repository root (not a coding agent reading the page, not GitHub's Markdown renderer, not a local viewer); use a path relative to this file instead. Fix the href or restore the target, then delete this comment. -->
-- [Property and Water Risk](/openwiki/underwriting/manual/property-and-water-risk.md) — property-condition and water-risk review.
-<!-- openwiki: broken internal link [/openwiki/underwriting/manual/renewal-and-adverse-action.md] link "/openwiki/underwriting/manual/renewal-and-adverse-action.md" is root-absolute, which no real consumer resolves against the repository root (not a coding agent reading the page, not GitHub's Markdown renderer, not a local viewer); use a path relative to this file instead. Fix the href or restore the target, then delete this comment. -->
-- [Renewal and Adverse Action](/openwiki/underwriting/manual/renewal-and-adverse-action.md) — continuation and adverse-action handling when a finding affects an existing policy.
-<!-- openwiki: broken internal link [/openwiki/underwriting/guidelines/florida-appetite.md] link "/openwiki/underwriting/guidelines/florida-appetite.md" is root-absolute, which no real consumer resolves against the repository root (not a coding agent reading the page, not GitHub's Markdown renderer, not a local viewer); use a path relative to this file instead. Fix the href or restore the target, then delete this comment. -->
-- [Florida Appetite](/openwiki/underwriting/guidelines/florida-appetite.md) — Florida-specific appetite, roof-age, inspection, authority, and adverse-action controls.
-<!-- openwiki: broken internal link [/openwiki/coverage/settlement/roof-settlement.md] link "/openwiki/coverage/settlement/roof-settlement.md" is root-absolute, which no real consumer resolves against the repository root (not a coding agent reading the page, not GitHub's Markdown renderer, not a local viewer); use a path relative to this file instead. Fix the href or restore the target, then delete this comment. -->
-- [Roof Settlement](/openwiki/coverage/settlement/roof-settlement.md) — contract settlement methods and state disclosure boundaries, separate from underwriting evidence.
-<!-- openwiki: broken internal link [/openwiki/claims/guidelines/roof-claim-handling.md] link "/openwiki/claims/guidelines/roof-claim-handling.md" is root-absolute, which no real consumer resolves against the repository root (not a coding agent reading the page, not GitHub's Markdown renderer, not a local viewer); use a path relative to this file instead. Fix the href or restore the target, then delete this comment. -->
-- [Roof Claim Handling Guidance](/openwiki/claims/guidelines/roof-claim-handling.md) — post-loss investigation and claim-file evidence, kept separate from underwriting records.
+Primary source: `manuals/underwriting/manual.md`.
+
+- **Rule 600 — Inspections:** inspection triggers and holds (600.A); roof surveys (600.B); property, water, structural, occupancy, safety, use, access, source-quality, corrective-action, referral, record-protection, and closure controls (600.C–600.AX).
+- **Rule 610 — Documentation Standards:** sourcing and dates (610.A–610.D); discrepancies and decisions (610.E–610.H); eligibility and risk facts (610.I–610.U); requests, verification, inspection status, photographs, and completion evidence (610.V–610.AI); authority, holds, corrections, professional notes, and final rationale (610.AJ–610.BB).
+- **Related manual controls:** Rule 100.AJ–100.AM (report currency and inspection findings), Rule 200.AL–200.AM (site drainage and stability), Rule 210.A–210.D (roof age and evidence), and Rule 700.Q–700.S (renewal inspection review and 12-month validity).
+- **State appetite examples:** `guidelines/appetite/ca-homeowners.md`, CA H.2.1–H.2.3, H.2.9–H.2.31; and `guidelines/appetite/fl-homeowners.md`, FL H.2.1–H.2.38 and H.3.1–H.3.12.

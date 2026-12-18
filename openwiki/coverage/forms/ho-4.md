@@ -1,161 +1,146 @@
 ---
 type: coverage
-title: HO-4 Contents Broad Form Editions
-description: Contract-oriented reference for the Mississippi HO-4 Contents Broad Form editions 2013-07 and 2021-10. Compares tenant property, water, loss-of-use, settlement, post-loss, state, and liability boundaries and explains how attached HO-4 endorsements change the base result.
-tags: [HO-4, contents, personal-property, loss-of-use, liability, water-damage, policy-editions]
+title: HO-4 Homeowners Form Editions
+description: Coverage reference for the HO-4 Contents Broad Form editions 2013-07 and 2021-10. Compares the no-Coverage-A structure, personal-property and loss-of-use coverages, liability, special limits, water provisions, settlement rules, endorsements, and documented edition changes.
+tags: [homeowners, HO-4, contents coverage, personal property, liability, water damage, policy editions]
 verified:
-  - by: openwiki/0.5.2
-    at: 2026-09-19T07:29:25.602Z
+  - by: openwiki/0.10.0
+    at: 2026-12-18T16:58:07.486Z
 sources:
+  - id: openwiki-source-0af9506b894fd5b634b6ea44
+    resource: repo://forms/HO/IL/HO-01-12/2015-02.md
   - id: openwiki-source-af35759075f03e69c4b0c838
     resource: repo://forms/HO/MS/HO-04-27/2016-05.md
-  - id: openwiki-source-9317c9df787e726c2de69887
-    resource: repo://forms/HO/MS/HO-04-61/2012-02.md
-  - id: openwiki-source-88c622c73b9f6c05a612e286
-    resource: repo://forms/HO/MS/HO-04-61/2020-11.md
-  - id: openwiki-source-9679ec1f8a738a9848624d0a
-    resource: repo://forms/HO/MS/HO-04-65/2018-09.md
+  - id: openwiki-source-0de2907066d0f023c5c2e68b
+    resource: repo://forms/HO/MS/HO-04-81/2018-09.md
   - id: openwiki-source-0d3aa2bf4068eeb7ad43e12e
     resource: repo://forms/HO/MS/HO-04-92/2019-03.md
   - id: openwiki-source-5fa60aca9c9099c490cc764a
     resource: repo://forms/HO/MS/HO-4/2013-07.md
   - id: openwiki-source-ea6397bf6ad5bac1c652ab3a
     resource: repo://forms/HO/MS/HO-4/2021-10.md
-  - id: openwiki-source-ff7de1315ac46ce4dd65d251
-    resource: repo://forms/HO/TX/HO-01-45/2022-01.md
   - id: openwiki-source-b58437235e89648dd2691bae
     resource: repo://memoranda/HO-4-2021-10.md
-generated: { by: "openwiki/0.5.2", at: "2026-09-19T07:29:25.602Z" }
+generated: { by: "openwiki/0.10.0", at: "2026-12-18T16:58:07.486Z" }
 ---
+# HO-4 Homeowners Form Editions
 
-# HO-4 Contents Broad Form Editions
+## Scope and contract status
 
-## Scope, authority, and edition selection
+This page compares the **HO-4 Homeowners 4 — Contents Broad Form** editions **2013-07** and **2021-10**. The edition shown on the policy controls; the 2013-07 form remains relevant to policies written under it even though the source identifies 2021-10 as its successor. The form text is the contract reference. The [2021-10 filing memorandum](../../../memoranda/HO-4-2021-10.md) is guidance about the filing’s intended administrative and drafting changes, not a substitute for the policy, declarations, or attached endorsements.
 
-This page documents the Mississippi HO-4 form files for the 2013-07 and 2021-10 editions. The 2013-07 form is effective July 1, 2013 and is superseded by 2021-10 for policies effective on or after October 1, 2021; it remains the governing form for policies written under 2013-07. The 2021-10 form is effective October 1, 2021. ([HO-4 2013-07, header and supersession](repo://forms/HO/MS/HO-4/2013-07.md#L1-L9); [HO-4 2021-10, header](repo://forms/HO/MS/HO-4/2021-10.md#L1-L8))
+The policy is not a dwelling form. Both editions expressly state that **Coverage A — Dwelling is not provided**, so a Coverage A dwelling limit must not be inferred from the HO-4. The absence of Coverage A does not itself remove personal property, loss-of-use, or liability coverages that the applicable edition separately grants.
 
-The 2021-10 filing memorandum is an interpretation and drafting-change map, not a grant of insurance. It describes revisions involving deductible administration, policy continuation, mold wording, claim-handling authority, loss-of-use and special-limit presentation, post-loss conditions, and Section II liability wording. Use it to locate and understand a change, but use the governing form, declarations, and attached endorsements to decide coverage. If the memorandum and contract differ, the form controls; an endorsement changes the policy only to the extent stated in the endorsement. ([HO-4 memorandum, filing summary](repo://memoranda/HO-4-2021-10.md#L13-L75); [HO-4 memorandum, Section I changes](repo://memoranda/HO-4-2021-10.md#L145-L185); [HO 04 92, conflict and unchanged terms](repo://forms/HO/MS/HO-04-92/2019-03.md#L13-L39); [HO 04 27, conflict and unchanged terms](repo://forms/HO/MS/HO-04-27/2016-05.md#L13-L39))
+## At-a-glance comparison
 
-## State overlays and line boundaries
+| Topic | 2013-07 contract | 2021-10 contract | Practical reading |
+| --- | --- | --- | --- |
+| Coverage A | Section I.A, **A.1–A.26**: Coverage A is not provided; dwelling, structures, land, foundations, systems, and building-related interests are not insured under Coverage A. | Section I.A, **A.1–A.24**: Coverage A is not provided and no amount of insurance is supplied for the dwelling. | Do not treat an HO-4 as providing Coverage A dwelling insurance in either edition. |
+| Personal property | Section I.C, **C.1–C.18** grants worldwide and location-based personal-property coverage, subject to the form; **C.19–C.25** state special limits. | Section I.C, **C.1–C.18** grants personal-property coverage; **C.19–C.25** state revised special limits. | Coverage C is the core property grant, but category limits and exclusions still apply. |
+| Loss of use | Section I.D, **D.1** sets Coverage D at 30% of the Coverage A limit; **D.2–D.33** describe additional living expense, fair rental value, civil-authority, mitigation, and documentation rules. | Section I.D, **D.1** states a 40% limit; **D.2–D.20** describe additional living expense, fair rental value, civil authority, duration, coordination, and documentation rules. | The 2021-10 percentage is a material change in wording, but the Coverage A reference remains problematic for a form that does not provide Coverage A; use the declarations and applicable policy/endorsement terms rather than assuming a dwelling limit. |
+| Liability | Section II.E, **E.1–E.3** grants Coverage E and a defense for a covered suit; Section II.F provides medical payments to others. | Section II.E, **E.1–E.7** grants Coverage E, defense, claim handling, and related definitions; Section II.F provides medical payments to others. | Coverage E is occurrence-based personal liability, not dwelling coverage. |
+| Water | 2013-07 Section I.X, **X.4–X.8**, excludes subsurface water, flood/surface water, sewer/drain backup, sump overflow, and related water-control losses. | 2021-10 Section I.X, **X.11–X.17**, addresses repeated water discharge, sewer/drain/sump backup, flood/surface water, and subsurface water; **X.14** names HO 04 92 as the possible water-backup endorsement. | Sudden water loss must be analyzed with the peril, exclusions, applicable endorsement, and proof of direct physical loss; “water damage” is not a blanket grant. |
+| Settlement | 2013-07 Section I.S, **S.35–S.46**, separates appraisal of amount from coverage and permits payment, repair, or replacement, with payment within 60 days after agreement, binding appraisal award, or final judgment. | 2021-10 Section I.S, **S.66–S.77**, retains appraisal as an amount-of-loss process and provides adjustment/payment rules, including payment within 60 days after agreement. | Appraisal does not decide coverage; valuation and policy conditions remain separate questions. |
 
-A state amendatory form is contract language only when it is issued and attached to the applicable policy. Select it by state, line, edition, and policy-effective date; then read it with the declarations, base form, and endorsements. A state form can control conflicting terms within its stated scope, but it does not create coverage unless it expressly does so. ([Texas HO 01 45 2022-01, scope and precedence](repo://forms/HO/TX/HO-01-45/2022-01.md#L1-L23); [Texas overlay, attachment and date selection](repo://openwiki/state-overlays/texas.md#L31-L42))
+## Property coverages
 
-The supplied Texas example is expressly an **HO-3** amendatory endorsement, not an HO-4 form. Its windstorm-and-hail deductible terms therefore must not be transplanted into this Mississippi HO-4 comparison or used to infer a Mississippi HO-4 state change. For an actual state modification, verify the issued package and apply only the line-appropriate form attached to that policy. ([Texas HO 01 45 metadata](repo://forms/HO/TX/HO-01-45/2022-01.md#L1-L8); [Texas HO 01 45 deductible](repo://forms/HO/TX/HO-01-45/2022-01.md#L59-L91))
+### Coverage A is not provided
 
-**Coverage A is not provided.** Both editions expressly say that Coverage A does not insure the dwelling or building. The 2013-07 list also excludes building parts, systems, fixtures, landlord property, and property for which the tenant is merely responsible; 2021-10 separately enumerates the dwelling, attached structures, building systems, fixtures, garage, land, and other real-property interests. Do not infer an HO-3 dwelling grant, dwelling replacement-cost coverage, ordinance-or-law building coverage, or building loss-of-use coverage from an HO-4 policy. ([HO-4 2013-07, I.A A.1–A.38](repo://forms/HO/MS/HO-4/2013-07.md#L67-L143); [HO-4 2021-10, I.A A.1–A.27](repo://forms/HO/MS/HO-4/2021-10.md#L71-L125))
+**2013-07 contract — Section I.A, A.1–A.26.** Coverage A is expressly “not provided.” The section excludes the dwelling and building structure under Coverage A and separately addresses attached and detached structures, land, foundations, underground systems, permanently installed equipment, building systems, construction materials, improvements, and loss of use. The section also says that excluding these items under Coverage A does not create coverage elsewhere.
 
-The forms may still use the Coverage A limit as a reference formula. Coverage D is stated as 30% of Coverage A in 2013-07, while 2021-10 states a forty-percent limit and its filing memorandum identifies the relationship as 40% of Coverage A; Section I ordinance-or-law wording also references Coverage A. Because Coverage A is not provided, the formula does not itself supply a Coverage A amount or convert tenant coverage into building insurance. ([HO-4 2013-07, I.D D.1](repo://forms/HO/MS/HO-4/2013-07.md#L306-L307); [HO-4 2021-10, I.D D.1](repo://forms/HO/MS/HO-4/2021-10.md#L317-L319); [HO-4 memorandum, Coverage D revision](repo://memoranda/HO-4-2021-10.md#L145-L153); [HO-4 2013-07, I.E E.57–E.60](repo://forms/HO/MS/HO-4/2013-07.md#L501-L507); [HO-4 2021-10, I.E E.42–E.46](repo://forms/HO/MS/HO-4/2021-10.md#L515-L523))
+**2021-10 contract — Section I.A, A.1–A.24.** The 2021-10 form likewise says that Coverage A is not provided and that no amount of insurance is supplied for the dwelling. It separately states that excluding a detached structure under Coverage A does not determine whether property inside it can qualify as personal property under another provision. That is a classification point, not a grant of building coverage.
 
-## Coverage architecture
-
-| Part | 2013-07 | 2021-10 | Tenant-facing boundary |
-|---|---|---|---|
-| Coverage A | Not provided | Not provided | No Coverage A dwelling or building grant. |
-| Coverage B | Other Structures | Other Structures | Limited qualifying other-structure interests; not the leased dwelling. |
-| Coverage C | Personal Property | Personal Property | Core contents coverage, subject to location, property, peril, special-limit, and valuation terms. |
-| Coverage D | Loss of Use | Loss of Use | Additional living expense, fair rental value, and qualifying civil-authority loss of use. |
-| Section I Coverage E | Additional Coverages | Additional Coverages | Property-side additional insurance and limits. |
-| Section II Coverage E | Personal Liability | Personal Liability | Occurrence-based bodily-injury and property-damage liability and defense. |
-| Section II Coverage F | Medical Payments to Others | Medical Payments to Others | Qualifying third-party medical expenses without regard to fault. |
-
-“Coverage E” therefore has two different meanings depending on the section. Section I Coverage E is not Section II personal liability; Section II Coverage E is liability, and Section II Coverage F is medical payments. ([HO-4 2013-07, B–D](repo://forms/HO/MS/HO-4/2013-07.md#L141-L165); [HO-4 2013-07, Section I E](repo://forms/HO/MS/HO-4/2013-07.md#L373-L385); [HO-4 2013-07, Section II E–F](repo://forms/HO/MS/HO-4/2013-07.md#L993-L1125); [HO-4 2021-10, B](repo://forms/HO/MS/HO-4/2021-10.md#L127-L169); [HO-4 2021-10, D](repo://forms/HO/MS/HO-4/2021-10.md#L315-L329); [HO-4 2021-10, Section I E](repo://forms/HO/MS/HO-4/2021-10.md#L357-L369); [HO-4 2021-10, Section II E–F](repo://forms/HO/MS/HO-4/2021-10.md#L1007-L1115))
-
-```mermaid
-flowchart TD
-    start["Identify the policy edition"] --> docs["Read declarations and attached endorsements"]
-    docs --> property["Classify the claim under B C D E or F"]
-    property --> peril["Test covered property and the edition specific peril"]
-    peril --> exclusions["Apply exclusions and tenant property boundaries"]
-    exclusions --> override["Apply an attached line appropriate endorsement"]
-    override --> duties["Check notice protection records proof and cooperation"]
-    duties --> valuation["Apply settlement valuation limits and deductible"]
-    valuation --> dispute["Use appraisal only for amount of loss"]
-    dispute --> payment["Apply the edition specific payment rule"]
-```
-
-*This flow shows the contract sequence for evaluating an HO-4 claim; an endorsement can change only the terms it expressly changes.*
-
-## Section I property coverages
-
-### Coverage B — Other Structures
-
-Coverage B is not Coverage A. In 2013-07 it covers qualifying other structures at an insured location that are owned by the insured or held for the insured's use, while excluding the dwelling, land, business or rental uses, and most unattached property. In 2021-10 it covers qualifying other structures on the residence premises in which the insured has an insurable interest, plus permanently attached fixtures and repair or rebuilding materials, but excludes rental or business use, farming, unlawful use, fences and similar non-roofed property. A tenant's responsibility for the landlord's building does not create Coverage A or automatically make that building a Coverage B other structure. ([HO-4 2013-07, I.B B.1–B.12](repo://forms/HO/MS/HO-4/2013-07.md#L141-L165); [HO-4 2021-10, I.B B.1–B.32](repo://forms/HO/MS/HO-4/2021-10.md#L127-L191))
-
-Coverage B's core repair settlement is not the previously asserted edition difference. In 2013-07, B.20 settles a covered loss under the applicable valuation provision, caps payment at the amount necessary to repair or replace, and excludes betterment, matching, and non-restorative improvements. In 2021-10, B.19 covers repair or replacement of the damaged portion with like kind and quality and excludes an ordinance-or-law cost increase unless the policy otherwise provides it. Apply these clauses with the governing edition's general valuation and conditions; do not import a Coverage C settlement rule into Coverage B. ([HO-4 2013-07, I.B B.19–B.20](repo://forms/HO/MS/HO-4/2013-07.md#L183-L185); [HO-4 2021-10, I.B B.19–B.21](repo://forms/HO/MS/HO-4/2021-10.md#L165-L169))
+The [property A–D reference](../parts/property-a-d.md) is useful for comparing the conventional Coverage A–D architecture, but this HO-4 page controls the edition-specific conclusion: **neither edition provides Coverage A dwelling insurance**.
 
 ### Coverage C — Personal Property
 
-Coverage C is the principal tenant contents grant. Both editions cover qualifying personal property owned or used by an insured, including property away from the residence premises under the applicable worldwide or temporary-removal provisions. The 2021-10 edition expressly addresses personal-property location, temporary removal, rented-residence improvements, and property belonging to guests or servants. Neither edition makes a roommate, roomer, boarder, or unrelated tenant an insured merely because that person occupies the residence. ([HO-4 2013-07, I.C C.1–C.13](repo://forms/HO/MS/HO-4/2013-07.md#L209-L235); [HO-4 2021-10, I.C C.1–C.13](repo://forms/HO/MS/HO-4/2021-10.md#L217-L243))
+**2013-07 contract — Section I.C, C.1–C.18.** Coverage C covers personal property owned or used by an insured anywhere in the world, and covers specified property of others at the residence premises. The section addresses property at the residence premises, temporarily away, student property, guests and domestic employees, improvements and betterments in a rented residence, a newly acquired principal residence, transportation, storage, carriers and bailees, and property outside the residence premises. Coverage remains subject to the covered-peril structure and the form’s exclusions and conditions.
 
-The 2021-10 special limits are higher for the following categories:
+**2021-10 contract — Section I.C, C.1–C.18.** Coverage C likewise covers personal property owned or used by an insured anywhere in the world, plus property at the residence premises and specified property of household residents, guests, and servants. It addresses acquired property, rented-residence improvements and fixtures, moves to a new residence, safekeeping facilities, carriers and bailees, stolen or lost property, schoolchildren’s property, nursing-facility property, leased personal-use property, property held for return, and property removed from a threatened building. The 2021-10 wording is more explicit about the direct-physical-loss and covered-peril requirements in **C.13–C.18**.
 
-| Coverage C category | 2013-07 | 2021-10 |
-|---|---:|---:|
-| Electronic apparatus in a motor vehicle | $1,000 | $1,500 |
-| Money and precious metals | $200 | $250 |
-| Theft of jewelry, watches, and precious stones | $1,500 | $2,000 |
-| Theft of firearms | $2,000 | $2,500 |
-| Watercraft, including trailers and equipment | $1,000 | $1,500 |
-| Business property on the residence premises | $2,500 | $3,000 |
-| Theft of silverware | $2,500 | $2,500 |
+For both editions, personal property is not the same as the dwelling or a permanently attached building component. The item must qualify under Coverage C and survive the applicable special limits, exclusions, deductible, and claim conditions. Scheduling or separately describing high-value property should be checked against the [personal-property limits and scheduling reference](../property/personal-property-limits-and-scheduling.md).
 
-These are limits within Coverage C, not extra limits. ([HO-4 2013-07, I.C C.19–C.25](repo://forms/HO/MS/HO-4/2013-07.md#L225-L237); [HO-4 2021-10, I.C C.19–C.25](repo://forms/HO/MS/HO-4/2021-10.md#L231-L243))
+### Coverage D — Loss of Use
 
-The settlement wording must be read differently. 2013-07 defines actual cash value and replacement cost, then expressly permits adjustment by actual cash value, repair, replacement, or provision for repair or replacement. 2021-10 separately defines actual cash value and replacement cost and gives general conditions for inspection of repaired property, repair estimates, salvage, and taking damaged property at agreed or appraised value; the cited 2021-10 form text does not establish the previously asserted pairs-and-sets, unavailable-parts, or Coverage C-specific lesser-of formula. Apply the governing valuation provision and any attached endorsement rather than importing a rule from another edition. ([HO-4 2013-07, definitions and Section I conditions](repo://forms/HO/MS/HO-4/2013-07.md#L41-L45); [HO-4 2013-07, I.S S.42–S.44](repo://forms/HO/MS/HO-4/2013-07.md#L915-L919); [HO-4 2021-10, definitions](repo://forms/HO/MS/HO-4/2021-10.md#L41-L45); [HO-4 2021-10, I.S S.48–S.53](repo://forms/HO/MS/HO-4/2021-10.md#L873-L883))
+**2013-07 contract — Section I.D, D.1–D.33.** Coverage D is stated as 30% of the Coverage A limit in **D.1**, then covers the reasonable increase in necessary living expenses and fair rental value when a covered loss makes the residence premises unfit for occupancy. The 2013-07 section also addresses actual expenses, temporary housing, moving and storage, meals and household services, civil-authority restrictions, replacement-housing searches, transportation, pets, temporary storage, notice, records, mitigation, inspection, and a single aggregate Coverage D limit across the section.
 
-### Named perils and cause-of-loss boundaries
+**2021-10 contract — Section I.D, D.1–D.20.** Coverage D is stated as 40% in **D.1**. The 2021-10 text covers additional living expense and fair rental value in **D.2–D.3**, mitigation expenses in **D.4**, civil-authority loss of use in **D.5–D.6**, and then specifies direct physical loss, start and end points, notice, cooperation, calculation, unsuitable accommodations, installment payments, other insurance, and exclusions in **D.7–D.20**.
 
-The 2013-07 form has a separate named-perils section: it requires direct physical loss to covered property caused by one of the listed perils and says that an unlisted peril is not covered. The list includes fire or lightning, windstorm or hail, explosion, riot or civil commotion, aircraft, vehicles, smoke, vandalism or malicious mischief, theft, falling objects, weight of ice/snow/sleet, accidental discharge or overflow of water or steam, sudden and accidental system damage, freezing, artificially generated electrical current, and volcanic eruption. ([HO-4 2013-07, I.P P.1–P.20](repo://forms/HO/MS/HO-4/2013-07.md#L535-L575))
+**Guidance, not contract.** The 2021-10 memorandum says the revised Coverage D wording identifies the limit as 40% of the Coverage A limit and presents that relationship more directly (**M.3.1–M.3.10**). That explains the drafting rationale; it does not create Coverage A for an HO-4 or override the form’s Section I.A.
 
-The 2021-10 form also has a Section I peril section, but it reorganizes the qualifications and resulting-loss wording. It addresses fully enclosed-building limits for weight of ice, snow, or sleet, accidental water discharge, water-system damage, continuous leakage, and freezing, and then states location and causation boundaries. The form still requires direct physical loss caused by a covered peril and says that the insured must establish the covered cause. Do not combine a 2013-07 named-peril clause with a 2021-10 limitation merely because the peril has the same name. ([HO-4 2021-10, I.P P.29–P.46](repo://forms/HO/MS/HO-4/2021-10.md#L561-L595); [HO-4 2021-10, I.P P.67–P.70](repo://forms/HO/MS/HO-4/2021-10.md#L637-L643))
+## Special personal-property limits
 
-## Tenant water boundaries and endorsements
+The following are the base-form limits; they are not automatically increased merely because the overall Coverage C limit is higher. A scheduled-property endorsement or other attached endorsement can change the result.
 
-Under either base edition, sudden accidental discharge or overflow from specified plumbing, heating, air-conditioning, sprinkler, and household-appliance systems can be a covered personal-property peril, but the base form does not insure the building system or the landlord's dwelling as Coverage A. The 2013-07 wording excludes the system or appliance from which water escaped; 2021-10 covers resulting personal-property damage and states that the system from which water escaped is not covered. ([HO-4 2013-07, I.P P.15–P.18](repo://forms/HO/MS/HO-4/2013-07.md#L553-L559); [HO-4 2021-10, I.P P.31–P.38](repo://forms/HO/MS/HO-4/2021-10.md#L565-L579); [HO-4 2021-10, Coverage A boundary](repo://forms/HO/MS/HO-4/2021-10.md#L71-L147))
+| Category | 2013-07, Section I.C | 2021-10, Section I.C |
+| --- | --- | --- |
+| Money and precious metals | **C.19:** $250 | **C.19:** $200 |
+| Jewelry, watches, furs, precious or semiprecious stones stolen | **C.20:** $2,000 | **C.20:** $1,500, limited to jewelry, watches, and precious stones |
+| Firearms stolen | **C.21:** $2,500 | **C.21:** $2,000 |
+| Watercraft, including trailers | **C.22:** $1,500 | **C.22:** $1,000 |
+| Silverware, goldware, and pewterware stolen | **C.23:** $2,500 | **C.23:** $2,500 |
+| Business property at the residence premises | **C.24:** $3,000 | **C.24:** $2,500 |
+| Electronic apparatus in or on a motor vehicle | **C.25:** $1,500 | **C.25:** $1,000 |
 
-Both base editions exclude flood or surface water, subsurface water, sewer or drain backup, sump overflow or discharge, and continuous or repeated seepage or leakage. They also exclude or restrict deterioration, mechanical breakdown, mold/fungi, wet or dry rot, and bacteria, while preserving coverage for resulting damage only where the applicable edition supplies a covered peril. The exact cause, location, direct physical damage, and edition-specific clause must be established; “water damage” alone is not a coverage conclusion. ([HO-4 2013-07, I.P P.15–P.18 and P.21–P.24](repo://forms/HO/MS/HO-4/2013-07.md#L553-L571); [HO-4 2013-07, I.P P.34–P.40](repo://forms/HO/MS/HO-4/2013-07.md#L591-L599); [HO-4 2013-07, I.P P.53–P.54](repo://forms/HO/MS/HO-4/2013-07.md#L629-L631); [HO-4 2021-10, I.P P.31–P.40](repo://forms/HO/MS/HO-4/2021-10.md#L565-L583); [HO-4 2021-10, I.X X.11–X.18](repo://forms/HO/MS/HO-4/2021-10.md#L667-L679); [HO-4 2021-10, fungi exclusion](repo://forms/HO/MS/HO-4/2021-10.md#L707-L711))
+The memorandum’s guidance confirms the 2021-10 special-limit revisions: $250 for money and precious metals (**M.3.11–M.3.20**), $2,000 for jewelry theft (**M.3.21–M.3.30**), $2,500 for firearms theft (**M.3.31–M.3.40**), $1,500 for watercraft and trailers (**M.3.41–M.3.50**), $3,000 for business property at the residence premises (**M.3.51–M.3.60**), and $1,500 for in-vehicle electronic apparatus (**M.3.61–M.3.70**). Those memorandum statements conflict with the supplied 2021-10 contract text on the first, second, third, fourth, sixth, and seventh rows; the contract text above is the controlling reference, while the memorandum is guidance about the filing’s described revision. The 2021-10 contract also expressly excludes property for which another source is responsible in relevant provisions, so “special limit” does not mean guaranteed payment.
 
-**HO 04 92 Water Backup — Tenants (2019-03)** applies only if attached. It defines water backup as water backing up through a sewer or drain or overflowing or discharging from a sump, sump pump, or related equipment, and covers direct physical loss to covered personal property caused by that water backup. The limit is $2,500 and the endorsement deductible is $250. It does not create coverage for property outside the policy's coverage and preserves unchanged exclusions and conditions. ([HO 04 92, attachment and coverage](repo://forms/HO/MS/HO-04-92/2019-03.md#L13-L39); [HO 04 92, coverage provided](repo://forms/HO/MS/HO-04-92/2019-03.md#L41-L113); [HO 04 92, limit and deductible](repo://forms/HO/MS/HO-04-92/2019-03.md#L115-L131); [HO 04 92, deductible](repo://forms/HO/MS/HO-04-92/2019-03.md#L165-L175))
+## Water provisions
 
-**HO 04 27 Limited Water Damage Coverage (2016-05)** applies only if attached and modifies the applicable HO-4 water terms. It affirmatively covers specified sudden accidental discharge or overflow, certain sudden breakage or freezing, and in specified circumstances repair of the part from which water escaped. It retains exclusions for repeated seepage, sewer/drain/sump backup, subsurface water, flood, fungi/rot/bacteria, and failed water-diversion systems. Its stated limits include $2,500 for sewer/drain backup or sump overflow and $5,000 for fungi, wet or dry rot, or bacteria. It applies only to property otherwise covered by the policy and does not make the tenant's building a Coverage A risk. ([HO 04 27, attachment and coverage](repo://forms/HO/MS/HO-04-27/2016-05.md#L13-L39); [HO 04 27, coverage and exclusions](repo://forms/HO/MS/HO-04-27/2016-05.md#L41-L77); [HO 04 27, stated limits](repo://forms/HO/MS/HO-04-27/2016-05.md#L109-L115))
+### Base-form water treatment
 
-Verify the actual policy schedule and attachment before applying either endorsement. A reference in a base-form provision or a memorandum does not prove that an endorsement is attached, and an HO-3 endorsement or guidance document is not authority for an HO-4 claim.
+**2013-07 contract.** Section I.P, **P.1–P.60**, uses named perils and requires direct physical loss caused by a named peril. Section I.P, **P.4**, limits windstorm/hail-related entry of rain, snow, sleet, sand, or dust to cases where windstorm or hail first damages the building and creates an opening. Section I.X, **X.4–X.8**, excludes water below ground, flood and surface water, sewer/drain backup, sump overflow, and water escaping from dams, levees, seawalls, dikes, or similar structures. Section I.X, **X.28–X.30**, separately addresses freezing, neglect, and constant or repeated seepage or leakage.
 
-## Coverage D — tenant loss of use
+**2021-10 contract.** Section I.P, **P.1–P.70**, requires direct physical loss caused by a covered peril and places the direct-cause burden in **P.69–P.70**. Section I.X, **X.11–X.17**, excludes neglect, repeated water discharge or leakage, freezing under stated maintenance conditions, sewer/drain/sump backup, flood/surface water, and subsurface water. Section I.X, **X.14**, says sewer/drain/sump backup is excluded unless a water-backup endorsement is attached and names **HO 04 92 Water Backup — Tenants (Edition 2019-03)**. Section I.X, **X.32–X.33**, similarly names **HO 04 81 Limited Fungi, Wet or Dry Rot, or Bacteria Coverage (Edition 2018-09)** and says a mold limit does not create coverage for an otherwise excluded loss.
 
-Coverage D is a loss-of-use coverage tied to a covered direct physical loss, not a building repair grant. It can pay the necessary increase in the tenant household's living expenses when the residence premises is unfit to live in; fair rental value for a part rented or held for rental that is unfit for normal use; and additional living expense or fair rental value when a civil authority prohibits use because nearby premises sustained direct physical damage from a covered peril. The civil-authority prohibition must directly result from the covered loss and prevent use of the residence premises. Records, receipts, mitigation, reasonable diligence, and the applicable time period remain material. ([HO-4 2013-07, I.D D.1–D.14](repo://forms/HO/MS/HO-4/2013-07.md#L306-L335); [HO-4 2021-10, I.D D.1–D.20](repo://forms/HO/MS/HO-4/2021-10.md#L317-L355))
+Neither base edition turns every plumbing event into covered water damage. Analyze: (1) the covered property; (2) the peril or accidental discharge; (3) direct physical loss; (4) repeated leakage, backup, surface-water, subsurface-water, freezing, neglect, fungi, and other exclusions; (5) any attached endorsement; and (6) duties to protect, notify, document, and preserve property.
 
-The 2013-07 limit is 30% of Coverage A; the 2021-10 form states a forty-percent Coverage D limit, and its filing memorandum identifies that limit as 40% of Coverage A. Both formulas reference a Coverage A limit that the HO-4 form expressly does not provide, so the applicable declarations and policy documents must be checked rather than inventing a dwelling limit. Payments for additional living expense, fair rental value, and civil-authority loss of use draw from the same Coverage D limit in both editions. ([HO-4 2013-07, I.D D.1–D.14](repo://forms/HO/MS/HO-4/2013-07.md#L306-L335); [HO-4 2021-10, I.D D.1–D.6](repo://forms/HO/MS/HO-4/2021-10.md#L317-L329); [HO-4 memorandum, Coverage D revision](repo://memoranda/HO-4-2021-10.md#L145-L153); [HO-4 2013-07, Coverage A not provided](repo://forms/HO/MS/HO-4/2013-07.md#L67-L71); [HO-4 2021-10, Coverage A not provided](repo://forms/HO/MS/HO-4/2021-10.md#L71-L75))
+### Named water and fungi endorsements
 
-## Post-loss duties, proof, appraisal, and payment
+- **HO 04 27 Limited Water Damage Coverage (Edition 2016-05).** This endorsement forms part of the policy when attached and its conflicting terms control. In **W.1 Coverage Provided, W.1–W.25**, HO 04 27 provides limited direct-physical-loss coverage for accidental discharge or overflow of water or steam from specified plumbing, heating, air-conditioning, sprinkler, and household-appliance systems, while excluding repeated seepage, sewer/drain/sump backup, flood/surface water, subsurface water, condensation, fungi, and certain diversion-system failures. In **W.2 Limit of Liability, W.8–W.12**, HO 04 27 sets a $2,500 water-backup and sump-overflow sublimit and a $5,000 fungi/wet-or-dry-rot/bacteria limit, subject to its terms. It also makes the system or appliance repair provision express in **W.1, W.7–W.8**. It is an endorsement, not a general replacement for the base form’s exclusions.
+- **HO 04 92 Water Backup — Tenants (Edition 2019-03).** The 2021-10 base form names this endorsement in Section I.X, **X.14**. When attached, HO 04 92 provides direct physical loss to covered personal property caused by water backing up through a sewer or drain, or overflowing/discharging from a sump, sump pump, or related equipment (**W.1, W.1–W.36**). HO 04 92 sets the applicable water-backup/sump-overflow limit at $2,500 in **W.2, W.1–W.2**, and keeps the policy’s other exclusions, duties, and limits in force unless the endorsement changes them.
+- **HO 04 81 Limited Fungi, Wet or Dry Rot, or Bacteria Coverage (Edition 2018-09).** The 2021-10 base form names this endorsement in Section I.X, **X.32**. When attached, HO 04 81 provides limited coverage for direct physical loss caused by fungi only when fungi results from a covered cause of loss (**W.1, W.1–W.6**), plus specified removal, tear-out, repair, replacement, remediation, and testing costs (**W.1, W.10–W.16**). HO 04 81 sets a $10,000 aggregate limit that is not additional insurance in **W.2, W.1–W.2**, and it excludes loss that does not satisfy the endorsement’s covered-cause and direct-physical-loss requirements.
 
-The post-loss workflow is a condition-driven process. In both editions, the insured must give notice, protect covered property, preserve damaged property for inspection, provide records and an inventory, cooperate, disclose other insurance, and preserve recovery rights. Both editions require a signed, sworn proof of loss within 60 days after the insurer requests it. The 2021-10 form additionally spells out separate examinations under oath, current contact information, access, repaired-property inspection, and other operational claim controls. ([HO-4 2013-07, I.S S.1–S.20](repo://forms/HO/MS/HO-4/2013-07.md#L843-L883); [HO-4 2021-10, I.S S.1–S.20](repo://forms/HO/MS/HO-4/2021-10.md#L779-L817))
+See [water damage](../perils/water-damage.md) and [fungi and bacteria](../perils/fungi-and-bacteria.md) for cross-form analysis. The endorsement wording and attachment status control an actual claim.
 
-Appraisal is for amount-of-loss or value questions, not coverage, policy interpretation, causation, compliance, or the insurer's right to deny. Under 2013-07, either party may demand written appraisal when the amount of loss is disputed; each party selects an appraiser within 20 days, and a binding award resolves the amount of loss. 2021-10 retains the same amount-of-loss boundary and 20-day appraiser selection rule but places the process later in its expanded conditions. ([HO-4 2013-07, I.S S.35–S.41](repo://forms/HO/MS/HO-4/2013-07.md#L901-L913); [HO-4 2021-10, I.S S.66–S.72](repo://forms/HO/MS/HO-4/2021-10.md#L909-L921))
+## Liability and medical payments
 
-Payment timing is not identical. The 2013-07 form states payment within 60 days after agreement, a binding appraisal award, or final judgment. The 2021-10 form states payment within 60 days after agreement on the amount of loss, subject to compliance with applicable conditions. Do not import the 2013-07 appraisal-award or final-judgment trigger into 2021-10 without a controlling policy provision. ([HO-4 2013-07, I.S S.46](repo://forms/HO/MS/HO-4/2013-07.md#L923-L925); [HO-4 2021-10, I.S S.74](repo://forms/HO/MS/HO-4/2021-10.md#L923-L925))
+### Coverage E — Personal Liability
 
-## Section II liability and medical-payment boundaries
+**2013-07 contract — Section II.E, E.1–E.32.** Coverage E covers damages for which an insured is legally liable because of bodily injury or property damage caused by an occurrence during the policy period (**E.1–E.2**). The 2013-07 form provides a defense at the insurer’s expense for a suit seeking covered damages and permits investigation and settlement (**E.3–E.4**). It excludes, among other things, expected or intended injury, business and professional services, motor vehicles, aircraft, watercraft, communicable disease, abuse, contractual liability, injury to an insured, and property damage to property owned, occupied, used, or cared for by an insured (**E.16–E.32**).
 
-Coverage E in both editions pays damages for which an insured is legally liable because of bodily injury or property damage caused by an occurrence and provides a defense for a covered claim or suit. The defense ends when the applicable liability limit is exhausted by the edition's stated payment mechanism. Coverage F pays qualifying medical expenses for a person other than an insured without regard to fault and generally limits expenses to those incurred within three years of the accident. Coverage F is not a substitute for Coverage E liability and contains its own person, premises, employment, business, professional-service, vehicle, watercraft, aircraft, and intentional-injury exclusions. ([HO-4 2013-07, II.E E.1–E.18 and II.F F.1–F.18](repo://forms/HO/MS/HO-4/2013-07.md#L993-L1089); [HO-4 2021-10, II.E E.1–E.10](repo://forms/HO/MS/HO-4/2021-10.md#L1007-L1027); [HO-4 2021-10, II.F F.1–F.20](repo://forms/HO/MS/HO-4/2021-10.md#L1075-L1115))
+**2021-10 contract — Section II.E, E.1–E.33.** Coverage E pays damages for which an insured is legally liable because of bodily injury or property damage caused by a covered occurrence (**E.1**), provides a defense for a covered claim or suit (**E.2–E.3**), pays specified defense-related expenses (**E.4–E.5**), and imposes cooperation and no-voluntary-payment duties (**E.6–E.7**). The 2021-10 form states exceptions to the motor-vehicle and watercraft exclusions for specified dead-storage, service, hand-powered, non-owned, or recreational circumstances (**E.14–E.19**), and retains exclusions for business, professional services, aircraft, controlled substances, abuse, war, and property in the insured’s possession or care (**E.8–E.33**).
 
-For a tenant, the liability grant does not insure the tenant's own contents as liability property damage and does not override the property-damage exclusions for property owned by, rented to, occupied by, used by, or in the care of an insured. The editions differ in the details and exceptions: 2013-07 separately excludes property in those relationships and then addresses household-resident property, while 2021-10 expressly preserves fire, smoke, or explosion exceptions for property rented to, occupied by, or loaned to an insured. Read the applicable edition's exact exclusion rather than treating landlord property as automatically covered. ([HO-4 2013-07, II.E E.25–E.27](repo://forms/HO/MS/HO-4/2013-07.md#L1043-L1049); [HO-4 2021-10, II.E E.25–E.30](repo://forms/HO/MS/HO-4/2021-10.md#L1057-L1069))
+Coverage E is personal liability coverage. It does not insure the dwelling under Coverage A, does not turn an excluded business or vehicle exposure into a covered one, and does not eliminate the occurrence, legal-liability, exclusion, limit, notice, cooperation, and defense conditions.
 
-The Section II additional coverage for property damage to property of others is also edition-specific. 2013-07 states a $1,000 maximum and requires the property to be in the care of a person other than an insured. 2021-10 states a $1,500 maximum, makes the payment available regardless of legal liability, and retains exclusions for property owned by, rented to, occupied by, used by, or in the care of an insured, subject to its stated exceptions. ([HO-4 2013-07, II.E2 II.E.1–II.E.14](repo://forms/HO/MS/HO-4/2013-07.md#L1265-L1291); [HO-4 2021-10, II.E2 II.7–II.18](repo://forms/HO/MS/HO-4/2021-10.md#L1259-L1295))
+### Coverage F — Medical Payments to Others
 
-## Edition-change summary and checklist
+**2013-07 contract — Section II.F, F.1–F.27.** Coverage F pays necessary medical expenses incurred or medically ascertained within three years after an accident causing bodily injury, without regard to fault (**F.1–F.4**), for eligible persons on or away from an insured location in the circumstances described in **F.5–F.10**. It excludes injury to an insured, regularly residing persons, employment and workers-compensation obligations, professional services, business, vehicles, aircraft, watercraft, intentional injury, war, and pollutants (**F.16–F.27**).
 
-The 2021-10 filing memorandum describes the edition change as a clarification and administration filing, including a 40% Coverage D presentation, higher Coverage C and Section I limits, more explicit water and mold boundaries, more detailed post-loss and appraisal controls, and revised Section II liability wording. Those descriptions explain the drafting intent; they do not replace the narrow form clauses. ([HO-4 memorandum, Coverage and limit changes](repo://memoranda/HO-4-2021-10.md#L145-L185); [HO-4 memorandum, exclusions and conditions](repo://memoranda/HO-4-2021-10.md#L375-L499); [HO-4 memorandum, Section II changes](repo://memoranda/HO-4-2021-10.md#L657-L729))
+**2021-10 contract — Section II.F, F.1–F.20.** Coverage F pays reasonable and necessary medical expenses within three years, without regard to fault (**F.1–F.2**), for a person on an insured location with permission or for specified off-location injuries arising from the residence premises, insured activities, a residence employee, or an insured’s animal (**F.3–F.5**). It states a per-person applicable-limit cap in **F.6** and contains the corresponding exclusions and claim duties in **F.7–F.20**.
 
-For an HO-4 claim:
+## Loss settlement and claim conditions
 
-1. Identify the policy effective date and governing edition.
-2. Confirm the declarations and the actual attached endorsements; do not infer attachment from a form reference.
-3. Classify the interest under B, C, D, Section I E, Section II E, or Section II F, keeping Coverage A not provided as a material boundary.
-4. Identify covered property, direct physical loss, the edition-specific named peril or occurrence, and every applicable exclusion.
-5. For water, distinguish sudden accidental discharge, backup, flood or surface water, subsurface water, gradual seepage, source-system damage, and fungi/rot/bacteria; then apply only an attached HO-4 endorsement that expressly changes the result.
-6. Apply the edition's special limit, deductible, valuation, repair-or-replace, pair-or-set, and payment wording.
-7. Verify notice, protection, inspection, inventory, records, examination under oath, sworn proof, cooperation, other insurance, recovery rights, and appraisal compliance.
-8. Treat appraisal as amount-of-loss resolution only. Use the governing form for payment timing and all coverage decisions.
+**2013-07 contract.** Section I.S, **S.1–S.34**, imposes post-loss duties including prompt notice, protection from further damage, inspection, records, inventory, proof of loss, cooperation, other-insurance disclosure, and preservation of recovery rights. Section I.S, **S.35–S.41**, makes appraisal available when the parties disagree on amount and expressly limits appraisal to amount of loss; it does not decide coverage, policy interpretation, conditions, or the right to deny. Section I.S, **S.42–S.48**, permits adjustment by actual cash value, repair, replacement, or repair/replacement provision, permits payment to an entitled person, and sets payment within 60 days after agreement, a binding appraisal award, or final judgment.
 
-The contract, declarations, and attached line-appropriate endorsements control. General homeowners assumptions, HO-3 forms, training material, and underwriting guidance do not create HO-4 coverage.
+**2021-10 contract.** Section I.S, **S.1–S.65**, imposes comparable duties and adds detailed provisions on notice, inspection, claim information, payment interests, deductibles, appraisal, recovery rights, and claim administration. Section I.S, **S.66–S.72**, makes appraisal an amount-of-loss and value process, not a coverage or causation decision. Section I.S, **S.73–S.81**, addresses adjustment, payment of undisputed amounts, other insurance, recovered property, and related post-payment duties. The 2021-10 form states payment within 60 days after agreement in **S.74**.
+
+For both editions, actual cash value, replacement cost, deductible, applicable limits, exclusions, proof of loss, insurable interest, and any attached endorsement must be applied together. A claim’s being appraised, investigated, or partially paid does not itself establish coverage. The [personal property limits reference](../property/personal-property-limits-and-scheduling.md) can help with item-level valuation questions.
+
+## What changed in 2021-10
+
+The following are material wording differences supported by the two contracts and the 2021-10 filing memorandum. The memorandum describes filing intent and administrative rationale; it is **guidance, not contract language**.
+
+1. **Agreement and definitions.** The 2021-10 agreement adds express duties to protect property, repair/replace/pay options, salvage and assignment language, cancellation/nonrenewal language, severability, written-change language, and an endorsement/declarations precedence rule (**AGR.1–AGR.13**). Its definitions add “named storm” and revise residence-premises, insured, insured-location, business, motor-vehicle, residence-employee, bodily-injury, sudden-and-accidental, and vacancy wording (**DEF.1–DEF.14**). The memorandum describes these as clarification changes in **M.1–M.2**.
+2. **No Coverage A remains explicit.** Both editions deny Coverage A. The 2021-10 wording more directly says that no amount of insurance is supplied for the dwelling (**I.A, A.1–A.3**); it does not convert HO-4 into a dwelling form.
+3. **Coverage D wording changes.** 2013-07 states 30% of the Coverage A limit in **I.D, D.1**; 2021-10 states 40% in **I.D, D.1** and reorganizes the operational rules into 20 paragraphs. The memorandum expressly describes the revised 40% presentation in **M.3.1–M.3.10**. Because Coverage A is not provided under HO-4, the applicable declarations and policy configuration must be checked rather than inventing a Coverage A amount.
+4. **Special limits move downward in several categories.** The 2021-10 contract states $200 for money/precious metals, $1,500 for listed jewelry theft, $2,000 for firearms theft, $1,000 for watercraft, $2,500 for business property at the residence premises, and $1,000 for in-vehicle electronic apparatus (**I.C, C.19–C.25**), while 2013-07 states $250, $2,000, $2,500, $1,500, $3,000, and $1,500 respectively (**I.C, C.19–C.25**). The memorandum’s **M.3.11–M.3.70** describes revisions, but its stated figures do not always match the supplied 2021-10 contract; the contract controls.
+5. **Water and fungi references become explicit.** The 2021-10 form names HO 04 92 in **I.X, X.14** and HO 04 81 in **I.X, X.32**, while 2013-07’s base exclusions do not contain those named cross-references. The named endorsement text, if attached, controls only within its express scope.
+6. **Liability wording is reorganized and expanded.** 2021-10 Section II.E gives a more detailed defense, expense, cooperation, vehicle, and watercraft structure (**E.1–E.33**) than the 2013-07 grant and exclusions (**E.1–E.32**). The memorandum describes the intended changes to the coverage grant, defense obligation, medical payments, business, professional-services, motor-vehicle, watercraft, aircraft, intentional-conduct, and property exclusions in **M.5.1–M.5.36**.
+7. **Conditions become more operationally detailed.** 2021-10 Section I.S expands the numbered duties and claim-administration provisions through **S.114**, while 2013-07 uses **S.1–S.80**. Both retain notice, cooperation, proof, appraisal, settlement, recovery, and payment concepts; 2021-10 states them in a more granular sequence. The memorandum characterizes the revisions as clarity and administration changes in **M.4** and **M.6**.
+
+## State and endorsement overlays
+
+- **HO 01 12 Illinois Amendatory Endorsement (Edition 2015-02).** This is an Illinois amendatory form, not an automatic feature of every HO-4. When applicable and attached, HO 01 12 controls a conflict with an otherwise applicable provision under **T.0**, applies Illinois law, and says that unchanged provisions remain applicable. It specifically addresses windstorm/hail deductible treatment in **T.1**, and its scope/preference rules mean it should be read with—not instead of—the applicable HO-4 edition. See the [Illinois state overlay](../../state-overlays/illinois.md).
+- **HO 04 27**, **HO 04 81**, and **HO 04 92** are optional or policy-specific endorsement forms whose attachment status must be verified from the declarations or policy packet. Their endorsement terms control only where they modify the base form; otherwise, the base edition remains in force.
+
+For a real claim, identify the edition, declarations, deductible, attached endorsements, applicable state amendatory form, and any scheduled-property wording before applying a limit or exclusion. This page is a coverage reference, not a determination of coverage for a particular loss.

@@ -1,328 +1,200 @@
 {
   "schemaVersion": 1,
-  "pageVersion": "sha256:d491a25e685cdd069f5e292b724b729e0b950320b99b6f7d5aefcf124ab0e031",
+  "pageVersion": "sha256:a35c3700878387128142edca68b799f264220ff55488f54e140bc30cd61b048d",
   "claims": [
     {
-      "id": "claim_4c720eabce1246a6b133d97691b3a370",
-      "statement": "The HO-3 2024-03 base form excludes loss caused by earth movement, including earthquake, while HO 04 54 supplies the earthquake-specific contract grant only when the endorsement is attached.",
+      "id": "claim_d47e778774084491aa15f15e5eaa1cbf",
+      "statement": "The DP-3 Dwelling Property form (Edition 2026-01) excludes loss caused by earth movement, expressly including earthquake, landslide, mine subsidence, earth sinking, rising, shifting, and volcanic eruption.",
       "evidence": [
         {
-          "resource": "repo://forms/HO/MS/HO-04-54/2009-04.md#L13-L39",
-          "version": "repo-lines-v1:sha256:aa3e5821a84617855020c88854608dee19894e446f46f3a158037b4d15f496db:eyJzZWxlY3RlZExpbmVDb3VudCI6MjcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImQxYTUyM2NiZWZhY2Y4MGFlNjQ1MTYzNjk5MDMwMzkxMjMyM2QxZWNjMzU3ODhlOWQ4ODQ5MjFlYmRhOWRkZjEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjY4M2FiMTIxYzllMWFhMmFmMDk2YmE1ZjMyOTZhMmM1MTM4NGM5Y2E1NTBlYWI1YjAxMmFiZDJkMGE1ODE1NjAiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjZhM2NmNTE5MjM1NGY3MTYxNWFjNTEwMzRiM2U5N2MyMGVkYTk5NjQzZmNhZjViYmU2ZDQxYWQ1OWJkMTIxNjciLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjY1MGRlODViNDY3MGQwYzQ1MDk5MmFiM2Q0OWYwNWVlZDkwMzM4MDEyZjRiZTcxZmNmMjViMGY0NTU4ZDE1NTcifQ"
+          "resource": "repo://forms/DP/MS/DP-3/2026-01.md#L1245-L1254",
+          "version": "repo-lines-v1:sha256:13a4b401812089bee98b5487a97bc791bae859cbe6770c33bbcff5ad49448363:eyJzZWxlY3RlZExpbmVDb3VudCI6MTAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImEyZjAyMGQyZDRkNWUwYzU4NWJhNjNhNDFmMGE2ZmJjZGM5M2E0ODk3ZDk2NjFkMDJhNjEzOGE1NTMxOTY5NGUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijc3ZTg4NGI4NzI1MWU0NWZlNWU2YmI1NTJhZjNhMWE5YjA3MjYxODc3ZTFjY2E4N2VlNzY5MDZlMDhjY2QwZTMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImM5ZmM5MDljOWZkZTNjMDJlMTcyN2QwZTZiN2M3Zjc5YTNlYTcwNjE5NGVkZmM2NWM5OGRjNGFjMmQ2ODI5ZjEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6Ijg3ZDBkN2EzYjQ0M2Y3ZDdmY2UxNzYzYjg5NjRkNDdiMjFmNmZlNDgwOGJlMzQ1NjMzZWU5MWY5OWE3YjIzNzIifQ"
         },
         {
-          "resource": "repo://forms/HO/MS/HO-3/2024-03.md#L557-L579",
-          "version": "repo-lines-v1:sha256:538721c008d3bf662483dfd0ec13091544e487a4eda225b82f06968908536185:eyJzZWxlY3RlZExpbmVDb3VudCI6MjMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImRjYTE2YTI2MGE1YmNiMzU4ODFkM2YxOWZmZjI2ZTU3ODI2MGI0NGRiZDlkY2ZmNDM4YzZmNjY2ZGJjZGM5ODAiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjkxNTBjODMyMmY1NDE5NWY4ZTM3OTM5ZWMxMDI1NWFjYTMyNDIyMWM0Y2IwMjAzNzA4YjBmNjVkMGZiOGRiNzAiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjZkZDhlZGZhNGRiZTY5ZTBiMzY0YjRhZmIxMTg4NDI4Y2E0ZTlmYmM5ZmQ4MTg1MDU4M2Y2OTg0ZWY3ZmNiMGIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImZhY2YwODQ2MGVkNzdhMDZkNmYwNmQ2ZTU1NDIzNWU1YTdlYTFhM2JiN2E5NGFmZjQ5YTdmOGQ2ZWI1MmYwOGQifQ"
+          "resource": "repo://forms/DP/MS/DP-3/2026-01.md#L1448-L1457",
+          "version": "repo-lines-v1:sha256:c02124b92abde65969c0491b4ac7ab3d76b0eb00f0df8647cd65ccfedba5f092:eyJzZWxlY3RlZExpbmVDb3VudCI6MTAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjUwZjVhNDFmMTQ5MmM5NWU1ZjU1NDNlYWFkMzhlYjgwZDA4NTNlZGYxNWVlZTc5Nzc1YTBhMTk3NTkyY2EzZmEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImVkYzVkNDdiZTQzNjkwMDI0NGIxYjAwZjNiYjRlOWFmYjAwNzFiMjIxZmQyOWZhY2YzOGRmMDQwODc4MjJmNTEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjQ1NDhiN2Q1MGUyNGU1MWUzMmQ2N2M0YzEzMTg4ODhmZTA1ZmEwNGE3YjI2MzczOGYwMzdmODgyMjQ4NTJmZjAiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjY1Y2E1YmQ3OWRhMDM2ZTUyNjQyMWUyZWQ2YTIyZDJhYjIxNTVjNDdmMjM1NTQyMTJhMWQyZjc0YmMzMDdkYTUifQ"
         }
       ]
     },
     {
-      "id": "claim_31afd8567df64963b66d41583a00f430",
-      "statement": "HO 04 54 edition 2009-04 is effective 2009-04-01 and is superseded by edition 2021-12 for policies effective on or after 2021-12-01, while remaining in force for policies written under the earlier edition.",
+      "id": "claim_70445ba4c73d4c97bdbd3b770043377d",
+      "statement": "For California property, HO 01 04 California Amendatory Endorsement (Edition 2021-06) sets the earthquake deductible at 15 percent of applicable covered property value, makes earth-movement loss conditional on earthquake coverage, and adjusts damage from one earthquake occurrence together.",
       "evidence": [
         {
-          "resource": "repo://forms/HO/MS/HO-04-54/2009-04.md#L1-L9",
-          "version": "repo-lines-v1:sha256:44a754b064911d13c112b12738be4d390a6daf597d03c91b1cd335b78d93e19a:eyJzZWxlY3RlZExpbmVDb3VudCI6OSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZjUyZDcxMTEwM2Q1MGE0Mzc4MzBjNmZiY2QwNGZiNGJhYjQ5YTBmODJmNmQyNmQxYzc5MWM2ZTg0ODhkZDA5MCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiYzA3MDViODdjMTI4MWQ3YjJkMDJiMTFhYWY5NjJlZmI4YzVhNzkwYTAzYmQxNGI5YTVkYmNjZjU0NTU2NjhiNiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjAsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNmEzY2Y1MTkyMzU0ZjcxNjE1YWM1MTAzNGIzZTk3YzIwZWRhOTk2NDNmY2FmNWJiZTZkNDFhZDU5YmQxMjE2NyJ9"
+          "resource": "repo://forms/HO/CA/HO-01-04/2021-06.md#L1-L15",
+          "version": "repo-lines-v1:sha256:ec3a3ac5d642946c117a60f34a251df1ac95475e195e9666eb87a2fa8fbfc9e7:eyJzZWxlY3RlZExpbmVDb3VudCI6MTUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImY1MmQ3MTExMDNkNTBhNDM3ODMwYzZmYmNkMDRmYjRiYWI0OWEwZjgyZjZkMjZkMWM3OTFjNmU4NDg4ZGQwOTAiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijc1NjFjZGZhZmI2Y2MxMWM5YTM0ODMxNWE2OWYyZjY0MGMxMTc3MDc1N2RkODRkNGZlNDYzZDk0ODdiZDBjNzYiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjowLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjUxNTdlYmJjOGQxNjNlZWExZGM1YmM4NmM2YjQ4ZThhYzk0Njg4YzY3MDJlZDk0OGI4ODQxNGQzOWZlNzI1YTUifQ"
+        },
+        {
+          "resource": "repo://forms/HO/CA/HO-01-04/2021-06.md#L700-L720",
+          "version": "repo-lines-v1:sha256:fea96eb24b0c3794a86da64a611495ffc23b20de0bc2792b257b22c635fe4bfb:eyJzZWxlY3RlZExpbmVDb3VudCI6MjEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6Ijg3Nzg5ZjhjZGY2NDYzMmQ2YzE2MWJhZTEzOGIxOGQ2OWU3NGVlYjc5MzY2NTFkYzgxYjAxYzJmOGRjMDdkNGEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjkwZmJlYmMwOTc0YTU1MzRjNWUwMmM1ZWE5NjBlMjFlMWU0MDdkODk1NDBiMDBmZDZkOWIxZjNjNWE4Nzg3MDgifQ"
         }
       ]
     },
     {
-      "id": "claim_e2435860e0d941c7a00f64bab62b25b7",
-      "statement": "HO 04 54 edition 2021-12 is effective 2021-12-01, applies only to loss involving an Earthquake, becomes part of the agreement when attached, and applies only while that attachment remains applicable to the policy.",
+      "id": "claim_243117e1e4ad4b728cd1efa041d887d4",
+      "statement": "HO 04 54 Earthquake (Edition 2009-04), while attached, grants coverage for direct physical loss to covered property caused by earthquake and defines earthquake to include seismic earth movement, land shock waves, tremors, and related shocks treated as one earthquake loss.",
       "evidence": [
         {
-          "resource": "repo://forms/HO/MS/HO-04-54/2021-12.md#L1-L33",
-          "version": "repo-lines-v1:sha256:19165bb36211279357bd6b2cde12089c1be6c93d3c1cf6e5b025ec1b5f620370:eyJzZWxlY3RlZExpbmVDb3VudCI6MzMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImY1MmQ3MTExMDNkNTBhNDM3ODMwYzZmYmNkMDRmYjRiYWI0OWEwZjgyZjZkMjZkMWM3OTFjNmU4NDg4ZGQwOTAiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjFlMDgxMjc4YTgwMjZjMjk2OGExMmU5OTUyNTlmMjU2NWU0ZDk0ZGRhYjllMGRmYWQ4M2NmN2ExOWE0YzZhZjEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjowLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImQxMzc4NGZhZTcwNzNmNmE0ZTkwOWEzYzQ3MTEwYzM5Yjc4OTBlZTY1YjIwMzkzZjZkOWExYzRmNTllMjBmZTQifQ"
+          "resource": "repo://forms/HO/MS/HO-04-54/2009-04.md#L1-L25",
+          "version": "repo-lines-v1:sha256:9800b6c98b5f7b6aba07644dba7b565d426444c868e0b4010142f55d3304b8f0:eyJzZWxlY3RlZExpbmVDb3VudCI6MjUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImY1MmQ3MTExMDNkNTBhNDM3ODMwYzZmYmNkMDRmYjRiYWI0OWEwZjgyZjZkMjZkMWM3OTFjNmU4NDg4ZGQwOTAiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImU4OTdlMWNkYTNkNzUyZTJjZmU3MDIwOTdjMWFlZjJhMjg0MDkzMjQ5MzY4NTg0ZTZhZjU4MjE4MDZjODdiOGEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjowLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjQ0NDk1MmZhZTBmYTM5ODdlMzQ1ZmVlMmU1ZjRmZDczM2FhM2NhMGYyMDQ4Y2YxM2MyYjU4YmQzMzFiNmUxOGMifQ"
+        },
+        {
+          "resource": "repo://forms/HO/MS/HO-04-54/2009-04.md#L55-L67",
+          "version": "repo-lines-v1:sha256:b8225317628d3e9dccefe400cbbebf1cd25787856b16da497251e36ca254a4de:eyJzZWxlY3RlZExpbmVDb3VudCI6MTMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAyMjIxZWIyMzg4ZWViNTVjNzgwYTNkZWEwZjM4YmE5NDUwZGZiMmFjMWQxOTA5OGJmZWQyZGFkMmFlMDkzYmUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijg5MzI2MmI0YjcxNTg3NjQyZTFmMDg2M2VkZjJiZmI3NGYwYzZhNzYxY2JjMDlhZDA3NmNiYTg0NWUzZTlkY2QiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6Ijk4NTkwY2RkOGRiMWM4MTdiMTc1OWM2Y2NjOTQwMWZiY2FkMGI5NGQ2YjJlMjM1ZjIyY2M5ZjJlMmU1ZGVhYzgiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6Ijg5NDIxOTA0NzM0NDRkOWVhZjJmMTlmMDZmYTlmZTAyZjM5ZWMxMjlmZWJkM2YwY2M4Y2NlYjQ1ZWQ1ZjAwYWYifQ"
         }
       ]
     },
     {
-      "id": "claim_4a6695719da247478a967951c14c5d7d",
-      "statement": "The 2009-04 endorsement covers direct physical loss to covered property caused by earthquake, including defined shaking, tremors, land shock waves, related earth shocks, buildings, structures, personal property, fixtures, foundations, falling, collapse, debris removal, and reasonable emergency measures.",
+      "id": "claim_bc60eb7c3fae49f98bef270974cba29d",
+      "statement": "HO 04 54 Earthquake (Edition 2009-04) extends its covered-property grant to buildings, separated structures, personal property at the insured location, permanently installed equipment, fixtures, improvements, materials and supplies, and qualifying foundation, building-component, collapse, debris-removal, and emergency-protection loss, while excluding land itself.",
       "evidence": [
         {
-          "resource": "repo://forms/HO/MS/HO-04-54/2009-04.md#L57-L99",
-          "version": "repo-lines-v1:sha256:e5e0a9877eafe50dac37c6cc691d47f906764b9a99d7bd03f7ee1ea5d36c96ca:eyJzZWxlY3RlZExpbmVDb3VudCI6NDMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjFjNzc3ZDYxZGE4N2VkZGMwYjIxZGQ3YmExYmI0ZjlkYWZmOTA1MjYzNGRkOWZlN2UxYjBiODIyNWE1ZGEyYTUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijk5YzkxZDFjYzc0MGM3YTNjMmI5MDBjMzdlMDE2YTMxOGJjOGYwNzYzYTIzYTFlNTQ0ZmZkZTFiODE4MDg0YTkiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjI3N2M4MjM3YzE5YTcxZTY5YjViZDE2ZDU4MzU1YTk0OTNkY2RiZDM0YmM1YmRlOTZlMDdkMDhlNTA3NjZiYmQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjVhNjY0MTYzYTkxNjQ2NWJjNmQwYjI4OTQ4YmFjMWZmNjUyZTBlNDE3M2M5MjUxNDJiNzJmODk3NjcxMTVlMzcifQ"
+          "resource": "repo://forms/HO/MS/HO-04-54/2009-04.md#L127-L145",
+          "version": "repo-lines-v1:sha256:61c9e208947c7b8a9b1b9e8f61c744c2dc922e356323fb239cded5b4360045ac:eyJzZWxlY3RlZExpbmVDb3VudCI6MTksImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjgzODJkZmI2NTdkOTc2NDMwYTVkZDI2NmYyMzg0ZTY2MmVjZmJmNDY4YjhiMTk3ODQzMzYzZjgzNDgwNTI1ZWQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjE2YWJjNDQ1OGE2ZWIxZmQyYzkyNmRiMzg4NTIwNDk2YzY5NjUyNjAyOWI2ZmNkNzM5Mjg3NTk3ZmI4OTgyODAiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImI5YWI0NmYyOTU2NWVlNzM2Y2QwMmRjNTI5M2Y3MDQ3Y2Q3MTk4ZDBiYmRjYzNiZDZlZTZkMDUzMTNjYmRjN2QiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjhkMDlmOGE2YmU2NTVmOWM1ZGQ3Zjg3NzJlOTFiM2YzYWM1MGRlNmM4YzMyMzgxM2ZjMzY0YTFlZjRmYjFjMzQifQ"
+        },
+        {
+          "resource": "repo://forms/HO/MS/HO-04-54/2009-04.md#L69-L101",
+          "version": "repo-lines-v1:sha256:650e9794ba5e1dfc3c899d1c2b086c85fa8d06f6e3f31692efe4112cb65acd43:eyJzZWxlY3RlZExpbmVDb3VudCI6MzMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImQ1OTU4Mjk3YzA3ZTJjMTEwNDQyYTBhYzkzNDNiZmZmMDJjZGU2MThmYTkyNmNjNDc2NDdjNzgyYmJmNzkyMjMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjI2NjQyOGZiNjJiMTBkZjJlMWQ0NzgxN2Q4Yzc4MTE2ZDA5NDhjZDI5NTExM2MxOGZkNjM5M2IwOTQ5NDAzNDYiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjRjMjQ2MTliZDliOGVkMDQxMTUyODE3ODlhYjUyOGRmYWY5MjYzZWFjMzdiNmUyZmU2YzQxNTc4M2QwZGUzZTQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjkzMDU1MmE0ZDAzMWY0MDJmYzY0NzA2MjQyNDJmZTk2YTczNWFiYTA4NWQ3NTM3ZjU4OGJhNWUxN2FhMGY0ZjgifQ"
         }
       ]
     },
     {
-      "id": "claim_172bcc5b95b4487fa4a35606597a9dfe",
-      "statement": "The 2021-12 endorsement covers sudden and accidental direct physical loss to covered property caused by natural or artificial earthquake forces, including related aftershocks and earthquake-caused subsidence, settlement, sinking, rising, shifting, cracking, displacement, collapse, enumerated property, and specified ensuing losses.",
+      "id": "claim_19912d9b85534e6389102c88c9f62566",
+      "statement": "Under HO 04 54 Earthquake (Edition 2009-04), the earthquake deductible is 5 percent and applies to covered loss caused directly by earthquake or by earth movement resulting from earthquake; covered loss is determined before the deductible and unrelated or excluded loss is not included.",
       "evidence": [
         {
-          "resource": "repo://forms/HO/MS/HO-04-54/2021-12.md#L80-L225",
-          "version": "repo-lines-v1:sha256:8591354a3ef01ce04155957fe8b5821cb8186059ebccc715d96ab55fe40aa850:eyJzZWxlY3RlZExpbmVDb3VudCI6MTQ2LCJmaXJzdFNlbGVjdGVkTGluZUhhc2giOiIxYzc3N2Q2MWRhODdlZGRjMGIyMWRkN2JhMWJiNGY5ZGFmZjkwNTI2MzRkZDlmZTdlMWIwYjgyMjVhNWRhMmE1IiwibGFzdFNlbGVjdGVkTGluZUhhc2giOiI2MDc5NDA2YzFmMzRlN2ZhMDAxOGYxMTA2MDE3YjkzZDc3NDdiMDBlYjNkOWQ4ZGZiYjI2YTMyY2Q2ZTc5MjAyIiwicHJlY2VkaW5nQ29udGV4dExpbmVDb3VudCI6MywicHJlY2VkaW5nQ29udGV4dEhhc2giOiJmYzZmNzFjODgzNDNlMzg2ZmNmYmQ2MzdlMDc1YTYxNGQ0NDM5OWQyYjZlYWMwYjZiYzJjZDMyMzQyNTMxNWI5IiwiZm9sbG93aW5nQ29udGV4dExpbmVDb3VudCI6MywiZm9sbG93aW5nQ29udGV4dEhhc2giOiI0NjY1OWM2ZTdiMmE3NzI4ZTc1YzQ4MDBhYjkxM2QzNDkxYzUzM2E5MzRmMDQ5MTM4OWMzZWE3YWE2YjA1OTIwIn0"
+          "resource": "repo://forms/HO/MS/HO-04-54/2009-04.md#L263-L281",
+          "version": "repo-lines-v1:sha256:2d3d1a47bc670184f7eee0db7f4f6294239e6956e2b35ae78a91e4e4434e56f9:eyJzZWxlY3RlZExpbmVDb3VudCI6MTksImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImI1NDVkNTk0YjRlNmRkODdiNjc0YmMxNjZiNjAzODZiOTQxM2Y1NTEzNTUwYzIzNTU0MTM3MDM5ZTVlZjhlOGQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjkyM2VmNTFiOGZkMmI0NTEyNWIzOGRlYTc1NzI4YjViZGZkYjQ1Y2FhN2M5ZjY3MWRhMzk1ZThmNmY1ZjhiMjMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImNiNTU4ZTZiZGMyNGY5NmQwMWQ5ZDlhYmEzZjZhMTRkOGNhN2MwODNmZTA4N2QwZmIzMjEwODYwMzllNmVmMWIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjgxMDVlZWQ4MTMzNjc2YzdlMjMwMjIxMGUyZmNjMWQ3YWMwMjBiZjE2ZjAxZDMzODRjZWI0MDFkOGQ3ZWFiYWIifQ"
+        },
+        {
+          "resource": "repo://forms/HO/MS/HO-04-54/2009-04.md#L289-L325",
+          "version": "repo-lines-v1:sha256:a39e0607d5723fc55c05d73f0a4746ba77253eba3a0d2604850b3b3faecd4529:eyJzZWxlY3RlZExpbmVDb3VudCI6MzcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjRlYzYxMTEwYThkNzc4ZTdlZTZmN2FhMmNiYzg3NmZjNDIzODM5Yzg2OWIxODg4NGVkYTQyYzM2N2YzM2YxZjYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImNlOTI2OWUyMmJlNjZlM2MxMTJhNzIzNzY4MGE0NmU2Mjk1ZDQ2ZGRiZjA3MWU2NTk2ODBlY2ZiMDVmNzJmMWYiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjVlZjBkZTJkMmFiODRhZTUwNDRjZWI4NGExNzEwNDU3Y2RiMGE2NTdlN2I3ODEyMTBkMTRmZDE1NTE4OTBjNDUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjdlMDI0MGI4NjZkYTU5ODA0NWRiN2U1NjNiNTAyZGJlZjk2ZjQwNDdlY2YyOTM1Yjk4ZGNhZDIzOGNhNzE3NzgifQ"
         }
       ]
     },
     {
-      "id": "claim_9b4b7244acd84d309db5da645fe018eb",
-      "statement": "Both HO 04 54 editions cap covered loss by the applicable endorsement limit and do not create extra payment merely from multiple insureds, claims, or damaged items; the 2021-12 edition also says separate premises do not increase the applicable limit. Covered debris and protective costs remain subject to the applicable limit, neither form's text supplies a numeric dollar amount, and the 2021-12 text distinguishes applicable limits by property rather than stating one universal limit across every property class.",
+      "id": "claim_37b4ac39017645beac4cff4b5a572f60",
+      "statement": "HO 04 54 Earthquake (Edition 2009-04) preserves exclusions for earth movement other than the endorsed earthquake loss and states that loss caused directly or indirectly by an unchanged excluded peril remains excluded, including when causes contribute concurrently or in sequence.",
       "evidence": [
         {
-          "resource": "repo://forms/HO/MS/HO-04-54/2009-04.md#L171-L199",
-          "version": "repo-lines-v1:sha256:a83f2a6a2690bc60d4b0eead95ec090c81301dbec55909fc5e26e670f1ee2a60:eyJzZWxlY3RlZExpbmVDb3VudCI6MjksImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjJhYWNhNzI1MjE3MWUyMzc5ODdhZDFhMGU1MjY4NGNhNjBiMWM0MTZiYjc2OThjMjk3ZjQ4M2MxNDY0MzQyMDEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImJhNTk0MjU2OTgzNGQwODk5NTJhZTEyNzhkOWIwMTM1YTJlYzBmODVjYjExNjgwNTUyZGYxMWNlNjU4Y2RhYTQiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjRkOWU2ZmI5MDMwNDBhOTlhZThmMWI0NjI0N2NmYzRiMGUzODhiODYyYzQ1ZjIwMDE1ZjE4ZWJhOGM5NGQxNTciLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjIyMmUxZjk2MDg0Mzk4ZjY2YWVjYjNmNzcyOTI4ZTVhMTIwYzU1ZGUxOTEwM2UyY2M5MTIxM2JjMjIyMmMzYjAifQ"
-        },
-        {
-          "resource": "repo://forms/HO/MS/HO-04-54/2021-12.md#L297-L346",
-          "version": "repo-lines-v1:sha256:d191a14e95fa6f4288d90ef32cbdf8a266f19d89a350a2dd72f1dc0935ea5e10:eyJzZWxlY3RlZExpbmVDb3VudCI6NTAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjJhYWNhNzI1MjE3MWUyMzc5ODdhZDFhMGU1MjY4NGNhNjBiMWM0MTZiYjc2OThjMjk3ZjQ4M2MxNDY0MzQyMDEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImY0MzNlNmNiYjhmZTc2OTViYzQxYjBjYjljMWM4YTVlNjA4YTM4ODgxYjBhZTE3N2UwYjU2MjRjNmI1N2JhODEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjZjY2MyNDBmMzRmNTc4NmMwZThiYWM4Mjg5YzMzNWU3OTQyNDYyZmU5NTk3YjNhZTQ1YzYzMjA4OGNiOWY4NGIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjczYzM5ZDc4NThkYzU0MDMzZjdkYWI5ODUxMWYxY2VhZTlkNTdlM2E3Y2QwZjlhOTBkMmIyMGUwYTRjZTljZDMifQ"
-        },
-        {
-          "resource": "repo://forms/HO/MS/HO-04-54/2021-12.md#L441-L480",
-          "version": "repo-lines-v1:sha256:11dd9e41e4ad0594d3355144cb0462b6f7e2a6c12c677cd2bfce4ec78cc68e92:eyJzZWxlY3RlZExpbmVDb3VudCI6NDAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjBiY2EzNDRjMzQ3YjVmMDdmZDcwNGY5MzQ1OGZkY2U1ZmIxZTZkYjRhMDQ5NWU3YzBmM2ZkZDcxYWRmZjc0ZWYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijc4YTdhZWNlZmU2ZGZhNWQ2MjY0NTE2NTZlY2QyNmYyM2U0ZjdiNTJjMmMyMTRhZmY1ZTJiMGQ2OTI5ZmU4ODciLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjMyYjk0ZGE1ZmIzMzg5YWJkMGFiYTVhODAwZjYyOGFjNzZjNjYwYzBjNzM2NGQ5ZDRkYWU5NzM2MWJlNDJjM2MiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjNmZjBlYjk1YTJiNTY0OTc1MThiODU2ZDU3MmQ0ZGYzZGExYTJlMGJjNDkyYTU3ZDVhNzhmNWQyYmQyZDBiYzEifQ"
+          "resource": "repo://forms/HO/MS/HO-04-54/2009-04.md#L351-L387",
+          "version": "repo-lines-v1:sha256:5896c9447bdf06c3c7e7d1ffd5435cdf9288e3ae3d0e79369ed2c5515f8e92fb:eyJzZWxlY3RlZExpbmVDb3VudCI6MzcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjhiMDM1ZDFkOTNiZjQyNDg0YWI5MTE5ZTBlNTE0NmM5MzU4OTA1N2MxMTg4M2JjOGVjNjQzZGQ3ZTBmMGEwODYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjE3NjVkOTJiODcxMWQ3MWM4OTQ4NjlmZDZkMGNjNTIyZGYyNDNlNWQxOWM0NGI2ZjFiOWM3Yzg1ZjEwNjMwNTAiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjM0MzA2MDUyYzFhMDhkY2UxNjU5NjQ1YmQ5ZDBjYWVmODBkNmU5NGIwYTEwZDM5ZDFjMDY4MzAyZDE0NzdmNjkiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImY1YjIyOWU0ODBhOWIyOTc0NWQ4NTQ1YzYzYzA5ODhlNmE4MjIzMWNkMzRhMTZkNTdmODgyNDYzNmNmY2FlNzUifQ"
         }
       ]
     },
     {
-      "id": "claim_2c92eeb1b3c4419a8ccf1a8cd084e627",
-      "statement": "The 2009-04 endorsement states a 5% earthquake deductible applied after covered loss is determined, including loss to dwelling, other structures, personal property, and loss involving more than one class of covered property; the supplied deductible provision does not state a dwelling-limit or highest-applicable-limit basis or an explicit separate-occurrence deductible rule.",
+      "id": "claim_5ad0adb163e341f79fdd65e783f2df98",
+      "statement": "HO 04 54 Earthquake (Edition 2021-12) is the later edition applicable in place of the 2009-04 edition for policies to which it applies, and grants direct physical loss to covered property caused by earthquake, including qualifying earthquake-caused subsidence, settlement, sinking, rising, shifting, cracking, or displacement of earth.",
       "evidence": [
         {
-          "resource": "repo://forms/HO/MS/HO-04-54/2009-04.md#L263-L317",
-          "version": "repo-lines-v1:sha256:48e374036cef9209a72b1cdb55803f53c7b9172dbc1d88a703cfdb64e093c820:eyJzZWxlY3RlZExpbmVDb3VudCI6NTUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImI1NDVkNTk0YjRlNmRkODdiNjc0YmMxNjZiNjAzODZiOTQxM2Y1NTEzNTUwYzIzNTU0MTM3MDM5ZTVlZjhlOGQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImM4ZTZiMjdjMjAxNGNkYzg3NmRhNDg1MWE1Yzc3Y2Y5ZTFjOGI4N2M4NzU1MDRiZGM4ZWQ3YTcyYzFjYTE0YmEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImNiNTU4ZTZiZGMyNGY5NmQwMWQ5ZDlhYmEzZjZhMTRkOGNhN2MwODNmZTA4N2QwZmIzMjEwODYwMzllNmVmMWIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjQ4NjA4Y2E0NTgxZGZiOTI0MjE2NGIyZjc4YWMzNWI1MmVjZGRiMGQ3ZWViOTc0YzI5MTVmNjI5MjllOWNmZTMifQ"
+          "resource": "repo://forms/HO/MS/HO-04-54/2009-04.md#L1-L8",
+          "version": "repo-lines-v1:sha256:3d1d97929ffd96d7c4a58bfc7ed0bc116cf44f68523f637fabdc88e2bb1b53f6:eyJzZWxlY3RlZExpbmVDb3VudCI6OCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZjUyZDcxMTEwM2Q1MGE0Mzc4MzBjNmZiY2QwNGZiNGJhYjQ5YTBmODJmNmQyNmQxYzc5MWM2ZTg0ODhkZDA5MCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiYzJkODYyZjIwMTY4NWM0NTE3MGJmOTEyNDA2ZWU4OTYxZjRhYzUwNTU4NWIzZGE5NGFlMjNlMjEyY2M1YzI1OSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjAsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiOTlkNjZiYWIxYTEyMzQyNTkyMzcwMzE3ZjVkNmI4MWM3ZTFlMzNjOGE2NzIzNzRhNDIxYWZlYTZhYjRhNDQ2MiJ9"
         },
         {
-          "resource": "repo://forms/HO/MS/HO-04-54/2009-04.md#L57-L65",
-          "version": "repo-lines-v1:sha256:8528fba5d2dd2b89c5036b2d50ca48deb2df1b4ba676f791ba153c4dda1a9f1d:eyJzZWxlY3RlZExpbmVDb3VudCI6OSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMWM3NzdkNjFkYTg3ZWRkYzBiMjFkZDdiYTFiYjRmOWRhZmY5MDUyNjM0ZGQ5ZmU3ZTFiMGI4MjI1YTVkYTJhNSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiOGY4NWVlOGQ1YWE2MzQxYTI1ZGM4OTcxZmIxMzczNzk0YTQ4Y2EyYjJkZTczMTk4NjExYzRjZDNiMzQ2OWZlYiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMjc3YzgyMzdjMTlhNzFlNjliNWJkMTZkNTgzNTVhOTQ5M2RjZGJkMzRiYzViZGU5NmUwN2QwOGU1MDc2NmJiZCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNGMyNDYxOWJkOWI4ZWQwNDExNTI4MTc4OWFiNTI4ZGZhZjkyNjNlYWMzN2I2ZTJmZTZjNDE1NzgzZDBkZTNlNCJ9"
+          "resource": "repo://forms/HO/MS/HO-04-54/2021-12.md#L1-L18",
+          "version": "repo-lines-v1:sha256:4e52762029a9eaf93343fa4eea1310e7cd1df9f35364380220904f51a4a57867:eyJzZWxlY3RlZExpbmVDb3VudCI6MTgsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImY1MmQ3MTExMDNkNTBhNDM3ODMwYzZmYmNkMDRmYjRiYWI0OWEwZjgyZjZkMjZkMWM3OTFjNmU4NDg4ZGQwOTAiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjowLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjcxZWRjYmU0ZDRjYWUyYThmZGI5MjIyYTk4ZGRlYWEwYzEzMjhmYjk3YzdjZTg0NDQxNmFmYzM3ZmJlODRmYWEifQ"
+        },
+        {
+          "resource": "repo://forms/HO/MS/HO-04-54/2021-12.md#L35-L55",
+          "version": "repo-lines-v1:sha256:84b6f3ec555f1c9d111609311ea4a740e60e62261ab19c1417504162972e5877:eyJzZWxlY3RlZExpbmVDb3VudCI6MjEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImMxNTZkZGY1YzMxMGU5OTAyYTlhZTkwMWZiNWYwNmNkNTIzMjY0Zjk4M2YzZTNhYThlMGY5YzU3YjJjNGNiNWQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjIwNDBlNGM1OTI4MWU5Nzk4ZTU0Y2NhN2YzZDg1YzEwY2I2YWJhMWQ5NmU1M2EwZjNiZWYwN2JkNjg1MDg3ZGYiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImM3ZjIxNzk3MzZjNjYxNzZhMGNkMWI3ZjMyM2JjMjZjM2JiM2FhM2I5MzQzYWE0OWRjZTExYThkYjgxMzU4ZjYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjA4NTI0Njk4MDA0NGRiOTEyNWU2ZGYwMmQyNGEwZDExMTEyOTg5NzQ0NTIyZjVlODZmZmJlZGUwYjE2Y2I4MDYifQ"
         }
       ]
     },
     {
-      "id": "claim_f1fe4ae537c64271b46cb8836f668769",
-      "statement": "The 2021-12 endorsement states a 10% earthquake deductible applied before determining the amount payable for covered Earthquake loss, regardless of the number of damaged items and only after the applicable coverage terms determine covered loss; its supplied text does not state a Coverage A basis or a single aggregate deductible across every property class.",
+      "id": "claim_1f49b1942f054c608ac1c2baf779a171",
+      "statement": "Under HO 04 54 Earthquake (Edition 2021-12), the earthquake deductible percentage is 10 percent, applies only to covered earthquake loss before payment, does not convert excluded loss into covered loss, and treats direct physical loss from the same earthquake, aftershock, or related seismic event as one occurrence.",
       "evidence": [
         {
-          "resource": "repo://forms/HO/MS/HO-04-54/2021-12.md#L297-L346",
-          "version": "repo-lines-v1:sha256:d191a14e95fa6f4288d90ef32cbdf8a266f19d89a350a2dd72f1dc0935ea5e10:eyJzZWxlY3RlZExpbmVDb3VudCI6NTAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjJhYWNhNzI1MjE3MWUyMzc5ODdhZDFhMGU1MjY4NGNhNjBiMWM0MTZiYjc2OThjMjk3ZjQ4M2MxNDY0MzQyMDEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImY0MzNlNmNiYjhmZTc2OTViYzQxYjBjYjljMWM4YTVlNjA4YTM4ODgxYjBhZTE3N2UwYjU2MjRjNmI1N2JhODEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjZjY2MyNDBmMzRmNTc4NmMwZThiYWM4Mjg5YzMzNWU3OTQyNDYyZmU5NTk3YjNhZTQ1YzYzMjA4OGNiOWY4NGIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjczYzM5ZDc4NThkYzU0MDMzZjdkYWI5ODUxMWYxY2VhZTlkNTdlM2E3Y2QwZjlhOTBkMmIyMGUwYTRjZTljZDMifQ"
+          "resource": "repo://forms/HO/MS/HO-04-54/2021-12.md#L265-L295",
+          "version": "repo-lines-v1:sha256:510a63e945adfbbc994f1c9415e2544666488e254b2287b6075e69a4632080f3:eyJzZWxlY3RlZExpbmVDb3VudCI6MzEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjViY2UxNGUwNDE5NDI1ZGZmOTQ3MGE2YjExNDFjN2JiMmJiZTlkYTdhYWQyNjUwZDFmYjc5NGZmYmNhMjRkNjciLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjhkMmZkZDcxMTAwMTQ4OGZlMjg1ODE1YTU2Zjg3NmVmZGY0Mzg0OWUwODFkNWFmYzIzYzZkMDY3ZjBjN2RjODciLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImM2Y2JhZjI5Y2U1OTZkMTEzODgzMjg0OTA0OTVmNTBlZGU1YzY5NTRhOTU1Y2MzNmRiYjcwYjBkM2M1NjkxODgiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImYyODc2NGM1M2QzMzFlY2IwMjM2NzY1NTAwY2MwODg4YTI1NmVmZTYwNWYxMjlmNDNkZDE0ZjFlYTk5Y2MyZjkifQ"
         },
         {
-          "resource": "repo://forms/HO/MS/HO-04-54/2021-12.md#L482-L555",
-          "version": "repo-lines-v1:sha256:c8bfa3a91dec4960fc51c5eccec35e641e2a03df94dff362fd098886b2e3b4c4:eyJzZWxlY3RlZExpbmVDb3VudCI6NzQsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImI1NDVkNTk0YjRlNmRkODdiNjc0YmMxNjZiNjAzODZiOTQxM2Y1NTEzNTUwYzIzNTU0MTM3MDM5ZTVlZjhlOGQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImUxODZhODk5OWQ0NDUxYTI1NTRiMjNiNWJlNWU0ZDA4Zjk4Y2UwMzc4MGQ3NDQ5MzMyMDk2ZDVkODliNTQ1MDEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjBlYTg3YzY3YWIwNTFjMzUwY2VkNjM4OTQ2NDc2OThjY2M3N2FlNzg3NWNiZWQ1YTE2M2IxZDQwOTA5MzBlNGEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjQ5N2VlZTY0YjJmZGQ2MjA1MDQwOTk4NjU3OTQ2MTFlMzdiNjY5OTZmODQwNDI0MzY1Y2JkMzc3YTk2ZjBhNGQifQ"
+          "resource": "repo://forms/HO/MS/HO-04-54/2021-12.md#L481-L521",
+          "version": "repo-lines-v1:sha256:028627974ae09fda420bf9d55caa460043d7738aa51b1aaf3770415e96140f84:eyJzZWxlY3RlZExpbmVDb3VudCI6NDEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjcxY2RiNzExYjNlZDk4ODlmZDdiZDBjNzZiMWJjOWMyMmFiZmM0ZjQ0ZDZiZThjNWEzZjIwMDc3ZDgyMDhlMDciLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjQ1MjE1Y2NjOWI2MTNmNmJmZjg4YWJkODlhNDQwZGNjZjAzMjFkYTJjZjQ4OGM0NGY2NGFiNzMwMGY2OTE4ZjIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjRiMGVhMjg0YmQ2OGU3Njg5NmE4NDllNzJhMjFmNTBhY2YwYzEyYmU2Zjc0MzYzZmE5YWI2OTVjZTJmODczZWMifQ"
         }
       ]
     },
     {
-      "id": "claim_de90cc6c78f54d35b1e0be6e8207215e",
-      "statement": "The 2009-04 edition excludes earth movement other than its covered earthquake loss, settling and structural movement, land value, ordinary maintenance, preexisting conditions, specified water causes, and post-earthquake deterioration, theft, vandalism, neglect, and loss-of-use categories.",
+      "id": "claim_1d8c76189d1e43b58f4ef69044908e64",
+      "statement": "HO 04 54 Earthquake (Edition 2021-12) continues to exclude flood and surface water, non-earthquake earth movement such as mudslide, mudflow, and landslide, land, underground water, non-covered property, defective planning or construction, and non-earthquake settling, cracking, shrinking, bulging, or expansion.",
       "evidence": [
         {
-          "resource": "repo://forms/HO/MS/HO-04-54/2009-04.md#L311-L345",
-          "version": "repo-lines-v1:sha256:6d7ead0872ee13121e735a5c0a4351709032a438812c436bd28edfadc500ea55:eyJzZWxlY3RlZExpbmVDb3VudCI6MzUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjhiMDM1ZDFkOTNiZjQyNDg0YWI5MTE5ZTBlNTE0NmM5MzU4OTA1N2MxMTg4M2JjOGVjNjQzZGQ3ZTBmMGEwODYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjZkZDYwZTUzODE0NWNhZWJmNjI4YWU2MjVkYTI3OGVhOTQxNjI1MjU5ZjRkZGNlNzhjNjhhM2Y0NjBhZGVkYzAiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjFiNGM1N2M3Njk3OTdjZjFjMjA5NTlkZDYwMzRkYzViMTU1N2JmYjI2MDJlMGU3ZjljMzdiNWY3YzcwMGNlYjQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjNjOTk5NGVmOTc0ZGNmNjMwNzg3YWQ4OTU3MTVmZjYzMmZjZjgyY2NhOGNlNTQ3ZjNiNTc5YWJlNWUyYzg4YmEifQ"
+          "resource": "repo://forms/HO/MS/HO-04-54/2021-12.md#L221-L273",
+          "version": "repo-lines-v1:sha256:99810dfdcfce5eb40eae22ad881bb2bc4497f21bd763a6a7727104696bd7a556:eyJzZWxlY3RlZExpbmVDb3VudCI6NTMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImJjZmIwZDJmMDMwNTZiYjk3YTdiNjExNjVkMTk4NGE1NjAzMTFiMjYwMmJmZGNhZTMwNjJjOTVjNzcwZWY3OGEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjkzNjNlOTI2NGQ5YmYxODk3Yzc2NjA5NDU5ZGZkZmE4NmMzY2Q4YWM1NDdlOGE5MTczYjg1ZTc3Y2ZjNmZkYzUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImIxYzAwMGY3NzIxZDgzMDRhNTI5MjEyMzZlNmI4NTBkOWVmNzMyYThlOTQwYzYyNmQxOTQzZTNhYTcyM2QyOTIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjcxZmM2NjA4MTg3ZTdmZDExM2MzMzMyNzFlMzE2ZDUxNzljYjAzYTJlMmE0NzZjNmMyZDIyY2RkODYxMDE5NWMifQ"
         },
         {
-          "resource": "repo://forms/HO/MS/HO-04-54/2009-04.md#L407-L481",
-          "version": "repo-lines-v1:sha256:b119e59ff53f6f009d2ca3a8c124ebc81ea0b41e769980a6e4ce89f346e607c2:eyJzZWxlY3RlZExpbmVDb3VudCI6NzUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjNlZTVmODRmYTY0NzYxNWI4MTU5YTM4MmNlYTZjNDhiMWFlMjM3MGJlZDE3Y2FmMTM1MDhlMDQ2MDFjNzljMTgiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjNjMzhkOTM1ZTUxZjlmMDM3YTc3NDE1MTg5NWFlYzlkNDQwZDIxMDM5MWJiYzYwNGNlOGY3YzM0MTMzMjZiMzgiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImJlMWE4N2RiMGRlZjQyYzNmNTJjMDhhODc2MmRhODE4NzhkMzg4ZjkwZmQxY2VlZTExZjI0MmRiMDk4NTkyYzQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImQ2MGYyYTA4ODgyMTQzNjljYzYxNmRmODVlNjY3YjZiOWU3MDYxZmQ5OGVlM2QyOWY1YTc4NDRhMWJlMzUyYzcifQ"
+          "resource": "repo://forms/HO/MS/HO-04-54/2021-12.md#L629-L651",
+          "version": "repo-lines-v1:sha256:59f76c8444dfe07b46c016d347957c5f5e3a1f478320c93263aa07702dcdd7e6:eyJzZWxlY3RlZExpbmVDb3VudCI6MjMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjRiMTVlNDc5OTBhZjJiOGZmOWZmMGFkYmZiMGFlYmU2NzE3ZTU3MDViNjY1OWQxYzEzNjFkMjZiNTdjODhmNDMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjBiNGYzNDRkMGEyMjE1OGRkNzdhM2U5MWQ4NTc2NGE3NDVkYTg2ODhhMThiYzdlY2Q5OGI2Y2FkOTE4ZDI4MGIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6Ijc1YWMxZGNmMjgzZjBlNWI3OGQwOGMzOWQwNDJhNzczMGJlNzExNTE3OGY1YWVmM2I5OWY5MzdkYmYyYTVkZjUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjY4ODBkYjcxYmE4YTlmNWNlNmE1NDMxYjI0ZDljMWIzYTFkNjgyZDllMjc5Nzg3Y2RhNDNiZWZkYjdkMTUzMzAifQ"
         }
       ]
     },
     {
-      "id": "claim_ece5931098e8424d9c20436ddd30e1af",
-      "statement": "The 2021-12 form contains a material textual tension: its coverage section grants earthquake-caused physical loss and specified earthquake-related ground movement, while W.4 W.1-W.2 broadly exclude earthquake loss caused by earth movement and earth movement including shaking, tremors, aftershocks, and shifting. The same exclusion section separately lists water events, land subsidence and slides, volcanic and wave events, defects, settlement, land and remediation costs, utility failures, progressive or preexisting damage, unsupported loss, and consequential loss.",
+      "id": "claim_c2ef547e4252458e8e6822a50445b0d5",
+      "statement": "California Bulletin CDI-2014-06 (Edition 2014-06-30) required a separate, clearly described earthquake coverage offer, disclosure of material differences and limitations, and a 10 percent seismic deductible, while prohibiting representation that the underlying residential policy included earthquake coverage unless its terms actually did so.",
       "evidence": [
         {
-          "resource": "repo://forms/HO/MS/HO-04-54/2021-12.md#L1006-L1030",
-          "version": "repo-lines-v1:sha256:fda89fffd4c43a9ccc10909b345212ea0fa3766b7d2ef95afd6700ec0d6e7c0f:eyJzZWxlY3RlZExpbmVDb3VudCI6MjUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjFkOTA0ZTdjZmRlZDkzNjQ3MDBmYzQ0OGNjY2EyZTAxZmJjZjZhM2NlNjQ5MDVhNjIzNGY3ZGY5MWFiYWI2YzEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjIwN2I1YzZmOWJlMDkyZGQxMjM5YWYzMjVmYzU2YjA0Y2QwMjYzMTVlZjhkZTQ5YmMxMzM1YjBjMmE2MTcyOGQiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjFjNDRlNzQ5NjIxY2ZhZTJiNTc0ZDMyYzMxMjQ2OTlkZDc3MjQxOTNjOTYzZjQ1NDc4Y2NlNTI3ZGFhZTRlZTAiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImQ2MGYyYTA4ODgyMTQzNjljYzYxNmRmODVlNjY3YjZiOWU3MDYxZmQ5OGVlM2QyOWY1YTc4NDRhMWJlMzUyYzcifQ"
+          "resource": "repo://bulletins/CA/cdi-2014-06-earthquake-offer.md#L1-L12",
+          "version": "repo-lines-v1:sha256:bce32612d345bfb0aea785caa69ad48dd50021ab49d3b3767fd6dca6bc32a572:eyJzZWxlY3RlZExpbmVDb3VudCI6MTIsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImY1MmQ3MTExMDNkNTBhNDM3ODMwYzZmYmNkMDRmYjRiYWI0OWEwZjgyZjZkMjZkMWM3OTFjNmU4NDg4ZGQwOTAiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjowLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjE0ZmZhZWRlOGNmNDM1NTkyYzExMTFjZTE3ZGUxMmNlOTVhYjhlYzI2OWViN2RiMDRiY2JhYWY4OWE0MTVkYWMifQ"
         },
         {
-          "resource": "repo://forms/HO/MS/HO-04-54/2021-12.md#L632-L738",
-          "version": "repo-lines-v1:sha256:f8d2083165446a71a980c8cfd615ca03b0a37b46bab51830a702027526317ec7:eyJzZWxlY3RlZExpbmVDb3VudCI6MTA3LCJmaXJzdFNlbGVjdGVkTGluZUhhc2giOiI4YjAzNWQxZDkzYmY0MjQ4NGFiOTExOWUwZTUxNDZjOTM1ODkwNTdjMTE4ODNiYzhlYzY0M2RkN2UwZjBhMDg2IiwibGFzdFNlbGVjdGVkTGluZUhhc2giOiIyZDNjYjMzYjgyN2ZiOTkwMTY1YTc1N2FhYTUyZjczMTIyN2Q1NjU5M2E2MGI1OTU2NTc1MjgwMWYyYjAxOGMzIiwicHJlY2VkaW5nQ29udGV4dExpbmVDb3VudCI6MywicHJlY2VkaW5nQ29udGV4dEhhc2giOiJlMjdiNjhmNWNmYjdjZDE4NTJhM2Y0MGNmOWFmMjdiMDhiOGUwZDI4Njk2NDk1ODU0MzcwN2FlZWNkZGQwZWM4IiwiZm9sbG93aW5nQ29udGV4dExpbmVDb3VudCI6MywiZm9sbG93aW5nQ29udGV4dEhhc2giOiJmZWQ0OGYwYzgyZmJiMzJiZmIxZmJjZGE1ZjMwMzk4ZDU5MzlhNTQ4NjQ3ZDg4Njc4ZjlmMTYxOTc3ZGUwNTg0In0"
-        },
-        {
-          "resource": "repo://forms/HO/MS/HO-04-54/2021-12.md#L80-L97",
-          "version": "repo-lines-v1:sha256:3651301b167704d5b57edfe8f1ed43459bccda578a4b7d87c0d29999cdaeaa58:eyJzZWxlY3RlZExpbmVDb3VudCI6MTgsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjFjNzc3ZDYxZGE4N2VkZGMwYjIxZGQ3YmExYmI0ZjlkYWZmOTA1MjYzNGRkOWZlN2UxYjBiODIyNWE1ZGEyYTUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijk0ZTgyYjVkZGI4MjhiZDZkZGZhYmRjMTEwODc1ZDEyY2VlOWY3MzM2NDg5NWQ4MjhiMDNmYmMyYzBlODZlZjgiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImZjNmY3MWM4ODM0M2UzODZmY2ZiZDYzN2UwNzVhNjE0ZDQ0Mzk5ZDJiNmVhYzBiNmJjMmNkMzIzNDI1MzE1YjkiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjkxZmUwZTUwZTA2MjNhZWIzZTUzMjI3MTY5MmQxYzQ0MGNhZTlhM2UzNTQxZjY4MzA4YTE4ZTYyYjE2YjI4MGQifQ"
+          "resource": "repo://bulletins/CA/cdi-2014-06-earthquake-offer.md#L111-L151",
+          "version": "repo-lines-v1:sha256:605695ae0d4b1ceb60df5b41fced56e074b7c5a384ca66d1f5f4c121c0a7da00:eyJzZWxlY3RlZExpbmVDb3VudCI6NDEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQ4ZmZhMjcxNWNmMWI4NzM3OThhYzI1ZTEwNGU5NGVlMTRmNGQ3N2M3OTQ3ZTBkM2U4ZDE3NzMzOWY5NWUxNmMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjU3NzJlMDljMzU0YmU5ODhhYjgyYjFlZThlNDQwODJiMzhlYTMyNTg0ZjA5YWViYWIwMGY1Njg1YTM3YzlhN2YiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImJiYWFkZmNmMjk1ZTE1YjJiMGNmNThkZWE0NGEyOTA5NWQ0Mzc4MzhhZWU5YzhlZjY0YjkxNjJlMWUwZjc3NjUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjlkYzJlNzc4YTA0NGEzYWI5NTNkODU5MjdjZjY4OTliODc5NjgxYjdiMzJhMTM1YWI3M2UwYzQyOWZjNDIwNDEifQ"
         }
       ]
     },
     {
-      "id": "claim_2d45bc74812f4e918b697973fa1a9cc7",
-      "statement": "The 2009-04 conditions require notice within 90 days after discovery and require protection, preservation, inspection, cooperation, proof of loss, documentation, disclosure of other interests and insurance, and preservation of recovery rights.",
+      "id": "claim_6683b697cd3e43929e06f617628c4d95",
+      "statement": "California Bulletin CDI-2022-03 (Edition 2022-03-14) requires a written earthquake coverage offer that identifies applicable property, limits, material exclusions and conditions, and a 15 percent seismic deductible of applicable covered loss; it also requires premium or rating-basis disclosures and records of the offer and response.",
       "evidence": [
         {
-          "resource": "repo://forms/HO/MS/HO-04-54/2009-04.md#L483-L569",
-          "version": "repo-lines-v1:sha256:0a87fa4d4653336f9cab8e767559b22c461adca3f5026bfdb79a4f06a9e33a8f:eyJzZWxlY3RlZExpbmVDb3VudCI6ODcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjA3MWNhNTViZGMxZDU4Y2EzOTVmMzllMzVhMWZiM2YyMDM2NzY3OTBlZWM2ODdlODRjNzljZThkYmNmZmFiNGEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQyZTU2NDAzMzIzOTdhNGUxMDY5MzBiNGI5OThkMGRmODZhM2RiMjhmYjgyOTY2N2NlNTIzNzdhMmRiZTc4YmEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjZmZGYzNTJhOTQ1YjJjZjA0MzRjOTcxOWQ1OGQ5YTMxNThmMjJiMjFlYjBjN2E4MjIxZDA3OTZjYTJjYjk1ODkiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImVhYmZkN2I4MWEwYzI3ZmQ0Y2YxMjUxMjk1NmMzNmE3N2U2ZDI0NDU5YTdiY2IxZDhmNWE0OTE1ZGQ1ZmRkMTEifQ"
+          "resource": "repo://bulletins/CA/cdi-2022-03-earthquake-offer.md#L1-L18",
+          "version": "repo-lines-v1:sha256:f6cb20222b9fc72e421d6910d2ae4df1c119a62d1a8583944cf12c5eb326913e:eyJzZWxlY3RlZExpbmVDb3VudCI6MTgsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImY1MmQ3MTExMDNkNTBhNDM3ODMwYzZmYmNkMDRmYjRiYWI0OWEwZjgyZjZkMjZkMWM3OTFjNmU4NDg4ZGQwOTAiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImY2NmI1YzM2MDc5OTNjNTZkNzhkYTUzMThiZjJkNDViZmNjNTNkMjEwOGZiODk4YTRkYTA2NjI1MmYyNmQwM2UiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjowLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjEyODE0NDljMjllNGEyMGI2MDQ1ODcyMzRiNWI0ZGNjMDQ4MmNkNjJlYjdkODlhN2U0OWEzMTBkNGMxOWFiZjMifQ"
         },
         {
-          "resource": "repo://forms/HO/MS/HO-04-54/2009-04.md#L617-L691",
-          "version": "repo-lines-v1:sha256:1596a2c8947b647b7e6233592c62b86805f3bfa8164425c7b708c2f721a17430:eyJzZWxlY3RlZExpbmVDb3VudCI6NzUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjM3YzI5MzA5Nzc3ODY1MGVlN2U3NGY5OTgxNTMyZGY3YmRjM2YwZWYyYmQzNzBhMTUyZWNiYjFmY2EwNmI4NzUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjNjNzJmOGYwOWRmMTlkMmEyM2I2OWViMzk4ZTBiYzkzYTU5YjAxNjIzZjg5OTEzOWUyMmU1MDIxYThjY2I2NWYiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImUxZjJhY2U0MGE0M2IyZGM1NDc5NjdlMGQ2NjRmMTA1MGRiYzM4NTk0YTI4NmQ3NGU5Yzg0ZDUyNzM1OTdhZjciLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjljNjgxMDQ0ZmIzN2JlZGIyYWU5ZTJmMzc3MWViOGY5OGIwYmY4MmRmYWFmZmE4Y2ZlM2NkYzZlNTA5ZjQwN2MifQ"
+          "resource": "repo://bulletins/CA/cdi-2022-03-earthquake-offer.md#L126-L160",
+          "version": "repo-lines-v1:sha256:1af7278f5d4fe9a2ed51cd9ec83fb50a5e3ac01c42f2265149a33c1d4e54f03b:eyJzZWxlY3RlZExpbmVDb3VudCI6MzUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjhlNmVmMzE5MWI1MTZiYTJhMGZkMGMxNWMzZDJmYjJjMTMxZTZkZmEyM2NhMWEwOTFjNmRkNDYzOGNmYmUwZGYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjM3NjI5NTU1NmVkMGQxOGIyNjg3ZTE5MjJiOTQ0NjFhZmVmNDZmMjg1NDZiZGYxNjMyMmFhODM2MTQ4NmQ0NTEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImFkMGRjN2UzN2JjNjA2N2I1MjQ5Y2RmYzIyMWI3YTU4MGEyMjMyNjM5YzJlN2FhY2RhYjI5MTJmZTRhYWEyZjMifQ"
+        },
+        {
+          "resource": "repo://bulletins/CA/cdi-2022-03-earthquake-offer.md#L197-L210",
+          "version": "repo-lines-v1:sha256:6ab711253469406ad251451be420e7705010850b41dcb9e7a35fbd85a1d94733:eyJzZWxlY3RlZExpbmVDb3VudCI6MTQsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjJiYmQ1MmM5NDkxYmVkMTk0MjJiNTk0OThmMWIwYjRiM2IyODU5OTJlMzZkNDhjZWQ0YTY0NjFkMjdiZDQ2ZTciLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImYzMjNjYjBkNzU2YjQyNmJiZTAwMTE3MjhhODY3OGI0N2JmZDNkZTEzOGFjYTcxOTI3MzJjNTBhNGQxODZmMjIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjJjODgyMmQxOGUzMzRhN2JhZTY3ODI4OGYxYjhmOTZmNTdkY2MzZjg0ZWQ0NmIxZDE2OTYwMDFhMDgzMmEwMzciLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjA3ZjFiOWM1MWM1NjliNjAyNTBkYjNjNzkxMzhiZGFhOTM0ZmViMTA1MDk0ZTA5MTlkZDMxMjA2ZTA4Y2M2ZDUifQ"
         }
       ]
     },
     {
-      "id": "claim_71c751c4dc5148a08bfb129479fde6e7",
-      "statement": "The 2021-12 conditions require prompt notice and reporting within 90 days after the loss occurs, protection and preservation of property, inspection access, cooperation, sworn proof and supporting records, and preservation of evidence and recovery rights; denial for noncompliance is limited by applicable law and material prejudice.",
+      "id": "claim_141e5d6fa1b945fcbca81510504b8422",
+      "statement": "Earthquake coverage must be resolved from the assembled contract: the endorsement applies only while attached and changes the contract only as stated, while HO 01 04 California Amendatory Endorsement (Edition 2021-06) controls over a conflicting provision for California property and does not broaden coverage unless it expressly does so.",
       "evidence": [
         {
-          "resource": "repo://forms/HO/MS/HO-04-54/2021-12.md#L1032-L1093",
-          "version": "repo-lines-v1:sha256:30b89a9a489444035d8bfa943c70e08c005abdbcd9a6f0a49a746c09bbe71c86:eyJzZWxlY3RlZExpbmVDb3VudCI6NjIsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjA3MWNhNTViZGMxZDU4Y2EzOTVmMzllMzVhMWZiM2YyMDM2NzY3OTBlZWM2ODdlODRjNzljZThkYmNmZmFiNGEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjgxOTRmMTRlZTU5MzhhMjg2MzI0Mjc4MzJmZDQzMGIxNzI2NzBlYWYwOTRlODU4NGI3ZmNkNjIzN2U3OWMzOGMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImJiYmNiOWQzNWI3NjE0YWVlMWVlZDYwMTZkYzBlNDlkYTUzYjM4NDIzNjExOTU5ZTFjMzM2ZjQ5OTgwN2MxMmIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjAwMjEzZDZlNWU3ZGFiNDdkMDRiNzhhYTIwNWUxN2RiODliMGJlNTVhZGY4OTIzZTA0MzMyMmMwNGJkMjQ5MDcifQ"
+          "resource": "repo://forms/HO/CA/HO-01-04/2021-06.md#L1-L15",
+          "version": "repo-lines-v1:sha256:ec3a3ac5d642946c117a60f34a251df1ac95475e195e9666eb87a2fa8fbfc9e7:eyJzZWxlY3RlZExpbmVDb3VudCI6MTUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImY1MmQ3MTExMDNkNTBhNDM3ODMwYzZmYmNkMDRmYjRiYWI0OWEwZjgyZjZkMjZkMWM3OTFjNmU4NDg4ZGQwOTAiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijc1NjFjZGZhZmI2Y2MxMWM5YTM0ODMxNWE2OWYyZjY0MGMxMTc3MDc1N2RkODRkNGZlNDYzZDk0ODdiZDBjNzYiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjowLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjUxNTdlYmJjOGQxNjNlZWExZGM1YmM4NmM2YjQ4ZThhYzk0Njg4YzY3MDJlZDk0OGI4ODQxNGQzOWZlNzI1YTUifQ"
         },
         {
-          "resource": "repo://forms/HO/MS/HO-04-54/2021-12.md#L1095-L1165",
-          "version": "repo-lines-v1:sha256:083622caf3f5f17731afd21bbd3573555afc7b855cc8fbe52252e3a93d083a2d:eyJzZWxlY3RlZExpbmVDb3VudCI6NzEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjBlZDUxOWZhYWM0NGYwYzIxZTNkNzY4N2UwNjIwZjNiNTVhNmMzOWE4ZGE1YTdiYmM0ZjcyNDk5NTNlNDk5MTYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImRhZGJlMjVkMWIzZTNlMmNiMzljODNkZmE5NWNiODA5MGQyZjU2NmFkOGJhOGIyZWVkMTk2YTA3Y2M3NmUzOWUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjZiY2M2MzExOGIyNDcxMWRhZTlmMjBlYzc5OTRhZjg2ZDVjZGM1NmFiMzUyNDg0YmYwYmY1MzAwZDVlZmNiZjQifQ"
+          "resource": "repo://forms/HO/MS/HO-04-54/2009-04.md#L1-L15",
+          "version": "repo-lines-v1:sha256:3787d3df20259ec0d82031e6c12b2038a7bd3c107c64a621c9abc2e601a6b8be:eyJzZWxlY3RlZExpbmVDb3VudCI6MTUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImY1MmQ3MTExMDNkNTBhNDM3ODMwYzZmYmNkMDRmYjRiYWI0OWEwZjgyZjZkMjZkMWM3OTFjNmU4NDg4ZGQwOTAiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImEwYTM1ZTdjOWJkMTMzMDI0OWE3Mjk5MGQzOWU3YzVmNDY0NzZjZmNmZTY4YjUxYzljNDZmMGFiY2M3Nzk0MTUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjowLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjE3OTE5MWZlYjZlYWQ2OTkxODMyZTg1YmNlNDRhOTc5MzM1NGM1NDFkMzMzYjM1YjI5ZDlhYzIyMjgyZTZhNWEifQ"
+        },
+        {
+          "resource": "repo://forms/HO/MS/HO-04-54/2021-12.md#L1-L18",
+          "version": "repo-lines-v1:sha256:4e52762029a9eaf93343fa4eea1310e7cd1df9f35364380220904f51a4a57867:eyJzZWxlY3RlZExpbmVDb3VudCI6MTgsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImY1MmQ3MTExMDNkNTBhNDM3ODMwYzZmYmNkMDRmYjRiYWI0OWEwZjgyZjZkMjZkMWM3OTFjNmU4NDg4ZGQwOTAiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjowLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjcxZWRjYmU0ZDRjYWUyYThmZGI5MjIyYTk4ZGRlYWEwYzEzMjhmYjk3YzdjZTg0NDQxNmFmYzM3ZmJlODRmYWEifQ"
         }
       ]
     },
     {
-      "id": "claim_92e82815ed934318ac86a578d1b7e1ce",
-      "statement": "California HO 01 04 2021-06 applies to California property and interests, controls conflicting provisions under California law, states a 15% earthquake deductible based on applicable covered property value, groups the same earthquake occurrence, and requires 100% insured-to-value for replacement-cost settlement of a covered building.",
+      "id": "claim_da82ccddf85749329edb54073e267c33",
+      "statement": "The earthquake forms require the claim amount to be determined as covered loss before the earthquake deductible is applied, and the deductible does not apply to property or loss that is not covered.",
       "evidence": [
         {
-          "resource": "repo://forms/HO/CA/HO-01-04/2021-06.md#L13-L27",
-          "version": "repo-lines-v1:sha256:96cc763685e2b2a5b4799922b9a9232d608f651ec328c0e6c8ef7e95c9451cd5:eyJzZWxlY3RlZExpbmVDb3VudCI6MTUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImU0Y2E3NjA1NzBhNDViMDllYzU0MGMzZWE2NzhhNWI2ODM2M2NiNzM1YTA4Y2Y4MmRiZGQxZGJjNjVjMjliODEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImQ1MWJjOGM0Yzk4YjE4YzEyZGMzNDJhNzZjMzU1NzgyYjA3MzRlOTg0MTA2ZmEyODkwOWY2NTcyNmZiMTNjMDkiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjZhM2NmNTE5MjM1NGY3MTYxNWFjNTEwMzRiM2U5N2MyMGVkYTk5NjQzZmNhZjViYmU2ZDQxYWQ1OWJkMTIxNjciLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjkxYjNkMDc1NDdmOTcxZmU2ZTVlMzlhMmM2NzZiM2Y3ZWZmMzAxZjk5OGZmM2U3NjYxZDYxOWVmZWVhM2ZhZmIifQ"
+          "resource": "repo://forms/HO/MS/HO-04-54/2009-04.md#L263-L281",
+          "version": "repo-lines-v1:sha256:2d3d1a47bc670184f7eee0db7f4f6294239e6956e2b35ae78a91e4e4434e56f9:eyJzZWxlY3RlZExpbmVDb3VudCI6MTksImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImI1NDVkNTk0YjRlNmRkODdiNjc0YmMxNjZiNjAzODZiOTQxM2Y1NTEzNTUwYzIzNTU0MTM3MDM5ZTVlZjhlOGQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjkyM2VmNTFiOGZkMmI0NTEyNWIzOGRlYTc1NzI4YjViZGZkYjQ1Y2FhN2M5ZjY3MWRhMzk1ZThmNmY1ZjhiMjMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImNiNTU4ZTZiZGMyNGY5NmQwMWQ5ZDlhYmEzZjZhMTRkOGNhN2MwODNmZTA4N2QwZmIzMjEwODYwMzllNmVmMWIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjgxMDVlZWQ4MTMzNjc2YzdlMjMwMjIxMGUyZmNjMWQ3YWMwMjBiZjE2ZjAxZDMzODRjZWI0MDFkOGQ3ZWFiYWIifQ"
         },
         {
-          "resource": "repo://forms/HO/CA/HO-01-04/2021-06.md#L689-L729",
-          "version": "repo-lines-v1:sha256:f312b0827c9b264e4f65af6eec19bce4b838b812214208b3b53fa2a2d781d057:eyJzZWxlY3RlZExpbmVDb3VudCI6NDEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjgxZDkxNzYwOTE5ZGM0ZTFkN2RlYzQxZDI4YzZmOTdjNDNiZDY3ZTUxNzg3NTRjMDI3NmI1OTJkZjNmZjhlNWQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImQ1NTdlMzk1ZWRlYjM1MGRlZjNmM2U2N2MzNjlkZGYwYjAzMTZkMThkNzc0NzExYmQxMjMyYjFiOGQ4MTg1MjgiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjIxYThlYzQzYzMyMGVkZGY4OWUwZWJhYTkyYjI1MmNhZjZjMzhmMTA4ZmE4MzdmODg1MDViMWVhNGVmMjI0NTkiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6Ijk4YzRhNDJlYWU4ZjdiYmE0NDljNDFjNmY4ODU1ZjQ0NjhmYWM5ZWIzNzdhY2QxNWU3ZDE1YmIwYmE5Y2NmODAifQ"
-        }
-      ]
-    },
-    {
-      "id": "claim_3da689a4fedc4fcfba61641ddc10b5a5",
-      "statement": "California Bulletin CDI-2014-06 required an admitted insurer offering residential property insurance to make a clear earthquake offer, disclose material terms and a 10% seismic deductible, provide acceptance and declination processes, and preserve offer records; the bulletin is marked superseded by CDI-2022-03 for policies effective on or after 2022-03-14.",
-      "evidence": [
-        {
-          "resource": "repo://bulletins/CA/cdi-2014-06-earthquake-offer.md#L1-L9",
-          "version": "repo-lines-v1:sha256:cddb7783f2f45d8dd619db5429aeaa373c52527f40844f98eb6d125bd4b6a453:eyJzZWxlY3RlZExpbmVDb3VudCI6OSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZjUyZDcxMTEwM2Q1MGE0Mzc4MzBjNmZiY2QwNGZiNGJhYjQ5YTBmODJmNmQyNmQxYzc5MWM2ZTg0ODhkZDA5MCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMTM3MDY3NDdiZjg2MGVhYWU4ODQ1ZDYyNGRjYWFhOGIwZDNmM2Y0YTY0MGY4ZjhkZjNhZDk2NWIxODQxNjhkYiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjAsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNmEzY2Y1MTkyMzU0ZjcxNjE1YWM1MTAzNGIzZTk3YzIwZWRhOTk2NDNmY2FmNWJiZTZkNDFhZDU5YmQxMjE2NyJ9"
-        },
-        {
-          "resource": "repo://bulletins/CA/cdi-2014-06-earthquake-offer.md#L113-L205",
-          "version": "repo-lines-v1:sha256:8acd265b4554e619e5d5113ff6a417ec0fe4c8ddc91ac81bc872bf7d045dc8b5:eyJzZWxlY3RlZExpbmVDb3VudCI6OTMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjI2MmIwODMxZjc5NGExZTFlYWFhMTVmODNkOWYyYTRkMTNhYmQwMWQxYTNhMTY3MDYxY2Y1NDc0ZWMzNjczYmYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijk2Y2EwN2IxYTNmYjcwNjU2N2QyZmFkODg0NGQxYjA2YWI0NzNlMTBkMTU1Njk1MDA5YWJlYjZjYjVmOTBhYjUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImU0ZWY1MGZlNmJlZjQyYzA4YjU4NWEzODMzMjQyMWY4ZDVjODc3MjNkNDlmNWJjMGQxYjEyYzJhNDY2OTNlNzAiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjhmMjM2MzgzMjE0NTI5MzBmZGJhNzkzYThlN2FlNmI2ODJkOTFhMjA3NzQ5NjZiYjk0MjliODM1MTZhMjg0NjQifQ"
-        },
-        {
-          "resource": "repo://bulletins/CA/cdi-2014-06-earthquake-offer.md#L13-L60",
-          "version": "repo-lines-v1:sha256:8e222be4452211070ab4f7dbd0b68163869eda313d276f9cb3fba7c1ed3ea8c7:eyJzZWxlY3RlZExpbmVDb3VudCI6NDgsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImRiZDRlNGViNzNiODUyZTU4ZTBiMTA0ZTdjOGI0ZmUwMzFjYWY2ZDUxOWQyMGMwM2MyZmQzZWZmMDU2NjIxM2IiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjcwZjAyYjczZDE3ZmY5ZWM2YTc4MTA0NWUzZDlhMWYxZTI5YWYwM2IzNDM2MzZhYjI3ZDJhYTJhMDhlMTIxZTUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjZhM2NmNTE5MjM1NGY3MTYxNWFjNTEwMzRiM2U5N2MyMGVkYTk5NjQzZmNhZjViYmU2ZDQxYWQ1OWJkMTIxNjciLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImQzODU2M2ExOWYwMWY4ZmNiZGRiMjM4YmM4YTI2NGJjYjBkNjhlNDIyNmVlMDE4ZTc0OGY5ZDViZjUzYjRkODgifQ"
-        },
-        {
-          "resource": "repo://bulletins/CA/cdi-2014-06-earthquake-offer.md#L367-L491",
-          "version": "repo-lines-v1:sha256:bd765a1dee820011969932e788386b07e67903a3fb34a8381aac32bafa4e6472:eyJzZWxlY3RlZExpbmVDb3VudCI6MTI1LCJmaXJzdFNlbGVjdGVkTGluZUhhc2giOiJlOWYxNThiNmNjMTZmMzk1ZjRmYzdkNzg4ZjYyZjEzNTgwZDVjMDY4ZjAwOWNmY2I1ZjE0ZGE5ODE5ZTI4ZDA2IiwibGFzdFNlbGVjdGVkTGluZUhhc2giOiIxZjU3NTNmN2RiYzI1NzViNzRhMWFkZmJjMmJhYzVhMDMxNTA3MjNkMmE2MzBlMTBlNWVmY2IzMGU1ZjUyZDJkIiwicHJlY2VkaW5nQ29udGV4dExpbmVDb3VudCI6MywicHJlY2VkaW5nQ29udGV4dEhhc2giOiI2ODBiODVmZTAyMGY4NjY0NGU5ZWVmMDZkOTYxZDgwZDQxOWZjOTZmYWIxOGJmOGUxYTJmMTI3OTJlMWVlODY3IiwiZm9sbG93aW5nQ29udGV4dExpbmVDb3VudCI6MywiZm9sbG93aW5nQ29udGV4dEhhc2giOiJiYjQ2NTNhY2MzNmQ3Mjc5NzQ4MjhkY2M3NGZhY2E5NjNkODMzYjdmYWMxNTI5YzI2NzA0MTFlYzhlNjQwNGIxIn0"
-        }
-      ]
-    },
-    {
-      "id": "claim_7b2104bcbc184232885ab0fea6b21aa7",
-      "statement": "California Bulletin CDI-2022-03 requires an earthquake offer when issuing or renewing eligible residential property insurance, requires clear written or consented electronic disclosure of material terms including a 15% seismic deductible, prohibits inferred acceptance from silence, requires response records, and assigns responsibility for producer and third-party activity to the insurer.",
-      "evidence": [
-        {
-          "resource": "repo://bulletins/CA/cdi-2022-03-earthquake-offer.md#L106-L226",
-          "version": "repo-lines-v1:sha256:69cab8e2f16ad44782d383683d31a902b04692f05fbbf8c9bd94f2f7ddf45b46:eyJzZWxlY3RlZExpbmVDb3VudCI6MTIxLCJmaXJzdFNlbGVjdGVkTGluZUhhc2giOiIyNjJiMDgzMWY3OTRhMWUxZWFhYTE1ZjgzZDlmMmE0ZDEzYWJkMDFkMWEzYTE2NzA2MWNmNTQ3NGVjMzY3M2JmIiwibGFzdFNlbGVjdGVkTGluZUhhc2giOiI1MjMxNDE3MDg3YjY4YmY0OTY4OTBiYmEwZTQ2YTBhNjU2OTNiMmZhMmY1MjYxZjgwODNkZTZjODAxZDhhZTdkIiwicHJlY2VkaW5nQ29udGV4dExpbmVDb3VudCI6MywicHJlY2VkaW5nQ29udGV4dEhhc2giOiI5MDZhY2U2ZmNlZWZmMDlkMzRjMDI2ZWUwOGU1YzMxZTA3YmViMzI2NTBhOGNjYzAzNGY2YzFkMWZlODI3MjAwIiwiZm9sbG93aW5nQ29udGV4dExpbmVDb3VudCI6MywiZm9sbG93aW5nQ29udGV4dEhhc2giOiIyYjA2ZjIwN2NhOTc0ZWY4NDk4MWYzOTAwYWMyMDBlYzIzN2FiODdmY2NiYzI1ZmE1OGVhOGRiNjUyZTllMDhjIn0"
-        },
-        {
-          "resource": "repo://bulletins/CA/cdi-2022-03-earthquake-offer.md#L16-L59",
-          "version": "repo-lines-v1:sha256:7aa93f70c17080599f75c96c0fce73e2154ee089d09492a39f5c3b33cd1e851c:eyJzZWxlY3RlZExpbmVDb3VudCI6NDQsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImQ3MjU5YzZiNDNlYWY0NjVjZDNlZThkYTQ1ODJmZWNjOGExMTJhYzkyMDRiZjAyY2ViYmEwMTYxOTM1MzRkYzAiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImU4NzI0Mjk2MjYwOTIwYzRhN2YxNWJhN2NhNzM0NWNjY2U2MzVkMGM4NGZiNzU5ZDc4YzdjMzkxOGZhZDM4Y2UiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImU2ZjRiMjRiZDA4MzBhMzc4NmIzOTM1YzczM2UxOWYwZGQ2M2VmMTA5NjUzMjNjNjgwMmIyMGRlNjJlYjMzMjMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImIyNzgzNTBkNzM4MWVkNzhiNjE3YTVkZTVhNjJmNGQzZTE5ZGNmZGI1ZDdjMzE3MWU4MDFlNWVkZjZhMDdlNTUifQ"
-        },
-        {
-          "resource": "repo://bulletins/CA/cdi-2022-03-earthquake-offer.md#L356-L461",
-          "version": "repo-lines-v1:sha256:c8518a7844f0c493dadd1bc0332c687a16dde880e92448aa2103a39fb7dfc1f3:eyJzZWxlY3RlZExpbmVDb3VudCI6MTA2LCJmaXJzdFNlbGVjdGVkTGluZUhhc2giOiJlOWYxNThiNmNjMTZmMzk1ZjRmYzdkNzg4ZjYyZjEzNTgwZDVjMDY4ZjAwOWNmY2I1ZjE0ZGE5ODE5ZTI4ZDA2IiwibGFzdFNlbGVjdGVkTGluZUhhc2giOiJiNzVhNmM1OTM1ZDRiMDhhZTE5ZDZhODdhOTQ2OTgyMjllMjg2NWZlMTQ3ODI2YjlmOWJlOThlMzBhN2MyODIzIiwicHJlY2VkaW5nQ29udGV4dExpbmVDb3VudCI6MywicHJlY2VkaW5nQ29udGV4dEhhc2giOiIxOTYxZTMxZDhjZTE4NmNiYTczY2ZlNzMxMWRjZmUyYjIyMjMxZmNiNTI4Y2E2Mjc1MjA0YzNiYjJmMzYzOGRhIiwiZm9sbG93aW5nQ29udGV4dExpbmVDb3VudCI6MywiZm9sbG93aW5nQ29udGV4dEhhc2giOiI1NDU5NTQyZGQ1ZDEwZWU2OGVmY2M5ZDQwYmNlNDIyYTFiM2I3ZjMwMGQzNDkzYjBkZmZmOGE0ZGQyZDg3NjNiIn0"
-        },
-        {
-          "resource": "repo://bulletins/CA/cdi-2022-03-earthquake-offer.md#L637-L704",
-          "version": "repo-lines-v1:sha256:eca533140806b62eb0eadcec18bfe450a4a326cdcf53b90716ea1211e41355b9:eyJzZWxlY3RlZExpbmVDb3VudCI6NjgsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjExNDEyM2QxZDI5NzJhNmUzODM3OWM5NGNmMDI4NDIwODQ4YThjY2M0MWEwNmYwYzFmMTdlMDMwNDA5NTMwODkiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjA3MzRhNTE1ZDNjODM4ZDU4MDY3MTU3M2QyYzQ3NmJkYmQ2NzY1MmEzNDNhYTMwMjAyZjBhNzg4MTNjNmVjZjUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImVhMDY2MDQ0ZDhjODc5MTI5OWI4ZTlhYmFmMDcyNzBhNTg1ZWY1YjJiNjczNTkzZTZkMDMwMDY0NGNjZDJkMDAiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjoyLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjZiMGZhNzdkODY5M2Y1MDIxOGFkZGRmZmU3MDQyMDhhYzlkNzM0YzM2ZGMxZjI5NTRiZmJmOGU5YTA1YzgzNDAifQ"
-        }
-      ]
-    },
-    {
-      "id": "claim_a8b20d6b90404bd5a15321238025397a",
-      "statement": "California's mandatory offer and disclosure process is separate from the earthquake contract grant: the offer must identify that underlying residential property insurance may not cover earthquake, while earthquake coverage is issued only after required acceptance and documentation under the applicable policy and endorsement terms.",
-      "evidence": [
-        {
-          "resource": "repo://bulletins/CA/cdi-2022-03-earthquake-offer.md#L262-L267",
-          "version": "repo-lines-v1:sha256:6ff1322a74bb523833b99c7dd7d8b75cc567212483738a5bc7f3ea990730e409:eyJzZWxlY3RlZExpbmVDb3VudCI6NiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiODU1MmUxYzJjYmJlMmJmYjdjNjE4ZTYyNDg5YTY4YzI0MzNmODBlZGEzYzlmZWQ2MTM2NTA1MDVjZjM2NWVmNSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiYjBmZDEyODIxYWY0N2M1ZDhhZGE0YWZiY2I1OWE4YTJkMzI1ODdiOWIzODM1NjJiNDRlN2Y4M2QyMjhkZDkyZiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYWU2YzY4NjZlMjJmMDcwMjJhZDZhM2VkN2U4ZDUyYzMxMjVjNDUxMDFhYjIzODkxOTJkMzA2MGNkM2VmN2I4NiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNzIzOTRjNGU3Zjg1NjAwOWMzZjM4NThmOTFjZWEzMDdkNzBmOThiNThkNzJhY2NjNWIyNDlhNmE1OTQ0YTM4MCJ9"
-        },
-        {
-          "resource": "repo://bulletins/CA/cdi-2022-03-earthquake-offer.md#L373-L379",
-          "version": "repo-lines-v1:sha256:4ea1b4bdfbe6e4f28ef0743146c99397301d9a77137c59b483e8f58f1ebe2e23:eyJzZWxlY3RlZExpbmVDb3VudCI6NywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYWU3YmM2YTAyZDViNmFjZjYyODU2MjM3OTQ1NmQ3YzYxZWQ1OWIzYzgwNDYyNDZkODhlY2JkZWMyYzYxODU5OCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNDExMDM3ZWYzMTExMmM3NjZlNTYxNjQ3NjU5ODg2OTk0OTY2MmQzMWUyYzdkOGNjMTNlOTJmY2U4MzZlZjU4ZiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYzgwMThiZWU3Zjk5MDAzYTNmNDU1YTJjMTU1NmJjY2FhMGUwOTM4NjIwOWRkZGJiZjlkYTNlNWM5NzkzMmRlOSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiOTVlOWYxZDg0YjZjNmM0NGI1MTA2MjQzODE4N2E1NjgzYzY0ZDkzYjA4MzRmNWI2MjAyMzYwNWVhZTk3YjlhZCJ9"
-        },
-        {
-          "resource": "repo://forms/HO/MS/HO-04-54/2021-12.md#L13-L39",
-          "version": "repo-lines-v1:sha256:01d48f1ee1adcef27b6f3f32115147b5c4dc8640d997e5a1a04b25fa3dc02625:eyJzZWxlY3RlZExpbmVDb3VudCI6MjcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjMwMDYzYzYzYjJlMmQ3NGQwNGRjOTU0MDFiZmUxNGEwZGMyNmI5ZTQ0NTEwNjgyZDQ3OTZlMDA5OTAxNmM3OTIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjgwYmU2NWUwZTY3NDVlYmM3ODhlMDg5OTQ1MjJmM2U3NWU3MjI3MDJjNTMyMWVjNmZhZTliNDcyZGE3OTJkYTEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjZhM2NmNTE5MjM1NGY3MTYxNWFjNTEwMzRiM2U5N2MyMGVkYTk5NjQzZmNhZjViYmU2ZDQxYWQ1OWJkMTIxNjciLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjQwYjIxOTRlY2UxMDJlYWFiNDAxOTc2YTVkMGU3NDQ0YjdlYTA2ZTE5Mzc1OWU4OTEwMzNlM2M2ZmU5Yzk1ZTAifQ"
-        }
-      ]
-    },
-    {
-      "id": "claim_2b2c32ae4a66472f901341492e722c1d",
-      "statement": "California HO 01 04 T.8 states a 15% earthquake deductible based on applicable covered property value, while CDI-2022-03 B.2.10-B.2.11 requires the offer disclosure to state 15% of applicable covered loss; the filed offer and issued contract therefore require basis reconciliation rather than silent substitution.",
-      "evidence": [
-        {
-          "resource": "repo://bulletins/CA/cdi-2022-03-earthquake-offer.md#L141-L151",
-          "version": "repo-lines-v1:sha256:b1ec5bce7642d5639a56d33c68b74c86faa0809ca5f7d0ecba4bd941cd22059e:eyJzZWxlY3RlZExpbmVDb3VudCI6MTEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjdmYTE3NmU4ZDcxMDI5ZDY2NWNkYzZhNWQ1ODM0ODQwZDNiZDI0MTRiYzQwMjJmODZkZGFjZWNhZjczMzM2NzYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImFjY2QxMzkxZmFmODFkMDgwZjY1OWNhNWQ2NzJhZmU0MmJiMmE3OTc1MjhiYzY0NjY5Y2I3NTVkOTNmYjdmOWEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImY1ZjU0NzkzM2Y4OWJkZWRjMDA3YmJiOWU4NGNhOGQ3OTBmZTEzNmJkMTA3NjdhNjE3MDk3Yjg2YzBmZTc1MjYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjE5MjJlYWZiYWRkNjliZmU3NDYxZTYyOGQ2ZGU3ZDA2NmU5ODVhMzcyZTNjNzA0NzVhZTQxZTE2YmUzZmQwZTkifQ"
-        },
-        {
-          "resource": "repo://forms/HO/CA/HO-01-04/2021-06.md#L703-L709",
-          "version": "repo-lines-v1:sha256:4486dbbf3e160eda5c86ce33222040eebe078c9651466d57d9fc07098fb8f1dc:eyJzZWxlY3RlZExpbmVDb3VudCI6NywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNWUwMzU1ZjExN2ZiMmY4NWYwMjY2NTdjYWFkOTY3MDE0NDI0ZDU3M2I2YTg4MzA4NGE4NGM0NGE3ODQ5Y2NjMSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiYTgyMDgzYWI1NzY2NjU0YTRlNDgwNDZlNDQyMGMzMTA4ZDNjY2ZlZGNjYWZjMTgxYWIxNjYyNDA2OWM4NDAxYSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZDI3ZTQ2NmExYmRkMDhiMjg4YmEwZDQ4MGE4OTYzNjAzZjUzN2RiNjc2NjEyZTg5ODY1NzcyMTNiNGY5OTVjNSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMmUwMmY2NTVhM2NmZjE2NjhiYzBlZjAwYzJmMTMxNGM3YjM2OTI4NDU5NjQyNGMwNzA5NDFmNTcxNmJiYTIxZSJ9"
-        }
-      ]
-    },
-    {
-      "id": "claim_07c9c5aaa7c34d32abcedc9e45759f10",
-      "statement": "HO 01 04 T.57 is an acting state-form cross-reference that directs its provision to be applied as required by CDI-2022-03 B.2 Requirements; that cross-reference does not itself grant earthquake coverage or prove that the insurer made the offer, obtained affirmative authorization, or filed the required materials.",
-      "evidence": [
-        {
-          "resource": "repo://bulletins/CA/cdi-2022-03-earthquake-offer.md#L106-L132",
-          "version": "repo-lines-v1:sha256:2f689b8170d4e8dc0093186e105814eaf32075c8f4b4f496f47284bd68820104:eyJzZWxlY3RlZExpbmVDb3VudCI6MjcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjI2MmIwODMxZjc5NGExZTFlYWFhMTVmODNkOWYyYTRkMTNhYmQwMWQxYTNhMTY3MDYxY2Y1NDc0ZWMzNjczYmYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjgwNTFiMTYwNTQ3YWQ1ZmU1MTY2NjExM2UzYzc0OGFkYzVhNGNjNjVlZTM5NmRhMjY3YWM1ODJjZmIzNGFiZWYiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjkwNmFjZTZmY2VlZmYwOWQzNGMwMjZlZTA4ZTVjMzFlMDdiZWIzMjY1MGE4Y2NjMDM0ZjZjMWQxZmU4MjcyMDAiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjM5Y2E5MzFiNmM1OTVkZjQ5NTZjZTM3MWIwYzI2YzI3ZGZlMGEzOGY4YjlkMDNkZWM2NGQxODg1YTBhMDliMzgifQ"
-        },
-        {
-          "resource": "repo://bulletins/CA/cdi-2022-03-earthquake-offer.md#L197-L218",
-          "version": "repo-lines-v1:sha256:724a8431f76611892fa7e811e7d55f95c4fb9aedf1df02797f8492fd045efd79:eyJzZWxlY3RlZExpbmVDb3VudCI6MjIsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjJiYmQ1MmM5NDkxYmVkMTk0MjJiNTk0OThmMWIwYjRiM2IyODU5OTJlMzZkNDhjZWQ0YTY0NjFkMjdiZDQ2ZTciLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjlmMTFhMmJhYWE0NzJiZmQxN2I3MWFkN2UwNzY5MDc3ZGQwNTdiZjA2MTcwYWM0YzllY2VkYjZiZDJjMTJjOWUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjJjODgyMmQxOGUzMzRhN2JhZTY3ODI4OGYxYjhmOTZmNTdkY2MzZjg0ZWQ0NmIxZDE2OTYwMDFhMDgzMmEwMzciLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImY3MjdkYTRiMGJlYWEwZDg3YzBiODE1NTZiZWI1MzNjY2Q2OTA5NTEzM2Y5M2U5YTVmM2VmYTE0M2Y1MDBlODkifQ"
-        },
-        {
-          "resource": "repo://bulletins/CA/cdi-2022-03-earthquake-offer.md#L637-L704",
-          "version": "repo-lines-v1:sha256:eca533140806b62eb0eadcec18bfe450a4a326cdcf53b90716ea1211e41355b9:eyJzZWxlY3RlZExpbmVDb3VudCI6NjgsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjExNDEyM2QxZDI5NzJhNmUzODM3OWM5NGNmMDI4NDIwODQ4YThjY2M0MWEwNmYwYzFmMTdlMDMwNDA5NTMwODkiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjA3MzRhNTE1ZDNjODM4ZDU4MDY3MTU3M2QyYzQ3NmJkYmQ2NzY1MmEzNDNhYTMwMjAyZjBhNzg4MTNjNmVjZjUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImVhMDY2MDQ0ZDhjODc5MTI5OWI4ZTlhYmFmMDcyNzBhNTg1ZWY1YjJiNjczNTkzZTZkMDMwMDY0NGNjZDJkMDAiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjoyLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjZiMGZhNzdkODY5M2Y1MDIxOGFkZGRmZmU3MDQyMDhhYzlkNzM0YzM2ZGMxZjI5NTRiZmJmOGU5YTA1YzgzNDAifQ"
-        },
-        {
-          "resource": "repo://forms/HO/CA/HO-01-04/2021-06.md#L169-L175",
-          "version": "repo-lines-v1:sha256:135850171207690e0941f6eea76bfbba05564e335c1212bb7d85a816c417e5e6:eyJzZWxlY3RlZExpbmVDb3VudCI6NywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMDc1ZjdmMjBhNGU0NmJkYzE5Y2IwNGRhNjRjYTdiYmZiY2E2M2Q1MTE3NjAzMmZmYjBiMjA3MzU5MTgxOGY3OCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNzFjNWI1MGJkYmNjMWI3ZDA4MDUyNDE2NWRjMmIxZTY2OWRhZmU2MzRjODg0OGQ4ODNmNmI5MTVhNWNkYmE1OCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiOTQ1ZjcwNDI1NDIwZGUxZGMxNjQyZTAzMDk0ZWM0MzlhYTk5NzhjMjNiZDgwNTAwYTE0MGZmNmRmYWJjNGE1MiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNTkzOGFlZmEwMzk5MDQwNjIxZWQ5ZGVlMmZhYjU3ZDdhOWE1NWQyNTdlNDkyOWZlMWZmZGUxZDMxNGNjZTdmNiJ9"
-        }
-      ]
-    },
-    {
-      "id": "claim_26b98b04a32c4b7f91ba7e064c9db261",
-      "statement": "CDI-2014-06 applies its earthquake-claim standards to claims received on or after 2014-06-30 and uses prompt and reasonable handling standards rather than a numeric acknowledgment or payment deadline in its claims section.",
-      "evidence": [
-        {
-          "resource": "repo://bulletins/CA/cdi-2014-06-earthquake-offer.md#L535-L555",
-          "version": "repo-lines-v1:sha256:9393cc571357a7f60b65b8bb6813b79b6b57c2427e4d24bfd94d88d0bb9931bc:eyJzZWxlY3RlZExpbmVDb3VudCI6MjEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjBhYzQ5NjVhNzU5ZWQ5MzIzNWY3M2UxYWJmZWFjNzcyZTkyOGZiNTRkNDFjNmEyNThmZGZlMGQ4OGUzNjcxYTkiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQ2MWI2ZGFjZDdmMGI5NzA2ZWE4ZTc4YzVkNjU3MTU5NTQ5ZmQyOTY0NjViZWMzZjA0ZjlkODM1ZTFiM2Q2NmUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImJhNjc0NmE3ZDg5OWU2MzllZGYxNmFkNzM3NTJjZmQ4NzExNTA3N2MxNTBhNjg0NzQxZDc5NmRmMWIyZmZlOGQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjMyNzUwMTI0ZDRlYjVjYzNlZWFhYjc2MDhjYjQ3NTk3YjA2MTQyNjRmMjU1ZmI2MDU2MDdiNThiZmYyZWI5NDAifQ"
-        },
-        {
-          "resource": "repo://bulletins/CA/cdi-2014-06-earthquake-offer.md#L583-L614",
-          "version": "repo-lines-v1:sha256:731bcc32e9a19f6c2fb6c001730001f9f6f52ac18ec81d7a788e61effdd458a7:eyJzZWxlY3RlZExpbmVDb3VudCI6MzIsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjM4Y2Y5MWYxZWNjYWEzZThmMmE2ZTI0YTQ5ZjBkZWQxYWUxYzE5MjJhMjk0OTA1ODQ1NjA3YjFkNjFlM2RhOTUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjZmOGYwNTE0YzIzYmE2NTZlNjkwMGVlZGQ5MmUwZGM1N2JmNzUwYTIwYzE5NTcwYzZlZDk3MmViMzkxMDkzYTIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjE5YmE0OTY0NWZlMDE0ODdlM2U1OGZjNzgwMGVhOGI0NDg0ODM5NWM2MTg2ZWM5MTkxN2Y2Y2ZjMTU5Nzg4YjgiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImEzODgwYTRkNTI1ODdiM2NlZmFhNTc4NTZmMTM4YmM2OTJmNWYyNmYyMTUwY2U0MTFkNzJjMDg4NTJiODkzNmYifQ"
-        }
-      ]
-    },
-    {
-      "id": "claim_c5836f1e0cba4b36a3fda740e2f951e5",
-      "statement": "CDI-2022-03 requires a separate nonrenewal notice at least 75 days before nonrenewal takes effect and requires the earthquake offer to be separated from cancellation or nonrenewal communications when combining them would be misleading.",
-      "evidence": [
-        {
-          "resource": "repo://bulletins/CA/cdi-2022-03-earthquake-offer.md#L411-L426",
-          "version": "repo-lines-v1:sha256:cdadfc8666f677247b9660e197301a6027cf3e02fbfacf2587a585a8c05d82fa:eyJzZWxlY3RlZExpbmVDb3VudCI6MTYsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjlkMWI0ZDhkN2Q3MTU1MDY2N2Q2Y2MyOWE2NmJmNTdhNzg1ZDcxZmVjOTU1ZDQyMDVlNGM1MmYwYjBiYTMxOGEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjNlZWQ4ODdmNWRlZTMyMzQ3ODY4NWJlODhhMDY1Mzk2N2MwNGE1ZDllNWQyNzM5Mjc4ZTM3OWQ4MzM0NGIwZjciLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjY0NWIxMzI0NjlkYTU1Y2I3Mjg0YmY1NGMwNDAxOTcxNTFkZjhjODM5ODc2ZDI4YzU1NzliNDcwNzA2YWEzZDUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjVmYTYwOTg0MzdiYWUwNGFhM2I0NGU4OTQ3YjVjM2RlODI1NWYwNWE2MTI3ZjkxZTIzNTI2YWZiZDM2ZjcxMGYifQ"
-        }
-      ]
-    },
-    {
-      "id": "claim_0346d7a600f94949885e2a17f0eaffdf",
-      "statement": "When HO 01 04 governs, its contractual claim-handling terms require acknowledgment within 15 days, acceptance or rejection within 40 business days after requested items are received or a written explanation if no decision can be made, and payment of an accepted claim within 30 business days; CDI-2022-03 instead states prompt, reasonable, and without-unreasonable-delay regulatory standards without those numeric periods.",
-      "evidence": [
-        {
-          "resource": "repo://bulletins/CA/cdi-2022-03-earthquake-offer.md#L523-L529",
-          "version": "repo-lines-v1:sha256:0e9b92f3ff5daabf52d62c0582a6d70b77bdcb8fe68143891055324aaa5c9dd8:eyJzZWxlY3RlZExpbmVDb3VudCI6NywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYmRkODk2ZjUxNjZlMWVkYTUxYzhkYTg3NWQ3ZWUyOWYxMmI0NThhYWMyMzAwMTZkNzIwZWU1YTk2NDM0MTY4ZSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZjA3OThkOGZjMTg4NGQ3YzMyMjU4NDIzMTVlM2U0MWEwZWE4NjczYWZhM2YzZDVhMTE0YTYzYzdjY2Y5YmQzYyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZTAxMDYzYmE5MGI3MDA1Nzk3MzI4NjJiNzUwODk4NTQ4ZWQwYjRhMDYxNzJjNDMyNzczNzI4Mjk0ZjYwZTJkMCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNmRhODE1MTViMDIwYjYzZWMwY2IwZTBjZTI1NjcwYzlmZTZmOGVhOTM0YTVhZDM3N2I1ZGZiNWU3ZTUwNDg5YSJ9"
-        },
-        {
-          "resource": "repo://bulletins/CA/cdi-2022-03-earthquake-offer.md#L580-L590",
-          "version": "repo-lines-v1:sha256:442fba9610c38bb574e87a21a0becef6693a8c27f052f4526299b5158f1b2a55:eyJzZWxlY3RlZExpbmVDb3VudCI6MTEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijk0MDI5NWU4ZjIwMzc4ZjAwMjJlN2I4NzgyYTZhMDI0ZGVkODI3ZTE3Yzg1ZDhiNmY2Zjk1OGQwNmM2YTllMmIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjkyZjJkMThhM2M5MDAwN2M4ODA5MDJlYjE0M2Y3ODFiNmQwNGM2NGI4OTk3Yzc2YzkyZDFmZmNjNWZjNzhhMDMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjkzYzk2MzA1YzBjMTEyMDE0NjAyYmRmZjIyNzk5MmFlNzc4NTgzNDczYjJkZjE0YTNlZmU2M2ZjODhiM2U4MTgiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6Ijk1MDhjOTVhN2M0MjVlZTdhODE4NWVjZWZmNWYxYmNjOTViZTI1ZjAxMjNmNzUzMDUyYjVmZDljYWVhNjQ0ZDkifQ"
-        },
-        {
-          "resource": "repo://forms/HO/CA/HO-01-04/2021-06.md#L471-L483",
-          "version": "repo-lines-v1:sha256:af208dfd13eb285046d2cbc0c5c02ed0a4efa5c8d6559444dc16b6d8d0a90710:eyJzZWxlY3RlZExpbmVDb3VudCI6MTMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijk3MGUxMjNhZWRlZDFmZjllNGY1N2ZjMDk0NTFkZGYxZmI1Zjg1NzVmZDJjYjhmMjY4Mjk5NWZiOTljNTVhOGEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjljZjcwZjgwZmJhZTEwYTQ0Njk4YTk2ZGNlNmYwOTUwY2JjMTdkMzhlNjY0ZDk1Y2Y3NWI2NWNkOTZkY2Q1ZDAiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImM5NjFhN2I3ODA5NjMzNmY2NWQ1NzgyNDU0ZTlmZmMyMDNlNTBlOTBkYmUzN2E1NjVjM2RjOTc0ZWFjNWRiMDIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjA0MzM3ZTkzNmI0Njg2MDRjMjkyZjk2MWJjN2Q1ODAzNjVmNDNlYTlhODVmZjVmYjQzMWNkM2Q2NTA3YTU5YjcifQ"
-        },
-        {
-          "resource": "repo://forms/HO/CA/HO-01-04/2021-06.md#L529-L547",
-          "version": "repo-lines-v1:sha256:21f68771a701b12f799250b55cd21cd312cf11b8bd3847f78870b02a8fff3360:eyJzZWxlY3RlZExpbmVDb3VudCI6MTksImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjRjNTIxN2FkYjM2MjY1ODhjMDQ4NTBlMTg1MjZhYTg3ZDMwNTVjM2M1ZDhiODFjODY3MGFhZThhMDExMGM4YzQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImMyMjk0Njk0NjFhM2U2ZjE2MDY3MDkzZmYyNDlhM2U0M2NkMjc4YWExOTBkYjdiNzJjZmE4YTg0ZTVlYzAzNjEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImI4YmI3NDc3Njg0NGY5NGMxOGU0ZGM1NmU5NzdmYjUyMWFkMDViOGQ5MTRiNTkxYWJhMjU0ZGQzYWE4NTU1OGQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjgxNzU3OWZjZWViZTAyOWM5ODg5Y2ZlYzgyYWVlZjk0MGE5YWI1NTk5MzdkZDVlYWM3NDU4NWJhYTQwZDA0MjcifQ"
+          "resource": "repo://forms/HO/MS/HO-04-54/2021-12.md#L481-L521",
+          "version": "repo-lines-v1:sha256:028627974ae09fda420bf9d55caa460043d7738aa51b1aaf3770415e96140f84:eyJzZWxlY3RlZExpbmVDb3VudCI6NDEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjcxY2RiNzExYjNlZDk4ODlmZDdiZDBjNzZiMWJjOWMyMmFiZmM0ZjQ0ZDZiZThjNWEzZjIwMDc3ZDgyMDhlMDciLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjQ1MjE1Y2NjOWI2MTNmNmJmZjg4YWJkODlhNDQwZGNjZjAzMjFkYTJjZjQ4OGM0NGY2NGFiNzMwMGY2OTE4ZjIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjRiMGVhMjg0YmQ2OGU3Njg5NmE4NDllNzJhMjFmNTBhY2YwYzEyYmU2Zjc0MzYzZmE5YWI2OTVjZTJmODczZWMifQ"
         }
       ]
     }
   ],
   "verification": {
-    "by": "openwiki/0.5.2",
-    "at": "2026-09-19T07:29:25.602Z"
+    "by": "openwiki/0.10.0",
+    "at": "2026-12-18T16:58:07.486Z"
   }
 }

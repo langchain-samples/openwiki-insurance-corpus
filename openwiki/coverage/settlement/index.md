@@ -1,3 +1,3 @@
 # Files
 
-- [Roof Settlement](roof-settlement.md) - Reconciles roof cause, covered damage, matching, repair or replacement, actual-cash-value schedules, and age and condition evidence across applicable HO forms and HO 23 74 editions. Separates contract settlement from state disclosure duties, underwriting controls, and filing memoranda.
+- [Roof Surfacing Settlement](roof-settlement.md) - Contract guide to replacement-cost and actual-cash-value treatment for covered roof surfacing loss. Explains the controlling form or endorsement edition, age threshold, depreciation, evidence, scope separation, deductible handling, and the principal 2018-to-2025 edition changes.

@@ -1,11 +1,11 @@
 ---
 type: state-overlay
 title: Louisiana State Overlay
-description: Louisiana’s hurricane and windstorm-deductible requirements across Bulletin LDI-2012-05, current Bulletin LDI-2020-07, and the HO 01 17 amendatory form. Covers edition selection, named-storm periods, deductible rules, disclosure and advance-notice periods, claims deadlines, claim duties, and separate Rule 540 underwriting controls.
-tags: [Louisiana, state-overlay, hurricane-deductible, named-storm, windstorm, homeowners, claims]
+description: Louisiana overlay for hurricane, named-storm, windstorm, and hail deductibles, including bulletin supersession, disclosure timing, filing controls, claim deadlines, and the attached HO 01 17 contract terms. Separates regulatory and contractual requirements from internal Louisiana underwriting constraints.
+tags: [Louisiana, state overlay, hurricane deductible, named storm, windstorm, hail, notices, policy administration]
 verified:
-  - by: openwiki/0.5.2
-    at: 2026-09-18T05:47:51.376Z
+  - by: openwiki/0.10.0
+    at: 2026-12-18T16:58:07.486Z
 sources:
   - id: openwiki-source-c682388a7af0924de5ae99dd
     resource: repo://bulletins/LA/ldi-2012-05-hurricane-deductible.md
@@ -13,166 +13,123 @@ sources:
     resource: repo://bulletins/LA/ldi-2020-07-hurricane-deductible.md
   - id: openwiki-source-1fa05a0fd929d1f05f011dff
     resource: repo://forms/HO/LA/HO-01-17/2020-09.md
+  - id: openwiki-source-1a23ac5f105f70e05c6ce688
+    resource: repo://guidelines/appetite/la-homeowners.md
   - id: openwiki-source-2b86de67275893a8b33d953b
     resource: repo://manuals/underwriting/manual.md
-generated: { by: "openwiki/0.6.1", at: "2026-10-07T07:41:42.292Z" }
+generated: { by: "openwiki/0.10.0", at: "2026-12-18T16:58:07.486Z" }
 ---
 
 # Louisiana State Overlay
 
-This page separates three layers that must be read together but must not be conflated:
+This overlay is the Louisiana implementation map for deductible disclosures, storm-period administration, amendatory-form terms, and state-specific policy servicing. It is a control layer, not a substitute for the issued policy, declarations, applicable law, or the exact form edition in force.
 
-1. **Regulatory layer:** Louisiana Bulletin LDI-2012-05 for policies written under that edition, or current Bulletin LDI-2020-07 for the later effective period.
-2. **Contract layer:** the applicable policy, declarations, and attached **HO 01 17 Louisiana Amendatory Endorsement**. The form controls a conflict with the policy, but it does not create coverage that the policy does not provide.
-3. **Internal underwriting layer:** Personal Lines Underwriting Manual Rule 540. It controls carrier acceptance, referral, and documentation; it is not a customer-facing coverage term.
+## Governing instruments and precedence
 
-The bulletin constrains how the insurer discloses, files, and administers a deductible. The attached form supplies the contractual deductible, named-storm-period, loss, and claim mechanics. The policy-effective date and the policy’s attached edition determine which contract text is live; a superseded bulletin or form is not silently replaced for an older policy.
+The Louisiana set contains two bulletins and one amendatory-form edition:
 
-## Edition and authority map
+| Instrument | Edition and effective date | Status and role |
+| --- | --- | --- |
+| Louisiana Bulletin LDI-2012-05 — *Hurricane Deductible Notice* | 2012-05-01 | Superseded by LDI-2020-07 for policies effective on or after 2020-07-15, but remains in force for policies written under the earlier bulletin. The source expressly marks that transition (`repo://bulletins/LA/ldi-2012-05-hurricane-deductible.md#L1-L8`). |
+| Louisiana Bulletin LDI-2020-07 — *Hurricane Deductible Notice and Named Storm Periods* | 2020-07-15 | Current bulletin in this corpus. It applies its requirements to affected personal residential property business issued, delivered, renewed, or modified on or after its effective date (`repo://bulletins/LA/ldi-2020-07-hurricane-deductible.md#L1-L8`, `repo://bulletins/LA/ldi-2020-07-hurricane-deductible.md#L63-L69`). |
+| HO 01 17 Louisiana Amendatory Endorsement — Edition 2020-09 | 2020-09-01 | Contract layer for HO-3 Louisiana business when attached. It modifies the policy for Louisiana law, controls a conflicting policy provision, and leaves nonconflicting provisions applicable (`repo://forms/HO/LA/HO-01-17/2020-09.md#L1-L9`). |
 
-| Source | Status and boundary | What it controls |
-|---|---|---|
-| **LDI-2012-05** | Superseded by LDI-2020-07 for policies effective on or after **July 15, 2020**; it remains relevant to policies written under the earlier edition. ([2012 bulletin metadata and supersession](repo://bulletins/LA/ldi-2012-05-hurricane-deductible.md#L1-L9)) | Earlier hurricane-deductible notice, disclosure, claims, filing, and approval requirements. |
-| **LDI-2020-07** | Effective **July 15, 2020**; applies to affected personal residential property business issued, delivered, renewed, or modified on or after that date. ([2020 bulletin metadata](repo://bulletins/LA/ldi-2020-07-hurricane-deductible.md#L1-L7), [B.1.21 and B.2.1](repo://bulletins/LA/ldi-2020-07-hurricane-deductible.md#L51-L61)) | Current Louisiana regulatory requirements for hurricane deductibles and named-storm periods. |
-| **HO 01 17, 2020-09** | Louisiana amendatory endorsement effective **September 1, 2020**. It applies only when attached to the policy. ([form metadata](repo://forms/HO/LA/HO-01-17/2020-09.md#L1-L7), [T.0 scope and precedence](repo://forms/HO/LA/HO-01-17/2020-09.md#L13-L25)) | Contractual windstorm and hail deductible, deductible-change notice, named-storm period, and claims terms. |
-
-A later bulletin does not itself rewrite an earlier policy. For a claim, first identify the policy effective date, applicable form edition, attached endorsements, declarations, and the bulletin regime; then apply the contract and the regulatory constraints to the same facts.
-
-## Control flow for a Louisiana storm claim
+The form **implements** the bulletin relationship in the contract: its T.1.71 says the insurer will provide deductible notice as required by LDI-2020-07 and that the notice does not alter the endorsement (`repo://forms/HO/LA/HO-01-17/2020-09.md#L198-L202`). That is an implementation link, not permission to use a notice to create, remove, or expand coverage. The 2020 bulletin likewise says summaries cannot alter the policy and that the policy and endorsements govern contractual rights (`repo://bulletins/LA/ldi-2020-07-hurricane-deductible.md#L27-L43`). For assembly and effective-date handling, see [Policy Assembly: Editions, Endorsements, and State Attachments](../policy-assembly/editions-and-state-attachments.md).
 
 ```mermaid
 flowchart TD
-    A["Identify policy effective date and attached Louisiana form"] --> B{"Select applicable bulletin regime"}
-    B --> C["2012 bulletin for policy written under that edition"]
-    B --> D["2020 bulletin for business issued renewed or modified on or after 2020-07-15"]
-    C --> E["Read policy declarations and attached contract terms"]
-    D --> E
-    E --> F["Confirm covered direct physical loss and cause"]
-    F --> G{"Do the policy and facts support the storm deductible"}
-    G --> H["Use other applicable coverage and deductible terms"]
-    G --> I["Check named storm period when the contract requires it"]
-    I --> J["Calculate and apply the contractual deductible"]
-    J --> K["Explain the basis and meet notice and claim deadlines"]
+  date["Policy or transaction effective date"] --> bulletin["Select applicable Louisiana bulletin"]
+  date --> form["Verify attached HO 01 17 edition and declarations"]
+  bulletin --> disclosure["Deliver required deductible disclosure"]
+  form --> contract["Apply contractual trigger and deductible"]
+  disclosure --> claim["Reported storm loss"]
+  contract --> claim
+  claim --> period["Determine named storm period and loss facts"]
+  period --> payment["Apply deductible in force for the loss"]
+  payment --> explanation["Explain result and retain support"]
+  internal["Appetite and R540 internal controls"] --> bind["Bind, refer, or decline"]
 ```
 
-*This flow shows the date-sensitive authority selection and the contract-first claim sequence required by the Louisiana sources.*
+*The flow separates bulletin selection, contract administration, claim determination, and internal underwriting authority.*
 
-## Superseded position: LDI-2012-05
+## Contractual deductible mechanics: HO 01 17 (2020-09)
 
-### Applicability and deductible rule
+When attached, HO 01 17 provides the operative windstorm-and-hail deductible terms:
 
-LDI-2012-05 applied to an admitted insurer delivering or issuing a Louisiana property policy containing a hurricane deductible, including a policy that is renewed, amended, or replaced. The insurer had to identify the deductible, explain when it could apply, distinguish it from other deductibles, and keep the notice with the policy materials. ([2012 bulletin, B.1.1-B.1.8](repo://bulletins/LA/ldi-2012-05-hurricane-deductible.md#L13-L29))
+- It applies to covered direct physical loss caused by windstorm or hail. The form sets a **2% minimum** and **5% maximum**, applies the deductible before payment, and leaves the insured responsible for the deductible portion (`T.1`–`T.7`; `repo://forms/HO/LA/HO-01-17/2020-09.md#L35-L49`).
+- Windstorm includes wind, gusts, and wind-driven debris; hail includes hailstone impact and resulting direct physical damage. Windstorm or hail need not be the sole cause, and wind-driven rain is included only when it enters through an opening created by windstorm or hail (`T.8`–`T.14`; `repo://forms/HO/LA/HO-01-17/2020-09.md#L49-L63`).
+- The deductible is separate from a deductible for a loss not caused by windstorm or hail. In a mixed covered loss, apply it to the windstorm-or-hail portion and the other deductible to the remaining covered portion; related damage from the same event is one occurrence, while separate weather events may be separate occurrences (`T.15`–`T.20`; `repo://forms/HO/LA/HO-01-17/2020-09.md#L63-L75`).
+- The deductible applies across covered dwelling, other structures, personal property, applicable loss-of-use, debris-removal, and other covered property or costs described in the endorsement. It does not create coverage, increase a limit, or overcome an exclusion (`T.21`–`T.26`, `T.37`–`T.47`; `repo://forms/HO/LA/HO-01-17/2020-09.md#L75-L113`, `repo://forms/HO/LA/HO-01-17/2020-09.md#L145-L160`).
+- The applicable deductible is the one determined by the policy terms in effect at the time of loss. A later change is not retroactive to a loss that began before its effective date (`T.2.8`–`T.2.13`; `repo://forms/HO/LA/HO-01-17/2020-09.md#L209-L221`).
 
-The 2012 regulatory ceiling was **5% of insured value** for the deductible applicable to windstorm and hail losses. The notice also had to state the basis used to calculate the deductible and match the deductible in the policy. ([2012 bulletin, B.2.1-B.2.12](repo://bulletins/LA/ldi-2012-05-hurricane-deductible.md#L47-L71)) This is the 2012 bulletin’s regulatory limit; it is not a substitute for identifying the deductible and calculation method in the applicable policy or endorsement.
+The 2020 bulletin independently caps a hurricane deductible at **five percent of the applicable covered loss** and requires the calculation basis to be disclosed (`B.2.13`–`B.2.16`; `repo://bulletins/LA/ldi-2020-07-hurricane-deductible.md#L85-L97`). Do not silently substitute that bulletin wording for the form's 2%–5% contractual selection or for the declarations. For the legacy LDI-2012-05 population, the bulletin stated that the windstorm-and-hail deductible could not exceed **five percent of insured value** (`B.2.10`–`B.2.12`; `repo://bulletins/LA/ldi-2012-05-hurricane-deductible.md#L63-L73`).
 
-### Named-storm trigger and disclosure
+## Named storm period and storm-loss administration
 
-The 2012 bulletin did **not** prescribe a fixed named-storm period or a 72-hour continuation. It required the notice to explain whether the hurricane deductible applied only after a hurricane had been declared or designated by an authorized governmental authority, and to identify the event or condition used to determine applicability. ([2012 bulletin, B.2.4-B.2.8](repo://bulletins/LA/ldi-2012-05-hurricane-deductible.md#L55-L65)) Do not import the 2020 form’s 72-hour rule into a policy governed only by the 2012 position.
+HO 01 17 defines a Named Storm Period as beginning when a named-storm designation takes effect and continuing for **72 hours after the designation ends**. Reliable weather information, including governmental weather-authority information, may establish the designation. Loss timing is determined from the facts, not solely from the date damage is discovered; a loss that begins during the period remains subject to the provision even if damage continues afterward (`T.3.1`–`T.3.6`; `repo://forms/HO/LA/HO-01-17/2020-09.md#L261-L273`). LDI-2020-07 requires the notice to explain when the period begins and ends and to state the 72-hour continuation (`B.1.5`–`B.1.7`, `B.3.20`–`B.3.22`; `repo://bulletins/LA/ldi-2020-07-hurricane-deductible.md#L19-L31`, `repo://bulletins/LA/ldi-2020-07-hurricane-deductible.md#L209-L223`).
 
-The disclosure had to be clear, conspicuous, understandable, and separate from other deductibles. It could be delivered in an application, declarations page, endorsement, renewal offer, or separate communication, but presentation could not obscure the deductible. The insurer had to provide it before the applicant became obligated under the policy and before renewal when the renewed policy contained the deductible. ([2012 bulletin, B.2.2-B.2.6 and B.2.13-B.2.15](repo://bulletins/LA/ldi-2012-05-hurricane-deductible.md#L49-L59), [B.2.21-B.2.24](repo://bulletins/LA/ldi-2012-05-hurricane-deductible.md#L89-L95))
+For an insured, HO 01 17 requires prompt notice of a loss that may be related to a named storm, protection of covered property, preservation of damaged property when practicable, cooperation, and production of available weather, photograph, receipt, repair, ownership, and condition information (`T.3.7`–`T.3.16`; `repo://forms/HO/LA/HO-01-17/2020-09.md#L273-L301`). A storm designation alone does not establish that all damage was caused by the storm, and pre-period damage is not converted into storm damage merely because it is discovered during the period (`T.3.17`–`T.3.24`; `repo://forms/HO/LA/HO-01-17/2020-09.md#L289-L301`).
 
-### Advance notice and filing deadlines
+For claims administration, LDI-2020-07 requires a reasonable investigation, a policy-and-facts basis for applying a hurricane deductible, a clear explanation of the basis and payment effect, documentation of named-storm-period determinations, and correction of improper applications (`B.4.1`–`B.4.20`; `repo://bulletins/LA/ldi-2020-07-hurricane-deductible.md#L259-L299`). The form adds these operative service deadlines:
 
-For an **increase in a windstorm deductible**, the 2012 bulletin required written notice at least **30 days before** the increase took effect. The insurer could not make the increase effective without the notice and had to state the effective date and preserve evidence of delivery. ([2012 bulletin, B.3.8-B.3.16](repo://bulletins/LA/ldi-2012-05-hurricane-deductible.md#L153-L167)) A revised notice was also required when the deductible was changed, and a new deductible had to be disclosed before the policyholder was required to accept the policy containing it. ([2012 bulletin, B.2.21-B.2.23](repo://bulletins/LA/ldi-2012-05-hurricane-deductible.md#L89-L95))
+- acknowledge receipt of a claim within **14 days**;
+- after receiving all requested items, accept or reject the claim within **30 business days**; and
+- pay an accepted claim within **30 business days** (`T.5.1`–`T.5.6`; `repo://forms/HO/LA/HO-01-17/2020-09.md#L421-L447`).
 
-Before using a hurricane-deductible notice, the insurer had to file it with the Department, identify the forms and endorsements to which it applied, and obtain Department approval. Filing alone did not authorize use; an approved notice had to be used without unapproved alteration, and material revisions had to be filed before use. ([2012 bulletin, B.5.1-B.5.8](repo://bulletins/LA/ldi-2012-05-hurricane-deductible.md#L257-L273))
+The form also requires a proof of loss when reasonably requested and requires the insured to provide the requested information (`T.5.2`–`T.5.4`; `repo://forms/HO/LA/HO-01-17/2020-09.md#L433-L441`). A claim payment does not waive investigation of other damage or establish coverage for damage not included in that payment (`T.3.20`–`T.3.24`; `repo://forms/HO/LA/HO-01-17/2020-09.md#L301-L309`).
 
-### 2012 claims requirements
+## Required Louisiana notices and disclosures
 
-The 2012 claims standards required the insurer to investigate a reported loss promptly, determine the deductible from the policy terms in effect for the loss, and advise the insured when the hurricane deductible might apply. The insurer had to evaluate cause and timing, distinguish hurricane-deductible damage from damage subject to another deductible or no deductible, and document the allocation. ([2012 bulletin, B.4.1-B.4.6](repo://bulletins/LA/ldi-2012-05-hurricane-deductible.md#L215-L227))
+### Issuance, binding, renewal, and policy changes
 
-A payment or denial that reflected the deductible required a timely written explanation of how the deductible affected the result. The insurer could not delay adjustment of undisputed portions while evaluating deductible applicability elsewhere, had to preserve material claim communications and documents, and had to correct an erroneous deductible determination and pay additional amounts due. ([2012 bulletin, B.4.7-B.4.18](repo://bulletins/LA/ldi-2012-05-hurricane-deductible.md#L229-L251)) The 2012 bulletin states prompt or timely duties here, but does not provide the HO 01 17 form’s later numeric claim deadlines.
+For the current LDI-2020-07 population, the disclosure must be clear, conspicuous, understandable, consistent with the contract, endorsements, declarations, and law, and provided before the applicant is bound when offered coverage is subject to a hurricane deductible. At renewal, it is required when the renewed policy includes, changes, or continues a hurricane deductible (`B.1.1`–`B.1.4`, `B.2.2`–`B.2.6`; `repo://bulletins/LA/ldi-2020-07-hurricane-deductible.md#L15-L25`, `repo://bulletins/LA/ldi-2020-07-hurricane-deductible.md#L63-L81`).
 
-## Current position: LDI-2020-07
+The disclosure must identify, in policy-consistent terminology:
 
-### Applicability, deductible rule, and named-storm period
+- the hurricane or other storm deductible and the coverage to which it applies;
+- the event, weather determination, governmental designation, policy definition, or other condition that triggers it;
+- the named storm period's beginning and end, including the 72-hour continuation;
+- whether it is separate from or related to another deductible and how multiple deductibles are ordered;
+- the calculation basis, including the insured value or other policy basis for a percentage deductible; and
+- the effect on the covered loss, without suggesting that a percentage is a fixed dollar amount or that a deductible changes coverage (`B.1.4`–`B.1.12`, `B.2.6`–`B.2.16`, `B.3.1`–`B.3.15`; `repo://bulletins/LA/ldi-2020-07-hurricane-deductible.md#L21-L43`, `repo://bulletins/LA/ldi-2020-07-hurricane-deductible.md#L73-L97`, `repo://bulletins/LA/ldi-2020-07-hurricane-deductible.md#L181-L209`).
 
-LDI-2020-07 applies to affected personal residential property insurance issued, delivered, renewed, or modified on or after **July 15, 2020**. The insurer must administer the deductible and named-storm period consistently with the policy contract and may not apply a deductible the contract does not authorize. ([2020 bulletin, B.1.21-B.1.22 and B.2.1-B.2.2](repo://bulletins/LA/ldi-2020-07-hurricane-deductible.md#L51-L63))
+A deductible change must be communicated before it becomes applicable. For an **increase in a windstorm deductible**, LDI-2020-07 requires written notice at least **30 days before** the increase takes effect; the notice must identify the old and new deductible, state the effective date, be sent to the address in the insurer's records or electronically where permitted and documentable, and not be obscured as a routine administrative change (`B.3.5`–`B.3.19`; `repo://bulletins/LA/ldi-2020-07-hurricane-deductible.md#L189-L217`). The bulletin also requires updated disclosure when a deductible is added, changed, removed, or affected by a replacement, amendment, or renewal, and requires the renewal disclosure to reflect the new policy terms (`B.3.4`, `B.3.10`–`B.3.18`, `B.3.28`; `repo://bulletins/LA/ldi-2020-07-hurricane-deductible.md#L187-L215`, `repo://bulletins/LA/ldi-2020-07-hurricane-deductible.md#L231-L233`).
 
-The 2020 bulletin states that a hurricane deductible must not exceed **5% of the applicable covered loss** and requires disclosure of whether the percentage is based on an insured value or another policy basis. ([2020 bulletin, B.2.13-B.2.16](repo://bulletins/LA/ldi-2020-07-hurricane-deductible.md#L85-L91)) This regulatory statement must be read with the attached contract: HO 01 17 sets the contractual windstorm-and-hail percentage at **2% minimum and 5% maximum**. ([HO 01 17, T.1-T.6](repo://forms/HO/LA/HO-01-17/2020-09.md#L59-L71))
+HO 01 17 independently makes the 30-day increase rule a contract administration term: notice must identify the affected deductible, the nature of the change, and its effective date; the deductible in effect when the loss occurs controls, and the change cannot apply to a loss that began earlier (`T.2.1`–`T.2.13`; `repo://forms/HO/LA/HO-01-17/2020-09.md#L205-L221`). The form permits delivery by mail, electronic means, or another legally permitted method, makes the latest contact information supplied by the insured operative, and preserves applicable-law requirements (`T.2.5`–`T.2.7`, `T.2.20`–`T.2.24`; `repo://forms/HO/LA/HO-01-17/2020-09.md#L209-L225`).
 
-Where the policy uses the 2020 named-storm provision, the **Named Storm Period begins when the named-storm designation takes effect and continues for 72 hours after the designation ends**. The insurer determines the designation from reliable weather information, which may include a governmental weather authority. Whether direct physical loss occurred during the period is determined from the facts surrounding the loss; the date damage is discovered does not alone establish when the loss occurred. ([HO 01 17, T.1-T.5 of T.3](repo://forms/HO/LA/HO-01-17/2020-09.md#L261-L273))
+### Form, delivery, records, and filing controls
 
-The bulletin requires the notice to disclose the commencement event and the relationship between the named-storm period and the deductible. It expressly requires the notice to state the **72-hour continuation** after the designation ends and not imply that the period ends merely because weather improves. ([2020 bulletin, B.3.10-B.3.12 and B.3.20-B.3.22](repo://bulletins/LA/ldi-2020-07-hurricane-deductible.md#L199-L223)) The period affects deductible application only as authorized by the policy; a storm designation alone does not establish coverage or permit a coverage denial. ([2020 bulletin, B.2.39-B.2.42](repo://bulletins/LA/ldi-2020-07-hurricane-deductible.md#L137-L143))
+The disclosure may be in a separate notice, policy material, endorsement, declarations, or another lawful method, but it must be reasonably accessible and retainable. Oral explanations do not replace the written notice; electronic delivery must be retainable, and paper must be provided on request where applicable law requires it (`B.1.3`, `B.1.13`–`B.1.14`, `B.2.18`–`B.2.20`, `B.3.8`, `B.3.15`–`B.3.17`, `B.3.37`; `repo://bulletins/LA/ldi-2020-07-hurricane-deductible.md#L17-L29`, `repo://bulletins/LA/ldi-2020-07-hurricane-deductible.md#L97-L105`, `repo://bulletins/LA/ldi-2020-07-hurricane-deductible.md#L195-L213`, `repo://bulletins/LA/ldi-2020-07-hurricane-deductible.md#L251-L253`).
 
-### Disclosure and advance-notice periods
+Before using a hurricane-deductible notice with an applicant or policyholder, the insurer must file it for Department review, identify the forms and endorsements to which it applies, and use it only after Department approval and implementation. Material revisions must be filed before use; the approved notice must be used without alteration, and the insurer must retain evidence that the version delivered was approved and applicable (`B.5.1`–`B.5.12`; `repo://bulletins/LA/ldi-2020-07-hurricane-deductible.md#L319-L331`). The insurer remains responsible when a producer, administrator, or other representative delivers the notice, and must ensure consistent terminology across underwriting, policy issuance, billing, claims, customer service, declarations, and automated systems (`B.2.12`, `B.2.26`–`B.2.30`, `B.2.43`–`B.2.49`; `repo://bulletins/LA/ldi-2020-07-hurricane-deductible.md#L81-L105`, `repo://bulletins/LA/ldi-2020-07-hurricane-deductible.md#L145-L161`).
 
-The 2020 disclosure must be clear and conspicuous and identify the deductible, applicable coverage, trigger conditions, calculation basis, relationship to other deductibles, and how the insured can obtain information about whether a named-storm period is in effect. It must be provided before an applicant is bound and at renewal when the deductible is included, changed, or continued. ([2020 bulletin, B.2.3-B.2.10](repo://bulletins/LA/ldi-2020-07-hurricane-deductible.md#L65-L81)) The insurer must retain copies of the disclosure and records showing the applicable policy deductible and delivery method; electronic delivery is acceptable when the recipient can retain the disclosure and paper is provided when required by law. ([2020 bulletin, B.2.17-B.2.20](repo://bulletins/LA/ldi-2020-07-hurricane-deductible.md#L93-L99))
+Maintain the notice content, delivery method, delivery evidence, applicable policy form, deductible calculation, claim-file basis, and any correction. The bulletin requires those records to be available to the Department; a materially inaccurate or incomplete notice must be corrected, and an inconsistent notice cannot be used to impose a term not contained in the policy (`B.1.14`, `B.2.17`–`B.2.18`, `B.3.26`–`B.3.33`, `B.4.2`–`B.4.20`, `B.5.8`–`B.5.16`; `repo://bulletins/LA/ldi-2020-07-hurricane-deductible.md#L39-L43`, `repo://bulletins/LA/ldi-2020-07-hurricane-deductible.md#L93-L105`, `repo://bulletins/LA/ldi-2020-07-hurricane-deductible.md#L221-L261`, `repo://bulletins/LA/ldi-2020-07-hurricane-deductible.md#L285-L331`).
 
-For an increase in a **windstorm deductible**, the insurer must give advance written notice at least **30 days before** the increase takes effect and may not impose the increased deductible before that period expires. The notice must state the prior deductible, the new deductible, and the effective date. ([2020 bulletin, B.3.4-B.3.8](repo://bulletins/LA/ldi-2020-07-hurricane-deductible.md#L187-L197)) A premium notice alone is insufficient unless it contains the required deductible information. ([2020 bulletin, B.3.24-B.3.28](repo://bulletins/LA/ldi-2020-07-hurricane-deductible.md#L225-L235))
+### Legacy LDI-2012-05 population
 
-The insurer must file hurricane-deductible notice language before use, file named-storm language when it affects deductible application, identify the policy forms and endorsements covered by the filing, and not treat Department review as authorization to use incomplete or misleading language. ([2020 bulletin, B.5.1-B.5.11](repo://bulletins/LA/ldi-2020-07-hurricane-deductible.md#L299-L321)) A change may not be applied to an insured before the required notice is provided. ([2020 bulletin, B.5.12-B.5.16](repo://bulletins/LA/ldi-2020-07-hurricane-deductible.md#L323-L331))
+For policies written under LDI-2012-05, retain the earlier bulletin rather than applying the current bulletin retroactively. Its operative baseline required a clear written notice before the applicant became obligated and before renewal, identification of covered property and loss circumstances, separate statement of the hurricane deductible, disclosure of whether windstorm, hail, or both triggered it, the geographic area and calculation basis, and a deductible no greater than 5% of insured value (`B.2.1`–`B.2.13`; `repo://bulletins/LA/ldi-2012-05-hurricane-deductible.md#L49-L77`). It also required revised notice before an in-force deductible change, clear advance notice before an increase at renewal, notice of a new deductible before acceptance, and records showing delivery (`B.2.21`–`B.2.25`; `repo://bulletins/LA/ldi-2012-05-hurricane-deductible.md#L87-L101`).
 
-### 2020 claims requirements
+The legacy bulletin also required filing before use and Department approval before an approved notice became effective (`B.5.1`–`B.5.7`; `repo://bulletins/LA/ldi-2012-05-hurricane-deductible.md#L259-L271`). Do not infer the current bulletin's named-storm-period language or its 30-day windstorm-increase deadline for a legacy policy unless the applicable policy, law, or later effective transaction supplies that rule.
 
-The insurer must acknowledge claim communications without unreasonable delay and provide the responsible claim contact, conduct a reasonable investigation before denying or limiting payment, and explain the decision in plain language with the relied-on policy provision. ([2020 bulletin, B.4.1-B.4.5](repo://bulletins/LA/ldi-2020-07-hurricane-deductible.md#L257-L269)) Before applying a period-dependent deductible, the insurer must determine whether the loss occurred during the named-storm period and document the determination in the claim file. Cause of loss must be evaluated separately from deductible applicability, and a deductible dispute must not delay investigation or adjustment of covered damage. ([2020 bulletin, B.4.6-B.4.9](repo://bulletins/LA/ldi-2020-07-hurricane-deductible.md#L267-L275))
+## Other HO 01 17 policy-administration deadlines
 
-The claim explanation must identify the basis for applying the deductible and the relevant policy language. The file must contain sufficient communications, investigation records, estimates, and decision basis. Covered payment must not be delayed unreasonably after the amount payable is determined, and a hurricane or named-storm period may not be used to reduce, delay, or deny otherwise available coverage except as permitted by the policy and supported by the facts. ([2020 bulletin, B.4.9-B.4.20](repo://bulletins/LA/ldi-2020-07-hurricane-deductible.md#L273-L297)) The bulletin supplies these regulatory claim-handling standards; the numeric claim deadlines below come from HO 01 17.
+These are contractual administration terms of the 2020-09 endorsement, separate from the storm-deductible disclosure rules:
 
-## Implementing contract: HO 01 17, 2020-09
+- **Cancellation:** written notice for nonpayment at least **10 days** before the effective cancellation date; for reasons other than nonpayment, at least **30 days**. The notice states the reason and effective date/time. (`T.4.1`–`T.4.19`; `repo://forms/HO/LA/HO-01-17/2020-09.md#L313-L349`).
+- **Nonrenewal:** written notice at least **30 days before** policy expiration, identifying the policy, named insured, and expiration date. Electronic communication does not replace written notice where written notice is required (`T.4.34`–`T.4.40`, `T.4.48`–`T.4.50`; `repo://forms/HO/LA/HO-01-17/2020-09.md#L379-L391`, `repo://forms/HO/LA/HO-01-17/2020-09.md#L407-L411`).
+- **Suit:** a legal action against the insurer must be brought within **two years after the date of loss**, subject to applicable law and the form's other conditions (`T.7.1`–`T.7.7`; `repo://forms/HO/LA/HO-01-17/2020-09.md#L593-L607`).
+- **Loss duties:** report loss promptly, protect property, permit inspection, preserve evidence, and retain supporting records. The endorsement uses “prompt” or “as soon as practicable” rather than a fixed number of days (`T.3.7`–`T.3.16`, `T.6.12`–`T.6.16`, `T.8.7`–`T.8.13`; `repo://forms/HO/LA/HO-01-17/2020-09.md#L273-L301`, `repo://forms/HO/LA/HO-01-17/2020-09.md#L546-L577`, `repo://forms/HO/LA/HO-01-17/2020-09.md#L657-L670`).
 
-### Contract precedence and deductible mechanics
+## Internal Louisiana constraints — not policy terms
 
-HO 01 17 modifies the policy for Louisiana law. If it conflicts with the policy, the endorsement controls; nonconflicting policy terms remain applicable, and the endorsement does not provide coverage the policy does not otherwise provide. ([HO 01 17, T.0](repo://forms/HO/LA/HO-01-17/2020-09.md#L13-L31))
+Keep the appetite guide and underwriting manual separate from the bulletins and attached endorsement. They constrain selection, authority, referral, and documentation; they do not amend the insuring agreement, declarations, or deductible wording. The appetite guide expressly says it is not a policy, endorsement, binder, or coverage grant and that declarations control the coverage shown (`H.0.1`–`H.0.4`; `repo://guidelines/appetite/la-homeowners.md#L16-L33`).
 
-The contractual **windstorm and hail deductible** applies to covered direct physical loss caused by windstorm or hail. Its range is **2% to 5%**. It is calculated from the terms governing the policy at the time of loss, applies before payment, and does not increase a limit of liability. ([HO 01 17, T.1-T.7](repo://forms/HO/LA/HO-01-17/2020-09.md#L59-L73))
+Relevant internal controls include:
 
-Windstorm or hail need not be the sole cause. The deductible applies when either contributes directly to covered loss, including covered wind-driven rain entering through an opening created by windstorm or hail. For a mixed loss, the windstorm-and-hail deductible applies to the windstorm-or-hail portion and another applicable deductible applies to the remaining covered portion. ([HO 01 17, T.8-T.17](repo://forms/HO/LA/HO-01-17/2020-09.md#L75-L93)) Related damage from the same windstorm or hail event is one occurrence even if discovered at different times; separate weather events may be separate occurrences. ([HO 01 17, T.18-T.20](repo://forms/HO/LA/HO-01-17/2020-09.md#L95-L99))
+- obtain a wind-mitigation inspection when Coverage A exceeds $500,000 (`H.3.3`–`H.3.4`);
+- apply the policy's windstorm deductible, do not offer below the hurricane-deductible floor, do not exceed the maximum named-storm deductible, provide the required increase notice, apply the named-storm window, explain differences from other deductibles, and do not describe a deductible as waived without policy authority (`H.3.8`–`H.3.14`; `repo://guidelines/appetite/la-homeowners.md#L626-L655`);
+- bind Coverage A only within $500,000 line authority, refer amounts above that authority, and do not write Coverage A above $750,000 (`H.7.2`–`H.7.10`; `repo://guidelines/appetite/la-homeowners.md#L1381-L1411`, `repo://manuals/underwriting/manual.md#L7187-L7203`);
+- refer when the maximum windstorm-and-hail deductible is unavailable for selection or the submission is outside the named-storm window, and retain support for exceptions (`540.BA`–`540.BE`; `repo://manuals/underwriting/manual.md#L7496-L7530`); and
+- decline roof age at or above 20 years and refer unresolved roof, condition, occupancy, loss-history, or other state-exception issues under Rule 540. Those are appetite decisions, not reasons to rewrite a deductible notice or claim determination (`540.A`–`540.AM`; `repo://manuals/underwriting/manual.md#L7187-L7275`).
 
-The deductible applies only after coverage is established and does not restore excluded flood, surface water, earth movement, wear, deterioration, or other excluded loss. Covered additional repair costs, debris removal, reasonable protective repairs, and covered loss of use can remain subject to the deductible when the policy covers them. ([HO 01 17, T.37-T.50](repo://forms/HO/LA/HO-01-17/2020-09.md#L133-L159), [T.51-T.75](repo://forms/HO/LA/HO-01-17/2020-09.md#L161-L209))
-
-### Deductible-change notice
-
-HO 01 17 requires at least **30 days’ notice** before an increase in the windstorm deductible takes effect. The notice must identify the affected deductible, describe the change, state its effective date, and use a legally permitted delivery method. The change applies prospectively: it does not apply to a covered loss that began before its effective date, and the deductible in effect when the loss occurs controls. ([HO 01 17, T.1-T.10 of T.2](repo://forms/HO/LA/HO-01-17/2020-09.md#L211-L235))
-
-### Named-storm period and insured duties
-
-HO 01 17’s Named Storm Period begins when the designation takes effect and runs for **72 hours after** the designation ends. The insurer may consider wind, rain, storm surge, waves, tidal water, debris, the sequence of weather events, weather records, inspections, witness information, and other reliable evidence when determining whether the loss is related to the named storm. ([HO 01 17, T.1-T.6 and T.16-T.24 of T.3](repo://forms/HO/LA/HO-01-17/2020-09.md#L261-L309))
-
-A named-storm designation does not establish that all damage was caused by the named storm, and damage that predated the period is not converted into named-storm damage merely because it was discovered during the period. The insured must give prompt notice, protect property from further damage, retain damaged property when practicable, allow inspection, cooperate, and provide available weather information, photographs, receipts, repair information, location, and pre-loss-condition information. ([HO 01 17, T.7-T.19 of T.3](repo://forms/HO/LA/HO-01-17/2020-09.md#L275-L299))
-
-### Numeric claims deadlines and claim duties
-
-HO 01 17 supplies the key numeric claim deadlines:
-
-- **Acknowledgment:** the insurer must acknowledge receipt of a claim within **14 days** after receiving it; the acknowledgment may be oral or written.
-- **Decision:** after receiving all requested items, the insurer must accept or reject the claim within **30 business days**.
-- **Payment:** an accepted claim must be paid within **30 business days**.
-- **Suit:** a legal action against the insurer must be brought within **2 years after the date of loss**, subject to applicable law and the policy’s other conditions.
-
-These deadlines and the related information, proof-of-loss, inspection, cooperation, and preservation duties appear in the form’s claims-handling and suit provisions. ([HO 01 17, T.1-T.16 of T.5](repo://forms/HO/LA/HO-01-17/2020-09.md#L427-L461), [T.27-T.50 of T.5](repo://forms/HO/LA/HO-01-17/2020-09.md#L481-L527), [T.1-T.8 of T.7](repo://forms/HO/LA/HO-01-17/2020-09.md#L597-L613))
-
-The form does not impose a single fixed number of days for the insured’s proof of loss or other requested claim information. Instead, the insurer may request a signed proof of loss and reasonably necessary information, and the insured must provide requested available material and cooperate. The insurer may pay an undisputed portion while other portions remain under investigation, and a claim decision must state the basis with reasonable specificity. ([HO 01 17, T.2-T.6 and T.31-T.34 of T.5](repo://forms/HO/LA/HO-01-17/2020-09.md#L429-L439), [T.31-T.34 of T.5](repo://forms/HO/LA/HO-01-17/2020-09.md#L489-L495))
-
-## Rule 540: internal Louisiana underwriting guidance
-
-Rule 540 is separate from the Louisiana Department bulletins and from HO 01 17. The underwriting manual is internal carrier direction, must be used within delegated authority, requires documentation, and expressly forbids using manual guidance to alter coverage. It requires pre-bind review and referral before binding when referral applies. ([Personal Lines Underwriting Manual, Rules 100.A-100.G](repo://manuals/underwriting/manual.md#L13-L55))
-
-For this overlay, the relevant Rule 540 controls are:
-
-- **540.BA:** refer a risk when the maximum windstorm-and-hail deductible percentage is not available for selection; document the available options and underwriting action.
-- **540.BB:** refer a risk submitted outside the internal **named storm window** and document the submission status and disposition.
-- **540.BC:** apply credits from the state-exception pages of the rating manual only when supported by required risk information.
-- **540.BD:** refer requests for exceptions to Louisiana eligibility criteria before binding or issuing.
-- **540.BE:** retain underwriting support for every Louisiana exception decision, including final eligibility, authority, rating, and exception decisions.
-
-([Rule 540.BA-BE](repo://manuals/underwriting/manual.md#L7501-L7529))
-
-Rule 540’s “named storm window” is an internal binding or submission-timing control. Rule 540 does not define it as the contractual 72-hour Named Storm Period, and it does not replace the bulletin disclosure, form language, or claim determination. Do not expose the manual’s internal language as a policyholder disclosure or use it to expand, restrict, or reinterpret coverage. ([Manual Rule 100.B and Rule 100.D](repo://manuals/underwriting/manual.md#L21-L37), [Rule 540.BB](repo://manuals/underwriting/manual.md#L7507-L7511))
-
-## Operational checklist and failure checks
-
-Before quoting, binding, renewing, changing, or adjusting a Louisiana policy:
-
-1. **Select the regime by date and policy history.** Determine whether the policy remains under LDI-2012-05 or is in the LDI-2020-07 period. Do not backdate the later bulletin or form.
-2. **Identify the contract.** Confirm the declarations, attached HO 01 17 edition, deductible percentage, applicable limit or value basis, windstorm-and-hail trigger, and occurrence treatment.
-3. **Separate disclosure from coverage.** Provide the required trigger, deductible, calculation, other-deductible relationship, named-storm information, and required advance notice. A bulletin notice cannot create coverage absent contract language.
-4. **Apply the named-storm rule only when the contract supports it.** Under HO 01 17, use the designation start and 72-hour continuation, but determine when loss occurred from the facts rather than the discovery date or storm name alone.
-5. **Preserve claim evidence.** Record the policy provision, weather and inspection evidence, cause allocation, named-storm-period determination, deductible calculation, communications, requested items, and payment or denial explanation.
-6. **Run Rule 540 separately before binding.** Check deductible availability and named-storm-window referral, obtain authority for exceptions, and retain underwriting support. Do not treat those internal controls as policy terms.
-
-Common failures are using the 2020 72-hour period for a policy governed only by the 2012 position, applying a deductible not authorized by the contract, imposing an increased deductible before the 30-day notice period expires, treating a named storm as proof of causation, or using Rule 540 as if it were customer-facing coverage language.
-
-<!-- openwiki: broken internal link [/openwiki/coverage/perils/wind-hail-deductibles.md] link "/openwiki/coverage/perils/wind-hail-deductibles.md" is root-absolute, which no real consumer resolves against the repository root (not a coding agent reading the page, not GitHub's Markdown renderer, not a local viewer); use a path relative to this file instead. Fix the href or restore the target, then delete this comment. -->
-<!-- openwiki: broken internal link [/openwiki/policy-assembly/editions-and-state-attachments.md] link "/openwiki/policy-assembly/editions-and-state-attachments.md" is root-absolute, which no real consumer resolves against the repository root (not a coding agent reading the page, not GitHub's Markdown renderer, not a local viewer); use a path relative to this file instead. Fix the href or restore the target, then delete this comment. -->
-For broader deductible calculation and wind-driven-rain principles, see [Windstorm, Hail, and Percentage Deductibles](/openwiki/coverage/perils/wind-hail-deductibles.md). For date-sensitive assembly and the distinction between forms, bulletins, and internal guidance, see [Policy Assembly: Editions, Endorsements, and State Overlays](/openwiki/policy-assembly/editions-and-state-attachments.md).
+For the broader contract mechanics, use [Wind, Hail, Hurricane, and Named-Storm Deductibles](../coverage/perils/wind-hail-deductibles.md). For the separate state-exception workflow, see [Louisiana appetite guidance](../underwriting/guidelines/louisiana-appetite.md) and [state exceptions](../underwriting/manual/state-exceptions.md) when those related pages are available.

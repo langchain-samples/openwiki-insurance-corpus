@@ -1,4 +1,4 @@
-# Scratch compile: regenerate the whole wiki with OpenWiki main (ad3425d) on this
+# Scratch compile: regenerate the whole wiki with OpenWiki PR #1266 head (4530983, includes #1265) on this
 # branch only, to compare against the wiki on main. Same model, effort, concurrency
 # and post-processing as openwiki-update.yml; no reset, resume dispatch or callback,
 # and it pushes only to the branch it runs on. Fires when this file changes, so a
@@ -18,7 +18,7 @@ permissions:
   contents: write
 
 env:
-  OPENWIKI_COMMIT: ad3425d68cd79bda66f5a279ce8a246b1acb847f
+  OPENWIKI_COMMIT: 45309835d956b0fbc3c6ebd8a7bb998453cd1132
   OPENWIKI_COMMAND: --init
 
 jobs:
@@ -67,8 +67,8 @@ jobs:
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
           OPENAI_BASE_URL: ${{ secrets.OPENAI_BASE_URL }}
           OPENWIKI_MODEL_ID: gpt-5.6-luna
-          OPENWIKI_REASONING_EFFORT: low
-          OPENWIKI_PAGE_CONCURRENCY: 6
+          OPENWIKI_REASONING_EFFORT: high
+          OPENWIKI_PAGE_CONCURRENCY: 4
           # The wiki on main predates layout fingerprints (#1256); lock its page paths
           # so the regenerated wiki compares page for page.
           OPENWIKI_PRESERVE_LAYOUT: 'true'
@@ -83,6 +83,14 @@ jobs:
         with:
           name: openwiki-run-log
           path: /tmp/openwiki-run.log
+
+      - name: Upload the run plan
+        if: ${{ always() }}
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: openwiki-run-plan
+          path: openwiki/.run.json
+          if-no-files-found: warn
 
       - name: Remove transient run state
         if: ${{ !cancelled() }}

@@ -1,400 +1,178 @@
 {
   "schemaVersion": 1,
-  "pageVersion": "sha256:a7bb1a28974fc78e2b74fbecc9ddc491b6414b62f79bc916e32adbe75cdaf83b",
+  "pageVersion": "sha256:1acb6d13066561731de0eb0b48c049ff0b8abfd9f4fcb454efe7119e4caea506",
   "claims": [
     {
-      "id": "claim_8c501a946d2b4052ba5299406fb57a3a",
-      "statement": "The claims manual is internal process direction: coverage and claim obligations must be taken from the applicable policy, endorsement, bulletin, or law, and internal thresholds or procedures cannot create coverage or replace contract terms.",
+      "id": "claim_6a5219f3272c4b1e8bbb46f4c2cf112d",
+      "statement": "The claims manual is an internal operating standard: adjusters may investigate, evaluate, negotiate, and pay only within delegated authority, while policy modification requires separate carrier approval; the manual does not alter coverage or create obligations to an insured.",
       "evidence": [
         {
-          "resource": "repo://bulletins/FL/oir-2022-01-hurricane-deductible.md#L37-L49",
-          "version": "repo-lines-v1:sha256:e7443b7f3129364ba8815781a73fd0efc95fb7c2b8527b446e17a9617cb880db:eyJzZWxlY3RlZExpbmVDb3VudCI6MTMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImE5NjY4MDNkYmU0ODAyYmExNWMwOTcyODA3OWZiOTBlNDZmMTEzOWIzMjViNzMxYjQ0ZTAzMTlkN2FkNmI5MzIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmY2ZWZjY2MyZmI4OTg0Mzk2MzBkMjI0ZWQ1ZjJhMmM3NGQwY2MyZmUzMWRhNWM2NjhmNzI3OTcxNjYzMzEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjJkZTUwNmI2ODIyZTY1Y2Y5MDMwNDlhNDA5NDQyZGY3MDViY2NkNmRmOWM4MDhiZDZiYmQ5ZWZkMmM3ZGY2ZjciLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImY4Y2Y5NTc1YmYxYTNmZjYxNDA4MjU1Y2UyYjhjMmZjNDQyNWU0YmNlN2U0MzM5Njg3MjYwMmY1ZDM3YTg2ZGUifQ"
+          "resource": "repo://manuals/claims/manual.md#L45-L57",
+          "version": "repo-lines-v1:sha256:d30df44132eb665720561b296c81cd10969f592e3cefe61f8bc7f3276199e391:eyJzZWxlY3RlZExpbmVDb3VudCI6MTMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImE1ZjE4ZDJkODFlYTVmYzZhZjNjMmVmMDYxNjI1M2E4NGM0MTc0NTNlYTkzYmQ4MTI1ODg1MWYwZTdhOGIyYmEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImQ1NDY2YmYzMjUzM2VjN2M2ZGRmZmQ5OTc4MzExOTI5YjZjZjhhMTYwNTE2ZDI4MzU2YjNlZWYxZGE0ODQyZDAiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImM1ZGQzNDA2MjA4MDVmYWYzYjhiMWE5ZjVmMmQ0OTkyOTA0N2M5ZWRlOTBiNjcyZjgxNTdlOTRhOGYzMDhjYzciLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImZhNjVmMDk3M2I5YjA4MTExNzJiYzFiOWVkMzE0NGJiYzMxMjk4ZmY2NWQ3NjJiYjY4NmFhZmE5OTUzYzY0NGUifQ"
         },
         {
-          "resource": "repo://bulletins/NC/ncdoi-2021-06-claims-handling.md#L31-L45",
-          "version": "repo-lines-v1:sha256:a586dde088d9f48e0e59a4ef053ec64afe3a0ddd6b1795927042cf75b4ae27b5:eyJzZWxlY3RlZExpbmVDb3VudCI6MTUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijg5YzBkNjEzMTg5ZTViYTEzMjY4NmU5ZmIyOWZlMmUxZDY0YWYxYTUzNTFjODI2NTczODNlMDQyODM0N2JkZGMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjI0OTIyZGNhYjBmODc4MjhkOGFlNDkzNTk3MDFmYWUwYWJhYjJmMWM2ZTk0OGY1MGVhYTUyMWFhMWYyYTUwNzUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjRjYWY1NDk2OGQ3NzE2ZmE1MGM3YjlkNGJlZTFjOTgyNDY0MmNjODU2NDgyMGVkNGU3YTc3NDk3M2Y0MTczZGEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImZkYWY0MjM3Yjg3MDhjZjYwZmNjNTYyNWE0MzA1ZmY5Njc0MmNlMjc1ZjAyZjIwZjJlMDQ5NzZjNTQ4MWYzYjkifQ"
-        },
-        {
-          "resource": "repo://manuals/claims/manual.md#L6631-L6647",
-          "version": "repo-lines-v1:sha256:dcc4e8b9b44acec6a26f6b260bda2815b0cae4550f5a2c0997f2de2146880165:eyJzZWxlY3RlZExpbmVDb3VudCI6MTcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjNhM2Y4Y2Y1MWE1MTFkZmI4ZGJiNDhjYjUwNGY4NTI5YTU1NjRkODhhMmJmOTQ0OWI4OTc4YzRhNTBhNzM0YzYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImZkYTZmNGJhYTMxOTlmNDFjN2YzZTBiNDRjNzYyM2IxMTIwMDkwYmZiYWU0OWM4NjFlYThkMTA3YmFiNzczNTAiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImUxNWViOWYyM2UxMTYzMTgyMWEwZTkwODI0NDU3MTRmYTNkYjk3Y2Y1MTg1Y2RlZWMyYWQ4ZmQyYTdlYjE2ZjIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImZhNDI4YWI2MmVhZmUyMDI2Mzk0ZDdiODQxY2E5M2UyM2VjYmE0ZGY0MjYyOGVlN2Q1YWUyYTlkMDNjNTAzNzYifQ"
+          "resource": "repo://manuals/claims/manual.md#L7-L21",
+          "version": "repo-lines-v1:sha256:c858230fb6c9d6830d9e252f16d655df4ffd943efece3089a9176acb7af0959e:eyJzZWxlY3RlZExpbmVDb3VudCI6MTUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQ5YzI5MDg2ZjI0MTdlMzMzMzk4ODU4MDVmZjBjOWRhOWIxMjU4MDUwMzAxNDZiNWVhM2ZhZmY0OGU3MDBkNmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImMxN2U4YzE4MjQyMDVlNDM5MTkwOWE3ZTBmYjhlOTA3MDYxYjA1NjdhMDZhOTY4ZjQwYWZjMDgwZThmYTQzOGUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjcyYjhhMGUzMzAzZTk3NGM5OWZjYTMxMDkwZTJlMTAzNmNiN2JjMjkyZDdlM2Y1MDNjNzMyNzhiMWZkYTQyNzYifQ"
         }
       ]
     },
     {
-      "id": "claim_8d8372f9bbcd4fa9807526eb692f6614",
-      "statement": "Policy assembly is edition- and attachment-specific: the Mississippi HO-3 2018-09 edition remains in force for policies written under it even though it is superseded for policies effective on or after 2024-03-01, while the Florida HO 01 09 endorsement forms part of the policy and controls over conflicting policy language.",
+      "id": "claim_b1326b45b74041629f94d4ace4ac81e8",
+      "statement": "The manual requires referral before committing the carrier on an evaluated loss above $25,000, prohibits splitting activity to avoid authority review, and requires approval for payment, denial, settlement, or release communications beyond assigned authority.",
       "evidence": [
         {
-          "resource": "repo://forms/HO/FL/HO-01-09/2023-07.md#L13-L33",
-          "version": "repo-lines-v1:sha256:1fa6f0187b196348090deece1019ff0d0e4772296bcd84f78904ddc6bc601190:eyJzZWxlY3RlZExpbmVDb3VudCI6MjEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImU0Y2E3NjA1NzBhNDViMDllYzU0MGMzZWE2NzhhNWI2ODM2M2NiNzM1YTA4Y2Y4MmRiZGQxZGJjNjVjMjliODEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjZjNDczOTU3MDgyNTczM2Q5MDExOGMyNTEyM2JmZDc1ZTJkMWE1MGIxYzZkNzY5Yzg5ZDYxZTZmZDMyOGY4MDkiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjZhM2NmNTE5MjM1NGY3MTYxNWFjNTEwMzRiM2U5N2MyMGVkYTk5NjQzZmNhZjViYmU2ZDQxYWQ1OWJkMTIxNjciLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImNkYzQxZTRhY2JkOTc4YzJhYzNlNDEyYjViZjdhZjE1YjIxMTY4OTdlNjFmYjBhYzM0NTUzNGUxZmE2YTZkMDAifQ"
+          "resource": "repo://manuals/claims/manual.md#L139-L151",
+          "version": "repo-lines-v1:sha256:f0c9ac9ca21c6e60684eb1186a971114b75771271021d7f060bbfc101a8c3934:eyJzZWxlY3RlZExpbmVDb3VudCI6MTMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQ3YzJhNWRiYmZjMDIzNjFiNzRlMWFiZTM2Y2M4OTkxNGFhMzBhMDk0M2Q4MTkyZTE3M2Q4NTg0ZjcxYmU5MTMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjMyMGZmZmVmYWEzY2JlMWFjMGE0ZDVjMmNkYTQ1NmUyMDI0MWM1N2IzMTMzYWFiNWZhOTMxYmNiMDBmMDI1NzMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjljN2ViZWMwZjRkY2RhNTQzM2QyOGViYjA2YTczNDlmMDhiNjIwYmEyNmQwMzA2YWI0NWZjNjQyMDcwODU5NmUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjMyNTY3MTNkN2NjNDMzYmVlZDQzYmJiZjVkODFkNTBjMjRhNTU5NDJjODhlODY2MDhkODU2MmE1MDAyZWVjM2EifQ"
         },
         {
-          "resource": "repo://forms/HO/MS/HO-3/2018-09.md#L1-L9",
-          "version": "repo-lines-v1:sha256:8ac41345651bfa93eb0de52fb7542552f3276a26db2a6d51c7ba236815f46444:eyJzZWxlY3RlZExpbmVDb3VudCI6OSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZjUyZDcxMTEwM2Q1MGE0Mzc4MzBjNmZiY2QwNGZiNGJhYjQ5YTBmODJmNmQyNmQxYzc5MWM2ZTg0ODhkZDA5MCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZTY1MTA1MjI4ODJlZjMwODAxNDg5MWQ3ODdmMWVmYmRmNGJjY2M4NzIzMWRjOGQwYjM4MjRjZmEyNGNmZmYxMyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjAsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNmEzY2Y1MTkyMzU0ZjcxNjE1YWM1MTAzNGIzZTk3YzIwZWRhOTk2NDNmY2FmNWJiZTZkNDFhZDU5YmQxMjE2NyJ9"
+          "resource": "repo://manuals/claims/manual.md#L657-L665",
+          "version": "repo-lines-v1:sha256:681e9894b93e612f5c153e881ee02d24f24ff58450ec6abad5c0babda16ed7a1:eyJzZWxlY3RlZExpbmVDb3VudCI6OSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiY2M1M2IzODA3MjNlOTE5NDgwZDA4MmEyZWE2ZDNhZTIzZWI0NmMxNThjOGY0NzU0ZjJhODNmNDk0NmQwMWI5OCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiYWJhN2M4MWQ1YTQzZGYzN2M1MTViODgzY2EwZTAxNWEwMGE5NzAxMTNjY2QzZWNmYjEyNjc1OTNmY2Y3YjIwMiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiOTAzMjE0YWM3YTZiMjcxMDAxMWRlODdkNGJiZWFiMGFhMWE3ZjRlYmZkNTZlNWMzYmMwZjQ3MzhiNDZjOTliYSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNWM1MDlhZGVjZTU2NTcwMDhkMDBjNzQ1YmI2ZjRiZmE2OTBlODljYjE1ZTJjMmI4Mjc2MWNlM2E4OGViYjgzOSJ9"
         }
       ]
     },
     {
-      "id": "claim_6d5aaa3af77b4725976a6ee78b44201b",
-      "statement": "Claim intake opens a file on receipt of loss information, records the source and reported facts, verifies reporting authority, acknowledges receipt without a coverage promise, and preserves a chronological record of material communications and actions.",
+      "id": "claim_9a201476ef6e4db98c5a96eee0335962",
+      "statement": "The manual requires a reservation-of-rights letter within 10 days, tailored to known facts and delivered to every party entitled to claim communications; the reservation is distinct from a denial or acceptance, and investigation and mitigation continue unless a coverage resource directs otherwise.",
       "evidence": [
         {
-          "resource": "repo://bulletins/TX/b-2019-02-prompt-payment.md#L53-L69",
-          "version": "repo-lines-v1:sha256:d91426020127e5a6dcfd16124cc136a9b3b2d0ca2c9f2f6bf2fa33231a1a0a6d:eyJzZWxlY3RlZExpbmVDb3VudCI6MTcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjY0NmI4Yzk2MDkxNzk5NGEyZjIyZTgxM2IxMTJmYWZjNjJiODhkNzNiMjJhYmVlNTYyMmJjY2NhMDMxY2I0YzIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijg5NTRiMjM5YzQ5ZTM0MDUyZDdiMzFmMmIzMTNiNWQ5MGJlZmY0ZGFiNDdlNDAwNzljZGI0OGNlMWZiY2RkMzkiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjJlZDdhYTE2Y2U0ZDhkNzFhZjc5NzY0M2EyMDdkZjEwZGRiNjc2ZTRkMGUxYTQ3MjQ2N2E3YTkzYjkyODhiNjQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjQxYzc0M2U1OGRmMDAwZjkyNTZlNzM0NWVkMDFjM2RmYTU2NjA2M2UyOTc3YjMzODFkN2E2ODg3ZTdmYTBhM2QifQ"
-        },
-        {
-          "resource": "repo://manuals/claims/manual.md#L389-L435",
-          "version": "repo-lines-v1:sha256:eb933bc8808ec2d87c56532f2765fda89ab83febc06666469506c1b54b03214d:eyJzZWxlY3RlZExpbmVDb3VudCI6NDcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjlkNjg5Yzc3YjkyYjIzZGE0ODA1OGI2MjhmNWE2OWE4NmM5ZTkyMDU1YjBhNTM5NTNjMmYwODU1MTA3ZGQ3M2YiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImNkZDk0NDJlMjI4ZDFjZmU4ZjhkYTA5YmExMzlhNDZkYjg4OWRmYjNjY2UwMWY3MjdhMDgzODU0ODRhNWQ0MTQiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjI5Y2NkMjhkOGIzYWI1N2Q1Njc1ZjYxMTNmYjc1YjRiNWZhNGM2ZTMxOWI1MTY3NzA1OGViZDgxZWJkODI5ZmQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjM0NWFjNWQ5YjUxYmI5OTExN2Q1YTcwMDI1MzMyMzk3MzNiMmZkYTU2MDFmMWIyNWI3ZTA3NmI4YmZjYjRmMGQifQ"
-        },
-        {
-          "resource": "repo://manuals/claims/manual.md#L525-L535",
-          "version": "repo-lines-v1:sha256:dad6509535c5a64037c7183d0a166c0b818d9da6488ed48b343e39d1c5203daf:eyJzZWxlY3RlZExpbmVDb3VudCI6MTEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImRhNjFmOWFhMmJlMjdmMWUyYTJmYzQ3Mjc3ZDJhYjQ2Zjg5NWY4Y2JiOGFlNjlmZTNkYTNkNGY4NGU0MTMxNzMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijk0OWUzNDFmODllNmMwMmU5NWRjYzMzZDNkMWQxYTQ5OTg3YzczYWE5NWFhZGZhMjk2ZTZlOTE2NDUxOTI3N2UiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImU1MzBhZWRkNmFlNTg5ZmEzZmFlOTAxNGNlZWRiOGI4ZDZhZTBiN2YwMDgxMzZmOTdhZjNhMjZmNWEyNWE3MGIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImQzMDA5YWNiZjAyYWY1YzVjYWJlYWE2YmVmYzc1ZDY5YzNmYzY0MDQ1ZGE1NWNmMjllNmU1OWRmMTY3ODRjMmUifQ"
+          "resource": "repo://manuals/claims/manual.md#L479-L503",
+          "version": "repo-lines-v1:sha256:fe28b2817b2ac6fc65128ec0139697dcebc9d9d91e6dab16fa9a63df1404134c:eyJzZWxlY3RlZExpbmVDb3VudCI6MjUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjllNWI1MTkzZTI0ZmYzMmY4Y2ExMzFhMzllNWE3ZjI2MzExMmYyZTg2MmZiODdkNGVkYjkxMzRlMzhjYTAzOWIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImExYTcwNzIxMjZkZTc5MDU1NDM1NWZkMzJiNWFhYWZhNmE3NGE3MzYxNTYwYmM5MGQzZWEzNDFmMWNjOWUxNDgiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjU3ZTdmNjI3ZmJkNWE5YWFiNjkyOWZiMGM3MTMxZWE1OGFlZDNkOTVkOWY1MWFmZTI5Mjk2MDkxMDJmZjg4OWEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjAxMGIxMDc1MjM1ZTYzNmU4ZmYzOTBiNzgzYTU2YzVlYTYyZGE5NmM1NzcwMGMyZDRiNGI3YjdmMDc1ZDhhMTMifQ"
         }
       ]
     },
     {
-      "id": "claim_ddd40956d79040ea9e1121cbbeba994e",
-      "statement": "Claim evaluation must keep coverage, causation, scope or valuation, and payment authority distinct; inspections, estimates, proofs of loss, payments, and appraisal do not by themselves resolve every issue.",
+      "id": "claim_1485bddaba3f4f988f427fadfa89990c",
+      "statement": "The manual treats proof of loss as the insured's claim presentation rather than a coverage determination: the handler applies the period in the applicable coverage terms, reviews submissions for material completeness, preserves the carrier's position, investigates material inconsistencies, and pays an authorized undisputed covered amount without waiting for unrelated disputed portions.",
       "evidence": [
         {
-          "resource": "repo://forms/HO/FL/HO-01-09/2023-07.md#L431-L439",
-          "version": "repo-lines-v1:sha256:deae1a5a5f6edecdfc9c1f3919d25c76334755c85d4a3b23eedcccb0b99b7f60:eyJzZWxlY3RlZExpbmVDb3VudCI6OSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMGIzNTg3OTA3ZGY5YTA2NmJiMzFjN2UwNGY4ZjljMzVjNmIxMDRlZmZmZTFmNmFhMTU2OGVhNzZkYmU4ZDlkNiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiYjg0NWU3YWIwYzZhMjg1NGRjNDhiMDM4ODFlZmJmYzg1ZjQzZWU2NTQ3ZmQ0YjljNGYxMzZhMmJiMjE0ODRkOSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYzFhN2ZmMTlhMjczMWRkZjMwOWEwMDRlMjkyMTFkOTI2YzAyZTVjM2RhZjc5MTUyMWNiOWU0N2M4YjJjMWFlZSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiM2M1MzkyNTJjNzljYWUxNTBkNGJiYWNkZmRjMTY1YmJiOTUzNWYxZWNmYjI3MTU5NDdmNTM1Nzk2OTZlMjA1NyJ9"
+          "resource": "repo://manuals/claims/manual.md#L3603-L3649",
+          "version": "repo-lines-v1:sha256:85d01b30f156d3fce05f87d685267ff9c1997a30b7a68c8de135c787c8c055f7:eyJzZWxlY3RlZExpbmVDb3VudCI6NDcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImNhY2ZhZGNkMjFjMjFkMWI0MDQxODJiYmFhZmZkZGMzNTY2MTQwNmYyZWQ2YTY2Mzc4MDA2MmY3MjdiOWNjZWUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImQyMTg2Y2U4ZTIxMTQzYzIwOWQ3ODA3NWNmMWRkMjRkY2ViMDNkYmU1OGFjYTdhMzkwMDNjMjJmNDFiN2IxMjAiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImIzNmE3YzU2MmEzYzEwMDBlOGU4ZTAwNGJjZjVlOGJlZWUzNjAxMjA0OGE3OWEyYTUxYWI5MDNhZTljM2E1NzIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImYyMmE1ODc2NzNhMGFjNzViZmI4OTc2MTc4YmIxOTg1ZDYxZjY5NDVlNDNmNzUzZTQ4YzBhM2M3MWMwNDg3YWQifQ"
         },
         {
-          "resource": "repo://guidelines/claims/water-loss-handling.md#L13-L57",
-          "version": "repo-lines-v1:sha256:26f9b951a8a4bfe5af3cb7c4bb1d25ed2d091b9a301a9d121bd678ed6f244bcb:eyJzZWxlY3RlZExpbmVDb3VudCI6NDUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjI1ZDc4ZDdhZTNmOTExMjQ4ZjEyZTNhYTBkOWM2NDI0Yjg1YzRhY2RhM2ZjOWQxNDEzNTcxODdiODZiMzFiNmQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjFmMTcyOTlkYmVjNjA4ODM5MDRiMDJmMTdkYjRmZjg4YzMxNGY2MDRlMjQ4ZDM2NzI5MWY4NTEyMjg4YmI3OTkiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjZhM2NmNTE5MjM1NGY3MTYxNWFjNTEwMzRiM2U5N2MyMGVkYTk5NjQzZmNhZjViYmU2ZDQxYWQ1OWJkMTIxNjciLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImU3MWRkNjRlN2RjM2ExNDYyZjE5NjQxOTdiMWY2ZTMzMjcwN2RmYmYwMzY2YzIwN2E1MjYxNjFjNjU5N2NkYzYifQ"
-        },
-        {
-          "resource": "repo://manuals/claims/manual.md#L4061-L4079",
-          "version": "repo-lines-v1:sha256:4bec363bb88efea2044816224085f397e855dad9abf14ba3dd56ea0c13a9cfa5:eyJzZWxlY3RlZExpbmVDb3VudCI6MTksImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImU3M2Y4ZWFkNmIxMjM5NGEzZmQ2MjQwNmI2YmE3MGJkMGZkN2RjYzRhOGNiYzRiZDQ2OTRiNWNkN2JjZTg1N2IiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImYwYjdlYzFjYWQyMzRiZTEyOWJjZTg2NDExNWMwMDAzMjhjODNkOTE3NzliY2VlNzAzNzNhNzE0OWNmMmJkZTEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjYzYTkxNDk2NzVhNTE0ZmQ4YzIwZmU5MTM5MWIwOGUyNmQzYjViZGY1YzAxNWJjYmYyOTFlZDc2Mjk3NWZiM2UiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjJhMGRiNmZjZGFiMGY0MjY4YjdlNjY5MTU2YzRiZjRlZjJkYTBlNTI2YWZhNmFmNDIwOGViZGM2YmQyZjY2ZTcifQ"
+          "resource": "repo://manuals/claims/manual.md#L3663-L3689",
+          "version": "repo-lines-v1:sha256:94b1f9b61f65457dff04cb8855bdf31f6fbdb8839a8bf615a2e129031e32bcfb:eyJzZWxlY3RlZExpbmVDb3VudCI6MjcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijk5YTUzNmI0Yjg5NGYyMzZlMTg0NDNlMDYwMDY4OTBkMzVhM2U4ZDE5Y2MzOGNkM2EyMWVmMTkzM2E4NzVlMmQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImFiMmFkZWJhMDU1Y2JlY2YyYTk0ZTRjNDkxYmVmNzVhOWVhYTBjZTFhZDI5OWM1OWUyOGY5NDRmNWJlNDYwZWQiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6Ijk4OWE1MjJkN2MyYzQ0ZjZlYTM3ZjFjZjg1ZjBlM2NhNmE2Yjg4YTZiMGM5ZDVjMTQ4ZjA0NzBhZmU3MjBlNjciLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjY5OTRkNGFhYTQ3M2UyNDViNTkzZGU2YzY3YzRiMWExYmU5OTk1OGYyMTQxYTc3YTU5YzI5ZmRmZDNkMTUyMmYifQ"
         }
       ]
     },
     {
-      "id": "claim_d81ceb2738334d0b9b4c673176ef53f0",
-      "statement": "Material complexity, disputed coverage or causation, legal or regulatory contact, catastrophe exposure, governmental or code involvement, fraud or recovery indicators, unusual valuation, and other specialized triggers require factual escalation while ordinary supported claim activity continues under authorized direction.",
+      "id": "claim_c6aa109e043e49879c7a875fe43f4338",
+      "statement": "The 2024-03 Mississippi HO-3 form requires prompt notice, reasonable protection and preservation of damaged property, cooperation, and a signed sworn proof of loss within 90 days after request, with specified loss, interest, valuation, lien, and supporting-evidence information.",
       "evidence": [
         {
-          "resource": "repo://manuals/claims/manual.md#L6287-L6321",
-          "version": "repo-lines-v1:sha256:754232d881fc6f60a46e9c475fa930d8fedb6b6e118c42c1cb156817f4774a25:eyJzZWxlY3RlZExpbmVDb3VudCI6MzUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImQyNTFiZTljY2QwMTA2MWVmMWQ5MDc2NzI5ZDRjZTQwZmY0Y2FjNzJiNTNjYTkyMjk4YzVlNWE3YmYzMjMwMzkiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjJmMDE4YTY0ZGM5ZGY4YjVmZWM0Mzc4M2VmMDlkZjI4YjI5OTM2YmM2MDMwZGQ2MWY4NDEzY2YxMmFjMjI2ODciLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImQ0MjEyMjYzMWUwNjJlMWI1OTliZjE0ZmY3NzEwYjliZjMzOWIxY2YwYmQ1Y2E0YjY3OWEwOTEwYWVlOGIyYmEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImJkYzNiZTNiNzM1NmFjMzA4ZTExMDBkM2M0Mjc5NDYwMmY3NjU0MTFmN2I2Y2MxMTRiZDNiN2QzYjI1ZjViZjgifQ"
-        },
-        {
-          "resource": "repo://manuals/claims/manual.md#L6437-L6495",
-          "version": "repo-lines-v1:sha256:e11c2bf6f8ba29bcb3e8a1f03a000ecd60aac54d841d0d730452993f9950a469:eyJzZWxlY3RlZExpbmVDb3VudCI6NTksImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjI4ZGQ5OThlOTBhYTQ2MDhlYTU0ZDRkOTI1OTA0YThmNDQ2MjI3ZTBhNzYxODFmZTgzYjg3OGI1NjI2N2ZkZWYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImEzY2UxYzU3MjQ3ZDkwYWE0ZGJjZjE4YTZjNDI3YTY5MmE1MGZjZjBjYjRlNTNhMWY4MTdmYmZiZTY3YTIwMzAiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjYxNTU5ODAxYTI1ZDc5NGExZDllMjAwMjc2NjVjNDUzZTQzNjJjZDlmYzU0ZjA4OTM2Zjk2OGJhM2NmNmE3NDEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImQ0OGQ1NjY4MTQ0MGI4ZDExNDc5NmU2MTdiYTQ2ODM2NzlhOTMxNjg2MmViODk1NzM1NGE4ODE3ZjQ0Y2NlOWEifQ"
-        },
-        {
-          "resource": "repo://manuals/claims/manual.md#L6551-L6627",
-          "version": "repo-lines-v1:sha256:758a2cc110c539359b61a97f315ee82ab2ea7c817d43876adf05d227f1b8bfb9:eyJzZWxlY3RlZExpbmVDb3VudCI6NzcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjNmMGU0Njc4NjhlNWI5NmNmNDEzMTA2ODE4NzQ1ZWQ0MTU5YzQzOTY4N2RlZThlOWQ2Mzc5MzgxMWVkN2NjOWQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImI3MjA1NGQzM2ViZmU2NmQyNDY1YmI0NmI0ZTI1OTJkOTYwZDk4NmIxZGViYmJjNjljYzI2OTZiZWNjZTIwNmQiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6Ijk5NDg0YjE0OGU1NGQxZWVjMDE3ODM0NWU1ZjZjNTJjZDg1MWFjZmY2N2QyOTdkMTdiMjk5YzFmYjQxMDVmMzUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUxNWViOWYyM2UxMTYzMTgyMWEwZTkwODI0NDU3MTRmYTNkYjk3Y2Y1MTg1Y2RlZWMyYWQ4ZmQyYTdlYjE2ZjIifQ"
+          "resource": "repo://forms/HO/MS/HO-3/2024-03.md#L735-L769",
+          "version": "repo-lines-v1:sha256:606282cdfae45162f9ce70b94ccbefe3a937fb0e4b5e751abb73d7b7aeb7e01b:eyJzZWxlY3RlZExpbmVDb3VudCI6MzUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImQ1MGRmNzhlOTdhMTc2MDUxMTZkYzA1OTlmZDJlMjQ3OWE2MTY1Yzg0OWU5NzM3MTQ5ZDNhNDVlZjNjY2YwNzciLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImQ4M2U0ODIyNmU4ZmIxYWZkYWMzOGM5ZDk0MGVkZWM3MzhkNWNmNTY0NDZiZTgxMThlMjQzNjcyZjQwY2IyN2YiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjE0YzI3ZWExZGYwNmE2YjAzOGFiZGE4YWUxMmRhMTJjZmNiM2Q2NmRjOThjZTYyODFmZGMzNzIzMjBlNTY1ZGMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjI3ZWFkN2M3ZTNiYzJmMDI3ZWExNjA1YzRkODk3YmZlMmZhODAxNWQyM2U5ZDdlN2I1MmFlZDZmMjVjY2QzYjgifQ"
         }
       ]
     },
     {
-      "id": "claim_e102a936dd5c48239d45adb5b3b34060",
-      "statement": "The manual's referral amounts are internal authority controls: it requires referral above $25,000 generally and above $50,000 for catastrophe exposure before commitments beyond delegated authority, and those amounts are not policy limits or customer deadlines.",
+      "id": "claim_76a76a6b131e465c8d01722c0def09fe",
+      "statement": "Appraisal is limited to amount-of-loss valuation: the manual routes coverage, causation, and condition disputes for authority review, while the 2024-03 Mississippi HO-3 requires each party to select an impartial appraiser within 30 days and states that appraisal does not determine coverage, policy interpretation, or compliance with policy conditions.",
       "evidence": [
         {
-          "resource": "repo://manuals/claims/manual.md#L4323-L4345",
-          "version": "repo-lines-v1:sha256:1d2c64b53941a0b4a0f4b6e62d254da728f30fdb6e2cc5a8c54fbfff75f8e479:eyJzZWxlY3RlZExpbmVDb3VudCI6MjMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjJkYjBkNGVlOGUxOGFmNWY3NTZhY2MxMTVkODVhN2Q0Y2UwMzI3ODk4ZjJiOGRmM2JlM2JhZDAzYmNiMjI4YmUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjJlOTdkZTg1NzBhMzMzNGFiZGU1YmE4YWUyMWE3NDY3N2ZjYjZhNzZmNDNlODJmOTQwNDcyYjdmZmE3NDEzZWUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjJmOWI4N2VkMGM4MTBmZjg4YTI5MGQ4YTFhNDUwYWI1MWI0OTk0M2Q2MzNiODA2NzIxZjViOGQ1ZmNmMTU2ZDkiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjczODQ5NzQ2MTE4ZmFkYmNlMGYyNmYwYmM3OTRlMWQyNmIwZWQ0MDE1NTQ3YWU3YmY0MjEzOTVhNmM0NGI5N2QifQ"
+          "resource": "repo://forms/HO/MS/HO-3/2024-03.md#L785-L805",
+          "version": "repo-lines-v1:sha256:0a968be10cf20dca808d5b8ecdd0ccd21b03057c43a05429f849eccdcfcce2a5:eyJzZWxlY3RlZExpbmVDb3VudCI6MjEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijg0YzE1YWJiMTkzZDlhNzMzZWMyZWQ3MDkzN2FjYjcyMWNlM2NmNDkyNzEwMTg4YWFhNGU4ZWRkZDE4MDUxMmUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjI0M2YxOGViYjcwZGI1MDYzNjBjMzNjMGVkNTdkNWE3MDdjZGUyZDZiZGZiYjM2Yjk0NmQ2YjVjMzliZTRjOTUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjRmMzU0ZTZiN2M3N2M3ZmJiZjdjZDAyYTk3NzE0M2QzYWFmYmM2MGUwYzM0NjYxY2I4ZDc0YTE3YWFhMWFlMDMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImU0NjZlZWRiNzFmOTI4YzgxY2M0NzFhNjIwOTAzMmM4MDhiNjE3MWQwNzFiODdiZDliYWY3MDU4MWQwOWNlYWQifQ"
         },
         {
-          "resource": "repo://manuals/claims/manual.md#L6287-L6297",
-          "version": "repo-lines-v1:sha256:b884b8bf376e19a16c28c4aa586b841be60ff636851786f01bd97711524366db:eyJzZWxlY3RlZExpbmVDb3VudCI6MTEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImQyNTFiZTljY2QwMTA2MWVmMWQ5MDc2NzI5ZDRjZTQwZmY0Y2FjNzJiNTNjYTkyMjk4YzVlNWE3YmYzMjMwMzkiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjM1OTljNDc5ZmUwYWFjYjlmZDVhNmUyY2M2MzIwNDFjNjM4YjM1ZDU0ZWE4ZmU0ZjExMThhMzZlNzA2ODRmNDEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImQ0MjEyMjYzMWUwNjJlMWI1OTliZjE0ZmY3NzEwYjliZjMzOWIxY2YwYmQ1Y2E0YjY3OWEwOTEwYWVlOGIyYmEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImEwZjQyODY2NWQ0MWMyZjYzMDcxZWMyY2QwNjE3Nzk4YTYzOWIzZjc4OWU1MzJiZGJlZjJhNTk2ZGJlNmY0MjkifQ"
+          "resource": "repo://manuals/claims/manual.md#L3711-L3765",
+          "version": "repo-lines-v1:sha256:3a3e67f98922cf6215f909c98b46770d419970bc9e89cd25b881cd275b5924c1:eyJzZWxlY3RlZExpbmVDb3VudCI6NTUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjNmZWU5ZjcwNmY2MWQyN2I2NjkyMTk0ZWQwNzY5OTg4ZGE2MjU1YmQwOWQ3MmRmYTQ2NThhYTYyZGVkMTg4NTYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjExZWZmODAwMjFlN2RjNDEzODYxODY4MjhmMTgwOTEyNDZjOTkxYmM4M2NkOTkzYjg1MzJjNWIzMzU2YTAwYTIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImI1NmQyNzQxNzA5MTBlZWEwMTE4M2M4NGQ3NzhiYjhhNDQ0ZmU3YWE2YzlkYWZkZjYxODA3ODg2MDhkYmMzYWQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjZkZDIyNGVjZjRmOTRiYjBmMTE1MWFkZjIxZjYzMzcyYzNiNGViYWMxM2I3YjNiZThmYzdkMzUyMGFlMDlhOWYifQ"
+        },
+        {
+          "resource": "repo://manuals/claims/manual.md#L3767-L3831",
+          "version": "repo-lines-v1:sha256:cc93965def4266da7f59f81c849e067443a848ff598e7133b0a0bbd0af6f5371:eyJzZWxlY3RlZExpbmVDb3VudCI6NjUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijg2YmE5MTUzYTFkY2NmZDk0ZTZmM2MzYjBjNGY3NmI3MDc2ZGQzNjQ3NWI5YjgyZDYxYTQ2ZTMyZjE0M2FiZDkiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjliZGFhN2MzODQ2NmFiNDNhMjQ4YjU5MTRkZDE4YzQwY2Q2MzJkZTliNDgwYzI3MmE2YjQ2YzA0OTUzOGEyNGIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImI2NzcwMTA4M2ZkNjIwZGUzNGI4ZGY2NjUwYjQ3ZDM1NThhODRlMGIwOTlhOTA0ZTQwMDc5MTg3OGFlZWE4NWIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImZhYjE1NWYzNDM0ZmNjNTM4NDExZGUwNjJjMmZlZTMwMzA5ODhlYWFlZTFhMTViMjQ0NDE4MTFiNTczYWM2M2UifQ"
         }
       ]
     },
     {
-      "id": "claim_8a1cacfeb07a4251a17d569339793a2c",
-      "statement": "Proof of loss handling is contract-specific and evidence-based: the handler requests material information, reviews completeness without treating the submission as coverage acceptance, compares it with claim evidence, preserves the record, and pays an authorized undisputed covered amount without waiting for an unrelated dispute.",
+      "id": "claim_c52c8e086a244f66bce543cf21eb33d7",
+      "statement": "Under the 2024-03 Mississippi HO-3 example, loss is payable after agreement, final judgment, or filing of an appraisal award, with the covered amount due within 60 days after the applicable event; the form also requires an action against the insurer within two years after the date of loss. These are form terms that must be checked against the issued contract and applicable law.",
       "evidence": [
         {
-          "resource": "repo://forms/HO/MS/HO-3/2024-03.md#L821-L839",
-          "version": "repo-lines-v1:sha256:dde7270c47d2511e8de2777c91964eab0dc12e7ac6d89e219e956bf0e54ee45f:eyJzZWxlY3RlZExpbmVDb3VudCI6MTksImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjY3MGVhZjdjMTEyOWRkMzVlYzY4NWJmZGU2MjhhNzVmMmYzZjk0MDUwYjI1NTc1MTJiZjUzMTRhZjMzMjRlNGQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjZiNDhiNGU2MGY1MjY5YTU2NmQ2MGMxYmM3MWEzMmM3Mjk4MzgxODBhOGUwYWVmZDQzNmI4N2JiMmJkMzkyZDYiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImM2ODVkMjBiMTNkNzIzN2ZlODEwNzlmMjczNzNkOWI3MTlkYjQ0MjI0N2Y0MTM1Mjc4ODE1YzQ5MTZmNTVjNWYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjUxNTlmNjI0MWYyNzJhOGViN2Y4ODVmMWY5NTliNDliMTBlYjUxYjJhZDcwOTlmMzc4ZTZhN2QxZjg1NjZmNGQifQ"
+          "resource": "repo://forms/HO/MS/HO-3/2024-03.md#L771-L785",
+          "version": "repo-lines-v1:sha256:1104b1951e3759955a60e0a56c44fa4289cd3ebaca0dc19417cf9f5745bceba7:eyJzZWxlY3RlZExpbmVDb3VudCI6MTUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijc0NzM3ZmRhMTMwYjU0YmE4NzNlNzgwZmY3Yzg5MmFiYTIyOWIxZWViMjQwZGYyZWMxZGE3Yzk4ODIwN2IxYTYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijg0YzE1YWJiMTkzZDlhNzMzZWMyZWQ3MDkzN2FjYjcyMWNlM2NmNDkyNzEwMTg4YWFhNGU4ZWRkZDE4MDUxMmUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjlhNjBiZmEyNWYxMWI5MWJiNGMyZGUwYTEwYzZmMzU5NzMyMGE2NGZiYjhjMzA1ZGM2NWIxNWQzZjg4MGY0NjgiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjljN2I2ZjRhZDBkYWIyOTQ4N2Q4NmVkYmQ4MDk0YTEwMDg2YzYyNzQ0ZWY2ZGNjZjEyZDEyZWZiMjc0NzU1MjgifQ"
         },
         {
-          "resource": "repo://manuals/claims/manual.md#L3603-L3685",
-          "version": "repo-lines-v1:sha256:211581c460c05e755d503ad924d11eca2d285b7ebda48234d4ea3a5a49ac5902:eyJzZWxlY3RlZExpbmVDb3VudCI6ODMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImNhY2ZhZGNkMjFjMjFkMWI0MDQxODJiYmFhZmZkZGMzNTY2MTQwNmYyZWQ2YTY2Mzc4MDA2MmY3MjdiOWNjZWUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImZhMDFkZGNlNzk3NWRjOWYyZDBjZTRjOGNlMmU3YmM4YzE2ODU0ZmM0NDI3YTc3ZGFhYjVkMDlmYmM3Y2E5M2MiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImIzNmE3YzU2MmEzYzEwMDBlOGU4ZTAwNGJjZjVlOGJlZWUzNjAxMjA0OGE3OWEyYTUxYWI5MDNhZTljM2E1NzIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjQyMTZmOGY5ZDdhYzAyODdjYTE0ZGRjMTdhNDZhMjMyMDI4ODRjYmIyYTc4ZWZkMTQ5NzgyMWM4ODE3YWUzMGIifQ"
-        },
-        {
-          "resource": "repo://manuals/claims/manual.md#L3687-L3703",
-          "version": "repo-lines-v1:sha256:4d74108a08f2755d977699f1a82902a657be922baecd97a984b54a19aaa87719:eyJzZWxlY3RlZExpbmVDb3VudCI6MTcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjM0MDEzMmFlNGE2MzI2ZDQ5NjVlMWIxNWE0NDIxZjY5MjgzMjQzNDk5YWMyOWRjYjcyNzBiNDYyMDEwM2E2ZmYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQyNmMwNzA3YzRlMTgwODVhYjMwYWQxZDJhYzhmMzQyMjQ2ZDQ1ODM3ZDAwZjJkMGMyNTY1MDBhZWRhZGIxN2UiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImFkNzVmZWEzZWFlZWRlYTBiYjVhZDIwMzUzZTI4NWNhNGUxMjhkMTVmMjgwOTNiNDY3ZTlmZTA3MzU2YjNlYmMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjZmNGEzYzA5NGEwZjM3Y2U0MzM4MDM4ZGMxMDNjZWYxMjRmNGQyMzQ3NTFiYzU1OWNjMjhjZDk5NGI5YWYxNWEifQ"
+          "resource": "repo://forms/HO/MS/HO-3/2024-03.md#L801-L809",
+          "version": "repo-lines-v1:sha256:8a7fd957df0dca46613e8d88ba35923697544e5589c5649439dba0e1410091b7:eyJzZWxlY3RlZExpbmVDb3VudCI6OSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYzIyMDE1MjBjMjRiMjY5YjExYjk5ZjVhYjljY2MxNzUzY2YxYWZkODFkYWM1OWYzMjJlYTliZTBiNGQwYjkwNiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZDc5OGU2NzRjZDRkNTkwOGIwYWJmYzU3YmE4Y2M3NjliNzZkMTg0YjI3NzNkMTRlZTdhNzJhZDY5MzdhODY2OSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMjQxOWI0YzllNWJkODA5NTdhMzU5ZGI4YWJkNjY1ODRhZTQzMzdjYmQyNDA3Mjc5MDRkN2Y3N2I2NjZiMTQzOCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNzBhODY1ZDQ0NDVkZjE1MGE2MDVkMTM4NThlZTQ5YmQ3NTE5NmUwODAyNzU1MGM0N2M2Nzc4NTAwMjJlMzgxMCJ9"
         }
       ]
     },
     {
-      "id": "claim_f70f34f44de6439cacbc67aff59b0cc6",
-      "statement": "The Mississippi HO-3 2024-03 conditions require a signed sworn proof of loss within 90 days after request, while the Florida HO 01 09 2023-07 endorsement identifies a sworn-proof deadline but directs the applicable duty to the endorsement and policy; the Mississippi period cannot be generalized to Florida.",
+      "id": "claim_666ff20e8e254087aa96b63298267892",
+      "statement": "Texas Bulletin B-2019-02 makes the insurer responsible for prompt claim handling performed by adjusters, administrators, managing general agents, and other representatives, and requires acknowledgment within 15 days, acceptance or rejection within 15 business days after reasonably requested items are received, and payment within 5 business days after acceptance.",
       "evidence": [
         {
-          "resource": "repo://forms/HO/FL/HO-01-09/2023-07.md#L37-L45",
-          "version": "repo-lines-v1:sha256:b2323c7b09bba4c835ddbc709767f77c645ee24b84bf0180d0411424ff8c5181:eyJzZWxlY3RlZExpbmVDb3VudCI6OSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMzA0YWY1MTFiMTc0N2Y2MmQ5YThiMDZkMTczNzUyMzcxN2FiNGEzOTdhYWVlMTlhNDcyYTU5NDg2ZjkxNDcwZSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNTAzY2ZjMjc5Njg2NDU3N2E5OWY3M2MxYWYyMDY5OTUxOWM2YjE1YTE0OGI3ZjI0OTkzNWU4Y2YyMTJiMmRmOCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiY2RjNDFlNGFjYmQ5NzhjMmFjM2U0MTJiNWJmN2FmMTViMjExNjg5N2U2MWZiMGFjMzQ1NTM0ZTFmYTZhNmQwMCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiYzA5NzAwOGViOWI5NGVmZWRhZGZiNzk0ZTNkYWMxMzRmZmJjYjEzMzY0NGExNjliNThmZDJhY2EwNjkwZmJhYiJ9"
+          "resource": "repo://bulletins/TX/b-2019-02-prompt-payment.md#L11-L25",
+          "version": "repo-lines-v1:sha256:6c17f4cbceac1ffd5b0af06ae3751f00018e7c9d71c30f0915adff1c582a5db6:eyJzZWxlY3RlZExpbmVDb3VudCI6MTUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjBkNDJkNWNkNGFjMDA4MWU5NGYwMTA3NjEwMjYxYmE1NzA0MGFhNzYwMTY3NWE5NDFiY2U0YWMxNmYyZjEwY2QiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImE3ZmMwZmE3NjFlZjk2ZTFiMDc0ZmQ4MTVhOTdmZTU0YTBkYzM4NDRhZDEzMzZhN2U5M2E1ZTRmYWYzZjQ1ODYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjQ5ZTlmMzQ1Y2VmODE5YzY4NTYyMzVmN2EwN2VkNzAxYzU4OWEyODBjZDhiOTcwYzFjNDAxYzU0ZTkzYTc3ZjMifQ"
         },
         {
-          "resource": "repo://forms/HO/FL/HO-01-09/2023-07.md#L405-L419",
-          "version": "repo-lines-v1:sha256:6c73d5625e1e8705ea02882afd917b3e7a5ad2342e90ddd0bddfd76cf2bcde2c:eyJzZWxlY3RlZExpbmVDb3VudCI6MTUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjU2OThjYzZmMDZlMTliYWU1NGViZjhiMzc0NWIzMTFjNWQ4MDI2OGRiZDczMzM1MWNlZGM5OWFkNjNmMzkzMGYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQ2MjFjMDVhNGU3ZjgxZmQxODI1ZjNkMWY5ZDI3OWFiYmNkNDIzOWZlNGUwNmU3NDlhNjFlNTFkMGRhZTgxZDIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6Ijk3ZWU2YTA0MDQxMTI4MGQ5NmNiZWQ2ZmFiMWU5OGI3YTg0MTU1YzYxNDljY2ZjNzM2NmRjZGMwMGM2NGUxMmUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjUzNTg4YjU3YTc1YjkyYWRiMTdiYWI5OTgzZDFlYjc0YmRhMzMyZjYzNTdmOGIyNDdjOTc2ZGM1NjYxZTM5ZjMifQ"
-        },
-        {
-          "resource": "repo://forms/HO/MS/HO-3/2024-03.md#L823-L837",
-          "version": "repo-lines-v1:sha256:5971226da27ba3a1360f6371aab7805bc6de47647017bcee3481b7360f44bed8:eyJzZWxlY3RlZExpbmVDb3VudCI6MTUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImU1ZjBlN2MyZTY0ODVmNjNmZTMxMzFkMjU3MmEwNzljZDllNjRmM2E3YWVjNGI2YjYxNDZiY2Q3ZmZmMzNiZmIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImNlYThiYzM2YzA5YzQ4MDNjOWNmOGEyMTIzMDliYTRkNzczMDMwMDhkZjE1NGQxZTAzNjJjYWZlYThlMTRlNTgiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjQ2M2JiNmI3ODE4Y2E2MGJjNDNjMTNkNmEzYmRmNjFjYzhmYTdkYjVlZjk2ZjZkY2VlODFjNDEzMzI2NDBkMmYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjU2ZGFmOTRmMGNmYTQ4NjYzODc0MTkzNTE4OTQ0YjgwOTEyZDlmMmZkYzFjOWMzNjQwZTliNGIzYTFhZjM2MTkifQ"
+          "resource": "repo://bulletins/TX/b-2019-02-prompt-payment.md#L218-L249",
+          "version": "repo-lines-v1:sha256:5c1d937e51256ea49b6944d916a5ba5c01fd146619b26097d25363ac343d3b3f:eyJzZWxlY3RlZExpbmVDb3VudCI6MzIsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijk4ZWEwMTgzOGViOGQ0ODNhYzc4MmM5Mzc3ODI0ZDc5MDgyMTgyMzhiODRjYjg5NjE2MTZjNjYyMTNiZDhkNWEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImJhZGFjZTgwZjM4NDUxNmZjNjZjODBmYWZjNWIxNDg1MTJlMGIyNGQwZjUyZTdjNjk2NTFhZDMzYTA4ZjRmMjIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImY1NTFlYzQzNzJhMzNmNjljZWI1MDUwODEwMmYyZTcxZjljMTEyM2QzODM2OTExOTk0NWY2OGVkZWE4OTZlYjYifQ"
         }
       ]
     },
     {
-      "id": "claim_5b3d828342e04abaa152aa7e8a88afd6",
-      "statement": "Appraisal addresses the amount of a covered loss rather than coverage, policy interpretation, causation, or policy-condition compliance; under Mississippi HO-3 2024-03, appraisers are selected within 30 days, the award states amount and actual cash value, and payment follows the form's specified agreement, judgment, or appraisal-award trigger.",
+      "id": "claim_f43b0ea944424d08bb7aedfb5cbc3800",
+      "statement": "Texas prompt-payment requirements prohibit conditioning an undisputed amount on a disputed matter and require authority levels that permit appropriate decisions without unreasonable internal delay; the insurer remains responsible for delegated vendors and must maintain training, supervision, and reviewable claim records.",
       "evidence": [
         {
-          "resource": "repo://forms/HO/MS/HO-3/2024-03.md#L871-L899",
-          "version": "repo-lines-v1:sha256:31e115411195fdf7add37fb9f52e7f66bbfe58a99ebb5388ada28326e381f277:eyJzZWxlY3RlZExpbmVDb3VudCI6MjksImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImQ2YmQ5MWJiYWZkYzUxNTJhNDIzYTUyNDcwZGNhZTAwNjIzMTFhNjkyZmJkYjM2NTU3M2Y4MzBlM2M1MzQ1ZTYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImQ3OThlNjc0Y2Q0ZDU5MDhiMGFiZmM1N2JhOGNjNzY5Yjc2ZDE4NGIyNzczZDE0ZWU3YTcyYWQ2OTM3YTg2NjkiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjI5ODM2ODkxZmUzNTU4NGJiYWViODMyMDM2Y2M2Njk3YTkwZDMzMThmMThhZTc4MWUwZGI1NDgyNTI2YmI1OGQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjcwYTg2NWQ0NDQ1ZGYxNTBhNjA1ZDEzODU4ZWU0OWJkNzUxOTZlMDgwMjc1NTBjNDdjNjc3ODUwMDIyZTM4MTAifQ"
+          "resource": "repo://bulletins/TX/b-2019-02-prompt-payment.md#L247-L267",
+          "version": "repo-lines-v1:sha256:0297b54aacf0be0aae89fb2dbc55d3bb36fa7aea62db6c84bc081a9b5e3b00a5:eyJzZWxlY3RlZExpbmVDb3VudCI6MjEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjNhZjFlNGUxMjFjOTU5NWIwM2EzZWVhZTFiYjVjMGI1YzgxNGQwODVmZmJlOTg4Y2JkZjE2NGQ1OWIwZjhkNjEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijc5OTM4ZTRjNzJlMzVhMmJmMzU4Y2M0MWNlOGQ3NTkxMjFiMjhkMTBiNTMzMDNmYWJlMDgyYWY2N2IzYjhlZjciLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjVlZTBjNmRjYTA5N2Q2MmEyZjMzZTk0YmRmYjliYTI2MDU0NjcwYTg5ODZjNGQwOGM4ZWUzMWZkNmY5Y2I0MzYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjZlODhlOTliZTcwZDVmNGI5MGVhNTU3NjdlOTQ5YzZhMzI4ZmZiZDAxMjQ1YTRkOTZiNjZlYTU0MWIzZDJmOGUifQ"
         },
         {
-          "resource": "repo://manuals/claims/manual.md#L3705-L3793",
-          "version": "repo-lines-v1:sha256:f77c04ade5a7cdb8a36dc1ec594a56641127697850f89e00cb4046704e77f9da:eyJzZWxlY3RlZExpbmVDb3VudCI6ODksImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjgwZDE1ZWFhZTI3NTRkOTE2Y2M4MmQyMGFlOWJkMTE0NmVlMGFiOTk3ZDI0ZmI1ZDMxYmUxZWEzM2MyNTgwYmUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQ2NWE4NGY3NzZjZjhjMWJkNGMyNjhkNDM5ZjcxNWUzYjg4MzIwNjcyZjAyOWFkYmQ0NTk2Y2ZlMzBhNTBkMWUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImVhNTZiNzExYmZhMGExZmU0NGIwYzg1YTMwY2RhNDdlOTNmMTlhOGMyN2E3NDQyZTcwMjhmMmI5N2ZiNWMzZWMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjJkNWI4ZTVjOWIzMGU3YjM4YzViZTIyOTVhYmM3N2E3OTE2YThjNTE2NTU5ZTE5OGY4YzJjZjdhNzc1NTc1MTkifQ"
+          "resource": "repo://bulletins/TX/b-2019-02-prompt-payment.md#L39-L49",
+          "version": "repo-lines-v1:sha256:86cb1adfb373f8b8bb5c1cec8b6ed1a196350d3ecd556b9fa827046769f97264:eyJzZWxlY3RlZExpbmVDb3VudCI6MTEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImEyZmU0YzE3ZmQ0OGUzZTZmMzJlYTU0Y2U1MTlkMTk3YWNjMzAyYzUxZTAzYmU3ODUxOTgxMzRjMmIyMzMzY2IiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImM5ZDQ2ZTE1NGViZGZjYmNmYzE4MzMxYTk5Y2VhN2U3MTcyMjg1MzQ0MGQ4NzU1MjE4MWY0NTdmMGEzNTcxODUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjM4N2U3MzNhMWE3ZjdmMjFlNjg4NWExZDlkZWIyNzU0ZTZlZTAyZDJmYmFlNDU3ZjZkMTAzZjYwZTAxMDFkM2QiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjJlZDdhYTE2Y2U0ZDhkNzFhZjc5NzY0M2EyMDdkZjEwZGRiNjc2ZTRkMGUxYTQ3MjQ2N2E3YTkzYjkyODhiNjQifQ"
+        },
+        {
+          "resource": "repo://bulletins/TX/b-2019-02-prompt-payment.md#L77-L85",
+          "version": "repo-lines-v1:sha256:59dff11cb621f994c52136d28a66930b45492d5d7301ce3cdfcb4bdc831de11b:eyJzZWxlY3RlZExpbmVDb3VudCI6OSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNDViMGQ2YjIzYmY4OWQ3M2I1NDEzZjc2ZDkwOGI1NWNjMDhiMzk2NGMwYmJhOGE2N2Q0ZGQyYzg4NTcxNmJhNCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMTllOGU0MGM0ZjA3MmQ0MTE1Yjg3MDBlYmE1MGU0ZmIxMDAzMGI0ZjJkNGQzOWM1ZDRkZmQ0MGExMmJmYjhmMyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNTUxZDZjODc4ODAwN2RmODM3ZjFhYjAzZjc5NmNlOWRkZWVjMzY0MjNlNTRiMWZkYWYzMGNhZjUzY2NhODgyMiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZDJkYTFkZDQ2YzlhNTQ3M2ZmYzlkY2I3ZjZlOTJmMjIwMzEyMDA2ZWU5YjYyNTk0YjI1NzQwNzhjMjU0MWIxMCJ9"
         }
       ]
     },
     {
-      "id": "claim_172035642d0049d0b725220e6155a977",
-      "statement": "Suit handling requires prompt referral and preservation, and the Mississippi HO-3 2024-03 form requires an insured to commence an action within two years after the date of loss after complying with policy conditions; other forms or applicable law may differ.",
+      "id": "claim_585201a5697448a2abcb8a7c3b4fad62",
+      "statement": "The claims manual activates catastrophe handling for concentrated claim volume, requires verified cause and a common event identifier, and requires referral of incurred exposure above $50,000 to catastrophe leadership before committing funds beyond delegated authority; catastrophe designation does not replace individual damage and coverage evaluation.",
       "evidence": [
         {
-          "resource": "repo://forms/HO/MS/HO-3/2024-03.md#L895-L903",
-          "version": "repo-lines-v1:sha256:41e78611464229a03d716bfc88454b5fd1c7ba1afd530fcd8e71469bf5bd49a0:eyJzZWxlY3RlZExpbmVDb3VudCI6OSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMjQzZjE4ZWJiNzBkYjUwNjM2MGMzM2MwZWQ1N2Q1YTcwN2NkZTJkNmJkZmJiMzZiOTQ2ZDZiNWMzOWJlNGM5NSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNmUxNzI3YWY2OTU4OTFjOTRhYjIyOGZlYjM5Zjg0ZmFlM2FhNzQ5M2NiODg4ZDRhNjhjNmE5MzJmMjRiNTIxNyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiY2IyMWI3M2I3MzYyN2MwZGI3YmVmNjMyZjAwMTNhNGJiZjA2YWY0NTc0ZjYwNGE2MDY4ZmY1NGExODk2MTMzZCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMDlmYjM2MWE3ZTAyYWFhNmZhNjA2MDEyNTQyODRkMTM4MTE2NTEwZTQxZGM1ZmJjYTBmMzk2ZjVhNDUzMGQ5NSJ9"
+          "resource": "repo://manuals/claims/manual.md#L4323-L4347",
+          "version": "repo-lines-v1:sha256:996ac20e6c194bb3f59a7c884d89e0d700b3af1d13de2b43849bf11f132b84c8:eyJzZWxlY3RlZExpbmVDb3VudCI6MjUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjJkYjBkNGVlOGUxOGFmNWY3NTZhY2MxMTVkODVhN2Q0Y2UwMzI3ODk4ZjJiOGRmM2JlM2JhZDAzYmNiMjI4YmUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijk4NjUxYzRmYmM1NzExNTlmOTIyM2NmMDYzYzEwOWRiZmI5OGZkMjc3MjdiNTc3NTI4Mjk5MGE4YjdjYTE1N2MiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjJmOWI4N2VkMGM4MTBmZjg4YTI5MGQ4YTFhNDUwYWI1MWI0OTk0M2Q2MzNiODA2NzIxZjViOGQ1ZmNmMTU2ZDkiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImMwZTJkNTQyODEwM2VkZjljZjMzYjZmOGU3NmI1ZmM5YjZmMzhlZmVkYjEzMTNhZTg2Yjg0YjcxZTg4YThjYTMifQ"
         },
         {
-          "resource": "repo://manuals/claims/manual.md#L3813-L3853",
-          "version": "repo-lines-v1:sha256:6406866cca91a7e55d45d47b860f2e9d0f869a8d01fb458d2bfba86bb114b504:eyJzZWxlY3RlZExpbmVDb3VudCI6NDEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImI5NDY4ZWIxMTdmOGZiNDRlZGQwYzhmZmIxY2Q5OTQ0OTc1NjAyMjUyOWQzNzVhMWIxODczYmI1NjAzMWVmY2UiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQ4NjIyYjZhMTJmNjIzNjY2ZTliOWU1ZTNlZmJhNTRlOGIwMWExYjY0MGExOTlmZTFjMmEyZGQzMmQ2ZTAxMzEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjNkN2RkMTUyZmYwZTU4OGU5ODdiNzNhYjIwMWMyN2FlNzliMjRiNmI0ZGNjNjM0NTNmYWEyOGY5M2M5MTE5OGIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjA3ODgyYmVhYTJiMzYzOGRkYzIyOGZiMGNkMjViMTVlOWNlMzk0ZmRkYWIxZGUzODAxYWQyMjBjMmEzODZjNjcifQ"
+          "resource": "repo://manuals/claims/manual.md#L4431-L4439",
+          "version": "repo-lines-v1:sha256:0226f3f6d1e19af45075fa512677cc8dbb550565d8b72f536baaf0699cec1dc1:eyJzZWxlY3RlZExpbmVDb3VudCI6OSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMjYwYzAxYzlmNGEwZWM1N2JkNGFiZGZiYWZmZmZhM2U5ZTk5Yzg3ODAxNzI0YmUzYzg5YTIzYTk2NmQ1ODdkYSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZmQyNTQ2ZjUxYjEzOGY0ZjhhNGU1NzVlY2IxNDhjMTg4MmY5ODRmZGViZTE3MTY0NjcxMmM4YjU3ZjE1YjA1OSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiODAyOGY3NDA0MmU4YWYwZjE3Y2U5NjA0MGI4YmE5NmRhNTRhNzllZGE2MzA2OWU1MWE4NTNjMjFmOGE1MDUxZiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiY2IzN2RlYTNhMGM1NmE3NTZmMGE3Yzk1MzE0ZDViZjlmMGU5MWU0YjgzOTYwNmMzODU1ZGQ4ODYwODc2ZjkzMCJ9"
         }
       ]
     },
     {
-      "id": "claim_69d8db08f39a43078f00500caf29aa35",
-      "statement": "Prompt-payment controls are jurisdiction- and form-specific: Florida HO 01 09 2023-07 provides an 85-business-day accept-or-reject period after requested items and a 20-business-day payment period after acceptance, while Mississippi HO-3 2024-03 uses a 60-day payment condition tied to agreement, judgment, or appraisal award.",
+      "id": "claim_d02bb0759b244cd3857aa3873a0fd099",
+      "statement": "During catastrophe operations, the manual requires approved correspondence, regular status communication when conditions delay progress, and supervisory approval before closing a claim with unresolved material mitigation, inspection, or coverage issues.",
       "evidence": [
         {
-          "resource": "repo://forms/HO/FL/HO-01-09/2023-07.md#L461-L471",
-          "version": "repo-lines-v1:sha256:f87bbd7d8a5e8ac8a5d503ca4c335348f95cf3d42a644b62865301b77841d016:eyJzZWxlY3RlZExpbmVDb3VudCI6MTEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjI2NTZlODY0MzZjZmI1ZjZkY2VmNmY1ZDdmMDIwMWEwOGMwNjU1NTU4YzJjZTdlYWE0MGU0OTAyOTYyYzQ2MjUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQxNjE3ZGNkZGIzOWIwMjA1MTdiNTAxMTg5OGU1NjE2N2FkNDFlYTlhMjExNjNmNWQ2MmYyNmQ3NDRkZjE3OGIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjIxY2FkMWE1ZGRkMmRjYTFhNzg4N2MyYTNmM2I4NWQ2Zjk1MTg3N2NlMDNkYzM2MDBkY2FlMTM1NWM4MWEwNDciLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjQ5NjhiZWU4YjdlMDhjZGI1MzQ2NmQ3YTJiYjViMWVmZDEyMmRjZDM0ZTZhNjUzYzk3NjJlMTQ5NmRiZTU2NzIifQ"
+          "resource": "repo://manuals/claims/manual.md#L4413-L4417",
+          "version": "repo-lines-v1:sha256:b38103fa77eefc2ef887840272d2b2c98e14a2626746a7a1c04a31ae608481e2:eyJzZWxlY3RlZExpbmVDb3VudCI6NSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNWU5YWE0YWVmMjI4YzljZTIxMDYxYjk1ZDE1ZDJlZGU5NTNkZTUwMDBmZWNhMDU4ZDc5NTEwMmI2ZTJhNTkyMyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMmUyYWVhZjQ0YTlhY2Q5YWY2NzI4NTFmZTJmOGQxYWM5MGE3MzUzZjEzODhlOTllYjZhYzZiMzU1ZDY0YmQ4OSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYzc1OWIwNWVlMjBkMzdiOWY2OThiMzFhNmJmYjVhZmVmMjQ0MzlkM2E0Njg5MzQxYWI3NmFlYjdjYzkwMzVhYSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNDQ5YzQ1ZDU0MTRlODU4MDdmOGI0YTBmZjJhZGFiMmU3NDBhMDMwNmYxNTRkNjhmNDc4NWVkZGQ5NmIyZGM2MyJ9"
         },
         {
-          "resource": "repo://forms/HO/MS/HO-3/2024-03.md#L867-L897",
-          "version": "repo-lines-v1:sha256:30e5105ea51642dd408b851b6309a39900ec976bd58e550ee7ecffd6619832ea:eyJzZWxlY3RlZExpbmVDb3VudCI6MzEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjE2YjNiZGJmZDEyNGVmOTQxYWUzNGU3MTMzZDg5MDUyYjg3M2RjYjhlMzUxMmU0OWM4NmYxYjI5NzkwNGM3N2QiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjI2MWFmNTQ1ODJlMzcwMGE5MDU5NWFhNDc3YjRkMGZiNTQ0YzViYzI2OWZmYzcxYzg0OGU1ODhmMWFhODRhMjQiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImNjODIxMWYyMDM1MDI1OWFmYzlkYmMwODQxODQ0MTdjMTc1ODAzMDliMjA1NDBkZGJlNDNkMTZjOGY1ODIwNTkiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImQ4NTY2NDk4NmRkNTFjYjI5Y2FjMDgwMjdiOWMyMmRlNDVlMTNmODIwNTE3YjI0OWMzNDJmNTgzYzUyMmM3OWUifQ"
+          "resource": "repo://manuals/claims/manual.md#L4581-L4601",
+          "version": "repo-lines-v1:sha256:492f147c6edd660358877c415e0cc33cf1d11b48a59ea6472386561d333e0fcd:eyJzZWxlY3RlZExpbmVDb3VudCI6MjEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjVkNjZkNzU4ODEzODQxZDlmOTA1YTg4MWVjMzQzY2Y4MzlhOWIyNjUxOGNmMzA0ZjJkNjU5NDU4ZGNkZWQ5ZmMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImNlZGQyNDUyNGJlOTY1YzViMGNmMTBjMGVlODIzNjZmNDllNzdlMTBhNzMwYzlhZmVmZTRlNWI0OWIwZTliMTEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjI2OTJhYjFhNmM0MjMyNWY0NzZlMTQ4ZDJlN2I5Yjk0ZDU2NjYwODkyOWYzMjJhNDlhMTllZDFkY2Q0MzM1MmQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjA1OTYwNjZmYTU5ZjBhNzI1YWZjZjlkOWM1YzlhNjQ0ODE0ZGJmNWMzMGY2ZTc5YWEzOWQ2ZDk4N2EzNjVmMGEifQ"
         }
       ]
     },
     {
-      "id": "claim_047473cb154f4e89a2b0a3706ea21dba",
-      "statement": "Texas and North Carolina bulletins require prompt, reasonable, contract-based claim handling, clear explanations, records supporting material decisions, and payment of undisputed amounts when due, but they do not supply a universal replacement for the operative policy's deadlines and conditions.",
+      "id": "claim_2efd7514122a4b238b476c8943b5877b",
+      "statement": "North Carolina Bulletin NC-DOI-2021-06 requires widespread-loss procedures that support consistent evaluations and clear communications, and prohibits using a status notice to delay a determination when needed information is reasonably available; undisputed claim activity must continue while non-blocking information is outstanding.",
       "evidence": [
         {
-          "resource": "repo://bulletins/NC/ncdoi-2021-06-claims-handling.md#L13-L47",
-          "version": "repo-lines-v1:sha256:7c41d85fc319f0dcc97a19823f2e498d76eee5652b50bd82de431894e92a807a:eyJzZWxlY3RlZExpbmVDb3VudCI6MzUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjZmMGZkYzM1M2ExZmNmMjcwNzk2NDNkNTQ0MjVkYmRkNDI2MmY3ZWQxOTAxOGI0YzQ0N2E3ZThhNzAxMzQzYTIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImI1ZTc3MmEzMTgzYWY4NDA2ZTVjZGVlMDRkZjI2Nzc1NDE2YWIwYmZhN2I5MjQ0MDg0MjI4NDE0NDU3NjlhMWEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjZhM2NmNTE5MjM1NGY3MTYxNWFjNTEwMzRiM2U5N2MyMGVkYTk5NjQzZmNhZjViYmU2ZDQxYWQ1OWJkMTIxNjciLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjJlZDdhYTE2Y2U0ZDhkNzFhZjc5NzY0M2EyMDdkZjEwZGRiNjc2ZTRkMGUxYTQ3MjQ2N2E3YTkzYjkyODhiNjQifQ"
+          "resource": "repo://bulletins/NC/ncdoi-2021-06-claims-handling.md#L121-L127",
+          "version": "repo-lines-v1:sha256:489f2860530a3b3d7b5953097574ec4ab0424af402d7c9bfe61821a37805f1ec:eyJzZWxlY3RlZExpbmVDb3VudCI6NywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMDBiM2JiNzEzOTg1MTkzMDRjNWI0YTY4NjQ5NGU5YzZjYmE2NjU0MjkyYzIxMDg2M2IwMmM4MmE2MTkyNWU5ZiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNDAxOTRkMGE4MGY5YmVkMmM2MTczYjNiNGUwMjA5MjQzZjgwMzMyNzFjYTc4M2FmYjFiNTU5ZmRlNjgyODNlNyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZWZmNTc1YWY1OTU0MTJlODI2Njc5YWFlYjBkZjU2Y2JkMGYwNjAzYTg5NDg3NzQ4ODg3NTQ5YWQ1NDVmNWMxNyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiYmM5YTQyYjU5YTQ4MDRjZWY0OGViNTA4MDI1MTVkNTllZmY2ZGQyZjBiNjgwNDk0YjVjMjYwZjczYjNiZGU0OCJ9"
         },
         {
-          "resource": "repo://bulletins/NC/ncdoi-2021-06-claims-handling.md#L63-L103",
-          "version": "repo-lines-v1:sha256:54ab2099547b8eb906adf6a4d5cca7295e2ef8f66697ab0062232e8edb1e6daa:eyJzZWxlY3RlZExpbmVDb3VudCI6NDEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjJkODk5ZTRhZDU1OGVhMGU4YjdhOGQwNDgwZTFkNTJjMzFkZTZjNjVhYWVlYmY4Njk4M2NhMTNlZTM5YmZmYzAiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImVhOWVkZDIyYjQ5MjhiMmVjNjQ5YTc3ODNkMGY3YWZmMTQ3ODBiOTQyYTI0MGUxMmQ4ZTJmYmRiYWIzZDYzZjIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImEzYjMxYzBlNWNkMmIxNmI5YWI4ZmJiMTU0YWExNTkyZmJiNDkxY2Y3OGQ4YmRiZTVhNzMzMmEzNDQ3ZWU3MjQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImRjNThmOGNhNDcxM2QwNzVlYmEzNjM1M2YzNzQ3OTRjNmZlZWFkMzE2YWIyMzI5MmMyM2Y5NTRlNjk3ZjE1NDcifQ"
-        },
-        {
-          "resource": "repo://bulletins/TX/b-2019-02-prompt-payment.md#L13-L49",
-          "version": "repo-lines-v1:sha256:4eda12965132ed647acf003b3f500f91c512b846c48ac19cd28b86f330d8bcc5:eyJzZWxlY3RlZExpbmVDb3VudCI6MzcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjZmMGZkYzM1M2ExZmNmMjcwNzk2NDNkNTQ0MjVkYmRkNDI2MmY3ZWQxOTAxOGI0YzQ0N2E3ZThhNzAxMzQzYTIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImM5ZDQ2ZTE1NGViZGZjYmNmYzE4MzMxYTk5Y2VhN2U3MTcyMjg1MzQ0MGQ4NzU1MjE4MWY0NTdmMGEzNTcxODUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjZhM2NmNTE5MjM1NGY3MTYxNWFjNTEwMzRiM2U5N2MyMGVkYTk5NjQzZmNhZjViYmU2ZDQxYWQ1OWJkMTIxNjciLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjJlZDdhYTE2Y2U0ZDhkNzFhZjc5NzY0M2EyMDdkZjEwZGRiNjc2ZTRkMGUxYTQ3MjQ2N2E3YTkzYjkyODhiNjQifQ"
-        },
-        {
-          "resource": "repo://bulletins/TX/b-2019-02-prompt-payment.md#L69-L113",
-          "version": "repo-lines-v1:sha256:89d693fa9b63a0847100f47205f0251a4d121d08193ff8d0f480a9c752952dbb:eyJzZWxlY3RlZExpbmVDb3VudCI6NDUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijg5NTRiMjM5YzQ5ZTM0MDUyZDdiMzFmMmIzMTNiNWQ5MGJlZmY0ZGFiNDdlNDAwNzljZGI0OGNlMWZiY2RkMzkiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImMwZTE3YTI2ODNkZDdmMjlhM2I5M2M1OGQ5MjA5NjkyMTVhMTY0NzliNmViODdiMmI0MGY2YmEyYzdlZWFmYmYiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjMxY2VlYmRkNjIyN2ZmN2Y3ZmMzYzdlNTYwNzJhOWQ2M2Q3NGQxYmYyYmJjNGNkODcwODY3ZWVjMGFmM2IyNjciLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImZhYWM1Njg1YmFlOWYxYzYzYmJmNWZmMTQ3NmJkNDVmNjI2ZDI0MDUzYjcwOGNhZGQ4NzQ4NTg2M2UzYzk0ZjQifQ"
-        }
-      ]
-    },
-    {
-      "id": "claim_38a68a2e8def4c5eb5011b6758170612",
-      "statement": "Catastrophe operations use an event designation and common identifier, prioritize safety and emergency mitigation, preserve evidence, use alternate inspection methods when access is unsafe, reconcile payments and files, and continue ordinary claim obligations after event operations close.",
-      "evidence": [
-        {
-          "resource": "repo://manuals/claims/manual.md#L4323-L4399",
-          "version": "repo-lines-v1:sha256:20dcd77ad985807c2182ddbac4f715a6bb2a9eee011489a14941341ad0cdce36:eyJzZWxlY3RlZExpbmVDb3VudCI6NzcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjJkYjBkNGVlOGUxOGFmNWY3NTZhY2MxMTVkODVhN2Q0Y2UwMzI3ODk4ZjJiOGRmM2JlM2JhZDAzYmNiMjI4YmUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjRhZWFhMTU4NDFmYzRlNmMwZGFlZWJlZWQxMTNmY2RkOWRiMmJiNDk2MTI1MzMwZGRiZjA1ZTA2YmI3ZDM1ZjgiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjJmOWI4N2VkMGM4MTBmZjg4YTI5MGQ4YTFhNDUwYWI1MWI0OTk0M2Q2MzNiODA2NzIxZjViOGQ1ZmNmMTU2ZDkiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjY5OWMyMDNhMDBlZDU4YmMyNTkxNWNlNzE3OTdhODAxYzA1Yjg2YmI5MzIyNWUzNzllOTBjOTNkYTA2ZDc1ZTkifQ"
-        },
-        {
-          "resource": "repo://manuals/claims/manual.md#L4599-L4717",
-          "version": "repo-lines-v1:sha256:d3b9878c29cba91ad08b2f7f82ac34bae24b5979731e570eae18527d12f19c90:eyJzZWxlY3RlZExpbmVDb3VudCI6MTE5LCJmaXJzdFNlbGVjdGVkTGluZUhhc2giOiIyZmNmODY1NjJlNTgyOTVjODNiZDRhODc4MzI3ZDYzODZiMzViM2VjZGI3MGU4MjQ0NzEyNGY0NjVkNzcwYjU4IiwibGFzdFNlbGVjdGVkTGluZUhhc2giOiJjNjdjNzU0M2ExZjFhZDgwNWI5ZDI4YTUxZmVkM2E2YmMzZDEwNjFhYWM0NWE5OTg1MTM3ZDUxNTI1ODA3ZGI2IiwicHJlY2VkaW5nQ29udGV4dExpbmVDb3VudCI6MywicHJlY2VkaW5nQ29udGV4dEhhc2giOiJhMjgyMTZlZjI0ZmNjMjkzYTA0YTdiNDY1YWMwZGVhMjRiODhiMTUxODM0NDUwZTY5YzM4YTE4NGZhY2EyZjAzIiwiZm9sbG93aW5nQ29udGV4dExpbmVDb3VudCI6MywiZm9sbG93aW5nQ29udGV4dEhhc2giOiIxZTc2MDQxMWNkY2Y4MDA1M2RmYmZiMzMzMGZjNzAyODlhYjA1NTlkNjEwZTY3YWM2MTgyYjExYjI3NmQzZjU1In0"
-        }
-      ]
-    },
-    {
-      "id": "claim_680e3e591a4f400ebe11c737bdf8c6eb",
-      "statement": "Under Mississippi HO-3 2024-03, ordinance-or-law coverage applies to increased cost necessary to comply with an ordinance or law regulating construction, repair, or demolition of a covered building damaged by a covered cause of loss, is limited to 15 percent of the dwelling amount of insurance, requires the requirement to be in effect when the loss occurs, and separately covers required demolition and reconstruction only when the damaged portion is subject to the requirement; the form excludes pre-loss requirements not enforced because of the loss and elective demolition or reconstruction.",
-      "evidence": [
-        {
-          "resource": "repo://forms/HO/MS/HO-3/2024-03.md#L441-L443",
-          "version": "repo-lines-v1:sha256:62818ef658aa2bea8782345e434e8df09a43832798062f0bc44c87e5a465cf5a:eyJzZWxlY3RlZExpbmVDb3VudCI6MywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZWU1ZTQ1N2E4MGRhZDllZjYxOTI0NmRkZTQ4MzhmNzgyZGNiYzc0OTI4M2U2ZmViMTk4ZWViNTk0ZjNiNGMzMSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiOTU3MWY5MTY1NWMxNDA5N2JlNTYyZGUyN2ExNTE4NDExOWE4ZTZhNjgyYzRmZTYwOTc2MTYyZWVmNjdiZDJjYSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMGRiYzdhMzlmZWJlMGMxNGEzNWJhMjA5NTdlNzNlNzYzMTkzNmVmYjYyZWY2ZjY3M2RhYzg5MDhjNzJhYjg5ZiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiYWE1MTExZjhhYzFjZjhmNTBiZTE4YmU2YWQ1N2FiYmI2M2NkNDQ5Y2JjZjg3Mjg5YjliZThjODg2ZWRkZDI5ZCJ9"
-        },
-        {
-          "resource": "repo://manuals/claims/manual.md#L5313-L5359",
-          "version": "repo-lines-v1:sha256:2e5754e259adacfad19917c2cb6386ffb74c670031b00c57b7bf7cb13ff31bc1:eyJzZWxlY3RlZExpbmVDb3VudCI6NDcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjkxMWJmYzczZTVkOWMwMzVkNTIyMDAyMmI5YzAxMzA1OTBjZjZkNjQ5NDFkZGM0YzI2NTg5ZDkyMzk0NmRhNmQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImNlMTAwMDBiMjdjMTIyNmE4YzM1Y2RlYzhlYTBmZDM2MTIxODM4ZTRiMzEwNTczYTg5OWY4OGVkMDA4MThiYjkiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjRjOWVkNTIzMjJlMDY1NWM1YzNiNDYxYTA1NTM3MDAzM2NlYTEyMzQ5MzNkZmY3NzZlMjc2ODE0ODlhYWU4NmQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjQyNDgyNGE5NjkxODNmOGY5N2MyZGYxYjMwNzk2MmM4MGU2YjUwMDZhMWQ0YmVkOTk5Njk3ZjZhNjI2NWRkNDAifQ"
-        },
-        {
-          "resource": "repo://manuals/claims/manual.md#L5385-L5407",
-          "version": "repo-lines-v1:sha256:54381e02a4cc44c31b011d1aa48e1b9814d52bae09b2ddc5c2c4a2bac09ad1d4:eyJzZWxlY3RlZExpbmVDb3VudCI6MjMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjI2MDcyOWI4N2VkMDY4ZGIxMDEzNzM4YjM0YTlhMTA2YjIyZDAxNzdhMDlmNWFjZDYwNzA5NzE5NGQwYjhlNmUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImVjZDJlNjM2ZWUwMmRkYzNiYjE2OTA5ZDUyMmE4ZDYwMzgyNDIyYzMxM2I3MmY5ODg1ZWYzZjdlYTgyM2UxZGEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjE4ZTY4ZWIyYWMzN2Q2ZTFmMmQ1NWVhNjg2MDBkZWZhMGI5NGEwMmQwNzc2ZDIwZDkzNmVlOWE5ZGU2ODcxMmYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjY3MjkzMWRkMDVjNWJjZjA3NGUzY2FkZmRlMTdjNjMwM2I1MzA4MWQ1NzdmYmFmYzIzMTBlYzExMDAzZjExZWQifQ"
-        }
-      ]
-    },
-    {
-      "id": "claim_8da87933d99f4760a590bf1b88bca175",
-      "statement": "Florida hurricane-deductible administration requires clear, policy-consistent disclosure of the trigger, calculation basis, and relationship to other deductibles, with retained records and correction of material inconsistencies; the bulletin does not authorize applying an unsupported deductible.",
-      "evidence": [
-        {
-          "resource": "repo://bulletins/FL/oir-2022-01-hurricane-deductible.md#L129-L161",
-          "version": "repo-lines-v1:sha256:ecc9e78168f7d1baa1da6481f7ac64a6bb384c0969c9a5764f9d787ae16d2716:eyJzZWxlY3RlZExpbmVDb3VudCI6MzMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImI1MWQzNzI2YzRkYTM4MGRiNTcyOGE2MmMyMmRkMmUxNWE3MjMyMTM4NTZkOWFjZTcyYzlmMmRmNjg1ZjI2ZDAiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjhmY2VlMDA5MzU5NzQ2MTU1YjkxY2M1YjdjMjI5MmVlMTgwM2IwZTg1YzI3ODc3MzljYTc5NmMyZGVjOTJkZWEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjUyMjViOGM5NzdkYmRhZjM2MTExOGUxZDcwNWEyNGYxYWEwZWYwMDAzZGY0M2EyOGQzZGVkODVmZjE2ZjFlZWIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjE1YmU1MmUwMTU1OWU3YzY2YTcwNzQwZjgyZDJiMWY0NTgyZjc1MmI3NTlmYWJlOWZhODAwNWNjM2NjZjU3ZGQifQ"
-        },
-        {
-          "resource": "repo://bulletins/FL/oir-2022-01-hurricane-deductible.md#L13-L49",
-          "version": "repo-lines-v1:sha256:609882ff1dc2191c95ba5d0187a541d7536ddbc98c97854622793f3d5ffcab36:eyJzZWxlY3RlZExpbmVDb3VudCI6MzcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjZmMGZkYzM1M2ExZmNmMjcwNzk2NDNkNTQ0MjVkYmRkNDI2MmY3ZWQxOTAxOGI0YzQ0N2E3ZThhNzAxMzQzYTIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmY2ZWZjY2MyZmI4OTg0Mzk2MzBkMjI0ZWQ1ZjJhMmM3NGQwY2MyZmUzMWRhNWM2NjhmNzI3OTcxNjYzMzEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjZhM2NmNTE5MjM1NGY3MTYxNWFjNTEwMzRiM2U5N2MyMGVkYTk5NjQzZmNhZjViYmU2ZDQxYWQ1OWJkMTIxNjciLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImY4Y2Y5NTc1YmYxYTNmZjYxNDA4MjU1Y2UyYjhjMmZjNDQyNWU0YmNlN2U0MzM5Njg3MjYwMmY1ZDM3YTg2ZGUifQ"
-        },
-        {
-          "resource": "repo://bulletins/FL/oir-2022-01-hurricane-deductible.md#L59-L89",
-          "version": "repo-lines-v1:sha256:66a2fc7e9105c7c0ac7141301cdb378d9801df5f93afce1dd64893e26049e691:eyJzZWxlY3RlZExpbmVDb3VudCI6MzEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjI2MmIwODMxZjc5NGExZTFlYWFhMTVmODNkOWYyYTRkMTNhYmQwMWQxYTNhMTY3MDYxY2Y1NDc0ZWMzNjczYmYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImNlNjBlOTQzYzFmN2I2NGEwN2M5MGVhMWNmNjg2ZjVmOWZhYmUxZmE1YTg1ODE2ZWFkZDdiZjI3ODY2NWZkMzAiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjAzMWUxOWMxNjUyMGRmYmE0OTA5MDAyMDJlYjVjZTY0YmQzMmQ0MTVhOWEyMDM4MjI5OGYwMjljOTAyYzNkNGQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImVkYjY0MWE2MDc4NGQyY2VlM2EyN2QzMmQyMDViMWU1OWM1YjkyNTUxZDBmOWFhMmFmYmEzMmNlZWZjZjA0OWEifQ"
-        }
-      ]
-    },
-    {
-      "id": "claim_2e8cc678b6104f9d9745715d6cd3e50f",
-      "statement": "Mississippi DP-3 2026-01 has materially different claim controls from the Mississippi HO-3: its Section I exclusion bars loss caused by enforcement of an ordinance or law, proof of loss is due within 60 days after request, appraiser selection is due within 20 days, appraisal determines only amount of loss, payment is due within 30 days after agreement or a final appraisal award, and suit is subject to a two-year condition qualified by applicable law.",
-      "evidence": [
-        {
-          "resource": "repo://forms/DP/MS/DP-3/2026-01.md#L1436-L1445",
-          "version": "repo-lines-v1:sha256:d284dc3513bc1c8cd8605caa2724735096f79ded49f8a3656db8834fe44c8a5c:eyJzZWxlY3RlZExpbmVDb3VudCI6MTAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjRiNjBhMDA3MzQwNGE1OWEwOTgxNDMwYTllNmYyMGJjNGNjYTc4NmYzZjYzODYxNTE0YjgxN2IyZmYzZDUwMTIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjI3ZjM5NDJjMTEzYTk2YmM2YWJkYzFmMmZlODA0OGI1OWJkZTU0MjBhYWViNWMyNjZjZmZjODY2YTY5NTM5ZmQiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImY2YmRiMTRjNDgwMDQ3NWM5ZDllODVmMjQ4MWMxMDI1MjhiNWRlNjhlNDdjMjIxNmJiOTExOTBiYmQ3ZTkxZTEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjZhZGQ2ZjNiOTE1ZTA4ODdkN2M3OWMxMGM4NDNiMWU3ZWM5ZTAxNzY1MTgwODkwMzVhODZkNTg0M2QxNGM2NTMifQ"
-        },
-        {
-          "resource": "repo://forms/DP/MS/DP-3/2026-01.md#L1767-L1903",
-          "version": "repo-lines-v1:sha256:d1a236c8f067e49eb26ff6c28f483fd82c477a27e21e4e4819dbc229f22cf59a:eyJzZWxlY3RlZExpbmVDb3VudCI6MTM3LCJmaXJzdFNlbGVjdGVkTGluZUhhc2giOiJiYTQwODY4ZWYwZDViMThiZWY4N2JlMDQ5NGNkOTgyYWUyODU2NjczYWQwYjI2NTRjOWU4ODQwYjk0OTg3ZWQyIiwibGFzdFNlbGVjdGVkTGluZUhhc2giOiIxNDU4MDA1YjE4Zjc4NjVlYTNmYjkzNDY2M2M3MjQzOWEzZGJkODRmZDhkODRhYzkzZjUxOTdmNjZiMmM5YzA0IiwicHJlY2VkaW5nQ29udGV4dExpbmVDb3VudCI6MywicHJlY2VkaW5nQ29udGV4dEhhc2giOiJiNzhjYjBkMGJmMjI4NGEwY2JmNjZkYWE3NjNhMDYxOTNhZWQxYmU5OWRiMWUzYTRlNzI4OWYzOGUzMTlmNWZlIiwiZm9sbG93aW5nQ29udGV4dExpbmVDb3VudCI6MywiZm9sbG93aW5nQ29udGV4dEhhc2giOiJjMmIzY2Y1ZWRjZjA3YmRlNTFlNDc4NDgzOWU1Y2EwMjQzOGNiNDgwMDVjZmIyYWExMzNlYzRiOWRiM2VkODUzIn0"
-        },
-        {
-          "resource": "repo://forms/DP/MS/DP-3/2026-01.md#L1996-L2002",
-          "version": "repo-lines-v1:sha256:be245020c518d0efe499b3bcd059cab38c45017c34092841945cf3a824f176aa:eyJzZWxlY3RlZExpbmVDb3VudCI6NywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNWNhOGNjZjdkZTI5YmJhZjU3N2Y2ZGM1Yzg3ZmI3NTM3OTY4MTNmMGQyYjc5MWZiYzUyNDhhZjJiM2I2MzY2MCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiY2M4MmE3NTBjYjcxMDYyY2E0OTJmZTI3NzRlYmU2NTFkOTJkNWRhZTkzMzAzNDI5ZWU2Nzg3YjE5YjRhYjhmNiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNDIxODI4NjcwZDA1NmYyMDhiM2QwZjZjMDM3MjQwNDFmNjZmMzM1OGNhYjAwYjIyMjIyNzI4ZWJmMDgyZDRkNCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiODRjMjM5M2NlYjQxMmJiOWYyOGFhZTVjNmVhNDBjYmZjM2FmYWJkNjlkZWVmNzI0ZjIxYmY5MmE2NzFlNmQ3MyJ9"
-        }
-      ]
-    },
-    {
-      "id": "claim_08efe7e4a0c94c3880df1d931be5da19",
-      "statement": "North Carolina Bulletin NCDOI-2021-06 requires claim acknowledgment within 30 days after receipt and acceptance or denial within 30 business days after the insurer receives all requested items necessary to evaluate the claim; it also requires reasonable investigation, prompt payment of undisputed amounts when due, clear explanations, and supporting claim records, while the claims manual's 15-day acknowledgment target remains an internal control rather than a substitute for the bulletin or policy.",
-      "evidence": [
-        {
-          "resource": "repo://bulletins/NC/ncdoi-2021-06-claims-handling.md#L247-L285",
-          "version": "repo-lines-v1:sha256:4a2f82f33023e3c9818b7bb4b27757da9ea05fa9e2b2d9151eed9b48f4905895:eyJzZWxlY3RlZExpbmVDb3VudCI6MzksImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImY0ZmFhYzIwYWQ0MmM4ZWQ4NWM2OTQ0NmIzZGQzZDNkODI2OWJkMzQ1ZWEwZDUwZTRlNjk4MzU2M2M1OTRjOWMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImYwZWQyYzZlNGU4OTAzOTU3OTE3YTg3MDdjZjlkY2RmMGU2M2JhMzQwYWViZTU1MmRjOWExZDgxYzAwMWU2YjAiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImQ5YjU5ZWJjNGE0ZThkZjBhYzAzOGJkZGQ4NmJkOTFiZjcxOWVmNzYwZDBmNGJmYWYwNGQ0MjhlYmY0OTdkZTUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjU3ZGZlNDFiMDBlOGJhYWFiNDI4YmM1NGExZjFkOGFiMzcwOWFkNTE1NTk2Zjc5NzYwMzBlY2QzZjI0NTFlMGEifQ"
-        },
-        {
-          "resource": "repo://manuals/claims/manual.md#L3953-L4023",
-          "version": "repo-lines-v1:sha256:1da213e528de44eeae0978022764f4799799a9d7ba4abd67609097de835808f2:eyJzZWxlY3RlZExpbmVDb3VudCI6NzEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjExZmI0MWQ2MzE2OTc0NjE3ZDY3NDYxZGU4ODIyMDE1YWRlODllMmNmYzZhMTg3NTg2ZWZmNWJlYmI1ZjYwMzIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjUwODU5YWJhMmI4ZWYwNTQ2NmNlMTRiNmUyNTJkN2JlOWI3NmIwYjhjMGU1ZWNmYTY3MDE0NzRiMDg0NjIxMzkiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImU2MGM2ZTMyYmFmN2M0MTVmMGU4ZTNkYTA0OWFkY2M5MzQ0MDE1MDRlNTY5Y2Y2MzdkZTdjMWZiYjI1NGJjYmQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImExMTQwZmQwOWY1ZmU5YmUyMjdmNDQ1NDJkZWYyODQ5NTEzNmU2ZDllNTVlMzIwYzRmZmE5NjM5YjcwNTZlYzgifQ"
-        }
-      ]
-    },
-    {
-      "id": "claim_b4d982d016b94706a03921e5cebcd96d",
-      "statement": "The North Carolina HO-01-32 form sets contractual claims-handling periods of 30 days to acknowledge a claim, 30 business days after receiving requested decision materials to accept or reject it, and 30 business days after payment becomes due to pay an accepted claim; these form terms must be distinguished from the North Carolina bulletin's regulatory standards.",
-      "evidence": [
-        {
-          "resource": "repo://bulletins/NC/ncdoi-2021-06-claims-handling.md#L245-L285",
-          "version": "repo-lines-v1:sha256:4eb28c2b10e82848aed003f753e8abf7e2a409f0b305e5bf7d0049e621e92cdc:eyJzZWxlY3RlZExpbmVDb3VudCI6NDEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjBhYzQ5NjVhNzU5ZWQ5MzIzNWY3M2UxYWJmZWFjNzcyZTkyOGZiNTRkNDFjNmEyNThmZGZlMGQ4OGUzNjcxYTkiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImYwZWQyYzZlNGU4OTAzOTU3OTE3YTg3MDdjZjlkY2RmMGU2M2JhMzQwYWViZTU1MmRjOWExZDgxYzAwMWU2YjAiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjQ4N2FjNTljMmY0YWJkYjM0MDkzMDQ2Zjc5YzQzOTZhY2E3NTcyODkyYjIzNTk5ZGEwNjFkZTVmNjQ3MjY0ZTEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjU3ZGZlNDFiMDBlOGJhYWFiNDI4YmM1NGExZjFkOGFiMzcwOWFkNTE1NTk2Zjc5NzYwMzBlY2QzZjI0NTFlMGEifQ"
-        },
-        {
-          "resource": "repo://forms/HO/NC/HO-01-32/2018-05.md#L455-L519",
-          "version": "repo-lines-v1:sha256:d926522b34693c900f20f3f060bd448ae1e431f48c439ad9e71980a2124110b8:eyJzZWxlY3RlZExpbmVDb3VudCI6NjUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijk3MGUxMjNhZWRlZDFmZjllNGY1N2ZjMDk0NTFkZGYxZmI1Zjg1NzVmZDJjYjhmMjY4Mjk5NWZiOTljNTVhOGEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjY3OWZhZjg3ZWYyYTQ1MTE2ZGE1MjRiNzQzZmEyNmYxYTI3ZmM4NGM5NjQ3ZGM4M2U3MmJmMGRjNmFlNTRkNDEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjE4MDMyNjM0ZmQyZTk3NjU5OWZjZDcwMWFmMDg4YTE1NTFiOWRiZWM3MTliZDY3MWY5ZDIzYjRkZGVmN2RmNTMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImVjMGQyYTIxZGUxMGZjOTkxM2Q1MDAzNTBiODVmOTVjMzA4YTczYTkxNjYxNzdlMmM3Y2MyMmE0MTYxMjUwMmQifQ"
-        }
-      ]
-    },
-    {
-      "id": "claim_5f4a2ef5f4694c30bd53e37403ffbf40",
-      "statement": "The Texas prompt-payment bulletin sets regulatory standards of acknowledgment no later than 15 days after receipt, acceptance or rejection within 15 business days after all reasonably requested items, and payment of an accepted claim within 5 business days; it also bars conditioning an undisputed amount on resolution of a disputed amount.",
-      "evidence": [
-        {
-          "resource": "repo://bulletins/TX/b-2019-02-prompt-payment.md#L215-L245",
-          "version": "repo-lines-v1:sha256:9647f0caeb68496baa4bc5093e244c4c145456606d6c919fca645250ab9a46ea:eyJzZWxlY3RlZExpbmVDb3VudCI6MzEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjBhYzQ5NjVhNzU5ZWQ5MzIzNWY3M2UxYWJmZWFjNzcyZTkyOGZiNTRkNDFjNmEyNThmZGZlMGQ4OGUzNjcxYTkiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjdiZDNjN2RlNGE5NjI0ZTAxYmFhZDA1MzkwMTk2OGY0NTExMDU0OTRhNzkyMDcwM2E2NzVjYjIxNzAxMWE2YmUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjQyMzQxZGZhOGZlZjU1OTc5ZTE5MWY4ZTFjYTQ5MTc2ZTNlYTExMTg4OTQzOWI0ODRjMmNmODZiYzA2NzllZTciLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImMwOWUwMWZjNDMyNDY5ZGQ4ZjYzNDY1YjI2OWVkMjc5NWFmZjE0ZjNkZjI4MjAwMjRiN2Y5ZDRkZWUyNDk5ODIifQ"
-        }
-      ]
-    },
-    {
-      "id": "claim_85099b782cf847aeacc0ed3cb77c6a85",
-      "statement": "The Texas HO-01-45 form sets different contractual claims-handling periods from the Texas bulletin: acknowledgment within 15 days, acceptance or rejection within 10 business days after requested items, and payment within 5 business days after acceptance notice.",
-      "evidence": [
-        {
-          "resource": "repo://bulletins/TX/b-2019-02-prompt-payment.md#L215-L245",
-          "version": "repo-lines-v1:sha256:9647f0caeb68496baa4bc5093e244c4c145456606d6c919fca645250ab9a46ea:eyJzZWxlY3RlZExpbmVDb3VudCI6MzEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjBhYzQ5NjVhNzU5ZWQ5MzIzNWY3M2UxYWJmZWFjNzcyZTkyOGZiNTRkNDFjNmEyNThmZGZlMGQ4OGUzNjcxYTkiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjdiZDNjN2RlNGE5NjI0ZTAxYmFhZDA1MzkwMTk2OGY0NTExMDU0OTRhNzkyMDcwM2E2NzVjYjIxNzAxMWE2YmUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjQyMzQxZGZhOGZlZjU1OTc5ZTE5MWY4ZTFjYTQ5MTc2ZTNlYTExMTg4OTQzOWI0ODRjMmNmODZiYzA2NzllZTciLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImMwOWUwMWZjNDMyNDY5ZGQ4ZjYzNDY1YjI2OWVkMjc5NWFmZjE0ZjNkZjI4MjAwMjRiN2Y5ZDRkZWUyNDk5ODIifQ"
-        },
-        {
-          "resource": "repo://forms/HO/TX/HO-01-45/2022-01.md#L391-L407",
-          "version": "repo-lines-v1:sha256:b8ededde24af704427d19db1006f9055de61491e7e04fae9c068c3c901ca78b7:eyJzZWxlY3RlZExpbmVDb3VudCI6MTcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijk3MGUxMjNhZWRlZDFmZjllNGY1N2ZjMDk0NTFkZGYxZmI1Zjg1NzVmZDJjYjhmMjY4Mjk5NWZiOTljNTVhOGEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImQzNzFiNzdiYzczMWI4NWJlYzZkYzQ5M2VjODg3YzU4NWI2ZDU3YzFhZDk4MTJiYzk1MGYwOTI0Mjg4M2ViYzUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjQ5YTY1MmEwMjk1ZDBkM2U0YWZiOTBmZjg3NzBhNzVmOTg3Y2E5Nzc1NDEzYTVkOTYwMGIzMmRhOTk1MjY0OTkiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImVlNDg1MzJjZWVhYjU5NDNhNDJjNzM1NmI1YWU5NzQ1ZDA0Mjg4M2U3YjY1MWQzYWFiZTdhZjUxMDhlZmQ2Y2MifQ"
-        }
-      ]
-    },
-    {
-      "id": "claim_23b0482ceaef44bba36b65273bdb35a8",
-      "statement": "The North Carolina HO-01-32 and Texas HO-01-45 forms permit the insurer to request a signed or signed-and-sworn proof of loss and supporting information without stating a numeric proof period in the cited claims-handling provisions, so the handler must use the operative form and applicable law rather than import a period from another jurisdiction or edition.",
-      "evidence": [
-        {
-          "resource": "repo://forms/HO/NC/HO-01-32/2018-05.md#L471-L505",
-          "version": "repo-lines-v1:sha256:f7d9691a5922d5cf7c9e9bb0a67185166a169338c7a14abe14b5111c8ab9e3f3:eyJzZWxlY3RlZExpbmVDb3VudCI6MzUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjA5OTM2NGY1Y2MxZGMwNTAwNGRmMjRiODI5YjcyNzNmZTFiYjFkMjMyN2EwMDNhYjAxZDQ3ZWU0MjY3MzQ0NzkiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImIwM2JmZWVmNDI0MmQ1Yjc4ZmU5NWU3YjUxOTg0ZGM2MmJmMTliOTdhNmM3NWM5YzY1YmY3YTUwZWIxNzYyNGMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjFhOTI0N2YzZGU3NjU1ZDg3OTJmMDIzMDM5ZWY4ZGUzMjBmZmFmYzE1YzdjM2I4YmQ1MTU0N2MxZmVmMTg4MDciLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjllNjBiNDZmMWE1MWFlNGQ0MGM1YjJhMTk4OWE3MWZkNTFkY2E0ZDAzNzljYTY0ZjA1M2MyYmYxZDVhMDJkMzkifQ"
-        },
-        {
-          "resource": "repo://forms/HO/TX/HO-01-45/2022-01.md#L393-L407",
-          "version": "repo-lines-v1:sha256:70585d1a3d8df0d8c16c09869e3918b3e8d23d320dc3acef39972d5d75fd0893:eyJzZWxlY3RlZExpbmVDb3VudCI6MTUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjU4NzBjOTc1NGQ2YTM3NjY1YWJlNzJjNDczY2NkY2VjMmI2NTY3MzI0N2ZhNDJjYzQzNGUxN2UyYmQxMGJhOTgiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImQzNzFiNzdiYzczMWI4NWJlYzZkYzQ5M2VjODg3YzU4NWI2ZDU3YzFhZDk4MTJiYzk1MGYwOTI0Mjg4M2ViYzUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6Ijk3ZWU2YTA0MDQxMTI4MGQ5NmNiZWQ2ZmFiMWU5OGI3YTg0MTU1YzYxNDljY2ZjNzM2NmRjZGMwMGM2NGUxMmUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImVlNDg1MzJjZWVhYjU5NDNhNDJjNzM1NmI1YWU5NzQ1ZDA0Mjg4M2U3YjY1MWQzYWFiZTdhZjUxMDhlZmQ2Y2MifQ"
-        }
-      ]
-    },
-    {
-      "id": "claim_ed97c8b0f77a4ba9be6f32ddcca31889",
-      "statement": "The North Carolina HO-01-32 form limits appraisal to the policy-permitted appraisal process and expressly excludes coverage, causation, and deductible applicability from the appraisal decision.",
-      "evidence": [
-        {
-          "resource": "repo://forms/HO/NC/HO-01-32/2018-05.md#L608-L623",
-          "version": "repo-lines-v1:sha256:ecbf4ddd1b40a3e148b56305bcd551ad513887329f74fdfeb033b6cbf7760a50:eyJzZWxlY3RlZExpbmVDb3VudCI6MTYsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjczZmZmMzhhNmEyYjJlZTQxZTZiN2IwOWVlMTVlZGY5MjYyMjA5OWI2YTg2YWNmMjFlYzQyNzE4ZTgxMTZiMzciLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImViNzIyODJhOWQyMjU2NzI5MjgxYjE2MWQ1YjZkNWVlMmM2OGExMjQ3NDAwMWQyZWIwZTBhN2MyYzAzMjQyNzciLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjQ2ODMwNDRkZWUxYWE4MzNhMzU3NGJiMTY2OTk3MDdjMDIyYjY5ZjVjOGMxNzU2NGE2YWFjNDAzZGEyN2RkNmEifQ"
-        }
-      ]
-    },
-    {
-      "id": "claim_e0d01e3b8a624eb085261b7da5fb65d4",
-      "statement": "The Texas HO-01-45 form permits appraisal when the parties disagree about the amount of loss and requires an insured to participate when appraisal is properly requested, while its suit condition requires compliance with policy terms and commencement within two years after the cause of action accrues.",
-      "evidence": [
-        {
-          "resource": "repo://forms/HO/TX/HO-01-45/2022-01.md#L601-L617",
-          "version": "repo-lines-v1:sha256:ee5f66f7b287220775e545c523cadfbc4f92edf4a4cd597661ba4f43b54ec71a:eyJzZWxlY3RlZExpbmVDb3VudCI6MTcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImJkZjFiNTBjNTNlMWFmYWQxNTgzNDk3Yzk4N2IxYjNiYTBiNzNjMmQ4N2U0MWM2NjI0MmRkNzBjZGMyZDdlOWIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijg0NmE5ZWRmMjg5YjA1MzIyNTUyZmU5NzE4ZjBjNGRiYjk5OTgyMmU3ZDRjZDdmNGY1OGE4MmNkOTA4YjRjYTUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImFmZmY1YmMzZmVhYWM5MTU0ZGYzMTg0Y2EwNzdiZTRhOTZhZDAyYTgwNjY4ODNhODNhZDEwNDc0YTQ4OTlmMDEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImZkOGUxOTU3Yzc2ZTYwYmNhNGIzYTRjM2EwMzJiNjNlMmJlZjBmZTYwYmZkNDc5NmE3MjQ1YzA5ODBlMjkzN2UifQ"
-        },
-        {
-          "resource": "repo://forms/HO/TX/HO-01-45/2022-01.md#L779-L787",
-          "version": "repo-lines-v1:sha256:066fde0798ffece7c1e4e65b0e7c0d4df2cc08514216fd6cf1ee08bb1ef8169a:eyJzZWxlY3RlZExpbmVDb3VudCI6OSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiM2Y4ZDdhMjNmMTgxZjUzN2I4YTM3ZDVhM2YyYzNhODYzMGQ3MTYwNmM0ZGFlYjNkOGExZDY1N2ExOTA0M2M2YiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNmNmNzkwZTBlYzE4M2I5NTA1YTA5YTBhNzFmYjlkODU3N2ZiMDEwODM1MGQ1MWVhYmUzNTAwZjBjNjg3N2M1MiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiY2U3NTFhM2EyN2MzNTAxMWRhMmQyNjYyYjk2Mzk0ZjdjZGM5ZmFiYTYzYmVjOWI5N2Q3NWNjZmY3NDc3ZmZhZCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiN2I5ZTZkMjNiYjg2ZTFjMWYzNzU1NDZhNzhlYzdmNGU3YThmODliNzZkMGQwNjlkYWY4YWRkMzViMTczOGYyNSJ9"
-        }
-      ]
-    },
-    {
-      "id": "claim_c6b431e83790469594a97bf52eea8519",
-      "statement": "The North Carolina HO-01-32 suit condition requires an action against the insurer to be brought within three years after the date of loss, subject to compliance with the form's conditions.",
-      "evidence": [
-        {
-          "resource": "repo://forms/HO/NC/HO-01-32/2018-05.md#L625-L635",
-          "version": "repo-lines-v1:sha256:fb68ddc1c220fd7a892ca016197606681c523664de108f12d339b29b66e8b2cd:eyJzZWxlY3RlZExpbmVDb3VudCI6MTEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImJkZjFiNTBjNTNlMWFmYWQxNTgzNDk3Yzk4N2IxYjNiYTBiNzNjMmQ4N2U0MWM2NjI0MmRkNzBjZGMyZDdlOWIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjcyNTkyNjFkOGFiN2RkYjEyYzQ2NTYwZGRiMTk1YzgxNzQ1ZWQyYzRkMDc1NjEzYWIyY2U0YWQzOTIwNTdlOTUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImVmOTAyZDEzZmY2NjA2OWZkYzRlMjNkM2E4NjVlN2E2YzEwNTgxMmQ2MGZlYjFlNmRhYzAyZjc2ZTZhM2Q4NWMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImFhODVhZDYwMGEzMTdjOTY5OTJlZmZhY2NmMWM2NGRlYTYwZThjZjdhNTAwZjEzODMwMjQ2ZjY4YjM3MTdkZjkifQ"
-        }
-      ]
-    },
-    {
-      "id": "claim_bf0456e8b75b453b8dfbd49f088d2cb9",
-      "statement": "Internal closure controls require the handler to resolve or appropriately transfer material coverage, payment, recovery, and complaint issues, verify payment and final-disposition communication, and reopen when new information requires further carrier action; catastrophe event closure does not end the handling obligations for remaining claims.",
-      "evidence": [
-        {
-          "resource": "repo://manuals/claims/manual.md#L285-L301",
-          "version": "repo-lines-v1:sha256:059b0968e9c5e8e6d6609748eb27c6733f06f7416437893b63fed19199fee484:eyJzZWxlY3RlZExpbmVDb3VudCI6MTcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijg4NjBlMmFlN2M4MDI3YTc0ZGMzZjZjNGI0OTdlODlhMThjMGFhMjVhYjY1MzY5YzVhYjRiZDFlNjIyYjRjYWIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijc1NDE2NDYyZTMyYjQyZjFmNDU3MTY2NzhjOTA1YTFkNDEzMjlmMzFhZWU0MWYyODliNzJhOWEzMTUyMDY4ZmEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjI5MWEyZmNjMjNmMTY4NjdmNTJlMTJhM2E4NGY5NDQwYjM2MmZlODgyNWZmZTFhZWE2YmE4YTkzN2Q2ZTM4NGYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjRhMTViYTM2ZGE0ZmFkNmE5MjE0ZTc0ZWNkYjhkNTRkYTk2YjMwY2E4YTQ3MGNjNWJjZjgxMWYwYjQ0MWNiNWIifQ"
-        },
-        {
-          "resource": "repo://manuals/claims/manual.md#L4229-L4239",
-          "version": "repo-lines-v1:sha256:b43ab01387b303e752db29705fc24ae1e9db36f70fb9088c263d30eadbd5b20e:eyJzZWxlY3RlZExpbmVDb3VudCI6MTEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjMzZmJhMTlhNWJjZThkMTMzZDFlZjhlMWEyNTE5MTlhMjJlMmIzOWNhZmU2ZmVmMzQyZWQ5MmNlZDBkZDk5NTkiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjkzZTVmODEzNzc2MGMxZmM5YWY2NWNlNzUwMzRhMWQwYzQ1M2JjZTMzMzQ2ZThkZDg2Yjk0NjliM2EwZjNlNWYiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjdhZTFmYTc5ZjU1MmY0Y2ZkMDAyOWQ3MmM5OTU1N2M4NjVkZmNmZmM0ZTdkMDczYTc1NjI0NDJkM2ZhMTQ5NzYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImFkOGE4YmEwYzA2NjE5ZDkyMTQyY2Q4YTEwMjk1NWE3ZDViZThmZGYzZjE2ZmRiNzZjODMwY2QyY2E1N2JkYjEifQ"
-        },
-        {
-          "resource": "repo://manuals/claims/manual.md#L4599-L4609",
-          "version": "repo-lines-v1:sha256:58182ab7282957866f8a0ddbb2ab070f1ec778224025ff6f4380917e9b4394b9:eyJzZWxlY3RlZExpbmVDb3VudCI6MTEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjJmY2Y4NjU2MmU1ODI5NWM4M2JkNGE4NzgzMjdkNjM4NmIzNWIzZWNkYjcwZTgyNDQ3MTI0ZjQ2NWQ3NzBiNTgiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImY5NDYyMTdmMmYyNGMyOTA3YThkMjlmMDJiYjRjMTVhZWFhOGNhOTBjYmRhM2Q3NmIzZWQ4MzJiM2U2ZGI4YzUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImEyODIxNmVmMjRmY2MyOTNhMDRhN2I0NjVhYzBkZWEyNGI4OGIxNTE4MzQ0NTBlNjljMzhhMTg0ZmFjYTJmMDMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6Ijk5ZjllNjk2NDUzNzQ1YzYwNzc0YTAwYTU5MjBiMmM1ZTMyMDgzMWUzYzNkNWE1NTI1MWZjYzlhYWE2YzE0ZjYifQ"
-        },
-        {
-          "resource": "repo://manuals/claims/manual.md#L4713-L4717",
-          "version": "repo-lines-v1:sha256:75555f0e8333a0a66484efa549035387327ae7c8c5d949f6d7138ded6569b75b:eyJzZWxlY3RlZExpbmVDb3VudCI6NSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYjViMzliMGY4ZWUxMDFlZjdhODExNWRjMTVkYTZmMmY2YzE3YjYxMjYzYzRjMGQ5ZDk4NGQ4Njg4OTY1Y2M5YyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiYzY3Yzc1NDNhMWYxYWQ4MDViOWQyOGE1MWZlZDNhNmJjM2QxMDYxYWFjNDVhOTk4NTEzN2Q1MTUyNTgwN2RiNiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiM2Q0OWY2NjJjZmE1OTI1YTIzNTBkOTlhYThkYTcyNjdmYTJjMWRjNTllMWM4OGNlMDhjNjZkMGE3MjA3ZjUwNyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMWU3NjA0MTFjZGNmODAwNTNkZmJmYjMzMzBmYzcwMjg5YWIwNTU5ZDYxMGU2N2FjNjE4MmIxMWIyNzZkM2Y1NSJ9"
+          "resource": "repo://bulletins/NC/ncdoi-2021-06-claims-handling.md#L221-L229",
+          "version": "repo-lines-v1:sha256:ccc76bfc1b92e3548d858c9a4bd65cdffa89976859d9c3fe7c4d455df07fa959:eyJzZWxlY3RlZExpbmVDb3VudCI6OSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNjU3YzcwMDdiNjI5NjZhODkzYzJhMDRmZTY5NWYyMzY0ZTQ3OGQ2ZmUyNjA0NjBkODExMzMxNjhjMjZhOWFlNSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNDg5MTM1Y2I4ZTc1NTFjYmQ0NmE3ZWQ4ODJlNzYxYzU1NTljYmQ2Nzk4M2NhMDEyYTk2ODI0MmU0MjliZDY3YyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZjVjMTAyODNkM2Q2YTNhNjkyYzFjMmE0MDc5Y2VhMTI0NGY2YjFkN2NiN2MyZTNmZGZhNjRkZTZlZTRhODkxYSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiYWM4ZmJlMTJhODE3MTZkYzBhY2IxYTA1MTk2ODNkYjE3MWU1MmVhMzVhZDQyM2NlYjhiNWJkNWZhNmQwN2U0OSJ9"
         }
       ]
     }
   ],
   "verification": {
-    "by": "openwiki/0.5.2",
-    "at": "2026-09-19T07:29:25.602Z"
+    "by": "openwiki/0.10.0",
+    "at": "2026-12-19T07:25:32.455Z"
   }
 }

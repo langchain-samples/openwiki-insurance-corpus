@@ -1,222 +1,161 @@
 ---
 type: claims-guidance
-title: Liability Claim Handling Guidance
-description: Internal workflow for intake, coverage review, investigation, defense, escalation, settlement, recovery, and closure of homeowners liability claims. The applicable policy form, declarations, endorsements, facts, and law control coverage and defense obligations.
-tags: [claims, liability, defense, coverage-review, settlement]
+title: Liability Claim Handling
+description: Internal workflow for opening, investigating, referring, defending, resolving, and closing liability claims. Use it with the policy in force, endorsements, claim facts, and assigned authority; it does not create or change coverage.
+tags: [claims, liability, investigation, referral, authority]
+verified:
+  - by: openwiki/0.10.0
+    at: 2026-12-19T07:25:32.455Z
 sources:
+  - id: openwiki-source-48b56021dc3e482bccea702e
+    resource: repo://forms/HO/MS/HO-24-71/2011-05.md
+  - id: openwiki-source-f4fc59de1cb7591d8be379e1
+    resource: repo://forms/HO/MS/HO-24-82/2011-05.md
   - id: openwiki-source-7176aead92778c93cb0441d2
     resource: repo://forms/HO/MS/HO-3/2024-03.md
-  - id: openwiki-source-ea6397bf6ad5bac1c652ab3a
-    resource: repo://forms/HO/MS/HO-4/2021-10.md
-  - id: openwiki-source-9a3362ddf208da1fe1570617
-    resource: repo://forms/HO/MS/HO-6/2023-02.md
   - id: openwiki-source-b835c3d80d50a5ec159c2c2a
     resource: repo://guidelines/claims/liability-claim-handling.md
   - id: openwiki-source-77e27410bda4d59c2b779d5e
     resource: repo://manuals/claims/manual.md
-  - id: openwiki-source-a6e7a7f52df2ed58605a3898
-    resource: repo://training/guidance-versus-contract.md
-generated: { by: "openwiki/0.6.1", at: "2026-10-07T07:41:42.292Z" }
-verified:
-  - by: openwiki/0.5.2
-    at: 2026-09-19T07:29:25.602Z
+generated: { by: "openwiki/0.10.0", at: "2026-12-19T07:25:32.455Z" }
 ---
-# Liability Claim Handling Guidance
 
-## Scope and governing rule
+# Liability Claim Handling
 
-This page is internal handling direction. It organizes claim work; it is not a coverage grant, exclusion, defense commitment, authority delegation, or policy amendment. Use it with the applicable declarations, homeowners form, endorsements, claim facts, and applicable law. The policy—not this page or a training shortcut—determines rights, duties, limits, conditions, exclusions, and coverage. [Liability guideline H.0.1–H.0.7](repo://guidelines/claims/liability-claim-handling.md#L13-L27) [Guidance versus contract language](repo://training/guidance-versus-contract.md#L15-L23)
+This page is internal claims guidance, not contract language. It organizes the handling sequence in [Liability Claim Handling Guidance](../../../guidelines/claims/liability-claim-handling.md), [Claims Manual](../../../manuals/claims/manual.md), and the applicable policy form. The policy in force for the reported occurrence or offense, its Declarations and endorsements, and the verified claim facts control coverage, defense, indemnity, and other rights. The internal procedure cannot expand, restrict, or replace those terms.
 
-Keep three things separate in every file and communication:
+## Operating model
 
-- **Fact:** what the insured, claimant, witness, record, inspection, or expert reports; mark what remains unverified.
-- **Allegation:** what a claimant or pleading asserts, without adopting it as fact or fault.
-- **Coverage position:** the reasoned application of the policy in force, endorsements, facts, and law.
+The handler should keep three things separate throughout the file:
 
-Do not use underwriting appetite, a property deductible, a coinsurance threshold, a cash sublimit, or a binding-authority limit to decide liability coverage. Confirm the policy and claim authority instead. [Liability guideline H.0.8–H.0.12](repo://guidelines/claims/liability-claim-handling.md#L29-L37) [Claims manual 1.E–1.I](repo://manuals/claims/manual.md#L39-L67)
+- **Allegation:** what the claimant, insured, pleading, demand, or other source reports.
+- **Verified fact:** what the available records, inspection, statements, witnesses, or experts support.
+- **Coverage or liability position:** the conclusion reached under the applicable policy wording and facts.
 
-Keep policy administration and property underwriting questions on their own path: refer nonpayment-notice questions to the appropriate policy-administration resource, and treat a backwater-valve requirement for finished below-grade areas as a property-underwriting issue unless the applicable policy makes it relevant to the liability claim. Neither issue should be converted into a liability coverage conclusion by shortcut. [Liability guideline H.0.10–H.0.12](repo://guidelines/claims/liability-claim-handling.md#L33-L37)
-
-### Routing screen, not coverage authority
-
-The guideline's **within-appetite** indicators are a routing screen for ordinary handling, not a coverage grant. A matter may enter the routine queue when the insured, claimant, location, and alleged conduct are identifiable; the allegation presents a conventional accidental-negligence theory; and the reported bodily injury, property damage, or listed personal and advertising injury is facially connected to the described activity. Premises, ongoing-operations, completed-work, demand, suit, and ordinary defense indicators can support routine fact development, but the handler must record the basis and any developing issue that could affect coverage, liability, damages, or defense. [Liability guideline H.1.1–H.1.10](repo://guidelines/claims/liability-claim-handling.md#L43-L63) [Liability guideline H.1.43–H.1.65](repo://guidelines/claims/liability-claim-handling.md#L129-L173)
-
-Do not treat “within appetite” as an approval to defend, indemnify, settle, or pay. Re-run the form-and-endorsement review whenever a new insured, allegation, occurrence, theory, or exclusion issue appears. [Guidance versus contract language](repo://training/guidance-versus-contract.md#L15-L23) [Liability claims handling H.6.6–H.6.7](repo://guidelines/claims/liability-claim-handling.md#L551-L553)
-
-Do not apply or alter an all-other-perils deductible minimum in liability handling unless the applicable liability coverage expressly requires that treatment. Deductible administration must follow the issued contract, not a property-claim shortcut. [Liability claims handling H.6.34](repo://guidelines/claims/liability-claim-handling.md#L605-L607)
-
-## End-to-end lifecycle
+Use the applicable policy’s liability coverage grant, definitions, exclusions, endorsements, conditions, defense and settlement provisions, limits, other-insurance terms, and transfer-of-rights provisions. Do not use a property deductible, sublimit, coinsurance threshold, underwriting binding limit, or other administrative concept to decide a liability claim unless the applicable policy expressly makes it relevant. A binding authority limit is internal decision authority; it is not a coverage determination.
 
 ```mermaid
 flowchart TD
-    Intake["Receive occurrence claim or suit notice"] --> Open["Open file and acknowledge"]
-    Open --> Triage["Identify parties policy period and allegations"]
-    Triage --> Screen{"Coverage or escalation issue?"}
-    Screen -->|"No apparent issue"| Investigate["Investigate liability injury damage and evidence"]
-    Screen -->|"Potential defense or coverage issue"| Review["Review form endorsements exclusions conditions and limits"]
-    Review --> Rights{"Rights need preservation?"}
-    Rights -->|"Yes"| Reserve["Issue approved reservation and continue investigation"]
-    Rights -->|"No"| Defend{"Potential defense obligation?"}
-    Reserve --> Defend
-    Investigate --> Defend
-    Defend -->|"Yes"| Counsel["Assign and monitor defense"]
-    Defend -->|"No or unresolved"| Evaluate["Document coverage and liability evaluation"]
-    Counsel --> Evaluate
-    Evaluate --> Authority{"Settlement or expense within authority?"}
-    Authority -->|"No or unusual"| Escalate["Refer with full exposure and deadline"]
-    Authority -->|"Yes"| Resolve["Negotiate or resolve with approved terms"]
-    Escalate --> Resolve
-    Resolve --> Recover["Protect contribution indemnity and recovery rights"]
-    Recover --> Close{"All obligations and records complete?"}
-    Close -->|"No"| Monitor["Diary pending defense payment recovery or dispute"]
-    Monitor --> Evaluate
-    Close -->|"Yes"| Closed["Close with documented disposition"]
+    A["Receive occurrence, offense, claim, or suit notice"] --> B["Open file and verify reporting party"]
+    B --> C["Record date, injury or damage, parties, and source"]
+    C --> D["Preserve evidence and contact insured and claimant"]
+    D --> E["Review policy in force, endorsements, allegations, and conditions"]
+    E --> F{"Referral or specialized handling needed?"}
+    F -->|Yes| G["Refer and document direction"]
+    F -->|No| H["Investigate liability, damages, coverage, and recovery"]
+    G --> H
+    H --> I{"Defense or settlement action?"}
+    I -->|Defense| J["Coordinate authorized counsel and monitor litigation"]
+    I -->|Settlement| K["Confirm coverage, full exposure, release, and authority"]
+    I -->|Neither yet| L["Maintain factual evaluation and communicate"]
+    J --> M["Update evaluation and authority"]
+    K --> M
+    L --> M
+    M --> N{"Material obligations complete?"}
+    N -->|No| H
+    N -->|Yes| O["Document disposition and close; reopen for material new information"]
 ```
 
-*Caption: The liability claim lifecycle from notice through coverage review, defense, authority-controlled resolution, recovery protection, and documented closure.*
+*This flow shows the internal handling sequence; it does not determine coverage or grant settlement authority.*
 
-The diagram is a control flow, not a promise that every claim follows the same branch. A reservation does not stop necessary investigation, and closure is not appropriate while a material defense, payment, recovery, reporting, or dispute task remains open. [Claims manual 2.X–2.AC](repo://manuals/claims/manual.md#L481-L503) [Liability claims handling H.6.36–H.6.38](repo://guidelines/claims/liability-claim-handling.md#L609-L615)
+## 1. Open and triage the file
 
-## 1. Intake and file control
+Open a liability file when notice of an occurrence, offense, claim, or suit is received, assign it to the appropriate queue, and record the receipt source and reported occurrence. Confirm the reporting party before discussing claim information. Establish the reported loss date from the earliest available information while preserving conflicting dates for review. The Claims Manual treats notice received within 30 days as timely and calls for escalation of delayed notice when investigation may be affected ([Claims Manual, Chapter 8](../../../manuals/claims/manual.md#L2527-L2563)). The policy’s notice and claim conditions still govern the contractual analysis.
 
-Open a liability file when notice of an occurrence, offense, claim, or suit is received—even if the report is informal—and assign it to the appropriate handling queue. Record the source, receipt timestamp, reporting party, named insured, additional insureds, claimant, representative authority, occurrence date and location, alleged conduct, claimed bodily injury or property damage, and all unverified information. Confirm identity before disclosing claim information. [Liability claims handling H.6.1–H.6.5](repo://guidelines/claims/liability-claim-handling.md#L541-L549) [Claims manual 2.A–2.J](repo://manuals/claims/manual.md#L387-L427)
+At opening, record:
 
-Obtain and preserve the demand, complaint, summons, notice, correspondence, service information, envelope or electronic transmission details, photographs, recordings, incident reports, contracts, invoices, repair information, and other supporting materials. Do not alter original evidence. If property may change, arrange inspection and ask for practical preservation while allowing safety and necessary emergency action. [Claims manual 8.D–8.J](repo://manuals/claims/manual.md#L2545-L2585) [Claims manual 8.O–8.P and 8.AK](repo://manuals/claims/manual.md#L2611-L2621) [Claims manual 2.O](repo://manuals/claims/manual.md#L441-L447)
+- every named insured, additional insured, claimant, and other relevant party;
+- the location, operation, alleged conduct, and whether the matter is an occurrence, offense, claim, or suit;
+- the alleged bodily injury, property damage, personal and advertising injury, or other harm;
+- the source and wording of material allegations, including the complaint, demand, summons, correspondence, and service information; and
+- urgent deadlines, representation, medical or privacy-sensitive information, and any immediate mitigation need.
 
-### Timing controls
+Contact the insured promptly, explain the need for cooperation and accurate information, and contact an available claimant with neutral language. Do not direct witness testimony, and do not characterize an allegation as established fault.
 
-- **Acknowledgment:** The manual's Chapter 12 prompt-payment standard requires acknowledgment of claim receipt within 15 days and retention of the acknowledgment and delivery record. Confirm that the standard applies to the liability claim, identify the governing jurisdiction, and apply any more specific or demanding rule; escalate any risk of missing it. This operational deadline does not amend the policy. [Claims manual 12.1–12.5](repo://manuals/claims/manual.md#L3951-L3971)
-- **Liability notice triage:** The liability chapter treats notice received within 30 days as timely and requires escalation of delayed notice when it may affect investigation. This is an internal handling screen, not a replacement for the policy’s prompt-notice condition. [Claims manual 8.A–8.G](repo://manuals/claims/manual.md#L2525-L2567)
-- **Suit and demand deadlines:** Preserve service and transmission details at intake, identify every response date, hearing, mediation, or negotiation deadline, and escalate time-sensitive demands immediately. [Liability claims handling H.6.5](repo://guidelines/claims/liability-claim-handling.md#L547-L549) [Liability authority controls H.7.25–H.7.27](repo://guidelines/claims/liability-claim-handling.md#L667-L671)
+A matter may remain within routine appetite when the alleged conduct presents a conventional negligence theory, the insured’s operations are identifiable, and the alleged bodily injury or property damage can be connected to a plausible occurrence. That is a handling gate, not a coverage conclusion: keep investigating and escalate when the facts develop an unusual exposure, a material coverage issue, or a specialized theory.
 
-### Liability-specific escalation at intake
+## 2. Investigate before taking a position
 
-The manual requires early referral—not just an eventual settlement referral—when the reported risk involves serious injury, fatality, intentional or criminal conduct, a governmental entity, employment or professional services, pollution or contamination, structural failure, a product or completed work, or other complex liability facts. Preserve the occurrence information and continue necessary handling while the receiving resource is identified. [Claims manual 8.Q–8.Z](repo://manuals/claims/manual.md#L2623-L2681)
+Preserve photographs, recordings, messages, documents, physical evidence, and original transmission or service information. Request focused information relevant to the occurrence, liability, damages, and coverage. Obtain witness identities and contact information, the insured’s account, contracts, invoices, reports, repair information, and other records that can test the alleged mechanism of injury or damage. Inspect damaged property when inspection will assist the evaluation and coordinate access with the appropriate party. Record the source of each material item and any limitation on its reliability.
 
-Also refer permanent impairment, emotional injury or mental anguish, abuse, molestation, harassment, a minor or protected person, a trust or estate, disputed representative authority, vehicles or mobile equipment, aircraft or drones, firearms or explosives, construction or maintenance work, volunteers, contractors, service providers, and electronic or social-media evidence. Restrict sensitive information to claim-need recipients and verify representative authority before substantive communication. [Claims manual 8.BC–8.BR](repo://manuals/claims/manual.md#L2851-L2945)
+Compare the insured’s and claimant’s accounts without resolving discrepancies by assumption. Keep alleged fault separate from confirmed fault. Evaluate duty, control, notice, conduct, causation, damages, comparative responsibility, and intervening causes as the facts develop. Preserve recovery evidence and identify possible contribution, indemnity, subrogation, employer, contractor, vendor, or other responsible-party opportunities.
 
-Do not make a coverage, liability, payment, or defense promise in the acknowledgment. Explain the next handling step and the information needed. Use the claim file as the authoritative record; maintain a chronology and diary for pending actions, referrals, deadlines, and unresolved issues. [Claims manual 2.K–2.M](repo://manuals/claims/manual.md#L429-L439) [Claims manual 8.BS–8.BT](repo://manuals/claims/manual.md#L2947-L2957) [Claims manual 12.11–12.15](repo://manuals/claims/manual.md#L3993-L4010)
+The handling standard is factual and neutral: evaluate the reported facts before expressing a liability position, do not admit liability without authority, and do not direct the insured to make a voluntary payment, assume an obligation, or settle where the policy’s consent condition applies. Mitigation does not itself admit liability; preserve evidence while reasonable mitigation proceeds.
 
-### Prior-loss and related-matter screen
+## 3. Apply the policy, not the workflow, to coverage
 
-During intake and whenever new information arrives, search for prior losses, allegations, demands, complaints, notices, releases, and related incidents. Ask the insured about earlier matters involving similar conduct, locations, operations, products, or claimants; classify each report as an occurrence, offense, claim, suit, or circumstance; compare the current and prior allegations; and preserve the underlying documents. The absence of a known prior loss is not proof that no related matter exists, and claim coding is only an investigation prompt—not a substitute for the source records. [Liability guideline H.5.1–H.5.9](repo://guidelines/claims/liability-claim-handling.md#L419-L435) [Liability guideline H.5.25–H.5.28](repo://guidelines/claims/liability-claim-handling.md#L467-L473)
+Review the policy in effect for the reported event before assigning counsel or communicating a coverage position. The 2024-03 HO-3’s [Agreement provisions](../../../forms/HO/MS/HO-3/2024-03.md#L1-L13) state that Coverage E pays damages for which an insured is legally liable because of bodily injury or property damage caused by an occurrence, provides a defense for a potentially covered suit, and requires compliance with policy duties. Its [Coverage E provisions](../../../forms/HO/MS/HO-3/2024-03.md#L933-L977) then define the grant, defense, policy-period and location requirements, exclusions, and prompt-notice, cooperation, evidence, consent, and recovery duties. Its [Section II Conditions](../../../forms/HO/MS/HO-3/2024-03.md#L1206-L1245) separately require notice, cooperation, inspection, preservation, no unauthorized payment or admission, written consent to settlement, and protection of recovery rights.
 
-Refer the matter when evaluated exposure exceeds $50,000, prior information suggests a repeated pattern, the same occurrence or substantially connected conduct, a different policy or insured arrangement, an unresolved coverage/defense/indemnity/allocation dispute, a material release or settlement, continuation of an earlier demand or suit, or a conflict among insureds or between defense and coverage positions. Also refer when prior matters indicate potentially excluded conduct, widespread claims, aggregate or shared-limit effects, or responsible parties whose recovery rights may be affected. Obtain the relevant documents and supervisory or coverage review before relying on prior-loss information in a material coverage communication. Referral does not pause necessary defense or ordinary claim activity; update the evaluation and reassess when the history changes. [Liability guideline H.5.10–H.5.24](repo://guidelines/claims/liability-claim-handling.md#L437-L465) [Liability guideline H.5.29–H.5.59](repo://guidelines/claims/liability-claim-handling.md#L475-L535)
+Apply the form actually in force, including its Declarations and endorsements:
 
-## 2. Coverage-question workflow
+- For ordinary Coverage E handling, compare the alleged bodily injury or property damage with II.E.1 and II.E.5, then test the exclusions in II.E.7–II.E.20 and the duties in II.E.21–II.E.24 and II.S.1–II.S.40.
+- For business-pursuit allegations, check [HO 24 71 Business Pursuits](../../../forms/HO/MS/HO-24-71/2011-05.md#L56-L109). It covers qualifying bodily injury or property damage arising out of an insured’s business pursuit, provides a defense, and requires prompt notice, cooperation, preservation, and consent. Its [W.2 limit provisions](../../../forms/HO/MS/HO-24-71/2011-05.md#L165-L181) make the most payable for covered business-pursuits liability **$100,000**, part of rather than an addition to the applicable limit. That number is an endorsement limit, not internal claim authority and not a substitute for coverage analysis.
+- For personal-injury allegations, check [HO 24 82 Personal Injury Coverage](../../../forms/HO/MS/HO-24-82/2011-05.md#L1-L16). Its W.1–W.8 provisions cover legally imposed damages arising from enumerated offenses during the policy period and provide a defense for a covered claim or suit; W.9–W.69 contain exclusions, including knowing violations, business, professional-services, motor-vehicle, and electronic-information issues. Its W.70–W.78 provisions require cooperation, prompt offense notice, forwarding legal papers, no unauthorized payment, evidence assistance, and protection of recovery rights.
 
-Before assigning counsel or making a coverage statement, retrieve the declarations and policy form in force on the alleged occurrence date, all endorsements, applicable definitions, limits, conditions, and any other insurance information. Identify each person seeking protection and analyze each insured separately where the form requires it. The policy record must match the claim file. [Liability claims handling H.6.3 and H.6.6–H.6.7](repo://guidelines/claims/liability-claim-handling.md#L545-L553) [Claims manual 1.E–1.G](repo://manuals/claims/manual.md#L39-L55)
+The initial review should compare the allegations and known facts with the applicable grant, definitions, exclusions, endorsements, conditions, and limits. The relevant provisions depend on the form and endorsement actually in force:
 
-For a Coverage E question, work through this sequence:
+- the Coverage E grant, occurrence and policy-period requirements, applicable bodily-injury or property-damage definitions, and the defense wording;
+- the named-insured and insured-status provisions, separation of insureds, insured-location or personal-activity requirements, and any endorsement that changes them;
+- notice, cooperation, evidence, inspection, no-admission, no-voluntary-payment, settlement-consent, other-insurance, and recovery duties; and
+- every exclusion, limit, aggregate, endorsement, and damages provision implicated by the alleged conduct or injury.
 
-1. **Trigger:** Is there an occurrence within the policy period and applicable territory, and does it allegedly cause the kind of bodily injury or property damage described by the form?
-2. **Insured and responsibility:** Is the person seeking protection an insured under the form or an endorsement, and does the alleged liability arise from conduct for which that insured is legally responsible?
-3. **Grant and limits:** Do the allegations seek covered damages, and which Coverage E limit, additional coverage, or separate Coverage F limit could apply?
-4. **Exclusions and endorsements:** Check the complete exclusions and every endorsement; do not stop at a favorable grant. Examine business, professional services, vehicle, watercraft, intentional conduct, property in care/custody/control, contractual liability, injury or damage categories, and any form-specific exclusion that the facts implicate.
-5. **Conditions and other insurance:** Check notice, cooperation, legal papers, voluntary payments, recovery rights, fraud or misrepresentation, other insurance, and any applicable legal-action condition.
-6. **Position:** State the known facts, policy wording, unresolved questions, and resulting coverage or defense position. If material facts or wording remain uncertain, refer rather than infer.
+Do not treat a cash sublimit as a substitute for the threshold coverage analysis. Do not apply coinsurance or a property deductible to liability handling unless the controlling policy language expressly makes it relevant. Keep coverage analysis separate from internal appetite, claim coding, reserve, and settlement authority.
 
-### Form-specific contract controls
+When the allegations potentially fall within the grant and no exclusion clearly eliminates a defense obligation, defense counsel may be appointed under the applicable Defense and Settlement provision. Defense may require action before indemnity or final coverage is resolved. Give authorized counsel the complaint, coverage correspondence, known facts, and litigation instructions, while keeping privileged coverage analysis controlled. Monitor status, discovery, motions, mediation, trial preparation, and expense without directing legal strategy.
 
-The homeowners forms share a Coverage E structure, but they are not interchangeable. The applicable form and endorsements remain authoritative:
+## 4. Timing and communications
 
-| Form | Contract anchor for the handling review |
-|---|---|
-| **HO-3 (2024-03)** | Coverage E pays, on behalf of an insured, damages for which the insured is legally liable because of bodily injury or property damage caused by an occurrence to which the coverage applies. It provides an insurer-paid defense, permits investigation and settlement, ends the defense duty when damages paid exhaust the applicable limit, and separately addresses occurrence notice, legal papers, cooperation, consent, and recovery. [HO-3 Coverage E](repo://forms/HO/MS/HO-3/2024-03.md#L933-L963) [HO-3 liability duties](repo://forms/HO/MS/HO-3/2024-03.md#L975-L981) |
-| **HO-4 (2021-10)** | Coverage E addresses legally owed damages and an insurer-paid defense by counsel of the insurer’s choice. It also expressly addresses defense expenses, taxed costs, bonds, and post-judgment interest. Its vehicle, watercraft, premises, business, and property exclusions contain form-specific exceptions and must be read as written. [HO-4 Coverage E](repo://forms/HO/MS/HO-4/2021-10.md#L1007-L1059) |
-| **HO-6 (2023-02)** | Coverage E pays covered damages for which an insured is legally liable because of bodily injury or property damage caused by an occurrence and provides a defense against a covered suit. It ends the defense duty when the applicable limit is exhausted, separately addresses consent and requested defense expenses, and has its own exclusion structure. [HO-6 Coverage E](repo://forms/HO/MS/HO-6/2023-02.md#L1016-L1062) |
+The internal timing rules are handling controls, not policy amendments:
 
-Do not generalize a result from one form to another. For example, a property-of-others, loss-assessment, watercraft, business, or premises issue can follow different wording and limits by form. Treat an endorsement as part of the applicable policy record and re-run the analysis when a new endorsement, insured, occurrence, allegation, or theory of liability appears.
+| Trigger | Internal action |
+| --- | --- |
+| Notice of an occurrence, offense, claim, or suit | Open and assign the file promptly. |
+| Notice received within 30 days | Treat it as timely for the manual’s initial handling rule; record the notice date and source. |
+| Delayed notice | Escalate when the delay may affect evidence or investigation; do not infer a coverage result from delay alone. |
+| Information identifying a potential coverage defense | Issue a reservation of rights within 15 days under H.6.8, subject to the applicable policy and approved coverage direction. |
+| A condition that may increase covered damages is discovered | Begin reasonable mitigation within 3 days under H.6.30 and preserve the condition and evidence. |
+| A demand, suit, or representation is received | Preserve service details, review defense obligations, and coordinate authorized defense handling without delaying necessary response. |
+| Material new information after closure | Reopen and assign the file for review. |
 
-For a watercraft allegation, record the craft, operation, location, and motor description, then apply only the threshold in the form in force: the reviewed HO-3 excludes an outboard motor above 50 horsepower, while the reviewed HO-4 and HO-6 use a threshold above 25 horsepower. The claims manual's threshold check is an investigation prompt, not a substitute for the form's complete exclusion and exceptions. [Claims manual 8.AJ](repo://manuals/claims/manual.md#L2737-L2741) [HO-3 watercraft exclusion](repo://forms/HO/MS/HO-3/2024-03.md#L1039-L1047) [HO-4 watercraft exclusions](repo://forms/HO/MS/HO-4/2021-10.md#L1144-L1157) [HO-6 watercraft exclusions](repo://forms/HO/MS/HO-6/2023-02.md#L1144-L1152)
+Communications must be timely, clear, factual, and proportionate to what is known. Explain requests for records or statements without implying acceptance or denial. Do not promise coverage, liability, payment, or authority before the responsible review is complete. Document material communications and the distinction between reported information, investigation, and the current position.
 
-### Coverage F and other liability-related coverages
+## 5. Referral and specialty handling
 
-Coverage F medical payments is distinct from Coverage E. The forms generally describe necessary medical expenses arising from bodily injury caused by an accident and do not make payment dependent on legal liability, but the eligible person, time period, exclusions, limits, and notice/cooperation duties differ by form. Analyze Coverage F independently rather than using it to admit Coverage E liability. [HO-3 Coverage F](repo://forms/HO/MS/HO-3/2024-03.md#L983-L1023) [HO-4 Coverage F](repo://forms/HO/MS/HO-4/2021-10.md#L1075-L1115) [HO-6 Coverage F](repo://forms/HO/MS/HO-6/2023-02.md#L1064-L1118)
+Refer before a material disposition when the matter presents serious injury, fatality, intentional-conduct, fraud, unusual coverage, complex liability, governmental, environmental, or other specialized concerns. The Claims Manual specifically calls for referral of serious injury or complex liability facts, fatalities, and intentional-conduct allegations ([Claims Manual, Chapter 8](../../../manuals/claims/manual.md#L2563-L2595)); the manual also requires referral of serious bodily injury and fatalities for controlled review ([Claims Manual, referral rules](../../../manuals/claims/manual.md#L6329-L6348)). Preserve evidence and use the reported wording without making unsupported accusations.
 
-## 3. Reservation of rights and coverage communication
+Review prior losses, allegations, demands, notices, suits, releases, and related incidents. Record whether an earlier matter was an occurrence, offense, claim, suit, or circumstance, identify the source, and compare the current allegations with the prior record. Do not treat claim coding or the absence of known prior losses as conclusive. Refer when prior matters suggest repeated or connected allegations, different policies or insured entities, unresolved coverage or defense disputes, an aggregate or shared-limit issue, a release or judgment that may affect the current matter, or a conflict among insureds or between defense and coverage positions. Continue necessary ordinary handling after referral unless the direction says otherwise.
 
-When information identifies a potential coverage defense, the liability guideline requires an approved reservation of rights within 15 days. The general claims manual separately states a 10-day reservation standard. Because those internal sources are not the insurance contract and do not state the same interval, do not silently choose between them: refer the discrepancy to the responsible coverage resource, apply the approved applicable standard, and document the reason, issue, delivery date, recipients, and authority. [Liability claims handling H.6.8](repo://guidelines/claims/liability-claim-handling.md#L551-L557) [Claims manual 2.X–2.Z](repo://manuals/claims/manual.md#L481-L491)
+The liability guideline’s specialized fact sections should be used only when their facts are implicated, and always as internal investigation aids rather than coverage rules:
 
-A reservation must identify the known facts and actual policy issue without vague, unsupported, or irrelevant language. It is not a denial, acceptance, or payment commitment. Continue necessary investigation and mitigation unless the coverage resource directs otherwise. Do not state that a claim is covered, excluded, or payable merely because an inspection, counsel assignment, vendor activity, or reservation has begun. [Claims manual 2.Z–2.AC](repo://manuals/claims/manual.md#L489-L503) [Liability claims handling H.6.9–H.6.10](repo://guidelines/claims/liability-claim-handling.md#L557-L559)
+- **Roof condition (H.2):** separate observable condition, notice, control, causation, and claimed third-party harm; do not equate roof age or deterioration with negligence. Preserve inspection, repair, maintenance, warning, and control evidence.
+- **Wind and hail (H.3):** distinguish the event and competing causes, preserve weather and physical evidence, and investigate third-party responsibility. Property deductible and named-storm analysis does not replace the liability analysis.
+- **Water backup (H.4):** identify the water source, parties’ control, prior complaints, mitigation, access, and possible responsible utilities, contractors, or neighboring properties. Do not infer fault from a backwater device’s presence or absence; refer complex causation and suspected microbial conditions as appropriate.
 
-When requesting a sworn statement or other documentation, explain the claim purpose and requirements accurately without changing the applicable sworn-proof deadline. Preserve the request, delivery method, and any proof received. [Liability claims handling H.6.9](repo://guidelines/claims/liability-claim-handling.md#L557-L557)
+For recovery, notify the appropriate recovery resource when a viable opportunity is identified, preserve the supporting facts, and continue liability handling while recovery review proceeds ([Claims Manual, Chapter 8](../../../manuals/claims/manual.md#L2995-L3028)).
 
-Route requests to explain a denial, limitation, or reservation to the coverage resource. Use plain language externally, distinguish facts from allegations, preserve privileged coverage analysis, and do not provide legal advice. [Liability claims handling H.6.13 and H.6.33](repo://guidelines/claims/liability-claim-handling.md#L563-L565) [Liability claims handling H.6.33](repo://guidelines/claims/liability-claim-handling.md#L603-L605) [Claims manual 8.AE–8.AF](repo://manuals/claims/manual.md#L2707-L2717)
+## 6. Settlement and authority
 
-## 4. Investigation and evidence
+Authority is an internal control, not contractual coverage. Handle only within the authority assigned to the role and current claim designation. Confirm authority before making a settlement offer, accepting a demand, authorizing counsel, approving an expense, or communicating that the insurer will contribute. Evaluate the full known exposure, including indemnity, allocated expense, anticipated defense cost, contribution, and related obligations—not merely the claimant’s demand.
 
-Obtain the insured’s account with open, neutral questions; identify witnesses; request photographs, video, messages, incident reports, contracts, invoices, repair records, medical information through the approved channel, and other material records. Inspect the occurrence location or damaged property when it will assist evaluation. Record the source of each material fact and differences among the insured’s, claimant’s, witness, expert, and physical accounts. [Liability claims handling H.6.14–H.6.16](repo://guidelines/claims/liability-claim-handling.md#L567-L571) [Claims manual 8.H–8.P](repo://manuals/claims/manual.md#L2569-L2621)
+Do not split payments or expenses to avoid referral. Before requesting authority, state the material liability facts, defenses, damages, coverage issues, offers, demands, deadlines, litigation posture, recovery issues, and recommended action. Update the request when material facts, damages, venue, terms, or strategy change. Approved authority applies only to the purpose and factual basis submitted; obtain renewed approval for materially different terms or a changed release. Refer nonstandard confidentiality, indemnity, consent, admission, future-performance, contribution, or recovery language.
 
-Treat incident reports as investigative information rather than conclusive proof. Confirm ownership, custody, and control of damaged property; preserve the exact language of contractual, indemnity, hold-harmless, waiver, release, or settlement material; and do not interpret those documents without the appropriate authority. [Claims manual 8.AM–8.AR](repo://manuals/claims/manual.md#L2755-L2789)
+Preliminary discussions with counsel or an authorized representative must state that no commitment is approved. Do not represent that approval is assured. Record the approving person, approval conditions, authority used, and final terms. Coordinate settlement activity with the responsible coverage professional when a reservation, denial, or coverage investigation remains relevant. Protect confidential internal authority and coverage discussions.
 
-Evaluate the elements relevant to the alleged theory without converting a condition into fault: duty or responsibility, notice, control, breach or alleged conduct, occurrence, causation, injury or property damage, claimed loss of use or expenses, defenses, comparative responsibility, and damages. Separate claimed amounts from supported amounts. For serious injury, permanent impairment, emotional injury, abuse, molestation, harassment, or fatality allegations, restrict sensitive information and refer for coordinated review. [Claims manual 8.K–8.S](repo://manuals/claims/manual.md#L2587-L2639) [Claims manual 8.BC–8.BF](repo://manuals/claims/manual.md#L2851-L2867)
+## 7. Close, retain, and reopen
 
-For premises, roof, water, construction, product, animal, vehicle, aircraft, watercraft, or professional-service allegations, identify the relevant location, condition, operation, control, equipment, work, product, and responsible parties. Do not treat age, a weather event, an estimate, an incident report, or a vendor conclusion as proof of negligence or coverage. Use qualified experts when the cause, scope, injury, or defense cannot be resolved with ordinary evidence. [Liability claims handling H.2.1–H.2.7](repo://guidelines/claims/liability-claim-handling.md#L175-L189) [Claims manual 8.Z, 8.AL–8.AN, and 8.BP](repo://manuals/claims/manual.md#L2677-L2681) [Claims manual 8.AL–8.AN](repo://manuals/claims/manual.md#L2743-L2765)
+Do not close until defense, indemnity, expense, recovery, reporting, and material coverage obligations are resolved or a documented plan addresses what remains. Before final disposition, review the file for completeness; retain the coverage analysis, payments, releases, litigation reports, communications, authority approvals, recovery status, and closing rationale. Record unresolved matters and the basis for the final evaluation. Reopen when material new information is received after closure and document the reason, new information, and assigned handler.
 
-Identify other insurance, an employer, contractor, vendor, indemnitor, additional insured, property manager, manufacturer, or other potentially responsible party. Preserve contribution, indemnity, subrogation, and recovery evidence before accepting a release or settlement. Continue ordinary liability handling while recovery review proceeds unless directed otherwise. [Liability claims handling H.6.17–H.6.18](repo://guidelines/claims/liability-claim-handling.md#L573-L575) [Claims manual 8.AB and 8.CD–8.CE](repo://manuals/claims/manual.md#L2689-L2693) [manual recovery controls](repo://manuals/claims/manual.md#L3013-L3023)
+## Related pages
 
-When mitigation or emergency protection is necessary, distinguish reasonable protective action from permanent repair, demolition, cleanup, or an admission of fault. Preserve evidence before irreversible work when safe and practical, and do not authorize work beyond authority. [Liability claims handling H.6.30–H.6.32](repo://guidelines/claims/liability-claim-handling.md#L599-L603) [Claims manual 8.AT–8.AV](repo://manuals/claims/manual.md#L2797-L2813)
+- [Liability Specialty and Recovery](../manual/liability-specialty-and-recovery.md) for specialty referral and recovery coordination.
+- [Incidental Business and Personal Injury](../../coverage/liability/incidental-business-and-personal-injury.md) for related liability coverage context.
+- [Liability E–F](../../coverage/parts/liability-e-f.md) for the liability and medical-payments coverage parts.
 
-For conditions that may increase covered damages, the changed guideline sets an internal target to begin reasonable mitigation within 3 days after discovery. Record the reason for any delay, but do not present this handling target as a new policy condition or as an admission that coverage exists. [Liability claims handling H.6.30–H.6.32](repo://guidelines/claims/liability-claim-handling.md#L599-L603)
+## Controlling sources
 
-## 5. Defense handling
+- [Liability Claim Handling Guidance](../../../guidelines/claims/liability-claim-handling.md) — H.0 Purpose and Status; H.1 In Appetite; H.2 Roof Age and Condition; H.3 Wind and Hail; H.4 Water Backup; H.5 Prior Losses and Referral; H.6 Handling Procedures; H.7 Authority Limits.
+- [Claims Manual](../../../manuals/claims/manual.md#chapter-8--liability-claims) — Chapter 8, Liability Claims, especially 8.A–8.S and 8.CA–8.CH.
+- [HO-24-71](../../../forms/HO/MS/HO-24-71/2011-05.md) and [HO-24-82](../../../forms/HO/MS/HO-24-82/2011-05.md) — endorsements to check when applicable.
+- [HO-3 2024-03](../../../forms/HO/MS/HO-3/2024-03.md) — policy form to check when it is the policy in force.
 
-Coverage E in each reviewed homeowners form addresses an insurer-paid defense for a covered liability matter, permits investigation and settlement, and states when the defense duty ends; HO-3 and HO-4 expressly address a claim or suit, while HO-6's defense wording is framed around a covered suit. Counsel language, expenses, and exclusions vary by form. A coverage review therefore precedes counsel assignment, but a final indemnity conclusion must not be used as a shortcut when allegations and known facts present a potential defense issue. [HO-3 Coverage E](repo://forms/HO/MS/HO-3/2024-03.md#L933-L943) [HO-4 Coverage E](repo://forms/HO/MS/HO-4/2021-10.md#L1007-L1017) [HO-6 Coverage E](repo://forms/HO/MS/HO-6/2023-02.md#L1016-L1030) [Liability claims handling H.6.11](repo://guidelines/claims/liability-claim-handling.md#L559-L563)
-
-When the allegations potentially fall within the grant and no exclusion clearly eliminates the defense obligation, obtain the required authority and appoint defense counsel through the approved process. Give counsel the complaint or demand, service information, coverage correspondence, known facts, evidence, insured contacts, deadlines, and litigation instructions. Counsel should receive complete factual information but not privileged internal coverage analysis for disclosure to an adverse party. [Liability claims handling H.6.11–H.6.13](repo://guidelines/claims/liability-claim-handling.md#L561-L565) [Claims manual 8.CA–8.CC](repo://manuals/claims/manual.md#L2995-L3011)
-
-Monitor pleadings, discovery, motions, expert work, depositions, mediation, trial preparation, counsel spending, reserve or exposure changes, and settlement posture. Obtain status reports without directing legal strategy. Reassess when facts, damages, venue, litigation strategy, coverage, or expected defense cost materially changes. [Liability claims handling H.6.25](repo://guidelines/claims/liability-claim-handling.md#L587-L589) [Liability authority controls H.7.22–H.7.24](repo://guidelines/claims/liability-claim-handling.md#L661-L665)
-
-## 6. Authority, escalation, and settlement
-
-Authority is an internal control, not coverage. Before an offer, demand acceptance, counsel or expert retention, claim expense, contribution statement, mediation position, release, or settlement, confirm the assigned authority. Evaluate total known exposure—indemnity, allocated expense, anticipated defense cost, contribution, and related obligations—not merely the claimant’s demand. Never split payments or expense approvals to evade referral. The claims manual separately requires settlement authority before an offer or demand acceptance and requires the demand and supporting materials to be preserved. [Liability claims handling H.7.1–H.7.8](repo://guidelines/claims/liability-claim-handling.md#L619-L633) [Claims manual 8.BV–8.BY](repo://manuals/claims/manual.md#L2965-L2987)
-
-Keep supported, undisputed handling moving while another issue is disputed; do not use settlement discussions to obscure whether the claim is accepted, denied, or still under review. [Claims manual 8.BX](repo://manuals/claims/manual.md#L2977-L2981) [Claims manual 12.36](repo://manuals/claims/manual.md#L4093-L4095) [Claims manual 12.85](repo://manuals/claims/manual.md#L4289-L4291)
-
-Refer before commitment when any of the following applies:
-
-- exposure may exceed authority, limits may be disputed, severe injury or excess exposure is possible, or the settlement changes another insurer’s contribution or recovery rights;
-- the proposed agreement includes a nonstandard release, confidentiality, indemnity, consent, admission, future-performance, or other obligation;
-- fraud, intentional misconduct, concealment, collusion, criminal conduct, or material misrepresentation is alleged;
-- the matter involves fatality, serious or permanent injury, abuse, sensitive claimants, public allegations, governmental or regulatory involvement, employment, professional services, pollution or contamination, structural failure, products or completed work, weapons, aircraft, watercraft, vehicles, or complex contractual indemnity;
-- counsel recommends a material change in cost, duration, defense strategy, or settlement posture; or
-- a time-sensitive demand, hearing, mediation, negotiation, litigation deadline, complaint, threatened suit, or reputational concern requires coordinated response.
-
-These are referral triggers, not automatic coverage conclusions. Continue ordinary fact gathering and communication after referral unless the receiving resource directs a different path. Record the issue, material facts for and against the insured, known coverage issues, offers and demands, deadline, requested decision, approval conditions, approving person, and implementation. [Liability claims handling H.7.9–H.7.20](repo://guidelines/claims/liability-claim-handling.md#L635-L657) [Claims manual 8.Q–8.Y](repo://manuals/claims/manual.md#L2623-L2675) [Claims manual 8.BV–8.BZ](repo://manuals/claims/manual.md#L2965-L2993)
-
-Before payment or settlement, review the demand, allegations, damages, allocation between covered and uncovered exposure, release scope, payees, other insurance, and recovery effect. Obtain a complete release unless counsel approves another resolution method. Renew authority when material terms, exposure, parties, or release language changes. Do not represent that approval is assured before it is granted. [Liability claims handling H.6.20–H.6.24](repo://guidelines/claims/liability-claim-handling.md#L579-L587) [Liability authority controls H.7.13–H.7.15 and H.7.28–H.7.35](repo://guidelines/claims/liability-claim-handling.md#L643-L685)
-
-Before retaining counsel, experts, investigators, or consultants whose work may materially increase expense, obtain the required approval. Monitor counsel spending and litigation against the approved strategy, and refer when defense strategy materially changes expected cost, duration, or settlement posture. Keep internal authority discussions and recommendations confidential and disclose approved authority only to people who need it to resolve the claim. [Liability authority controls H.7.21–H.7.24](repo://guidelines/claims/liability-claim-handling.md#L659-L665) [Liability authority controls H.7.29–H.7.33](repo://guidelines/claims/liability-claim-handling.md#L673-L683)
-
-Remind the insured not to voluntarily pay, assume an obligation, admit liability, incur expense, or settle without the consent required by the applicable form. The HO-3, HO-4, and HO-6 forms each contain materially similar controls, but the exceptions and surrounding conditions must be checked in the form in force. [HO-3 duties](repo://forms/HO/MS/HO-3/2024-03.md#L1065-L1071) [HO-4 duties](repo://forms/HO/MS/HO-4/2021-10.md#L1099-L1101) [HO-6 duties](repo://forms/HO/MS/HO-6/2023-02.md#L1012-L1018)
-
-## 7. Closure and focused file checks
-
-Do not close until defense, indemnity, expenses, payments, releases, recovery or contribution, reporting, coverage communications, and known disputes are resolved or formally transferred. Confirm the final disposition was communicated, approved payments were issued, and any remaining task has an owner and diary date. Reopen when credible material information arrives after closure. [Liability claims handling H.6.36–H.6.38](repo://guidelines/claims/liability-claim-handling.md#L609-L615) [Claims manual 8.CF–8.CH](repo://manuals/claims/manual.md#L3025-L3041) [Claims manual 12.70–12.80](repo://manuals/claims/manual.md#L4229-L4271)
-
-Retain the coverage analysis, payment records, releases, litigation reports, and closing rationale, including file materials relevant to the years in which an action against the insurer could be brought. This is a record-retention control, not an extension of coverage or a new policy condition. [Liability claims handling H.6.35–H.6.37](repo://guidelines/claims/liability-claim-handling.md#L609-L613)
-
-The closing file should contain, as applicable:
-
-- intake source, acknowledgment, policy and endorsement record, parties and representative authority;
-- occurrence chronology, demand or pleading, service details, deadlines, coverage analysis, reservation or final position, and approval history;
-- insured and claimant accounts, witness information, inspection and expert materials, photographs or recordings, medical or repair support, and material discrepancies;
-- defense assignment and status reports, authority requests and conditions, demands, offers, settlement terms, complete release or counsel-approved alternative, payment ledger, and payee support;
-- other-insurance, indemnity, contribution, subrogation, recovery, and release analysis; and
-- closure rationale, final communication, unresolved-item disposition, and record-retention status.
-
-Before final disposition, perform four focused checks: (1) **coverage:** policy form, endorsement, grant, exclusions, conditions, limits, and communication agree; (2) **defense:** counsel, deadlines, litigation status, and expenses are resolved; (3) **authority:** every material commitment has documented approval within scope; and (4) **recovery and records:** evidence, rights, releases, payments, chronology, and final rationale are preserved. These checks are operational controls, not additional policy conditions. [Claims manual 8.BS–8.BU](repo://manuals/claims/manual.md#L2947-L2963) [Claims manual 12.78–12.80](repo://manuals/claims/manual.md#L4261-L4271)
-
-## Related guidance
-
-<!-- openwiki: broken internal link [/openwiki/claims/guidelines/water-loss-handling.md] link "/openwiki/claims/guidelines/water-loss-handling.md" is root-absolute, which no real consumer resolves against the repository root (not a coding agent reading the page, not GitHub's Markdown renderer, not a local viewer); use a path relative to this file instead. Fix the href or restore the target, then delete this comment. -->
-- [Water Loss Handling](/openwiki/claims/guidelines/water-loss-handling.md) — property-side water intake, mitigation, causation, and payment handling.
-<!-- openwiki: broken internal link [/openwiki/claims/manual/liability-specialty-and-recovery.md] link "/openwiki/claims/manual/liability-specialty-and-recovery.md" is root-absolute, which no real consumer resolves against the repository root (not a coding agent reading the page, not GitHub's Markdown renderer, not a local viewer); use a path relative to this file instead. Fix the href or restore the target, then delete this comment. -->
-- [Liability Specialty and Recovery](/openwiki/claims/manual/liability-specialty-and-recovery.md) — specialty liability, contribution, and recovery coordination.
-<!-- openwiki: broken internal link [/openwiki/coverage/liability/incidental-business-and-personal-injury.md] link "/openwiki/coverage/liability/incidental-business-and-personal-injury.md" is root-absolute, which no real consumer resolves against the repository root (not a coding agent reading the page, not GitHub's Markdown renderer, not a local viewer); use a path relative to this file instead. Fix the href or restore the target, then delete this comment. -->
-- [Incidental Business and Personal Injury](/openwiki/coverage/liability/incidental-business-and-personal-injury.md) — coverage questions for business and personal-injury allegations.
-<!-- openwiki: broken internal link [/openwiki/coverage/parts/liability-e-f.md] link "/openwiki/coverage/parts/liability-e-f.md" is root-absolute, which no real consumer resolves against the repository root (not a coding agent reading the page, not GitHub's Markdown renderer, not a local viewer); use a path relative to this file instead. Fix the href or restore the target, then delete this comment. -->
-- [Liability E–F](/openwiki/coverage/parts/liability-e-f.md) — liability and medical-payments coverage reference.
-<!-- openwiki: broken internal link [/openwiki/underwriting/manual/liability-losses-and-occupancy.md] link "/openwiki/underwriting/manual/liability-losses-and-occupancy.md" is root-absolute, which no real consumer resolves against the repository root (not a coding agent reading the page, not GitHub's Markdown renderer, not a local viewer); use a path relative to this file instead. Fix the href or restore the target, then delete this comment. -->
-- [Liability Losses and Occupancy](/openwiki/underwriting/manual/liability-losses-and-occupancy.md) — underwriting context; do not substitute it for claim coverage analysis.
+Always read the applicable form and endorsement text rather than treating the source list or this workflow as a substitute for the contract.

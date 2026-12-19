@@ -1,8 +1,11 @@
 ---
 type: coverage
-title: Ordinance or Law Coverage
-description: Explains ordinance-or-law eligibility, code-upgrade costs, limits, payment controls, and edition selection for the supplied Mississippi HO-3 and HO-4 forms, including HO 04 16 editions 2018-09 and 2023-11. Separates contract authority from claims guidance and preserves superseded form knowledge.
-tags: [ordinance or law, building code, HO 04 16, Coverage A, HO-3, HO-4, policy conditions]
+title: Ordinance or Law
+description: How ordinance-or-law coverage responds when a covered direct physical loss triggers enforced construction, repair, demolition, or replacement requirements. Compares the DP-3 embedded coverage with HO-3 and HO-04-16 endorsement editions, including limits, undamaged property, conditions, and claims handling.
+tags: [ordinance or law, code compliance, property coverage, endorsements, claims handling]
+verified:
+  - by: openwiki/0.10.0
+    at: 2026-12-19T07:25:32.455Z
 sources:
   - id: openwiki-source-d7e85cf3e721d2c3c6ee885c
     resource: repo://forms/DP/MS/DP-3/2026-01.md
@@ -10,143 +13,99 @@ sources:
     resource: repo://forms/HO/MS/HO-04-16/2018-09.md
   - id: openwiki-source-8128a40005a9dcb88892ab86
     resource: repo://forms/HO/MS/HO-04-16/2023-11.md
-  - id: openwiki-source-5802aac0ff04777c19a4717f
-    resource: repo://forms/HO/MS/HO-23-74/2025-05.md
   - id: openwiki-source-7176aead92778c93cb0441d2
     resource: repo://forms/HO/MS/HO-3/2024-03.md
-  - id: openwiki-source-ea6397bf6ad5bac1c652ab3a
-    resource: repo://forms/HO/MS/HO-4/2021-10.md
-  - id: openwiki-source-25d651d4a45fc0fd8ab047e2
-    resource: repo://forms/HO/MS/HO-5/2022-06.md
-  - id: openwiki-source-9a3362ddf208da1fe1570617
-    resource: repo://forms/HO/MS/HO-6/2023-02.md
-  - id: openwiki-source-fe5cf28f9b15285dd496cba1
-    resource: repo://guidelines/claims/water-loss-handling.md
   - id: openwiki-source-77e27410bda4d59c2b779d5e
     resource: repo://manuals/claims/manual.md
-  - id: openwiki-source-9a9291b2de270f91ca242ea5
-    resource: repo://memoranda/HO-3-2024-03.md
-generated: { by: "openwiki/0.5.2", at: "2026-09-19T07:29:25.602Z" }
-verified:
-  - by: openwiki/0.5.2
-    at: 2026-09-19T07:29:25.602Z
+generated: { by: "openwiki/0.10.0", at: "2026-12-19T07:25:32.455Z" }
 ---
 
-# Ordinance or Law Coverage
+# Ordinance or Law
 
-## Scope and contract authority
+Ordinance-or-law coverage is not a general building-code guarantee. It addresses the additional loss or cost that follows when a **covered direct physical loss** causes a governmental authority to enforce an applicable requirement. The policy form and endorsement in force control: the sources here show materially different grants and limits for the DP-3 and for the 2018-09 and 2023-11 HO-04-16 editions.
 
-Ordinance-or-law coverage is not a general betterment allowance. Start with the issued policy package: the policy line, base-form edition, Declarations, attached endorsement, and any applicable state amendatory form. The form and attached endorsement are contract authority. The claims manual and filing memorandum explain handling or revision intent; they do not create coverage, and the form controls if they differ.
+## Coverage architecture
 
-For the supplied Mississippi forms, the base HO-3 2024-03 form begins with an exclusion. Its exact provision says: “We do not cover loss caused by enforcement of any ordinance, law, or governmental requirement regulating the construction, repair, replacement, removal, or demolition of property.” HO-3 2024-03 X.2 preserves an exception only “unless an ordinance or law endorsement is attached” ([HO-3 P.7](repo://forms/HO/MS/HO-3/2024-03.md#L467-L487), [HO-3 X.2-X.3](repo://forms/HO/MS/HO-3/2024-03.md#L579-L585)). HO 04 16 is the possible attached write-back for its own scope, not an automatic amendment to every homeowners or dwelling policy.
+| Policy provision | How it operates | Key control |
+|---|---|---|
+| [DP-3 Edition 2026-01](../../../forms/DP/MS/DP-3/2026-01.md#L1163-L1215) | Embedded additional coverages E.65–E.75 cover qualifying compliance, demolition, debris, rebuilding, undamaged-property upgrade/replacement, and emergency restoration expenses. | The amount available for E.66 ordinance-or-law coverage is **20% of the applicable amount of insurance**; the provision applies only to the increased cost required for covered repairs or replacement. |
+| [HO-3 Edition 2024-03](../../../forms/HO/MS/HO-3/2024-03.md#L581-L589) plus HO-04-16 | The base form excludes loss arising from enforcement of an ordinance or law, including increased repair, replacement, demolition, removal, or reconstruction cost. The exclusion is lifted only to the extent an ordinance-or-law endorsement is attached. | The endorsement must be read with the base exclusion; it does not make an otherwise excluded peril or otherwise non-covered property covered. |
+| [HO-04-16 Edition 2018-09](../../../forms/HO/MS/HO-04-16/2018-09.md#L1-L14) | A separate Coverage A endorsement applies when a covered direct physical loss causes enforcement. | This edition is identified as superseded for policies effective on or after 2023-11-01, but remains in force for policies written under it. |
+| [HO-04-16 Edition 2023-11](../../../forms/HO/MS/HO-04-16/2023-11.md#L1-L16) | A separate endorsement defines the covered loss, applicable governmental requirement, enforcement, and covered building, and sets conditions and exclusions. | For a conflict, the endorsement controls with respect to ordinance-or-law coverage; other policy provisions remain unchanged. |
 
-The 2023-11 endorsement states that it changes the insurance for ordinance-or-law enforcement and that, if it conflicts with another policy provision, “this endorsement controls with respect to Ordinance or Law Coverage”; all other provisions remain unchanged ([HO 04 16 2023 preamble](repo://forms/HO/MS/HO-04-16/2023-11.md#L14-L21), [HO 04 16 2023 conflict rule](repo://forms/HO/MS/HO-04-16/2023-11.md#L64-L66)). Read that acting endorsement together with the HO-3 exclusion: the endorsement modifies the base exclusion only within the ordinance-or-law coverage it actually provides, while the base form and all unmodified exclusions remain applicable ([HO-3 X.2-X.3](repo://forms/HO/MS/HO-3/2024-03.md#L579-L585), [HO 04 16 W.1-W.2](repo://forms/HO/MS/HO-04-16/2023-11.md#L70-L87)).
+### The HO-3 base exclusion and endorsement relationship
 
-```mermaid
-flowchart TD
-    start["Reported code-related cost"] --> package{"Correct issued line, edition, and attachment?"}
-    package -->|"No"| uncertain["Obtain the complete policy package"]
-    package -->|"Yes"| physical{"Covered direct physical loss to insured property?"}
-    physical -->|"No"| noPhysical["Code-only, maintenance, or betterment cost is not covered"]
-    physical -->|"Yes"| authority{"Requirement in force and enforced against the covered work?"}
-    authority -->|"No"| noAuthority["Recommendation or voluntary compliance is not enough"]
-    authority -->|"Yes"| scope{"Cost required because of this covered loss?"}
-    scope -->|"No"| noScope["Prior-condition or unrelated work remains excluded"]
-    scope -->|"Yes"| allocate["Separate ordinary repair from code increment"]
-    allocate --> pay["Apply edition limit, deductible, valuation, proof, and payment controls"]
-```
+The HO-3 base provision says, in controlling terms, “We do not cover loss arising from enforcement of any ordinance or law” and that the exclusion applies “unless an ordinance or law endorsement is attached.” It separately excludes the resulting increased cost of repair, replacement, demolition, removal, or reconstruction ([HO-3 2024-03](../../../forms/HO/MS/HO-3/2024-03.md#L581-L589)).
 
-*Caption: Contract-review gates for an ordinance-or-law claim; the form and endorsement control the result.*
+The endorsement does not silently replace the whole policy. The 2018 edition says it provides coverage subject to policy provisions not changed by the endorsement and that, if an endorsement provision conflicts with a policy provision, “this endorsement applies” ([HO-04-16 2018-09](../../../forms/HO/MS/HO-04-16/2018-09.md#L10-L14)). The 2023 edition uses the equivalent controlling rule: “If a provision of this endorsement conflicts with another provision of the insurance agreement, this endorsement controls with respect to Ordinance or Law Coverage. All other provisions remain unchanged” ([HO-04-16 2023-11](../../../forms/HO/MS/HO-04-16/2023-11.md#L51-L65)). Thus, confirm that HO-04-16 is attached and use the edition applicable to the policy; do not apply its grant to property, causes of loss, or policy benefits that remain outside the base contract.
 
-## Edition and line selection
+## What can be covered
 
-Both HO 04 16 source documents identify their line as **HO-3**. The 2018-09 endorsement is effective September 1, 2018 and is marked superseded by the 2023-11 edition for policies effective on or after November 1, 2023; it remains relevant to policies written under its interval ([HO 04 16 2018 metadata and notice](repo://forms/HO/MS/HO-04-16/2018-09.md#L1-L9)). The 2023-11 edition is effective November 1, 2023 ([HO 04 16 2023 metadata](repo://forms/HO/MS/HO-04-16/2023-11.md#L1-L6)). Therefore:
+### Trigger and scope
 
-| Issued policy situation | Governing ordinance-or-law wording |
-| --- | --- |
-| HO-3 policy written under the 2018-09 endorsement interval, with HO 04 16 2018-09 actually attached | HO 04 16 2018-09; do not substitute the later limit or later conditions. |
-| HO-3 policy effective on or after 2023-11-01, with HO 04 16 attached in that package | HO 04 16 2023-11; the endorsement's 25% limit and its conditions apply. |
-| HO-3 policy without HO 04 16 | HO-3 base wording applies. HO-3 2024-03 E.18-E.19 supplies its own built-in ordinance-related coverage, while P.7 and X.2 exclude enforcement-related loss except as otherwise provided ([HO-3 E.18-E.19](repo://forms/HO/MS/HO-3/2024-03.md#L437-L445), [HO-3 P.7/X.2](repo://forms/HO/MS/HO-3/2024-03.md#L467-L487), [HO-3 X.2-X.3](repo://forms/HO/MS/HO-3/2024-03.md#L579-L585)). |
-| HO-4 2021-10 package | Use HO-4's own Additional Coverages wording unless a separately applicable attached endorsement changes it. HO 04 16 is identified as line HO-3, so do not transfer its HO-3 limit to HO-4 ([HO 04 16 2023 metadata](repo://forms/HO/MS/HO-04-16/2023-11.md#L1-L6)). |
+The common threshold is a covered direct physical loss, followed by enforcement of an applicable requirement. The 2023 endorsement defines an applicable ordinance or law as a governmental building, zoning, land-use, or similar requirement regulating repair, construction, demolition, occupancy, or use; it must be in force and enforced by the authority having jurisdiction ([HO-04-16 2023-11](../../../forms/HO/MS/HO-04-16/2023-11.md#L65-L85)). It also requires the direct physical loss to be caused by a policy-covered peril and to occur during the policy period ([HO-04-16 2023-11](../../../forms/HO/MS/HO-04-16/2023-11.md#L81-L90)).
 
-The effective date selects a candidate edition; it does not prove attachment. Confirm the endorsement schedule and complete issued package. A listed-but-missing endorsement cannot be used as a coverage grant. A later edition does not rewrite a superseded policy; preserve the older edition when it governed the policy.
+The result is incremental coverage, not a new cause-of-loss grant. The 2023 endorsement expressly excludes costs unrelated to the covered loss and says coverage applies only to otherwise covered loss ([HO-04-16 2023-11](../../../forms/HO/MS/HO-04-16/2023-11.md#L51-L65), [HO-04-16 2023-11](../../../forms/HO/MS/HO-04-16/2023-11.md#L233-L255)). The claims manual therefore starts by confirming covered direct physical loss and says not to open ordinance-or-law handling for maintenance, wear, or voluntary improvement ([claims manual, Chapter 16](../../../manuals/claims/manual.md#L5311-L5321)).
 
-## Base-form landscape
+### Damaged property
 
-The percentages below are the wording of the supplied editions. They are not an automatic conclusion that a particular policy's Declarations or attachments provide the referenced limit.
+The core covered increment is the reasonable, necessary cost of repairing or replacing damaged covered property so it complies with the enforced requirement. The 2023 endorsement calls this the “increased cost of construction” and excludes improvements not required by the applicable ordinance or law ([HO-04-16 2023-11](../../../forms/HO/MS/HO-04-16/2023-11.md#L111-L123)). The 2018 edition similarly limits payment to the difference between compliant and otherwise comparable repair or reconstruction, excluding unrelated costs ([HO-04-16 2018-09](../../../forms/HO/MS/HO-04-16/2018-09.md#L156-L163)).
 
-| Form and edition | Base exclusion or limitation | Built-in ordinance-or-law treatment in the supplied edition |
-| --- | --- | --- |
-| DP-3 2026-01 | P.41 and X.2 exclude enforcement loss and compliance costs. | The supplied Additional Coverages section lists debris, mitigation, tree, and related provisions but no listed ordinance-or-law grant. Do not carry an older DP-3 percentage into this edition ([DP-3 E.1-E.4](repo://forms/DP/MS/DP-3/2026-01.md#L834-L857), [DP-3 P.41/X.2](repo://forms/DP/MS/DP-3/2026-01.md#L1394-L1397), [DP-3 X.2](repo://forms/DP/MS/DP-3/2026-01.md#L1436-L1445)). |
-| HO-3 2024-03 | A.27 limits increased ordinance-or-law costs unless otherwise provided; P.7 excludes enforcement loss and X.2 repeats the exclusion unless an endorsement is attached ([HO-3 A.27](repo://forms/HO/MS/HO-3/2024-03.md#L149-L153), [HO-3 P.7/X.2](repo://forms/HO/MS/HO-3/2024-03.md#L467-L487), [HO-3 X.2-X.3](repo://forms/HO/MS/HO-3/2024-03.md#L579-L585)). | E.18 provides increased compliance cost at **15% of the amount of insurance that applies to the dwelling**. E.19 separately provides required demolition and reconstruction, subject to its wording ([HO-3 E.18-E.19](repo://forms/HO/MS/HO-3/2024-03.md#L439-L445)). |
-| HO-4 2021-10 | B.19 preserves the other-structures boundary and D.16 does not provide ordinance-or-law cost under Coverage D ([HO-4 B.19](repo://forms/HO/MS/HO-4/2021-10.md#L161-L167), [HO-4 D.16](repo://forms/HO/MS/HO-4/2021-10.md#L339-L349)). | E.45-E.48 state a **10% of Coverage A** reference, required undamaged-portion demolition, different compliant materials or methods, and permits. But HO-4 A.1-A.3 expressly says Coverage A is not provided. Treat that literal dependency as a policy-package issue; do not invent a Coverage A limit ([HO-4 A.1-A.3](repo://forms/HO/MS/HO-4/2021-10.md#L71-L77), [HO-4 E.45-E.48](repo://forms/HO/MS/HO-4/2021-10.md#L445-L453)). |
-| HO-5 2022-06 | P.4 and X.1 contain enforcement exclusions, subject to the form's Additional Coverages wording. | E.31-E.35 provide **15% of the applicable amount of Coverage A**, required demolition or clearing, increased compliant work, and repair-or-replace and documentation conditions ([HO-5 E.31-E.35](repo://forms/HO/MS/HO-5/2022-06.md#L487-L495), [HO-5 P.4/X.1](repo://forms/HO/MS/HO-5/2022-06.md#L575-L581), [HO-5 X.1](repo://forms/HO/MS/HO-5/2022-06.md#L711-L717)). The source does not say to treat that percentage as a separate amount in addition to Coverage A. |
-| HO-6 2023-02 | X.1 excludes enforcement loss unless an ordinance-or-law endorsement is attached. | E.40 provides **additional coverage of 15% of Coverage A** for enforcement costs; E.41 limits undamaged-property removal and excludes unrelated correction and failure-to-comply costs ([HO-6 E.40-E.41](repo://forms/HO/MS/HO-6/2023-02.md#L440-L446), [HO-6 X.1](repo://forms/HO/MS/HO-6/2023-02.md#L668-L674)). |
+Under the DP-3, E.65 covers reasonable expenses for requirements that directly govern repair of covered property when the requirements result from a covered loss; E.66 separately covers increased costs when covered property is damaged by a covered loss. E.66 limits the available amount to 20% of the applicable amount of insurance and only to the portion required for covered repairs or replacement ([DP-3 2026-01](../../../forms/DP/MS/DP-3/2026-01.md#L1163-L1177)).
 
-The supplied HO-3 and HO-4 base forms are Mississippi editions. The table's additional lines preserve repository context, but their wording does not make HO 04 16 applicable to those lines. Confirm the policy line, Declarations, attached endorsement, effective edition, and any state-mandated modification before applying a percentage.
+### Demolition, debris, and undamaged portions
 
-## Common trigger and covered work under HO 04 16
+Ordinance-or-law coverage can reach beyond the physically damaged component, but only when the requirement connects that work to the covered loss:
 
-Both editions require a covered physical-loss path before code costs can be considered. The controlling requirements are:
+- The 2023 HO-04-16 defines the undamaged portion as the part of a covered building without direct physical loss from the covered cause, then covers loss in its value when an applicable requirement mandates demolition because of the covered loss. It also covers reasonable required demolition cost, including necessary debris removal ([HO-04-16 2023-11](../../../forms/HO/MS/HO-04-16/2023-11.md#L91-L111)).
+- The 2018 edition covers demolition and clearing of the undamaged portion when required because another portion of the same building was damaged, and covers the increased cost to repair, rebuild, or reconstruct that undamaged portion when the requirement mandates its demolition ([HO-04-16 2018-09](../../../forms/HO/MS/HO-04-16/2018-09.md#L221-L231)).
+- The DP-3 covers reasonable demolition and clearing of the damaged portion, required debris removal, and rebuilding with different required materials, methods, or systems. It also covers an undamaged-portion upgrade or replacement only when the requirement is a condition of repairing covered damage ([DP-3 2026-01](../../../forms/DP/MS/DP-3/2026-01.md#L1178-L1204)).
 
-1. **Covered direct physical loss first.** The 2018 edition states, “This endorsement applies only when an insured suffers a direct physical loss to covered property. The loss must be caused by a peril insured against under this policy,” and excludes code-only loss without that damage ([HO 04 16 2018 W.0](repo://forms/HO/MS/HO-04-16/2018-09.md#L13-L31)). The 2023 edition requires direct physical loss caused by a covered peril during the policy period ([HO 04 16 2023 W.1-W.4](repo://forms/HO/MS/HO-04-16/2023-11.md#L70-L87)).
-2. **An applicable requirement in force and enforced.** The requirement must regulate the repair, construction, demolition, reconstruction, replacement, occupancy, or use described by the edition; it must be in force and enforced by the governmental authority having jurisdiction. A recommendation, anticipated future requirement, private preference, or voluntary compliance is insufficient ([HO 04 16 2018 W.7-W.9/W.64-W.65](repo://forms/HO/MS/HO-04-16/2018-09.md#L27-L35), [HO 04 16 2018 W.64-W.66](repo://forms/HO/MS/HO-04-16/2018-09.md#L181-L187), [HO 04 16 2023 W.2](repo://forms/HO/MS/HO-04-16/2023-11.md#L76-L83), [HO 04 16 2023 W.48](repo://forms/HO/MS/HO-04-16/2023-11.md#L587-L594)).
-3. **A required cost attributable to the covered loss.** The insured must identify the required work and separate its incremental cost from ordinary repair. Both editions exclude prior-condition correction, age or condition requirements not triggered by the loss, elective betterment, and unrelated work ([HO 04 16 2018 W.8-W.10](repo://forms/HO/MS/HO-04-16/2018-09.md#L27-L35), [HO 04 16 2023 W.15-W.18](repo://forms/HO/MS/HO-04-16/2023-11.md#L133-L149), [HO 04 16 2023 W.21-W.25](repo://forms/HO/MS/HO-04-16/2023-11.md#L160-L181)).
+Do not convert planned renovation, uniformity, or convenience demolition into code coverage. The claims manual directs the adjuster to identify the damaged component, separate damaged from undamaged property, verify the authority’s requirement, and distinguish required demolition from convenience demolition ([claims manual, Chapter 16](../../../manuals/claims/manual.md#L5322-L5363)).
 
-Once those gates are met, the endorsements address three principal categories:
+### Examples of required systems and features
 
-- **Undamaged portion:** loss in value or required demolition of an undamaged portion when the ordinance or law requires it because of the covered loss ([HO 04 16 2018 W.1-W.4](repo://forms/HO/MS/HO-04-16/2018-09.md#L55-L65), [HO 04 16 2023 W.5-W.7](repo://forms/HO/MS/HO-04-16/2023-11.md#L89-L100)).
-- **Demolition and debris:** reasonable required demolition and necessary debris removal resulting from that demolition ([HO 04 16 2018 W.4/W.10-W.11](repo://forms/HO/MS/HO-04-16/2018-09.md#L61-L77), [HO 04 16 2023 W.7](repo://forms/HO/MS/HO-04-16/2023-11.md#L97-L100)).
-- **Increased construction cost:** the incremental cost to repair, rebuild, or replace covered property so the work complies. The ordinary repair cost is not itself the code increment ([HO 04 16 2018 W.5-W.6](repo://forms/HO/MS/HO-04-16/2018-09.md#L63-L69), [HO 04 16 2023 W.11-W.12/W.21-W.22](repo://forms/HO/MS/HO-04-16/2023-11.md#L114-L121), [HO 04 16 2023 W.455-W.462](repo://forms/HO/MS/HO-04-16/2023-11.md#L455-L463)).
+The 2018 HO-04-16 provision expressly addresses increased costs for accessibility and energy-efficiency features, plumbing, electrical, heating, ventilation, air-conditioning, structural components, relocation, elevation, fire resistance, fire protection, storm- or flood-resistant construction, entrances, exits, sanitation, environmental safeguards, inspections, approvals, testing, temporary protection, and construction methods. Each item is conditional on an applicable enforced requirement and the endorsement limit ([HO-04-16 2018-09](../../../forms/HO/MS/HO-04-16/2018-09.md#L229-L293)). The 2023 edition instead frames the grant generally as increased cost of construction and expressly excludes betterment beyond the requirement ([HO-04-16 2023-11](../../../forms/HO/MS/HO-04-16/2023-11.md#L111-L123), [HO-04-16 2023-11](../../../forms/HO/MS/HO-04-16/2023-11.md#L169-L181)).
 
-The 2018 edition expressly lists required changes to foundations, framing, walls, roofs, wiring, plumbing, heating, cooling, fixtures, accessibility, fire protection, safety, structural, utility, sanitation, drainage, and energy-conservation features, along with permits, plan review, inspection, and necessary architectural, engineering, or design services ([HO 04 16 2018 W.14-W.19](repo://forms/HO/MS/HO-04-16/2018-09.md#L81-L93)). The 2023 edition permits professional services only when directly required by the applicable ordinance or law and excludes services used to dispute or appeal it ([HO 04 16 2023 definitions](repo://forms/HO/MS/HO-04-16/2023-11.md#L1022-L1029), [HO 04 16 2023 exclusions](repo://forms/HO/MS/HO-04-16/2023-11.md#L440-L447)). Neither list makes an otherwise uncovered cause, property, or cost payable.
+The DP-3 uses the same functional boundary: rebuilding must be reasonably necessary to repair covered damage, undamaged upgrades must be required as a condition of repairing the damaged portion, and voluntary upgrades are not covered ([DP-3 2026-01](../../../forms/DP/MS/DP-3/2026-01.md#L1184-L1204)). For claim evaluation, isolate the required feature from elective appearance, capacity, utility, or efficiency improvements. The manual specifically calls for separate baseline and compliant estimates and exclusion of betterments unless required by the authority ([claims manual, Chapter 16](../../../manuals/claims/manual.md#L5381-L5409)).
 
-Both editions retain important boundaries: no code-only loss without covered physical damage, no excluded underlying cause, no land-use or pollutant compliance cost except where the specific edition preserves a covered-loss exception, no fines or penalties, no loss of use or income, and no elective improvement or betterment ([HO 04 16 2018 W.20-W.30](repo://forms/HO/MS/HO-04-16/2018-09.md#L95-L117), [HO 04 16 2023 W.15-W.30](repo://forms/HO/MS/HO-04-16/2023-11.md#L133-L202)). The 2023 text also excludes voluntary standards and costs not enforced against the covered work ([HO 04 16 2023 W.27-W.32](repo://forms/HO/MS/HO-04-16/2023-11.md#L901-L926), [HO 04 16 2023 W.48](repo://forms/HO/MS/HO-04-16/2023-11.md#L587-L594)).
+## Limits and non-covered amounts
 
-## Edition-specific limits and payment controls
+### Edition and limit differences
 
-### HO 04 16 2018-09
+- **DP-3 2026-01:** E.66 provides 20% of the applicable amount of insurance for ordinance-or-law coverage. That amount is subject to the policy’s applicable conditions and is restricted to the increased cost required for covered repairs or replacement ([DP-3 2026-01](../../../forms/DP/MS/DP-3/2026-01.md#L1168-L1177)).
+- **HO-04-16 2018-09:** the most payable is 10% of Coverage A, limited to the amount necessary to comply with the enforced ordinance or law. The limit applies to the total payable under the coverage and does not increase the amount payable for direct physical loss ([HO-04-16 2018-09](../../../forms/HO/MS/HO-04-16/2018-09.md#L213-L221)).
+- **HO-04-16 2023-11:** the supplied edition routes the applicable maximum through its W.2 limit provision for dwelling, residence-premises, and residence-unit claims; the grant remains subject to all policy and endorsement terms ([HO-04-16 2023-11](../../../forms/HO/MS/HO-04-16/2023-11.md#L99-L113)). Do not import the 2018 edition’s 10% figure into a 2023-11 policy without confirming the operative W.2 schedule or policy declarations.
 
-The 2018 edition states: “The most we will pay for Ordinance or Law coverage is ten percent of Coverage A.” It applies the limit to the total of all amounts payable under that coverage and says the limit does not increase the amount payable for direct physical loss ([HO 04 16 2018 limit](repo://forms/HO/MS/HO-04-16/2018-09.md#L213-L221)). Do not read the 10% as a free-standing amount beyond Coverage A unless the issued policy says otherwise.
+A limit does not enlarge direct-physical-loss payment, create coverage for excluded causes, or cover property outside the policy. The 2023 endorsement states that payment under it does not increase the amount available for an excluded cause and does not create coverage for non-covered property ([HO-04-16 2023-11](../../../forms/HO/MS/HO-04-16/2023-11.md#L319-L335)).
 
-The 2018 edition may pay covered loss as work progresses or after work is completed when incurred costs are supported. It may withhold increased-construction-cost payment until the building is repaired, rebuilt, or constructed and the insured supplies evidence that the completed work complies ([HO 04 16 2018 W.17-W.18](repo://forms/HO/MS/HO-04-16/2018-09.md#L47-L51), [HO 04 16 2018 W.42-W.45](repo://forms/HO/MS/HO-04-16/2018-09.md#L137-L145)).
+### Common exclusions and boundaries
 
-### HO 04 16 2023-11
+Across the editions, the following boundaries are material:
 
-The 2023 edition states: “The most we will pay is twenty-five percent.” It ties the coverage to Coverage A property only to the extent the policy provides that insurance and says one limit applies to the total covered costs regardless of the number of ordinances or laws ([HO 04 16 2023 limit](repo://forms/HO/MS/HO-04-16/2023-11.md#L356-L394)). This is a single 25% maximum, not a separate amount per governmental requirement.
+- no compliance cost for a requirement that existed or applied before the covered loss;
+- no voluntary improvement or betterment beyond what the authority requires;
+- no cost for an uncovered cause of loss or a condition that was not caused by the covered loss;
+- no delay, loss of use, loss of rent, loss of income, market-value loss, fines, penalties, or sanctions; and
+- no payment for work that is not required, not reasonably necessary, or not supported as incurred.
 
-The 2023 edition permits covered ordinance-or-law costs in addition to direct-physical-loss amounts, but the same cost cannot be paid twice and increased cost must be separately identified when needed ([HO 04 16 2023 W.21-W.22/W.42](repo://forms/HO/MS/HO-04-16/2023-11.md#L455-L463), [HO 04 16 2023 W.42](repo://forms/HO/MS/HO-04-16/2023-11.md#L560-L566)). Increased construction cost requires repair or replacement, generally at the same residence premises unless the ordinance or law prohibits that location, and payment is limited to reasonable costs actually incurred ([HO 04 16 2023 W.13-W.14](repo://forms/HO/MS/HO-04-16/2023-11.md#L125-L131), [HO 04 16 2023 W.33-W.35](repo://forms/HO/MS/HO-04-16/2023-11.md#L207-L221), [HO 04 16 2023 W.64](repo://forms/HO/MS/HO-04-16/2023-11.md#L344-L350)).
+The 2023 edition states these rules directly, including its pre-loss, pre-existing-condition, delay, betterment, fine, and consequential-loss exclusions ([HO-04-16 2023-11](../../../forms/HO/MS/HO-04-16/2023-11.md#L131-L181), [HO-04-16 2023-11](../../../forms/HO/MS/HO-04-16/2023-11.md#L233-L255)). The 2018 edition likewise excludes pre-existing requirements, voluntary changes, defective or deteriorated conditions, delay, consequential loss, fines, and excluded causes ([HO-04-16 2018-09](../../../forms/HO/MS/HO-04-16/2018-09.md#L106-L163)).
 
-### Deductible, notice, proof, and payment
+The DP-3 states the same essential boundary in its embedded provisions: no compliance cost for undamaged property unless compliance is required as part of repairing covered damage, no voluntary compliance, no improvement or enlargement, and no unrelated debris removal ([DP-3 2026-01](../../../forms/DP/MS/DP-3/2026-01.md#L1171-L1204)).
 
-The deductible applies after covered ordinance-or-law loss is determined in both editions. The 2018 wording applies it only to otherwise covered loss after valuation and applicable exclusions; it does not create coverage ([HO 04 16 2018 deductible](repo://forms/HO/MS/HO-04-16/2018-09.md#L295-L313)). The 2023 wording applies it to covered enforcement loss after determining coverage and excluding non-attributable amounts ([HO 04 16 2023 deductible](repo://forms/HO/MS/HO-04-16/2023-11.md#L614-L636)). The policy deductible and any mandatory state treatment still control.
+## Conditions and adjustment workflow
 
-The evidence package should preserve the governmental notice, order, citation, permit, inspection material, plan, estimate, contract, invoice, and proof of payment needed to identify the requirement and separate compliance cost from ordinary repair, prior-condition correction, or betterment. The 2018 edition requires prompt notice, records, inspection access, cost records, and evidence of performed work ([HO 04 16 2018 W.33-W.44](repo://forms/HO/MS/HO-04-16/2018-09.md#L121-L143)). The 2023 edition requires notice, records, access, plans and specifications, permits, and evidence of incurred compliant work ([HO 04 16 2023 W.36-W.47](repo://forms/HO/MS/HO-04-16/2023-11.md#L223-L274), [HO 04 16 2023 W.63-W.64](repo://forms/HO/MS/HO-04-16/2023-11.md#L344-L350)). These duties support adjustment and payment; they do not independently create coverage.
+A defensible adjustment should follow this sequence:
 
-## HO-4 boundary and Coverage A dependency
+1. **Establish the covered trigger.** Identify the direct physical damage, covered peril, policy period, and insured property. The manual says to document the loss facts, code issue, and source of the governmental requirement before opening ordinance-or-law handling ([claims manual, Chapter 16](../../../manuals/claims/manual.md#L5311-L5321)).
+2. **Identify the authority and enforceable requirement.** Obtain the ordinance, notice, order, citation, permit condition, plan-review comment, or other official determination. Contractor advice may identify an issue but does not itself establish mandatory enforcement ([claims manual, Chapter 16](../../../manuals/claims/manual.md#L5340-L5351), [HO-04-16 2023-11](../../../forms/HO/MS/HO-04-16/2023-11.md#L1097-L1115)).
+3. **Separate the scopes.** Record the damaged and undamaged portions, the baseline repair/replacement scope without the requirement, and the compliant scope. Separate demolition, debris, ordinary repair, and increased compliance cost ([claims manual, Chapter 16](../../../manuals/claims/manual.md#L5322-L5333), [claims manual, Chapter 16](../../../manuals/claims/manual.md#L5381-L5397)).
+4. **Preserve inspection and notice rights.** Under the 2023 endorsement, the insured must give notice within 90 days after the loss, preserve governmental records, allow inspection before work when reasonably possible, and preserve evidence of cost ([HO-04-16 2023-11](../../../forms/HO/MS/HO-04-16/2023-11.md#L1021-L1065)). The 2018 edition likewise requires prompt notice, preservation of notices and permits, inspection opportunity, permits, and cost records ([HO-04-16 2018-09](../../../forms/HO/MS/HO-04-16/2018-09.md#L121-L139)). The DP-3 requires prompt notice of claimed expense and receipts, estimates, invoices, and other reasonable supporting information ([DP-3 2026-01](../../../forms/DP/MS/DP-3/2026-01.md#L1204-L1215)).
+5. **Authorize only supported work.** Do not approve code-related work before confirming coverage, except emergency protection within handling authority. The claims manual permits emergency repair expense without prior approval up to $2,500 and requires invoices, photographs, and damaged materials when practicable ([claims manual, Chapter 16](../../../manuals/claims/manual.md#L5364-L5380)).
+6. **Pay supported incurred cost.** The 2023 endorsement limits demolition and increased-construction payment to reasonable expenses actually incurred and may withhold increased-construction payment until repair or replacement is completed and compliance is evidenced ([HO-04-16 2023-11](../../../forms/HO/MS/HO-04-16/2023-11.md#L315-L355)). The 2018 edition uses the same incurred-cost boundary and allows withholding until the building is repaired, rebuilt, or constructed ([HO-04-16 2018-09](../../../forms/HO/MS/HO-04-16/2018-09.md#L145-L156)).
 
-HO-4 2021-10 is not an HO-3 form. Its A.1-A.3 provisions expressly say that Coverage A is not provided and that the policy does not insure the dwelling under Coverage A ([HO-4 A.1-A.3](repo://forms/HO/MS/HO-4/2021-10.md#L71-L77)). Its E.45-E.48 nevertheless state a built-in 10%-of-Coverage-A reference, undamaged-portion demolition, compliant materials or methods, and permits ([HO-4 E.45-E.48](repo://forms/HO/MS/HO-4/2021-10.md#L445-L453)). The literal conflict or missing-limit question must be resolved from the issued policy, declarations, and any applicable amendment; do not convert the reference into an invented limit.
+## Edition and policy-date handling
 
-The 2023 HO 04 16 endorsement likewise says its provision applies only to property for which Coverage A insurance is provided and does not extend to property insured under another coverage unless the policy says otherwise ([HO 04 16 2023 W.2](repo://forms/HO/MS/HO-04-16/2023-11.md#L356-L366), [HO 04 16 2023 W.50](repo://forms/HO/MS/HO-04-16/2023-11.md#L600-L603)). Since the endorsement metadata identifies line HO-3 and HO-4 denies Coverage A, neither the HO-3 endorsement percentage nor a Coverage-A calculation should be transferred to an HO-4 policy without an applicable issued provision.
+Treat the 2018-09 and 2023-11 HO-04-16 forms as alternatives, not cumulative layers. The 2018 form’s frontmatter and supersession notice state that 2023-11 supersedes it for policies effective on or after 2023-11-01, while the 2018 form remains in force for policies written under it ([HO-04-16 2018-09](../../../forms/HO/MS/HO-04-16/2018-09.md#L1-L9)). The 2023 form identifies its effective date as 2023-11-01 ([HO-04-16 2023-11](../../../forms/HO/MS/HO-04-16/2023-11.md#L1-L8)). Verify the declarations, attached endorsement, effective date, and any applicable policy-specific schedule before selecting the grant or limit.
 
-## State, memorandum, and claims-guidance boundaries
-
-All operative form evidence cited here is from Mississippi editions. No separate state ordinance-or-law amendatory form is supplied in the assigned evidence. If a state amendatory endorsement is attached, read its scope and conflict rule with the base form and HO 04 16; it can change the result only within the authority of its issued wording. Do not substitute a bulletin, underwriting rule, claims manual, or memorandum for that contract text.
-
-The HO-3 2024-03 memorandum says the ordinance-or-law provision was revised to make its relationship to Coverage A direct and to set the applicable limit at 15% of Coverage A ([HO-3 2024-03 memorandum](repo://memoranda/HO-3-2024-03.md#L143-L151)). It also explains that the revised exclusion distinguishes covered physical damage from compliance expense ([HO-3 2024-03 memorandum](repo://memoranda/HO-3-2024-03.md#L381-L389)). Those are interpretation notes, not additional policy language; the HO-3 form controls if the memorandum and form differ ([HO-3 E.18-E.19](repo://forms/HO/MS/HO-3/2024-03.md#L439-L445), [HO-3 P.7](repo://forms/HO/MS/HO-3/2024-03.md#L475-L487)).
-
-The claims manual supplies a useful investigation sequence but is not contract authority. It directs the handler to confirm covered direct physical loss, identify and separate damaged and undamaged components, obtain the authority's requirement, distinguish repair from replacement, separate required demolition from convenience demolition, and establish a baseline estimate before measuring increased construction cost ([claims manual 16.A-16.H](repo://manuals/claims/manual.md#L5311-L5359), [claims manual 16.M-16.R](repo://manuals/claims/manual.md#L5385-L5419)). It also recommends that roofing code assertions be confirmed through the authority rather than inferred from contractor opinion alone ([claims manual 16.Y](repo://manuals/claims/manual.md#L5451-L5459)). Those are handling controls; the applicable base form and attached endorsement control coverage.
-
-Do not use the water-loss handling guide to decide insurability. It is expressly operational and noncontractual and says the applicable policy, endorsements, definitions, exclusions, conditions, and valuation terms govern ([water-loss guidance H.0.1-H.0.2](repo://guidelines/claims/water-loss-handling.md#L13-L21), [water-loss guidance H.0.11-H.0.17](repo://guidelines/claims/water-loss-handling.md#L33-L47)).
-
-## Roof-loss interaction
-
-Ordinance-or-law coverage and roof settlement answer different questions:
-
-- **Cause and coverage:** the roof must first have covered direct physical loss, and the code requirement must result from that loss. A roof condition caused only by age, deterioration, or an unenforced recommendation does not satisfy the ordinance-or-law trigger ([HO 04 16 2023 W.3](repo://forms/HO/MS/HO-04-16/2023-11.md#L81-L87), [HO 04 16 2023 W.15-W.18](repo://forms/HO/MS/HO-04-16/2023-11.md#L133-L149)).
-- **HO-3 settlement:** HO-3 2024-03 settles covered dwelling damage on replacement cost when its 80% insured-to-value condition is met and separately addresses the dwelling loss-settlement basis for roof surfacing ([HO-3 A.10-A.13](repo://forms/HO/MS/HO-3/2024-03.md#L117-L123)). That valuation of damaged roof surfacing is separate from the code-cost increment.
-- **DP-3 settlement:** DP-3 2026-01 states that roof surfacing is settled on an actual-cash-value basis unless an actual-cash-value roof schedule endorsement is attached ([DP-3 roof settlement](repo://forms/DP/MS/DP-3/2026-01.md#L161-L166)). Do not carry an HO-3 replacement-cost statement into that DP-3 edition.
-- **Roof schedule effect:** HO 23 74 2025-05 settles roof surfacing at actual cash value when the damaged roof surfacing is at least 12 years old, whether or not it is repaired or replaced ([HO 23 74 roof settlement](repo://forms/HO/MS/HO-23-74/2025-05.md#L88-L105)). It does not itself create or remove ordinance-or-law coverage; its building-requirement costs still require coverage under the policy and proof that the requirement applies to the covered repair ([HO 23 74 W.27-W.28](repo://forms/HO/MS/HO-23-74/2025-05.md#L202-L208)).
-- **Code-cost separation:** when HO 04 16 2023-11 is attached to the applicable HO-3 package, its own trigger, 25% single limit, deductible, repair-or-replacement rule, and proof requirements govern the ordinance-or-law increment. In particular, it requires repair or replacement for increased construction cost even though a roof schedule may settle damaged roof surfacing at actual cash value without requiring replacement ([HO 04 16 2023 W.11-W.14](repo://forms/HO/MS/HO-04-16/2023-11.md#L114-L131), [HO 04 16 2023 limit and payment](repo://forms/HO/MS/HO-04-16/2023-11.md#L356-L394)).
-
-A roof estimate should keep at least three amounts distinguishable: covered physical roof damage under the applicable settlement basis, ordinary repair or replacement cost, and the incremental cost required by an enforced ordinance or law. The code-cost limit applies only to the supported code-related amount after the underlying loss and every applicable form, endorsement, deductible, and proof condition are satisfied.
+For a practical cross-reference, see [Property perils and loss types](../../claims/manual/property-perils-and-loss-types.md), [Property A–D](../parts/property-a-d.md), and [Endorsements and deductibles](../../underwriting/manual/endorsements-and-deductibles.md).

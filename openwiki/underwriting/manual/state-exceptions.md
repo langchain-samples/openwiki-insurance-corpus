@@ -1,197 +1,158 @@
 ---
 type: underwriting-guidance
-title: Manual State Exception Controls
-description: Internal underwriting guidance for Rules 500–570, grouped by Florida, Texas, California, New York, Louisiana, North Carolina, Colorado, and Illinois. It preserves each state’s eligibility, roof, Coverage A, deductible, authority, referral, and documentation thresholds while separating carrier controls from state forms and regulator bulletins.
-tags: [underwriting, state-exceptions, eligibility, authority, referrals, roof, deductibles]
+title: Underwriting State Exceptions
+description: State-specific underwriting controls for Rules 500–570 covering Florida, Texas, California, New York, Louisiana, North Carolina, Colorado, and Illinois. Summarizes carrier appetite, authority, catastrophe, rating, documentation, and state-overlay handling without treating internal guidance as policy contract language.
+tags: [underwriting, state-exceptions, homeowners, eligibility, catastrophe]
 verified:
-  - by: openwiki/0.5.2
-    at: 2026-09-18T05:47:51.376Z
+  - by: openwiki/0.10.0
+    at: 2026-12-19T07:25:32.455Z
 sources:
+  - id: openwiki-source-9709b20a8d828015e4701480
+    resource: repo://bulletins/CA/cdi-2014-06-earthquake-offer.md
+  - id: openwiki-source-7dd90be03dbdd65accd7c766
+    resource: repo://bulletins/CA/cdi-2022-03-earthquake-offer.md
+  - id: openwiki-source-ea49da73d188dae27727c39a
+    resource: repo://bulletins/CO/doi-2019-05-hail-deductibles.md
+  - id: openwiki-source-662caafdca8e6cd719c848e2
+    resource: repo://bulletins/CO/doi-2022-08-roof-settlement.md
+  - id: openwiki-source-bd188977e852f2ea442dcec3
+    resource: repo://bulletins/FL/oir-2019-11-roof-age.md
+  - id: openwiki-source-cf3bdf4919dc01656b85cad5
+    resource: repo://bulletins/FL/oir-2022-01-hurricane-deductible.md
+  - id: openwiki-source-3e56fc05a722b22e22786e30
+    resource: repo://bulletins/FL/oir-2023-04-roof-age-nonrenewal.md
+  - id: openwiki-source-bfcea45a4742e085f3fec134
+    resource: repo://bulletins/IL/idoi-2015-04-producer-licensing.md
+  - id: openwiki-source-6f2e8c6b93df2e40df6addd5
+    resource: repo://bulletins/IL/idoi-2017-10-water-backup-disclosure.md
+  - id: openwiki-source-53b0fcac982bbc589328cd99
+    resource: repo://bulletins/LA/ldi-2020-07-hurricane-deductible.md
+  - id: openwiki-source-f746f2b2238c7adabef58c79
+    resource: repo://bulletins/NC/ncdoi-2018-03-fungi-disclosure.md
+  - id: openwiki-source-3bd145be9dd2d256294b3e9a
+    resource: repo://bulletins/NC/ncdoi-2021-06-claims-handling.md
+  - id: openwiki-source-68a2db0cd9edccc70901d481
+    resource: repo://bulletins/NY/dfs-2016-02-nonrenewal.md
+  - id: openwiki-source-f07c86e7ef3bb8c30e79f8ee
+    resource: repo://bulletins/NY/dfs-2018-11-data-call.md
+  - id: openwiki-source-d2d0e0eee59ab93741467060
+    resource: repo://bulletins/TX/b-2019-02-prompt-payment.md
+  - id: openwiki-source-38049e374f54d1eb9a15f4ef
+    resource: repo://bulletins/TX/b-2021-08-windstorm-deductibles.md
+  - id: openwiki-source-d7e85cf3e721d2c3c6ee885c
+    resource: repo://forms/DP/MS/DP-3/2026-01.md
+  - id: openwiki-source-94a64462d39a6acab87c2fe5
+    resource: repo://forms/DP/TX/DP-01-45/2022-01.md
+  - id: openwiki-source-e727eafd0d05d9605e658315
+    resource: repo://forms/HO/CA/HO-01-04/2021-06.md
+  - id: openwiki-source-822f35c9e6943f4967e8b585
+    resource: repo://forms/HO/CO/HO-01-05/2022-10.md
+  - id: openwiki-source-a8c95d71a2a2351aaf8e360c
+    resource: repo://forms/HO/FL/HO-01-09/2023-07.md
+  - id: openwiki-source-0af9506b894fd5b634b6ea44
+    resource: repo://forms/HO/IL/HO-01-12/2015-02.md
+  - id: openwiki-source-1fa05a0fd929d1f05f011dff
+    resource: repo://forms/HO/LA/HO-01-17/2020-09.md
+  - id: openwiki-source-7176aead92778c93cb0441d2
+    resource: repo://forms/HO/MS/HO-3/2024-03.md
+  - id: openwiki-source-a18ccaad3bb970c7f28bf589
+    resource: repo://forms/HO/NC/HO-01-32/2018-05.md
+  - id: openwiki-source-0d6a76164fce2d196a0998b8
+    resource: repo://forms/HO/NY/HO-01-31/2016-04.md
+  - id: openwiki-source-ff7de1315ac46ce4dd65d251
+    resource: repo://forms/HO/TX/HO-01-45/2022-01.md
   - id: openwiki-source-2b86de67275893a8b33d953b
     resource: repo://manuals/underwriting/manual.md
-generated: { by: "openwiki/0.6.1", at: "2026-10-07T07:41:42.292Z" }
+generated: { by: "openwiki/0.10.0", at: "2026-12-19T07:25:32.455Z" }
 ---
-# Manual State Exception Controls
 
-## Scope and authority boundary
+# Underwriting State Exceptions
 
-Rules **500–570** are internal carrier direction for eight state-exception chapters. They control pre-bind risk selection, delegated authority, referral, exception handling, and file documentation; they are not policy terms, coverage grants, amendatory forms, or regulator bulletins. Apply them within delegated authority and before binding, and do not give the Manual’s language to an applicant or insured ([Manual Rules 100.A–100.G](repo://manuals/underwriting/manual.md#L13-L55), [100.V–100.Z](repo://manuals/underwriting/manual.md#L141-L169)).
+Rules 500–570 are the state-exception layer for the eight states in this page’s scope: Florida, Texas, California, New York, Louisiana, North Carolina, Colorado, and Illinois. Start with the applicable state rule, then use the matching state overlay and rating-manual exception page before quoting, binding, changing, or nonrenewing a risk. The [underwriting manual](../../../manuals/underwriting/manual.md#L5825-L8616) is internal carrier guidance; it is not policy contract language.
 
-The controls below answer **whether and how the carrier may accept, refer, or decline a risk**. They do not answer whether a later loss is covered, what a state form changes, or what a regulator requires for disclosure, notice, filing, or claims. Keep the state overlays, regulator bulletins, and amendatory forms as separate authorities and use the related pages for those questions:
+## Decision boundary
 
-<!-- openwiki: broken internal link [/openwiki/state-overlays/florida.md] link "/openwiki/state-overlays/florida.md" is root-absolute, which no real consumer resolves against the repository root (not a coding agent reading the page, not GitHub's Markdown renderer, not a local viewer); use a path relative to this file instead. Fix the href or restore the target, then delete this comment. -->
-- [Florida State Overlay](/openwiki/state-overlays/florida.md)
-<!-- openwiki: broken internal link [/openwiki/state-overlays/texas.md] link "/openwiki/state-overlays/texas.md" is root-absolute, which no real consumer resolves against the repository root (not a coding agent reading the page, not GitHub's Markdown renderer, not a local viewer); use a path relative to this file instead. Fix the href or restore the target, then delete this comment. -->
-<!-- openwiki: broken internal link [/openwiki/underwriting/guidelines/texas-appetite.md] link "/openwiki/underwriting/guidelines/texas-appetite.md" is root-absolute, which no real consumer resolves against the repository root (not a coding agent reading the page, not GitHub's Markdown renderer, not a local viewer); use a path relative to this file instead. Fix the href or restore the target, then delete this comment. -->
-- [Texas State Overlay](/openwiki/state-overlays/texas.md) and [Texas Homeowners Appetite Guidance](/openwiki/underwriting/guidelines/texas-appetite.md)
-<!-- openwiki: broken internal link [/openwiki/state-overlays/california.md] link "/openwiki/state-overlays/california.md" is root-absolute, which no real consumer resolves against the repository root (not a coding agent reading the page, not GitHub's Markdown renderer, not a local viewer); use a path relative to this file instead. Fix the href or restore the target, then delete this comment. -->
-- [California State Overlay](/openwiki/state-overlays/california.md)
-<!-- openwiki: broken internal link [/openwiki/state-overlays/new-york.md] link "/openwiki/state-overlays/new-york.md" is root-absolute, which no real consumer resolves against the repository root (not a coding agent reading the page, not GitHub's Markdown renderer, not a local viewer); use a path relative to this file instead. Fix the href or restore the target, then delete this comment. -->
-- [New York State Overlay](/openwiki/state-overlays/new-york.md)
-<!-- openwiki: broken internal link [/openwiki/state-overlays/louisiana.md] link "/openwiki/state-overlays/louisiana.md" is root-absolute, which no real consumer resolves against the repository root (not a coding agent reading the page, not GitHub's Markdown renderer, not a local viewer); use a path relative to this file instead. Fix the href or restore the target, then delete this comment. -->
-- [Louisiana State Overlay](/openwiki/state-overlays/louisiana.md)
-<!-- openwiki: broken internal link [/openwiki/state-overlays/north-carolina.md] link "/openwiki/state-overlays/north-carolina.md" is root-absolute, which no real consumer resolves against the repository root (not a coding agent reading the page, not GitHub's Markdown renderer, not a local viewer); use a path relative to this file instead. Fix the href or restore the target, then delete this comment. -->
-- [North Carolina State Overlay](/openwiki/state-overlays/north-carolina.md)
-<!-- openwiki: broken internal link [/openwiki/state-overlays/colorado.md] link "/openwiki/state-overlays/colorado.md" is root-absolute, which no real consumer resolves against the repository root (not a coding agent reading the page, not GitHub's Markdown renderer, not a local viewer); use a path relative to this file instead. Fix the href or restore the target, then delete this comment. -->
-- [Colorado State Overlay](/openwiki/state-overlays/colorado.md)
-<!-- openwiki: broken internal link [/openwiki/state-overlays/illinois.md] link "/openwiki/state-overlays/illinois.md" is root-absolute, which no real consumer resolves against the repository root (not a coding agent reading the page, not GitHub's Markdown renderer, not a local viewer); use a path relative to this file instead. Fix the href or restore the target, then delete this comment. -->
-- [Illinois State Overlay](/openwiki/state-overlays/illinois.md)
+Separate three kinds of control when applying an exception:
 
-Where a state chapter points to the state-exception pages of the rating manual, that reference is an internal support condition for applying a credit; it is not a regulator bulletin or policy endorsement. For example, Rule 500.AR and Rule 510.16–510.18 require supported credit handling and referral of disputed credits ([500.AR](repo://manuals/underwriting/manual.md#L6171-L6177), [510.16–510.18](repo://manuals/underwriting/manual.md#L6319-L6335)).
+| Control | What it does | Examples in Rules 500–570 |
+| --- | --- | --- |
+| **Carrier constraint** | Limits what the carrier may accept, bind, price, or approve. | Coverage A floors/ceilings, delegated authority, mandatory referrals, roof triggers, occupancy and condition appetite, catastrophe deductibles, and exception approvals. |
+| **Regulator or operational requirement** | Controls how the carrier verifies, records, communicates, or administers an action. | Verified location and ownership, accurate occupancy and loss information, complete file support, timely review, approved nonrenewal workflow, and restrictions on unsupported or discriminatory information. |
+| **Contract term** | Describes what the issued policy says or provides to the insured. | Apply only the issued policy, endorsements, and approved forms. Do not turn an internal referral, inspection request, credit rule, or deductible workflow into an insured-facing promise. |
 
-## Common control flow
+Use **constrains** for carrier limits and **implements** for a state overlay or procedure that gives effect to a rule. A state overlay implements the applicable rule; it does not, by itself, expand authority or waive a carrier constraint. When a source requires referral, treat the risk as not bindable until the required review or approval is recorded.
+
+## Cross-state controls
+
+Every state rule follows the same control pattern even though the thresholds differ:
+
+1. **Verify the risk.** Confirm the state location, property description, ownership or insurable interest, occupancy, and material application and loss information. Resolve conflicts rather than choosing the favorable version.
+2. **Evaluate condition and use.** Review roof, exterior, structural, water, electrical, heating, protection, access, vacancy, business, rental, animal, pool, and recreational-feature exposures when the state rule calls for them.
+3. **Apply the authority and appetite limit.** Bind only within the stated line or senior authority. Refer requests above delegated authority; decline or refer requests above the state Coverage A ceiling. Do not use pricing, limit splitting, or an informal exception to bypass a decline point.
+4. **Apply catastrophe and rating controls.** Use the state’s required wind, named-storm, quake, or other deductible handling. Apply a state-exception credit only when the rating-manual condition is verified; remove or refer unsupported credits.
+5. **Document the disposition.** Keep the source of material facts, inspection or repair evidence, referral and approval, selected limits and deductibles, credit support, and final accept/decline/nonrenewal action in the underwriting file.
+
+These controls are carrier underwriting constraints unless the applicable overlay separately requires a procedural or regulatory handling step. A referral is not an approval, and an approval does not change the policy’s contract terms.
 
 ```mermaid
 flowchart TD
-    A["Identify state chapter and requested action"] --> B["Verify location occupancy ownership and material facts"]
-    B --> C["Apply state threshold checks for roof Coverage A deductible and authority"]
-    C --> D{"Within appetite and delegated authority"}
-    D -- "yes" --> E["Verify evidence and complete pre-bind review"]
-    D -- "no or unclear" --> F["Hold action and submit documented referral"]
-    F --> G{"Authorized direction recorded"}
-    G -- "no" --> F
-    G -- "yes" --> H["Compare approved terms and conditions with request"]
-    H -- "match" --> E
-    H -- "different" --> F
-    E --> I["Bind only after required conditions are satisfied"]
-    I --> J["Retain facts sources authority and final disposition"]
+    Start["Identify state, policy edition, and attached forms"] --> Rule["Apply Rule 500–570 carrier constraints"]
+    Rule --> Facts{"Are material facts and condition evidence verified?"}
+    Facts -->|"No"| Refer["Refer or obtain required evidence"]
+    Facts -->|"Yes"| Authority{"Within appetite and delegated authority?"}
+    Authority -->|"No"| Escalate["Escalate, decline, or obtain recorded approval"]
+    Authority -->|"Yes"| Overlay["Apply overlay notices, filings, disclosures, and form terms"]
+    Refer --> Facts
+    Escalate --> Final["Record final disposition"]
+    Overlay --> Final
 ```
 
-*This flow shows the internal state-exception path; it does not decide coverage or replace the attached policy, form, or bulletin.*
+*This flow shows the state-exception decision boundary from governing edition selection through evidence, authority, overlay implementation, and recorded disposition.*
 
-A referral is a request for authorized direction, not automatic approval. Do not bind while a required referral or condition is unresolved, do not infer approval from silence or informal discussion, and record the trigger, evidence, requested action, response, approver, conditions, and final disposition ([Manual Rules 100.W–100.Y](repo://manuals/underwriting/manual.md#L147-L163), [Rule 100.V](repo://manuals/underwriting/manual.md#L141-L145)). A state-specific “decline” threshold is likewise an internal underwriting outcome; it must not be described as a coverage exclusion or regulatory requirement.
+## State rule map
 
-## Threshold summary
+| State and rule | Carrier constraints and distinctive controls | Implementation focus |
+| --- | --- | --- |
+| **Florida — Rule 500** | Fit location, construction, occupancy, and protection to appetite. Verify location and valuation. Inspect roofs at **15 years or older**; decline at **20 years or older**. Coverage A must be **$200,000–$900,000**; line authority is **$600,000** and senior authority reaches **$900,000**. Refer roof, water, fire, weather, system, occupancy, liability-feature, ownership, loss, condition, and information-integrity concerns. Apply the maximum named-storm deductible when required. | Verify exterior opening protection, occupancy, business/rental use, protective devices, construction, and adverse inspection findings. Use the approved nonrenewal workflow and retain a complete file. [Rule 500](../../../manuals/underwriting/manual.md#L5825-L6225) |
+| **Texas — Rule 510** | Bind Coverage A within line authority through **$800,000**; refer to senior underwriting through **$1,200,000**; decline or refer above **$1,200,000**. Refer water-backup limits above **$25,000**. Inspect roofs at **15 years or older**. Apply the maximum windstorm deductible in seacoast territories when required. | Verify address, insurable interest, occupancy, mailing address, property description, roof and systems, protective devices, losses, access, coastal exposure, and deductible availability. Complete review early enough to meet the accept-or-deny deadline and retain all support. [Rule 510](../../../manuals/underwriting/manual.md#L6227-L6575) |
+| **California — Rule 520** | Bind only within delegated authority; line authority ceiling is **$1,000,000**. Do not issue Coverage A above **$2,000,000**. Require replacement-cost settlement only when insured-to-value supports **100%**. Refer wildfire, vegetation, access, slope/foundation, drainage, fire, water, occupancy, construction, system, and safeguard concerns. Do not alter or waive the quake deductible without authorized direction. | Verify address, wildfire conditions, mitigation evidence, inspection/photos, loss and insurance history, material changes, ownership, occupancy, structures, and valuation. Route nonrenewal through approved procedures. [Rule 520](../../../manuals/underwriting/manual.md#L6577-L6853) |
+| **New York — Rule 530** | Bind Coverage A through line authority at **$750,000**; refer above that amount. Refer risks with **3 paid property claims** and do not clear the referral without underwriting direction. Refer vacancy, lodging, business, agricultural, animal, pool, recreational, condition, heating, fuel, waterfront, structural, ownership, tenant, and information-conflict exposures. | Verify occupancy, premises condition, protection, prior losses, ownership and interested parties, business indicators, and repair status. Issue intent-not-to-renew notices only after underwriting direction; route nonpayment notices through servicing. [Rule 530](../../../manuals/underwriting/manual.md#L6855-L7185) |
+| **Louisiana — Rule 540** | Decline roofs at **20 years or older**, active water intrusion, visible weather-resistance deterioration, and other stated decline conditions. Bind Coverage A only within line authority of **$500,000**; do not write above **$750,000**. Refer missing or conflicting roof information, damage, occupancy, water, fire, liability, condition, deductible, timing, and exception requests. | Verify roof age and condition, repairs, occupancy, claims, drainage, flood/surface-water history, backwater-valve concerns, maximum windstorm/hail deductible availability, and named-storm-window eligibility. [Rule 540](../../../manuals/underwriting/manual.md#L7187-L7530) |
+| **North Carolina — Rule 550** | Refer Coverage A above **$700,000**. Require a roof inspection at **18 years or older** and hold binding pending review. Refer unresolved ownership or occupancy, business/care/rental/lodging, construction, structural, water, fire, storm, agricultural, animal, premises, protection, coastal, and hazardous-material exposures. | Verify access, water supply, coastal and flood or storm-surge exposure, interested parties, fungi-and-bacteria aggregate changes, seacoast deductible treatment, inspection findings, mitigation, and all material changes before binding. [Rule 550](../../../manuals/underwriting/manual.md#L7531-L7855) |
+| **Colorado — Rule 560** | Decline an unverified territory condition. Require a roof inspection at **12 years or older**; decline at **22 years or older**. Do not bind Coverage A above **$850,000** without appropriate authority. Refer wildfire, vegetation, access, fire protection, heating, water, vacancy, rental/business, solar or energy storage, structural, weather, drainage, construction, detached-structure, protection, ownership, and information concerns. | Verify roof-schedule inputs, defensible space, access responsibility, hydrant and water supply, seasonal supervision, solar/energy-storage ownership and installation, wind deductible ceiling, prior coverage, inspection/photos, and material changes. [Rule 560](../../../manuals/underwriting/manual.md#L7857-L8217) |
+| **Illinois — Rule 570** | Do not bind Coverage A above **$700,000**; refer above line authority. Refer water-backup limits above **$15,000**. Decline when material application information cannot be verified. Refer location, ownership, occupancy, water, roof, systems, loss, vacancy, business, short-term occupancy, liability, construction, structural, surface-water, drainage, security, access, valuation, and claim concerns. | Verify loss and inspection discrepancies, protective devices, fire protection, consumer-reporting errors, prior adverse action, similarly situated treatment, protected-class boundaries, coverage/occupancy fit, terms/hazard fit, and recorded exception approval. [Rule 570](../../../manuals/underwriting/manual.md#L8219-L8616) |
 
-| Chapter | Internal thresholds and authority gates | High-value referral or decline triggers |
-|---|---|---|
-| **500 — Florida** | Coverage A **$200,000 minimum** and **$900,000 maximum**; line authority through **$600,000**; senior authority through **$900,000**; roof inspection at **15 years or older**; roof age **20 years or older is decline**. | Unverified location, roof or systems, unrepaired or repeated water or fire damage, adverse weather history, vacancy or income-producing use, unverified safeguards, and material discrepancies. |
-| **510 — Texas** | Line authority through **$800,000 Coverage A**; senior referral through **$1,200,000**; above **$1,200,000 decline or refer**; water backup above **$25,000**; roof inspection at **15 years or older**; seacoast maximum windstorm deductible when required. | Conflicting address, ownership, occupancy, roof, loss, protective-device, or system information; unresolved repairs; seacoast catastrophe exposure; incomplete information or exception requests. |
-| **520 — California** | Line-underwriter authority ceiling **$1,000,000**; Coverage A ceiling **$2,000,000**; replacement-cost settlement eligibility requires the internal insured-to-value review to support **100%**; quake deductible changes require authorized direction. | Deferred maintenance, unrepaired roof or fire damage, brush or combustible vegetation, wildfire indicators, open claims, nontraditional occupancy, construction, site instability, and material changes. |
-| **530 — New York** | Bind Coverage A through **$750,000**; **3 paid property claims** require referral; supported state-exception credits only. | Unresolved damage, vacancy, lodging, business or agricultural use, unsafe premises or systems, animal or recreational hazards, tenant or shared occupancy, and unexplained ownership or address conflicts. |
-| **540 — Louisiana** | Roof age **20 years or older is decline**; line authority through **$500,000**; Coverage A ceiling **$750,000**; maximum windstorm-and-hail deductible must be available; internal named-storm-window referrals apply. | Missing or conflicting roof information, visible deterioration, active water intrusion, unrepaired losses, vacancy or nonpersonal use, unsafe premises, and coastal or drainage concerns. |
-| **550 — North Carolina** | Coverage A above **$700,000** requires authority review; roof inspection at **18 years or older**; requests exceeding the seacoast deductible ceiling and changes to the fungi-and-bacteria aggregate require referral. | Ownership, occupancy, rental, care, business, construction, structural, loss, coastal, drainage, hazard-material, protection, inspection, valuation, and material-information concerns. |
-| **560 — Colorado** | Roof inspection at **12 years or older**; roof age **22 years or older is decline**; Coverage A above **$850,000** requires appropriate authority; wind deductible ceiling applies. | Wildfire, vegetation, access, fire-protection, winterization, water, vacancy, construction, earth movement, hail or wind damage, solar or storage equipment, and unresolved evidence. |
-| **570 — Illinois** | Coverage A above **$700,000** requires review; water backup above **$15,000** requires referral; sewer-backup limit must fit the described premises; material information that cannot be verified is decline. | Water, roof, systems, loss, occupancy, business, security, inspection, consumer-reporting, protected-class, exception, ownership, valuation, hazardous-storage, and litigation concerns. |
+The amounts and ages above are carrier-rule thresholds. They are not interchangeable across states: a referral threshold is not a decline threshold, and a delegated-authority amount is not the same as the maximum amount the carrier may write.
 
-The table is a retrieval aid, not a universal rule. The chapter text and current delegated authority control when thresholds overlap or a risk presents more than one trigger.
+## Applying the state overlays
 
-## Rule 500 — Florida State Exceptions
+The state overlay is the implementation attachment for the applicable rule. Use it to assemble the state edition and attachment set, confirm which state exception page and approved forms apply, and identify any state-specific handling that must be completed before a quote, bind, or adverse action. The related [editions and state attachments](../../policy-assembly/editions-and-state-attachments.md) page describes that assembly boundary.
 
-### Eligibility, roof, and property condition
+The overlay does not silently rewrite a Rule 500–570 carrier constraint. It implements the rule through regulator requirements and filed forms, and it may be date- or edition-sensitive. Resolve the policy effective date, transaction date, state bulletin regime, and attached form before applying a threshold or notice clock.
 
-Florida risks require reliable location, construction, occupancy, and protection information. Before binding, verify the location and refer incomplete or conflicting eligibility information. A roof inspection is required at **15 years or older**; roof age at **20 years or older** is an internal decline point that cannot be overridden through discretionary pricing. Visible deterioration, missing materials, patching, unresolved leakage, staining, moisture damage, unsupported roof statements, active construction, incomplete repairs, and repeated water loss require referral or further evidence ([500.A–500.B](repo://manuals/underwriting/manual.md#L5827-L5841), [500.C–500.E](repo://manuals/underwriting/manual.md#L5843-L5865), [500.G–500.H](repo://manuals/underwriting/manual.md#L5875-L5889)).
+### State-specific implementation notes
 
-The internal Coverage A range is **$200,000 through $900,000**. The line underwriter may bind only through **$600,000**; a senior underwriter may bind through **$900,000**. Unusual architecture, custom construction, specialized materials, unsupported valuation, unverified protective devices, and unresolved electrical, plumbing, heating, or cooling concerns require referral ([500.J–500.M](repo://manuals/underwriting/manual.md#L5899-L5929), [500.N–500.P](repo://manuals/underwriting/manual.md#L5931-L5953)).
+- **[Florida overlay](../../state-overlays/florida.md):** The carrier rule’s 15-year inspection trigger and 20-year decline point must be kept separate from the overlay’s edition-sensitive settlement and notice rules. The 2019 regime uses a 20-year pre-binding inspection trigger and a 15-year ACV schedule; the 2023 regime uses a 15-year inspection trigger and a 10-year ACV schedule. Roof age cannot be the sole condition indicator when reliable condition evidence exists. For hurricane deductibles, OIR-2022-01 states a **2%–10%** range and 45-day increase notice, while HO 2023-07 states a **2%–15%** range and 60-day notice; route a 10%–15% HO transaction to filing/legal review instead of assuming the form overrides the bulletin. The bulletin or notice implements disclosure and adverse-action handling; the policy and endorsement govern settlement. ([Florida State Overlay](../../state-overlays/florida.md#L15-L31), [Florida roof requirements](../../state-overlays/florida.md#L33-L55), [Florida deductible disclosure](../../state-overlays/florida.md#L70-L91))
+- **[Texas overlay](../../state-overlays/texas.md):** For current business, B-2021-08 supplies a **1% named-storm floor**, **5% hurricane cap**, and **10% seacoast windstorm cap**, while the 2022 HO form uses **1%–10%** and the 2022 DP form uses **1%–5%**. Apply the attached form and the bulletin regime in force; give at least 30 days’ written notice for a deductible increase, or the 45 days required by the 2022 HO form. This overlay also implements claim-operation controls—15-day acknowledgment, 15 business-day decision after reasonably requested items, and five-business-day payment after acceptance—which are operational requirements, not new coverage. ([Texas State Overlay](../../state-overlays/texas.md#L20-L37), [Texas deductible terms](../../state-overlays/texas.md#L41-L67), [Texas notice and claims controls](../../state-overlays/texas.md#L80-L127))
+- **[California overlay](../../state-overlays/california.md):** The carrier rule’s quake-deductible and wildfire controls must be coordinated with a separate earthquake offer. CDI-2022-03 requires an optional written offer with a **15%** seismic deductible and at least **75 days**’ notice before nonrenewal; CDI-2014-06 remains relevant to earlier policies and uses a **10%** threshold. The base HO-3 and DP-3 forms exclude earthquake as earth movement, so the offer is not itself coverage; the California amendatory form implements the bulletin and the issued policy controls coverage. ([California State Overlay](../../state-overlays/california.md#L8-L31), [California offer and deadline](../../state-overlays/california.md#L48-L62), [California contract boundary](../../state-overlays/california.md#L64-L72))
+- **[New York overlay](../../state-overlays/new-york.md):** Rule 530’s referral for three paid property claims and its $750,000 authority point remain carrier constraints. The current notice implementation requires at least **60 days** before nonrenewal, **15 days** before cancellation for nonpayment, and **20 days** before other cancellation; claims-based action must identify the specific, verified claims circumstance rather than generic loss history. The HO-01-31 form supplies a **1%–5%** windstorm/hail deductible, while the overlay’s annual data call is a separate insurer reporting obligation and does not set policyholder deductible or coverage thresholds. ([New York State Overlay](../../state-overlays/new-york.md#L9-L30), [New York claims and filing controls](../../state-overlays/new-york.md#L32-L52), [New York form and threshold boundary](../../state-overlays/new-york.md#L54-L70))
+- **[Louisiana overlay](../../state-overlays/louisiana.md):** Rule 540’s windstorm controls must be applied with the governing bulletin and attached endorsement edition. LDI-2020-07 supersedes the earlier regime for the stated post-2020 transactions; the later regime caps a hurricane deductible at **5%**, requires at least **30 days**’ notice for an increase, and requires a named-storm period disclosure including continuation for **72 hours** after designation ends. HO 01 17 implements a **2%–5%** windstorm/hail range and says the endorsement controls a conflict without creating coverage by notice. ([Louisiana State Overlay](../../state-overlays/louisiana.md#L8-L24), [Louisiana later regime](../../state-overlays/louisiana.md#L39-L55), [Louisiana form precedence](../../state-overlays/louisiana.md#L57-L77))
+- **[North Carolina overlay](../../state-overlays/north-carolina.md):** Rule 550’s referral and deductible controls are distinct from the overlay’s fungi and claims requirements. When the policy contains the limitation, NCDOI-2018-03 requires a conspicuous disclosure of the **$5,000** fungi-related limit; the endorsement supplies the contractual aggregate limit. NCDOI-2021-06 requires 30-day claim acknowledgment, a decision within 30 business days after needed items, and payment within 30 business days after due. HO 01 32 separately supplies **1%–5%** ordinary windstorm/hail and a **10%** seacoast ceiling, plus its own notice periods. These bulletins implement communication and claims conduct; they do not expand coverage. ([North Carolina State Overlay](../../state-overlays/north-carolina.md#L8-L21), [North Carolina fungi boundary](../../state-overlays/north-carolina.md#L23-L47), [North Carolina claims and form terms](../../state-overlays/north-carolina.md#L49-L78))
+- **[Colorado overlay](../../state-overlays/colorado.md):** Rule 560’s 12-year inspection and 22-year decline controls are not the same as the overlay’s claim-disclosure threshold. The current hail bulletin caps the percentage deductible at **5%** of applicable covered loss, and DOI-2022-08 requires roof-settlement disclosures for a schedule that may apply at **15 years**, including method, depreciation, scope, and deductible. Roof disclosures must be filed before use. The Colorado HO 01 05 form implements a **1%–5%** deductible and 15-year ACV schedule; do not import the generic HO 23 74 12-year/20% language into Colorado without reconciliation. ([Colorado State Overlay](../../state-overlays/colorado.md#L8-L24), [Colorado roof disclosure](../../state-overlays/colorado.md#L45-L63), [Colorado form boundary](../../state-overlays/colorado.md#L65-L83))
+- **[Illinois overlay](../../state-overlays/illinois.md):** Rule 570’s $15,000 water-backup referral point is a carrier review threshold, not the same as the overlay’s disclosure requirement or contractual coverage. The overlay requires current producer authority verification, and its water-backup disclosure must state whether coverage is included, optional, or unavailable and communicate a **$5,000** maximum when applicable. File the disclosure before use and keep it synchronized with the policy; HO 01 12 controls coverage and separately supplies 10/30/60-day policy notices and 15/30-business-day claim timing. ([Illinois State Overlay](../../state-overlays/illinois.md#L8-L21), [Illinois water-backup disclosure](../../state-overlays/illinois.md#L23-L34), [Illinois contract boundary](../../state-overlays/illinois.md#L36-L54))
 
-### Referral triggers and deductible control
+The overlay summaries are grounded in the underlying authority rather than in an internal paraphrase alone: Florida’s roof and deductible bulletins ([OIR-2019-11](../../../bulletins/FL/oir-2019-11-roof-age.md), [OIR-2022-01](../../../bulletins/FL/oir-2022-01-hurricane-deductible.md), [OIR-2023-04](../../../bulletins/FL/oir-2023-04-roof-age-nonrenewal.md)); Texas’s windstorm and claims bulletins ([B-2021-08](../../../bulletins/TX/b-2021-08-windstorm-deductibles.md), [B-2019-02](../../../bulletins/TX/b-2019-02-prompt-payment.md)); California’s earthquake-offer bulletins ([CDI-2014-06](../../../bulletins/CA/cdi-2014-06-earthquake-offer.md), [CDI-2022-03](../../../bulletins/CA/cdi-2022-03-earthquake-offer.md)); New York’s notice and data-call bulletins ([DFS-2016-02](../../../bulletins/NY/dfs-2016-02-nonrenewal.md), [DFS-2018-11](../../../bulletins/NY/dfs-2018-11-data-call.md)); Louisiana’s hurricane-deductible bulletins ([LDI-2012-05](../../../bulletins/LA/ldi-2012-05-hurricane-deductible.md), [LDI-2020-07](../../../bulletins/LA/ldi-2020-07-hurricane-deductible.md)); North Carolina’s fungi and claims bulletins ([NCDOI-2018-03](../../../bulletins/NC/ncdoi-2018-03-fungi-disclosure.md), [NCDOI-2021-06](../../../bulletins/NC/ncdoi-2021-06-claims-handling.md)); Colorado’s hail and roof-settlement bulletins ([DOI-2019-05](../../../bulletins/CO/doi-2019-05-hail-deductibles.md), [DOI-2022-08](../../../bulletins/CO/doi-2022-08-roof-settlement.md)); and Illinois’s producer-licensing and water-backup bulletins ([IDOI-2015-04](../../../bulletins/IL/idoi-2015-04-producer-licensing.md), [IDOI-2017-10](../../../bulletins/IL/idoi-2017-10-water-backup-disclosure.md)). The attached state forms remain the contract layer: use the issued edition, including [Florida HO 01 09](../../../forms/HO/FL/HO-01-09/2023-07.md), [Texas HO 01 45](../../../forms/HO/TX/HO-01-45/2022-01.md), [California HO 01 04](../../../forms/HO/CA/HO-01-04/2021-06.md), [New York HO 01 31](../../../forms/HO/NY/HO-01-31/2016-04.md), [Louisiana HO 01 17](../../../forms/HO/LA/HO-01-17/2020-09.md), [North Carolina HO 01 32](../../../forms/HO/NC/HO-01-32/2018-05.md), [Colorado HO 01 05](../../../forms/HO/CO/HO-01-05/2022-10.md), and [Illinois HO 01 12](../../../forms/HO/IL/HO-01-12/2015-02.md), rather than treating a bulletin or disclosure as a coverage grant.
 
-Refer repeated water loss, prior fire or premises-liability loss, vacant, seasonal, unoccupied, or irregular occupancy, rental or short-term lodging, business use, material animal or recreational exposure, pools and similar water features, sinkhole or ground movement, weather loss, and conflicting application, inspection, loss, or public-record information. Florida also requires referral for prior cancellation or nonrenewal, ownership arrangements involving trusts, estates, or entities, open claims, deferred maintenance, unsafe access, detached structures, unusual personal-property exposure, environmental or moisture concerns, and adverse inspection findings ([500.Q–500.U](repo://manuals/underwriting/manual.md#L5955-L5993), [500.W–500.Z](repo://manuals/underwriting/manual.md#L6003-L6033), [500.AA–500.AB](repo://manuals/underwriting/manual.md#L6035-L6049), [500.AD–500.AJ](repo://manuals/underwriting/manual.md#L6059-L6113), [500.AK–500.AL](repo://manuals/underwriting/manual.md#L6115-L6129), [500.AO–500.AP](repo://manuals/underwriting/manual.md#L6147-L6161)).
+For operating guidance, pair this page with the applicable [Florida appetite](../guidelines/florida-appetite.md), [Texas appetite](../guidelines/texas-appetite.md), and [renewal and adverse action](renewal-and-adverse-action.md) pages. Those pages may explain workflow or appetite context, but they do not override a Rule 500–570 authority ceiling, decline point, required referral, or approved contract form.
 
-Apply the maximum named-storm deductible when the accepted risk profile requires it and refer conflicting requests. Apply a state-exception credit only when the rating-manual support is present. Requests for exceptions from Florida eligibility requirements require appropriate authority; the file must retain the final action and material evidence for accepted, declined, and referred risks ([500.AC–500.AD](repo://manuals/underwriting/manual.md#L6051-L6065), [500.AR–500.AS](repo://manuals/underwriting/manual.md#L6171-L6185), [500.AT–500.AX](repo://manuals/underwriting/manual.md#L6187-L6225)). The Florida Overlay remains the cross-linked place for OIR bulletins and HO or DP amendatory forms; those authorities must not be merged into Rule 500.
+### Evidence and file checklist
 
-## Rule 510 — Texas State Exceptions
+Before final disposition, record:
 
-### Eligibility and authority
+- the verified state location and the sources used for material property, ownership, occupancy, loss, and condition facts;
+- the applicable state rule and overlay, including the authority level, Coverage A and sublimit request, roof trigger, deductible treatment, and any rating credit;
+- inspection, photograph, repair, mitigation, protection-device, valuation, or other evidence required by the rule;
+- each discrepancy, missing fact, referral, approval, exception request, and condition imposed; and
+- the final underwriting action and, for nonrenewal or other adverse action, the approved operational path and supporting reason.
 
-Verify the Texas risk address before quoting or binding, confirm insurable interest, match the occupancy description to actual use, and refer conflicting ownership, occupancy, mailing-address, or property-description information. Undisclosed commercial activity, unreviewed incidental business use, vacancy, unoccupancy, or seasonal use requires referral ([510.6–510.10](repo://manuals/underwriting/manual.md#L6259-L6287), [510.11–510.15](repo://manuals/underwriting/manual.md#L6289-L6317)).
-
-A line underwriter may bind Coverage A only through **$800,000**. Requests above line authority and at or below **$1,200,000** go to a senior underwriter; requests above **$1,200,000** are declined or referred. A water-backup limit above **$25,000** requires referral before binding ([510.1–510.4](repo://manuals/underwriting/manual.md#L6229-L6251)). These are internal authority and escalation thresholds; the Texas appetite page and attached policy form may impose separate eligibility or contractual limits.
-
-### Roof, systems, losses, and catastrophe handling
-
-Obtain a roof inspection before binding at **15 years or older**. Verify roof material, condition, and visible defects; refer damage, active leakage, temporary repair, unresolved roof concerns, material deterioration, and any required repair that lacks completion evidence. Verify prior water damage and refer repeated water damage, unresolved moisture or mold, plumbing deterioration, active leaks, discrepancies in disclosed losses, open claims, and unresolved prior losses ([510.5](repo://manuals/underwriting/manual.md#L6253-L6257), [510.19–510.30](repo://manuals/underwriting/manual.md#L6337-L6407)).
-
-Protective devices, electrical service, heating equipment, pools, spas, trampolines, animals, detached structures, renovation, reconstruction, emergency access, and seacoast windstorm exposure must be accurately described and verified. Refer disabled or unreliable safeguards, unsafe wiring or heating, unresolved recreational or animal hazards, undisclosed detached-structure use, restricted emergency access, unusual seacoast exposure, prior unrepaired windstorm damage, unsupported deductible selections, and requests for exceptions to standard deductible treatment ([510.31–510.37](repo://manuals/underwriting/manual.md#L6409-L6449), [510.38–510.39](repo://manuals/underwriting/manual.md#L6451-L6459), [510.49–510.53](repo://manuals/underwriting/manual.md#L6505-L6545)). Complete review early enough to meet the accept-or-deny deadline; do not bind an ineligible risk, and retain all approval, verification, and exception support before binding or declining ([510.54–510.58](repo://manuals/underwriting/manual.md#L6547-L6575)).
-
-Apply Texas rating credits only when required risk information and the rating-manual state-exception support are present. Remove unsupported credits and refer disputed retention requests ([510.16–510.18](repo://manuals/underwriting/manual.md#L6319-L6335)). The Texas Overlay remains the cross-linked authority for HO 01 45, DP 01 45, and Texas windstorm or prompt-payment bulletins; Rule 510 does not alter those contract or regulatory terms.
-
-## Rule 520 — California State Exceptions
-
-### Eligibility, valuation, and authority
-
-Bind California risks only within delegated authority. The line-underwriter ceiling is **$1,000,000**, while Coverage A above **$2,000,000** must not be issued and requires referral. Replacement-cost settlement eligibility is an internal control: the insured-to-value review must support **100%**. Verify the California address, review dwelling condition, and refer material deferred maintenance, unreliable valuation, and unusual construction or specialty materials ([520.A–520.E](repo://manuals/underwriting/manual.md#L6579-L6607), [520.A–520.C](repo://manuals/underwriting/manual.md#L6579-L6595), [520.AK–520.AL](repo://manuals/underwriting/manual.md#L6795-L6805)).
-
-### Roof, wildfire, and referral controls
-
-Refer unrepaired roof damage, prior fire damage without verified completion, open water or liability claims, transient or nontraditional occupancy, pending construction or major renovation, unsafe electrical, plumbing, heating, or roofing systems, foundation, slope, retaining-wall or soil concerns, recurring ponding, seepage, or erosion, unresolved water-feature or recreational hazards, material animal or business exposures, vacancy or uncertain maintenance, and incomplete or inoperative safeguards ([520.F–520.I](repo://manuals/underwriting/manual.md#L6609-L6631), [520.J–520.Q](repo://manuals/underwriting/manual.md#L6633-L6679), [520.R–520.Y](repo://manuals/underwriting/manual.md#L6681-L6727)). Review brush, vegetation, combustible debris, wildfire indicators, access limitations, adjacent damaged or poorly maintained property, and unsupported mitigation. Material discrepancies among application, photographs, inspection, loss, valuation, or public information require resolution rather than assumption ([520.G](repo://manuals/underwriting/manual.md#L6615-L6619), [520.AA–520.AB](repo://manuals/underwriting/manual.md#L6735-L6745), [520.AE–520.AJ](repo://manuals/underwriting/manual.md#L6759-L6793), [520.AK–520.AQ](repo://manuals/underwriting/manual.md#L6795-L6835)).
-
-Do not alter, waive, or negotiate the quake deductible without authorized underwriting direction. Apply a state-exception credit only after applicable conditions are confirmed. A material change before binding or after issuance requires renewed eligibility review, and every referral, exception, and adverse decision must retain facts, sources, analysis, and authority action ([520.AB–520.AJ](repo://manuals/underwriting/manual.md#L6741-L6793), [520.AR–520.AT](repo://manuals/underwriting/manual.md#L6837-L6853)). Use the California Overlay for CDI earthquake-offer bulletins and HO 01 04 or HO 04 54 contract assembly; Rule 520 remains the internal operational gate.
-
-## Rule 530 — New York State Exceptions
-
-### Authority and claim-history threshold
-
-Bind Coverage A through **$750,000** and refer higher requests. A risk with **three paid property claims** must be referred and cannot be cleared without underwriting direction. Apply state-exception credits only after eligibility is confirmed, and remove unsupported credits ([530.A–530.C](repo://manuals/underwriting/manual.md#L6857-L6873)).
-
-### Eligibility and referral controls
-
-Refer unresolved property damage, vacancy or intermittent occupancy, short-term lodging, business activity, commercial indicators, business-use detached structures, agricultural activity, livestock, animal bite or restricted-animal history, pools without visible controls, diving boards, slides, trampolines, unfenced water features, recreational vehicles, unregistered vehicles, neglected grounds, unrepaired roof damage, exterior deterioration, unsafe stairs, porches, decks, railings, unsecured openings, water intrusion, unverified plumbing repairs, electrical or heating hazards, solid-fuel equipment, fuel storage, generators, inactive safeguards, fire-protection uncertainty, restricted access, waterfront or erosion conditions, retaining-wall distress, foundation movement, structural alteration, renovation, stored construction materials, and contractor activity ([530.D–530.G](repo://manuals/underwriting/manual.md#L6875-L6897), [530.U–530.AA](repo://manuals/underwriting/manual.md#L6977-L7017), [530.AU–530.BB](repo://manuals/underwriting/manual.md#L7133-L7179)).
-
-Tenant occupancy, room rental, shared occupancy, disputed ownership, trust or estate ownership, occupants outside the named household, inconsistent mailing and premises information, and conflicts across carrier records also require referral. Handle an intent-not-to-renew notice only after underwriting direction is recorded; route nonpayment through the approved servicing process ([530.AU–530.BB](repo://manuals/underwriting/manual.md#L7133-L7179), [530.BC](repo://manuals/underwriting/manual.md#L7181-L7185)). The New York Overlay remains the separate authority for DFS cancellation, nonrenewal, and data-call requirements and for HO 01 31 contract terms.
-
-## Rule 540 — Louisiana State Exceptions
-
-### Roof, Coverage A, and authority
-
-Decline a Louisiana risk with roof age **20 years or older**. Bind Coverage A only within line-underwriter authority of **$500,000**, and do not write Coverage A above the **$750,000** internal ceiling. Refer missing or conflicting roof age, visible deterioration affecting weather resistance, incomplete repairs, repeated patching, unidentified roof material, wind-susceptible geometry, attached-structure roof deterioration, active water intrusion, and prior water damage without repair support ([540.A–540.C](repo://manuals/underwriting/manual.md#L7189-L7205), [540.D–540.L](repo://manuals/underwriting/manual.md#L7207-L7259)).
-
-### Eligibility, deductible, and referral controls
-
-Refer foundation movement, exterior or opening damage, chimney deterioration, vacancy, seasonal or intermittent occupancy, tenant occupancy that does not fit the policy type, business or short-term rental use, commercial vehicles, elevated recreational hazards, trampolines, diving boards or slides, unsecured or unfenced pools, elevated animal exposure, prior fire, wind, hail, water, liability, or repeated losses, open claims, incomplete claims, undisclosed losses, inspection discrepancies, unsafe electrical or heating equipment, fuel storage, plumbing leaks, damaged drainage, flood or surface-water history, and backwater-valve concerns ([540.M–540.N](repo://manuals/underwriting/manual.md#L7261-L7271), [540.W–540.AA](repo://manuals/underwriting/manual.md#L7321-L7349), [540.AK–540.AN](repo://manuals/underwriting/manual.md#L7405-L7427), [540.AO–540.AS](repo://manuals/underwriting/manual.md#L7429-L7451), [540.AW–540.AZ](repo://manuals/underwriting/manual.md#L7471-L7499)).
-
-Refer when the maximum windstorm-and-hail deductible percentage is unavailable, when the submission is outside the internal named-storm window, or when the requested treatment is an exception. Apply credits from the rating-manual state-exception pages only when the required information supports them. Retain final eligibility, authority, rating, and exception support for every Louisiana decision ([540.BA–540.BB](repo://manuals/underwriting/manual.md#L7501-L7511), [540.BC–540.BE](repo://manuals/underwriting/manual.md#L7513-L7529)). The Louisiana Overlay remains the separate source for LDI bulletins and HO 01 17 terms; Rule 540’s named-storm window is an internal submission-timing control, not a contractual storm period.
-
-## Rule 550 — North Carolina State Exceptions
-
-### Coverage A, roof, and core eligibility
-
-Refer Coverage A above **$700,000** and do not bind pending authority review. Require a roof inspection before binding at **18 years or older**. Refer unresolved ownership or insurable interest, conflicting occupancy, business or care activity, unclear rental or short-term lodging, vacancy or unoccupancy, construction or major repair, unrepaired structural, water, fire, wind, hail, storm, foundation, sinkhole, earth-movement, or settlement concerns ([550.A–550.B](repo://manuals/underwriting/manual.md#L7533-L7539), [550.C–550.K](repo://manuals/underwriting/manual.md#L7541-L7575), [550.L–550.S](repo://manuals/underwriting/manual.md#L7577-L7607)).
-
-### Referral, deductible, and exception controls
-
-Refer detached structures used commercially or agriculturally, animals and restricted animals, premises liability allegations, reported criminal activity, misrepresentation, unsupported protective devices, conflicting fire-protection information, difficult emergency access, limited water-supply information, unexplained prior cancellation or nonrenewal, incomplete or inconsistent loss history, repeated water, prior fire, theft, vandalism, or weather loss, conflicting mortgagee and ownership information, and requests to change the fungi-and-bacteria aggregate ([550.T–550.AB](repo://manuals/underwriting/manual.md#L7609-L7643), [550.AC–550.AK](repo://manuals/underwriting/manual.md#L7645-L7683)).
-
-Apply state-exception credits only when supporting conditions are verified. Refer a request that would exceed the seacoast deductible ceiling, coastal exposure that is not adequately described, flood or tidal-water history, unresolved drainage or sewer or sump discharge, plumbing, electrical, heating, solid-fuel, fuel-storage, water-feature, recreational, hazardous-material, contamination, access, boundary, unusual-construction, historic-property, or roof-repair concerns ([550.AL–550.AN](repo://manuals/underwriting/manual.md#L7681-L7695), [550.AO–550.AR](repo://manuals/underwriting/manual.md#L7697-L7711), [550.BI–550.BJ](repo://manuals/underwriting/manual.md#L7773-L7779)). Requests for exceptions require delegated authority; incomplete material information, unresolved conditions, material changes before binding, conflicting producer or inspection information, inadequate valuation, mismatched coverage, and nonstandard handling require referral. Maintain a clear record of facts, decision, and authority for every North Carolina exception action ([550.BK–550.BN](repo://manuals/underwriting/manual.md#L7781-L7795), [550.BO–550.BX](repo://manuals/underwriting/manual.md#L7797-L7835), [550.BY–550.CC](repo://manuals/underwriting/manual.md#L7837-L7855)). The North Carolina Overlay remains separate for HO 01 32, fungi disclosure, and claims bulletins.
-
-## Rule 560 — Colorado State Exceptions
-
-### Location, roof, and catastrophe eligibility
-
-Confirm the Colorado location, occupancy, insurable interest, and prior loss information before binding. Require a roof inspection at **12 years or older**; decline at **22 years or older**; apply the roof-schedule trigger-age review; and refer visible deterioration, damage, leakage, elevated-weather-susceptibility material, and incomplete or temporary repair. Coverage A above **$850,000** requires appropriate authority, and a wind deductible above approved handling is referred ([560.A–560.D](repo://manuals/underwriting/manual.md#L7859-L7881), [560.E–560.J](repo://manuals/underwriting/manual.md#L7883-L7917), [560.AI–560.AJ](repo://manuals/underwriting/manual.md#L8063-L8073)).
-
-Refer wildfire exposure, unmanaged vegetation, steep or unstable access, private-road or shared-drive responsibility, missing or conflicting fire-protection, hydrant or water-supply information, heating or freeze exposure, prior plumbing leakage or backup, vacancy, seasonal supervision, short-term rental, business use, heightened animal exposure, pools, spas, trampolines, solar equipment, energy storage, solid-fuel heating, unsafe electrical conditions, foundation or earth movement, and preventable claim patterns ([560.K–560.Q](repo://manuals/underwriting/manual.md#L7919-L7959), [560.R–560.W](repo://manuals/underwriting/manual.md#L7961-L7995), [560.X–560.AF](repo://manuals/underwriting/manual.md#L7997-L8049), [560.AK–560.AP](repo://manuals/underwriting/manual.md#L8075-L8109)).
-
-Construction, unfinished or commercially used areas, detached-structure hazards, substantial stored personal property, debris, persistent moisture, burglary or vandalism history, unsupported alarms or protective devices, ownership transfer or dispute, complex ownership, unresolved inspection findings, photograph conflicts, incomplete application responses, material changes, and unusual characteristics require referral. A requested exception cannot bind without approved authority, and the Colorado file must retain facts, sources, conditions, authority, and final disposition ([560.AQ–560.AU](repo://manuals/underwriting/manual.md#L8111-L8139), [560.AV–560.AX](repo://manuals/underwriting/manual.md#L8141-L8157), [560.AY–560.BA](repo://manuals/underwriting/manual.md#L8159-L8175), [560.BB–560.BG](repo://manuals/underwriting/manual.md#L8177-L8211), [560.BH](repo://manuals/underwriting/manual.md#L8213-L8217)). Use the Colorado Overlay for DOI hail-deductible and roof-settlement bulletins and HO 01 05; Rule 560 is the internal pre-bind control.
-
-## Rule 570 — Illinois State Exceptions
-
-### Location, Coverage A, and water-backup limits
-
-Refer incomplete Illinois location data, unverifiable ownership, and inconsistent occupancy information. Do not bind Coverage A above **$700,000** without review. Refer a requested water-backup limit above **$15,000**, and review the sewer-backup limit for consistency with the described premises ([570.A–570.C](repo://manuals/underwriting/manual.md#L8221-L8231), [570.D–570.F](repo://manuals/underwriting/manual.md#L8233-L8243)).
-
-### Property, loss, and eligibility referrals
-
-Refer unrepaired prior water damage, recurring water intrusion, deteriorated plumbing, deteriorated or unrepaired roofs and exteriors, unsafe electrical or heating systems, solid-fuel heating, prior fire or theft with unresolved security, liability loss with an ongoing hazard, conflicting loss information, material misrepresentation, vacant, unoccupied, or seasonal conditions, business, commercial traffic, delivery, short-term occupancy, undisclosed tenants, elevated animal or attractive-hazard exposure, slip or fall hazards, incomplete structural alteration or extensive renovation, construction affecting habitability, foundation movement, unrepaired storm damage, recurring surface water, poor drainage, unreliable sump systems, unclear sewer or drain loss, sewage, waste, mold, rot, persistent moisture, freezing loss, repeated weather loss, vandalism, and unsupported protective-device or fire-protection information ([570.G–570.J](repo://manuals/underwriting/manual.md#L8245-L8259), [570.U–570.AD](repo://manuals/underwriting/manual.md#L8301-L8339), [570.AH–570.AN](repo://manuals/underwriting/manual.md#L8353-L8379), [570.AS–570.AY](repo://manuals/underwriting/manual.md#L8397-L8423)).
-
-Refer cancellation, nonrenewal, or coverage-refusal information that raises eligibility concerns; handle intent not to renew through approved Illinois underwriting controls; and do not use protected-class information in underwriting. Refer actions that may be inconsistent with similarly situated Illinois risks, consumer-reporting errors, requested exceptions without approval, terms inconsistent with the hazard, unreliable replacement-cost information, inadequately described property, unusual construction, hazardous-material or fuel-storage exposure, open or disputed claims, and premises litigation ([570.AZ–570.BE](repo://manuals/underwriting/manual.md#L8425-L8447), [570.BF–570.BM](repo://manuals/underwriting/manual.md#L8449-L8483), [570.BP–570.BQ](repo://manuals/underwriting/manual.md#L8489-L8495)). Decline material application information that cannot be verified, do not bind an exception without recorded approval, and maintain a complete Illinois file with material facts, rationale, and final disposition ([570.S–570.T](repo://manuals/underwriting/manual.md#L8293-L8299), [570.BA–570.BE](repo://manuals/underwriting/manual.md#L8429-L8447), [570.BF–570.BM](repo://manuals/underwriting/manual.md#L8449-L8483), [570.BN–570.BR](repo://manuals/underwriting/manual.md#L8481-L8499)). The Illinois Overlay remains the separate source for IDOI bulletins, HO 01 12, and water-backup disclosure and contract boundaries.
-
-## Operational invariants and failure checks
-
-1. **Thresholds are state-specific.** Do not substitute Florida’s roof or Coverage A thresholds for Colorado’s, or import a Texas water-backup referral amount into Illinois.
-2. **Referral is not approval.** Hold the affected action, obtain recorded direction, compare the approved terms with the requested terms, and satisfy every condition before binding ([Manual Rules 100.X–100.Y](repo://manuals/underwriting/manual.md#L153-L163)).
-3. **Internal controls are not coverage.** A roof-age inspection or decline point, deductible-selection rule, Coverage A authority ceiling, or state-exception credit condition does not decide a later claim or amend a form.
-4. **Evidence must resolve material uncertainty.** Verify location, occupancy, ownership, roof, property condition, losses, valuation, protection, and requested terms; do not select a favorable interpretation merely to avoid referral ([Manual Rules 100.H–100.J](repo://manuals/underwriting/manual.md#L57-L73), [100.Q–100.R](repo://manuals/underwriting/manual.md#L111-L121)).
-5. **Documentation is part of the control.** Record the source, facts, inspection or repair evidence, authority, referral response, conditions, credit support, and final acceptance, decline, or referral. A verbal or undocumented exception is not a completed control ([Manual Rules 100.V–100.Z](repo://manuals/underwriting/manual.md#L141-L169)).
-6. **Keep external authorities separate.** Use each state overlay to select the applicable regulator bulletin and attached form edition. Where the manual’s internal rule and an external source use similar words or different thresholds, preserve both positions and label the operational effect instead of merging them.
-
-## Related internal controls
-
-<!-- openwiki: broken internal link [/openwiki/underwriting/manual/authority-referrals-and-clearance.md] link "/openwiki/underwriting/manual/authority-referrals-and-clearance.md" is root-absolute, which no real consumer resolves against the repository root (not a coding agent reading the page, not GitHub's Markdown renderer, not a local viewer); use a path relative to this file instead. Fix the href or restore the target, then delete this comment. -->
-- [Manual Binding Authority, Referrals, and Unclearable Conditions](/openwiki/underwriting/manual/authority-referrals-and-clearance.md) — general authority, hold, referral, and no-clearance controls.
-<!-- openwiki: broken internal link [/openwiki/underwriting/manual/eligibility-and-product-lines.md] link "/openwiki/underwriting/manual/eligibility-and-product-lines.md" is root-absolute, which no real consumer resolves against the repository root (not a coding agent reading the page, not GitHub's Markdown renderer, not a local viewer); use a path relative to this file instead. Fix the href or restore the target, then delete this comment. -->
-- [Eligibility and Product Lines](/openwiki/underwriting/manual/eligibility-and-product-lines.md) — product eligibility before state-specific authority review.
-<!-- openwiki: broken internal link [/openwiki/underwriting/manual/inspection-and-records.md] link "/openwiki/underwriting/manual/inspection-and-records.md" is root-absolute, which no real consumer resolves against the repository root (not a coding agent reading the page, not GitHub's Markdown renderer, not a local viewer); use a path relative to this file instead. Fix the href or restore the target, then delete this comment. -->
-- [Inspection and Records](/openwiki/underwriting/manual/inspection-and-records.md) — inspection evidence and file retention.
-<!-- openwiki: broken internal link [/openwiki/underwriting/manual/endorsements-and-deductibles.md] link "/openwiki/underwriting/manual/endorsements-and-deductibles.md" is root-absolute, which no real consumer resolves against the repository root (not a coding agent reading the page, not GitHub's Markdown renderer, not a local viewer); use a path relative to this file instead. Fix the href or restore the target, then delete this comment. -->
-- [Endorsements and Deductibles](/openwiki/underwriting/manual/endorsements-and-deductibles.md) — internal deductible handling without collapsing contract terms.
+Do not describe an internal rule as a policy exclusion, warranty, insured obligation, or coverage grant unless the approved policy form or endorsement actually says so. The state rule implements carrier underwriting controls; the issued contract governs the insured-facing coverage.

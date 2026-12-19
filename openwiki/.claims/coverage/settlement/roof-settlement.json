@@ -1,384 +1,176 @@
 {
   "schemaVersion": 1,
-  "pageVersion": "sha256:a71e3e76207d721e61151aa7363fc0772b296345fc21798425cb51f237e01094",
+  "pageVersion": "sha256:d7d60a51643c1de31dc4e78afefb3c951808fac399ede570e958a7dad7c84bf8",
   "claims": [
     {
-      "id": "claim_93a801195927400e8e71ca12f4efe5e0",
-      "statement": "Roof claim handling must separate coverage and cause, supported damage scope, and valuation: the HO-3 grant requires direct physical loss caused by a covered peril, while roof-claim guidance and the claims manual direct the reviewer to establish covered damage and scope before applying valuation, deductibles, and limits.",
+      "id": "claim_08adff61c1734e038b244441da0c91dd",
+      "statement": "Under the 2024 HO-3, covered dwelling damage is settled on a replacement-cost basis when the 80% insured-to-value threshold is met, and roof surfacing follows that dwelling basis unless an actual cash value roof schedule endorsement is attached; the 2022 HO-5 likewise covers direct physical roof loss from a covered peril unless that endorsement is attached.",
       "evidence": [
         {
-          "resource": "repo://forms/HO/MS/HO-3/2024-03.md#L15-L20",
-          "version": "repo-lines-v1:sha256:b87949afc294aea00c6cf1f6cc9feac3179859daa16461c7406f4f31c30548ca:eyJzZWxlY3RlZExpbmVDb3VudCI6NiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMTcwZjdhNjFlYzNkNzA3ZTU3YmYzNjY2NTkzMGZiOGU3YzcyMTUyYzZhZGQ4YzcyZjM3ZTM4YzgwNzFhYmYxNCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMDFiYTQ3MTljODBiNmZlOTExYjA5MWE3YzA1MTI0YjY0ZWVlY2U5NjRlMDljMDU4ZWY4Zjk4MDVkYWNhNTQ2YiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMmIwM2JhMzE1ZmQ3ZWZlMzQ1ZDFlYTliMmQ0Y2ZkM2QzNWI0OWI2NTM0ZmFjMDg2ZGZmNmUxZjhmNDFiNjZjYyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZmM2MDM5MmQzNWYyOGY5ODQxMmI1MWEyYWZlNzNmOTFmMWExNWRiMThiNWQ3NGRmYzBiOGNhZjg0MTY5N2JkMiJ9"
+          "resource": "repo://forms/HO/MS/HO-3/2024-03.md#L101-L123",
+          "version": "repo-lines-v1:sha256:7acfa9725cbec06027e5a33a1d5f7e507d3ff662481e76e60086f67ed9d8ccf2:eyJzZWxlY3RlZExpbmVDb3VudCI6MjMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjNiYzkyMTgzMDY2MWZhYzUzZWI5Y2UzZWJlYjFhZDBkNWQzZGYxM2UyMTNjZjYwYjdlZGQ0MDY0OGE0YWJmOWMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImI5MDkzNTFhZTRkZGI2NzU4ZDlmYjI5ZTU0MWIyNzFkOWY5MTg4MzA5NmVkMDA3MDQ5YWI0YzFkNWQ0ZWZkZTgiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6Ijc5ZjQ5Y2UyOGY3OTE4MGYzY2U0NDljYmRkOWU4NmI1NWE4YTQ2MjMwMWY3YTA0MzdjNmUwODcxZjk3YTI1ZTciLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImIwMjk3YWY0Y2M5MjY0YTcyODJkNDRkYTk1OTQyOGFkYjY5ZjhkMWUwNDNkM2E2YjQ1N2NkM2NiZDY5YzIxZjkifQ"
         },
         {
-          "resource": "repo://forms/HO/MS/HO-3/2024-03.md#L637-L639",
-          "version": "repo-lines-v1:sha256:2b6de0359e4f6bb56f4e9d9e726435e77dc8037d554cbfd6fa80556f0af3c692:eyJzZWxlY3RlZExpbmVDb3VudCI6MywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiOGVmM2I4MjY1MTJiYzZjYWYxZTMwYTFkYjcwNDc4OTdlNjBhYzkyNzYxNTcwOGM1Y2YwMDRlNzQ2Y2E0NTU2YyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZGFkMTUwNjExZTQ3MWY1ZTk3OGFjM2UyYjI1ODU0NWJmZmEzYTM1YjA1ZTlhZjBmOWZlMjM5YTg5YjAyOTVhYyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNzJiODU3OGUwZjg2NGY4OTk1NDVkYzIxZmZhM2YwYzhhNmViZDM0YjFjNTBlNjQxYmY3MmI2YmQ2YzVjMGJiMSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMDRiOGNiZWQzZTI1OTNiOGZlYzcxODYxMWNkNTc2MGFiNmVmYTQ2YWQ0NjI5ZWMzOGRlZmNhODU3MDRiNzY2ZCJ9"
-        },
-        {
-          "resource": "repo://guidelines/claims/roof-claim-handling.md#L13-L31",
-          "version": "repo-lines-v1:sha256:2edd3054bb79ecc13b8e539d067867cfd510092611cc1c167ba34af5d8a4fe66:eyJzZWxlY3RlZExpbmVDb3VudCI6MTksImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjI1ZDc4ZDdhZTNmOTExMjQ4ZjEyZTNhYTBkOWM2NDI0Yjg1YzRhY2RhM2ZjOWQxNDEzNTcxODdiODZiMzFiNmQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjA0YzI2MjFiOTc2ZGM3NzNhY2RkMzExYjZiYTMzMWNhNzc3ODhhMzBmMjBiNTkzMmIyNDQ1ODM0Mzg2MTg2YWYiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjZhM2NmNTE5MjM1NGY3MTYxNWFjNTEwMzRiM2U5N2MyMGVkYTk5NjQzZmNhZjViYmU2ZDQxYWQ1OWJkMTIxNjciLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjExMzY0Y2IyM2UyNTFlNTQ0YmZhZjc4Mjg3MGI5MWQ1NTc5ZDJmNWUxOTdkOGQ1NmU4NTJiNDkyYzc4NzY0MmMifQ"
-        },
-        {
-          "resource": "repo://manuals/claims/manual.md#L1199-L1281",
-          "version": "repo-lines-v1:sha256:8ca63a8f6a0596276d3fe713a17cfa25891b955a27d1ad265d6dab7fce737e59:eyJzZWxlY3RlZExpbmVDb3VudCI6ODMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjYwNjVmODI0ZGYzNGU5MmRhZjcwZmY2MTUwZGI1M2Y5OTJmOWQwZDFlNjdmMTNhYWJlMjIxMTYyNzY1YmUyYzIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjI0NzkwNDBjOGU4ZjhjY2M0ZjI2YmFkNjNhMjY0ZDgwYWY0YWI4MDVmN2I4YzFiYzkyOGU1MGVjMmVjMzJjMWEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6Ijg2MzkwMzBhZTkyYWViMjIxZjg0OTA0ZTU1MTI3OWJjOWZjNmYzM2Q2MzEwM2FhZjQ4N2JiMzQwOGUzNmQ3N2UiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImNmYjYwMzRlNjEyY2QyMDg2OWM3MzYyYmU1YmJjNGQwOTU0MGM3MzdhNzM5NzdjOTUwYmQwYTJmZjViZGU0NGYifQ"
+          "resource": "repo://forms/HO/MS/HO-5/2022-06.md#L161-L165",
+          "version": "repo-lines-v1:sha256:7de069bf4ebc6fbfdb7e3733a97b26d07bd59d64b6ff8728a99c249b92b06e61:eyJzZWxlY3RlZExpbmVDb3VudCI6NSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiOTMxMDg3NzZjOWYzMjQ2NjNiYTc0YWE1NGEzYmVlOWQ1ZmRjYTk3MjRmZTE5OTg1YTYxNmM1YTU0M2I3MmZiYiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMDNlOTViMGY5MmJjZjRlMmJhZTNiMTQ1ZTYwMWEzYWI0YWQwOTE4NWY0NzVjMzA4ODkzYWE2MjkwYjFkOWZkYiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYjBiMGVhYmRiOGJmZjhjODcwZjFiNzAwYzA3ZGYxZmViOWQyNjkxM2U1ZjM2OGFhOWMxMTM4YzE4ZGJhZWJjMCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZTE3Yzc3MTgwZjI5NDk3NGNiN2JiN2IzM2ViNDU5MWFiZWJlZGUzYzIyMDUxMjZjMzg5MWExNTI0OWM2MDBiMyJ9"
         }
       ]
     },
     {
-      "id": "claim_fc18b6be5a544373afb2e83696296f5d",
-      "statement": "HO 23 74 modifies the settlement basis for covered roof surfacing but does not broaden covered perils or displace other applicable policy exclusions, conditions, limits, or deductibles.",
+      "id": "claim_ff3205f3055c4edbb5205cee75a15911",
+      "statement": "The 2026 DP-3 settles roof surfacing on an actual cash value basis unless an actual cash value roof schedule endorsement is attached, so the base policy form must be identified before selecting the valuation rule.",
       "evidence": [
         {
-          "resource": "repo://forms/HO/MS/HO-23-74/2018-09.md#L13-L27",
-          "version": "repo-lines-v1:sha256:e823e04fc0621f3b0ee76d2cccb3da1896a88d6a18d3fdb26c8cff6447b10524:eyJzZWxlY3RlZExpbmVDb3VudCI6MTUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImQxYTUyM2NiZWZhY2Y4MGFlNjQ1MTYzNjk5MDMwMzkxMjMyM2QxZWNjMzU3ODhlOWQ4ODQ5MjFlYmRhOWRkZjEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjRkOTg5OWFmYjIyNDk1NDdhM2FkNDk0NGQwYTNkNjFkODVkYTNkOTA4YjE3NDE2ZWVlYjliNDJkMjkyMDU1NmQiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjZhM2NmNTE5MjM1NGY3MTYxNWFjNTEwMzRiM2U5N2MyMGVkYTk5NjQzZmNhZjViYmU2ZDQxYWQ1OWJkMTIxNjciLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImU1ZjYzMWFjNDhlZGFmNmM3ODZkOThlOGYxNDVlNTgzY2Q5ZmE1ZWYwMzkxZWRkNDQ4ZjFkOTg5YzEwNTQ2MzkifQ"
-        },
-        {
-          "resource": "repo://forms/HO/MS/HO-23-74/2025-05.md#L15-L27",
-          "version": "repo-lines-v1:sha256:b84a67380fe3a3b8ff6319c4926f3fb21974549cbceb82d4743437e4348d80a5:eyJzZWxlY3RlZExpbmVDb3VudCI6MTMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImU5NjYwN2VmNjg3NzQ0MDA5ZjNhNjhmZGQ1MWFkZDEyZGFhNGQ1ZTk1MzkwYWM3MWMyMWZiNDliOTVmMjU2MDUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6Ijg0NjAyMzc1OTM3NTNlYzZkMjllZDJiNzkxYTc1MWYxNGUxODlmZTMwZTg0NzdiYjllOWMzYmRlMDUxZGQ4NDgiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjFhODdmOTczNmM2MTBmZDEzMjNkZmVkODY1OWFmMDFmNGZmZjNlMzE4YzJhMjQzY2YxNzczYTM4M2FlOWRkNTcifQ"
-        },
-        {
-          "resource": "repo://forms/HO/MS/HO-23-74/2025-05.md#L61-L66",
-          "version": "repo-lines-v1:sha256:cc7cbab2ba70956f51f8243945147e0af346e95f584cc50c1f94788e0295e186:eyJzZWxlY3RlZExpbmVDb3VudCI6NiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNTM3Mzc5NzgxNzAzMmRjNDU0NWMzYTMzMThlZjM3ZTRmY2QwMDIyOWNkZDlmNWFmNWNlNjMzNGIxNDNiY2Q4MSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZjgxNTk1NzQ4MmQzMjMwMGQ4YzkxYWZjMWM5OWZlNmUxODY5ZTA4NGUyMzUxYjFhODdiMjM0MDIxY2NjMTIwYyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMjI3ZGFmMjk1OTkxMmQ5YjUyMjY5ZmU2MjcwNWFjZjYyOWMzZjEyNmNkYTRlMGNiODY5MDNmYmM5MWRjYWQ5NSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZTRhMGEyM2ViOThjYWRhN2U2ZTYxYWE1OGYzYzA2NzU3ZWVkNWVhMGEwZDFhYWIyY2VhMTJjNWUzNThmMjZkNiJ9"
+          "resource": "repo://forms/DP/MS/DP-3/2026-01.md#L151-L164",
+          "version": "repo-lines-v1:sha256:919d786bda0b80e67601cb6d0736553bc76c4059eff8ce075fdba7a1da21f3b6:eyJzZWxlY3RlZExpbmVDb3VudCI6MTQsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImIzOGRlNjBkYjRhMTNkYmQ2ZjdmMTIyOGVlOWZiNGM0MmQ5ZmE2YzE5NmFmNDNjYjY1NGNmMjFkMDk2ZDY1MDUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjUyZTE0YWQxYjI1Yzg2ZmYxNzA5MDZlZGJmNTQzYTc4NjA5MTZkYjYxMGE5NzZjZTQ4NzY4OGIzM2Q1MWFiZWUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImEzYTJiYmM5MWIxZWU3MmU3MGFmNGU0OTE2Yjg3ZTIxNjU4OThmMWQyYzA3OWFmZWQ1ODMyOTVjNzA4MjRhYmUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImJmODU4YzhiMWEzNDRlZWY2Mzc3MzQ3OGRhOTdjNWI2MzZkYzgzY2ZmZjhmMTkzMWZjZTAxMjQ4NzAyMTk1OTkifQ"
         }
       ]
     },
     {
-      "id": "claim_2007e5a92dce45159d9a2e5338b8781c",
-      "statement": "HO 23 74 2018-09 is superseded by HO 23 74 2025-05 for policies effective on or after 2025-05-01, but the 2018-09 settlement rule remains applicable to policies written under that edition.",
+      "id": "claim_306be74c97a042a292ca750ab4da29bf",
+      "statement": "The HO 23 74 2018-09 endorsement applies ACV settlement when roof surfacing has reached 15 years, defines ACV as like-kind repair or replacement cost less depreciation, and does not pay replacement cost for covered roof surfacing to which the section applies.",
       "evidence": [
         {
-          "resource": "repo://forms/HO/MS/HO-23-74/2018-09.md#L2-L9",
-          "version": "repo-lines-v1:sha256:e9e303d90360ffe60ad1c7c58ba0afa3e2261f9fb5b128b32321a590245f17de:eyJzZWxlY3RlZExpbmVDb3VudCI6OCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMjZkMTRjNTI0ZDNjNDNjZmU2MTIzOWMzZjQ0ZGMwZjk4ZTZiYjAxMjlhMjg4MzMwZjMxNGNkMTMyNTBjZjEyOSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiOTJlNmM4ZmY3MjRmMzI2ZWIyMmRjMmI1NTYzMTBiYzYzYzRjOWQzYzU5ZTYwMWQ1OTY2OTc1MDY2NzQ0MGYzNiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjEsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZjUyZDcxMTEwM2Q1MGE0Mzc4MzBjNmZiY2QwNGZiNGJhYjQ5YTBmODJmNmQyNmQxYzc5MWM2ZTg0ODhkZDA5MCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNmEzY2Y1MTkyMzU0ZjcxNjE1YWM1MTAzNGIzZTk3YzIwZWRhOTk2NDNmY2FmNWJiZTZkNDFhZDU5YmQxMjE2NyJ9"
+          "resource": "repo://forms/HO/MS/HO-23-74/2018-09.md#L17-L19",
+          "version": "repo-lines-v1:sha256:3966800aacb58e3833d5d5c1f13de64cf96164d79d7cb3940387fddc47f3ef0c:eyJzZWxlY3RlZExpbmVDb3VudCI6MywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZmU2YTJjNzgwYzY5NmUxYjUxOGZmZjNiMTY3MTFjNjI1YzA2NmRjYzgxYjA3Mzc3YjA3N2Q5ZGQwYTBkMzJiOCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZjMyY2FkNWNmOGE0MWZkNzA1YmExODY0ODJjYmE1NmIzM2FmYWM0MGVmZjk5NzRkMjI4YTcxMzgzMWQzZTRjNSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNTdmYTRlMmJlZWNmNmZlM2RiNjAwMzNmMWY4YTExMDE4MzA3MDQ1Mjg2NDlkMDIyZjU4NjMwOTc1YTZiMzE0YSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZDUzN2Q0ZWM4Y2I1ZTA5MjNmZjVlYjU1ODdkZjJiNmUwZjg3YWUwNjE4YWY0NWNlYWM2MmFjYzMyYmY4MGJlNiJ9"
+        },
+        {
+          "resource": "repo://forms/HO/MS/HO-23-74/2018-09.md#L47-L59",
+          "version": "repo-lines-v1:sha256:9410848609a13d264bbc455bf6a19d726fbc06333b3a7ec0390cc2b680f2497b:eyJzZWxlY3RlZExpbmVDb3VudCI6MTMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImYwMzYwZDhkZWVmYWJiNTAwMjc0YWNiZDZlYzJkNzQ5OWNhYzNkOGY5MGU1ODQ0NjczMzY3NzljM2QzODU5YjMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjZkZDE5MDc4NWY2MTZjOTM4MDg2NzE0OWRhYzIyYjE1M2M4YWNmZDZlZGVmNjViNjA1OTE2MmFlMjBkOGY0M2IiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjljZGVhZjkwYWRjZTAxM2VjMTlhMDQ1ZTRiZWE2ZGVkYTA5Zjc0YWQwNjgyNDhhZTlmZWRmMTFlMDQ5NTkyYmYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjA4NWRkNjFmY2RjMGMyZWNiZmNmZWEyYTFkZDNiMDA0MTI2NGRiZjhiZDRiY2YzZTUxNTk1MmY5NmQzMDNiN2IifQ"
         }
       ]
     },
     {
-      "id": "claim_fea65ff346764a57a7ac3b10c1200581",
-      "statement": "Under HO-3 2024-03, covered roof surfacing follows the dwelling's replacement-cost basis when the dwelling meets the form's 80% insured-to-value threshold, unless an actual cash value roof schedule endorsement is attached; the base form's conditions and limits still apply.",
+      "id": "claim_39da0491961f4fb3b50a0822eb9e1361",
+      "statement": "The HO 23 74 2025-05 endorsement applies ACV settlement when roof age is 12 years or greater, determines age from the damaged portion, and requires depreciation to reflect pre-loss condition rather than a condition caused by the loss.",
       "evidence": [
         {
-          "resource": "repo://forms/HO/MS/HO-3/2024-03.md#L117-L123",
-          "version": "repo-lines-v1:sha256:57748d8c27e68d6bb7108c3b9555a539b7cf32dda34ca7a3636283106326f08a:eyJzZWxlY3RlZExpbmVDb3VudCI6NywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNDU3MTNmMjFhYWQ5NGJhMjUxZWMzOWU3NzQ5ZWEyZjVlOWE0ZTI3NTg4ZmIzYzc0YjViNjhmNGE2NDkwNmY4MSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiYjkwOTM1MWFlNGRkYjY3NThkOWZiMjllNTQxYjI3MWQ5ZjkxODgzMDk2ZWQwMDcwNDlhYjRjMWQ1ZDRlZmRlOCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYWZhYzRhOTc1MGY4OGRkZjI3ZTE1YjE3YmMxMzViODBmYzk5OTZhNDExNjkwNmNmNGMwOGRmNTI0YWI0MDQ0MyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiYjAyOTdhZjRjYzkyNjRhNzI4MmQ0NGRhOTU5NDI4YWRiNjlmOGQxZTA0M2QzYTZiNDU3Y2QzY2JkNjljMjFmOSJ9"
+          "resource": "repo://forms/HO/MS/HO-23-74/2025-05.md#L101-L125",
+          "version": "repo-lines-v1:sha256:5d16a2ecfc6a9d323d1407cb8ef94e1a9d45718ee182c2e6eef8a5a20573c44e:eyJzZWxlY3RlZExpbmVDb3VudCI6MjUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImM0ZjlhMDg4NzdlZmVlODY1MDVlZjI2ODEyYzYzNWE5NmM1Mjc0ZDQzM2M2ZTk0NWJlZjNmMDMxMWJkODhhYzUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjJhMzUyYmM5NWEwOThlZTM1ZGYxMTQ5YzZjNTUwNzlkNGY3MDIxYTY5NDkxMTc1Nzc5NzliMmVhMzliOTFhYzMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjM5MjA3YWFiNWJiZTVjYTA4MTYyOThiODMxOWY4NDc2NTg3OTUwNmQ3YzYzMWFmN2Y4YzMyZTY5NzlhY2I3OGMifQ"
         }
       ]
     },
     {
-      "id": "claim_7ed590f9d28a47709878704c21c6802f",
-      "statement": "The 2018-09 HO 23 74 schedule applies ACV when roof surfacing has reached 15 years at loss; age is determined from reliable evidence, and when reliable evidence is insufficient the endorsement permits use of available condition, construction, material, and history information.",
+      "id": "claim_7514d9500ec94ff99593eced624820f3",
+      "statement": "The 2018 HO 23 74 edition permits repair when repair can restore like kind and quality and replacement when repair is not reasonably feasible, while both remain subject to ACV; the 2025 edition determines the loss without requiring repair or replacement and still limits payment to ACV, the policy limit, and deductible.",
       "evidence": [
         {
-          "resource": "repo://forms/HO/MS/HO-23-74/2018-09.md#L47-L55",
-          "version": "repo-lines-v1:sha256:ce871922dc5d38139027209affcf0b6bce347818518030a8e2ddb828e87a208d:eyJzZWxlY3RlZExpbmVDb3VudCI6OSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZjAzNjBkOGRlZWZhYmI1MDAyNzRhY2JkNmVjMmQ3NDk5Y2FjM2Q4ZjkwZTU4NDQ2NzMzNjc3OWMzZDM4NTliMyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNTY5ODRkMzFhOTNiZmM3NWQwNmFjMDUyNGFhMmFhYjI0OTI3NTFjMjAxNDU4Njc1MzBkNTRkZDRhZmNmZDAyNyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiOWNkZWFmOTBhZGNlMDEzZWMxOWEwNDVlNGJlYTZkZWRhMDlmNzRhZDA2ODI0OGFlOWZlZGYxMWUwNDk1OTJiZiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNTE0OTQ3YmEzMjMxMmYzZmViYmY2MjliNjk4YjVkYTFlYzFhOWEwMDA3NWVkZDJkZGE4MTQ1ODY1ZjM5NmM5NCJ9"
+          "resource": "repo://forms/HO/MS/HO-23-74/2018-09.md#L63-L71",
+          "version": "repo-lines-v1:sha256:6013c2b7c2baa2fa8ef0e9a343aea103c1cb6cb98317821f7b9e3545389e9c29:eyJzZWxlY3RlZExpbmVDb3VudCI6OSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiOTgxMjc1NTJjZTNlZTViOTViNDhiZjBlMWQwNTZiMmQ3OGIxZDQyOGMxYmVlMDJjYjk3YTVlNzQ3OTM5ZDEwYSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiM2M5ZWNjZjUwNDM0MTgzODkxMjdiNGYxNTE2MjM5M2ViZDI3MmE0OGQ5MmU4ODdmNjMyYjdlNDRkYzdiNGJlNyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMDg1ZGQ2MWZjZGMwYzJlY2JmY2ZlYTJhMWRkM2IwMDQxMjY0ZGJmOGJkNGJjZjNlNTE1OTUyZjk2ZDMwM2I3YiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZTIwNzE1YmM2MWIxMzRiNWM3NjZmMzZmZjYzOTM5OWI4YzcwNGI3YTQ4OGUxMjNhYzEzYmFjNTVjMWY0Zjg0YyJ9"
         },
         {
-          "resource": "repo://forms/HO/MS/HO-23-74/2018-09.md#L75-L81",
-          "version": "repo-lines-v1:sha256:24e289d9dfb880bfea6c9bfe8a6fa33099aea0fa14b3b9cdff35c843e1cd75a1:eyJzZWxlY3RlZExpbmVDb3VudCI6NywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNTdkZDBiNjgxOTI1ZTQ5MTZkMjM4ZDU3NDNiNjE1MTlmZTRjZGIwY2MzMjYyNzhlYzVkOWJkMTA2OGFlYjE2MCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNzljZjVlZDhhYzg1YWEyYzkxMzRjMTEwYTc4YjRlNzZlN2U5NmRkYmViYzVmMzJiOTAxOTMzNWQ4MGZkZjc2YiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZTIwNzE1YmM2MWIxMzRiNWM3NjZmMzZmZjYzOTM5OWI4YzcwNGI3YTQ4OGUxMjNhYzEzYmFjNTVjMWY0Zjg0YyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMDgyZTNlNzU3MDQzNWUyYzgyNjYyOWRlMDQwMGRmMmMyZDU2NDFhOGVjOGViM2M4YmQ5MzlhNmYzY2Q4OTEzNCJ9"
+          "resource": "repo://forms/HO/MS/HO-23-74/2025-05.md#L137-L151",
+          "version": "repo-lines-v1:sha256:3b08a4373f5bc49f32d516515aea3c037ea2259384d93a7d2a9c736ce5f8953f:eyJzZWxlY3RlZExpbmVDb3VudCI6MTUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjU5OTU2MDM3MGU2ZjI0MzQ0MGYzMWQ3MDQxN2Q3ZTRmNDI1ZGU5N2M4OTNiNTZlZmJjZWNlOTE4YzYxMWQ4NGQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjlhYzNmYjkxODE0ODkxMDMyNjU0YTdhYTY5N2Q5NDIwMDQxZDRiNDRiYjFkODYxNTE5NDNhMzE2YTdlNGFmMDkiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjlhZTExMTc1ZjY1YTk2MjQxYmVmMzE4MGM3MTk1NGVhMTM0NTAxYWZkYjdiYzkyYTUxNGE1MjAxMmZjYjViMjMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjZjYjkwNjMyODcwODFjYzhhOWQxYTAzOTNjN2Q5MjNlMzA3YjM3NTJmYWJhODZiYTE3ZTczMWM2OWQzMzdjZTMifQ"
         }
       ]
     },
     {
-      "id": "claim_dc0a57397aee491ba6b952be80239ccf",
-      "statement": "For composition shingle roof surfacing subject to the 2018-09 age classification, the payable percentage is 25%, with the deductible applied after the payable amount is determined; the 2018-09 edition also permits reasonable depreciation of necessary roof-repair labor.",
+      "id": "claim_e362e2e077954d7bbd2d246c17824ca1",
+      "statement": "The 2018 HO 23 74 source is superseded by the 2025-05 edition for policies effective on or after 2025-05-01, but remains in force for policies written under the earlier edition.",
       "evidence": [
         {
-          "resource": "repo://forms/HO/MS/HO-23-74/2018-09.md#L235-L241",
-          "version": "repo-lines-v1:sha256:8947f3760af61248cc32f7750232dd91ffa5d5c25b7d191de0eea67370201c43:eyJzZWxlY3RlZExpbmVDb3VudCI6NywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMGFiY2MzMmUxYmJkMmU0MjU0NDg5YmI4NjcxMDRkNzI4NTE0M2Y0YmI5OWIyNTJkMTI0NzRlNDI3ZjIyNzRmNSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMTI0MDlhYjM2OTlmM2NmN2E3MzAyMmM2NDhkZjMyYTEzNjc3Zjk4NDQwNjAxNzdmZjY2NjVmMWFiYmUwMTE2OSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiM2ZmMGViOTVhMmI1NjQ5NzUxOGI4NTZkNTcyZDRkZjNkYTFhMmUwYmM0OTJhNTdkNWE3OGY1ZDJiZDJkMGJjMSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiYWE0ZjFlYTRjNTFlMzJiODA5MTUxMTZjZDk4MWRmMjEwNzFkZDM2MjMyMTdlMjhhYWU2N2M1ZTA0ZDdkZWYwNCJ9"
-        },
-        {
-          "resource": "repo://forms/HO/MS/HO-23-74/2018-09.md#L49-L61",
-          "version": "repo-lines-v1:sha256:dbff99b5ba4148f79b4b07f7574b906f08348d590a1ba5af525c14666f571b7d:eyJzZWxlY3RlZExpbmVDb3VudCI6MTMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImNjZTA5OGIxZDg4MzMzZDY5ODZjOWI0Y2I3MTY5ODA1ZTMwYmRhNjE4OTE2M2QwOTc1ZDcxNTMzZTQwYjdhMjIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjM5M2VjMzgyZjI5MTY0ZWMzMDhiMmJhOTI5N2YyODUwZWJkOTBlNjQwOTA0Yjk3NzAyOWZiODhlZTE0MzdiYmYiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjUzM2JmZDdmZmRjNWQ2YTQ0NDllYmVjZTdhYzVlNTAxZjVmNmE1YWQ4MWIyMjAwYjk3MTgxM2RmZTU1NDI4YzciLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjcyMzg2Mzk1MDYyYTg3NjZlY2EyNGRkZTVjNDMxMzdjMmU3NTllNDdlMWUwYTlmMDA3NDk2NTZmNjYwNzdlYzQifQ"
+          "resource": "repo://forms/HO/MS/HO-23-74/2018-09.md#L8-L9",
+          "version": "repo-lines-v1:sha256:68a34ee269e453bcc5f87892cde131ead3be2fcc14600c00a5cc51c756768cbd:eyJzZWxlY3RlZExpbmVDb3VudCI6MiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNzQzYjY2NzZiZmUyZDhmZDE0NTg0ZGM1NDIxMmRhYTdhMzg2ZjY3NWQ5MGE5NzAyMGRjNWU2YzgwZjgzNjIzZCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiOTJlNmM4ZmY3MjRmMzI2ZWIyMmRjMmI1NTYzMTBiYzYzYzRjOWQzYzU5ZTYwMWQ1OTY2OTc1MDY2NzQ0MGYzNiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiY2Y5OGVhNzE4NmQwMWMyMTFkZTY5Njk2ZTk5MzZhZWUzMjgxZWZmOTA0ZGQ0M2I5YTc0MDhiYjQ5Mjg1MzRkZCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNmEzY2Y1MTkyMzU0ZjcxNjE1YWM1MTAzNGIzZTk3YzIwZWRhOTk2NDNmY2FmNWJiZTZkNDFhZDU5YmQxMjE2NyJ9"
         }
       ]
     },
     {
-      "id": "claim_3c95d155fdee4820b849421a36d8e2a2",
-      "statement": "The 2025-05 HO 23 74 schedule applies ACV when the damaged roof surfacing is 12 years or older; Roof Age is based on the damaged portion, and a limited-area replacement does not establish the age of surrounding surfacing without evidence of one installation.",
+      "id": "claim_c024212b85954d5181480573f5f8a757",
+      "statement": "A deductible is applied under the applicable policy terms rather than treated as depreciation: the 2025 HO 23 74 applies it before payment, the 2024 HO-3 subtracts it from covered loss, and the 2026 DP-3 selects the most specific deductible and generally does not apply more than one deductible to the same loss unless the policy records provide otherwise.",
       "evidence": [
         {
-          "resource": "repo://forms/HO/MS/HO-23-74/2025-05.md#L103-L114",
-          "version": "repo-lines-v1:sha256:b528e1b93bdc919e19e417a2bfe53a04be024886656599f19ac2e64e9e09b025:eyJzZWxlY3RlZExpbmVDb3VudCI6MTIsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijg4OWFkMzk2NDFhZDJiZWNiMjIxYjAzMmJlZDg3NTgwYzFjYmVlZGRkMzIxYTdkNmJjNzJmY2VhMjM1NmYzM2IiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjlkOTliZTIxNDVlMzFlNTQ1YTgxYzNkMjk3ZmI5MmViNjM0ZWI5YWU3MmJlZjNiZTBlNjMzZTBkYWJhZGMxZTUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjI4MWI4ZDZkMWQ3NzM4ZTlkMjAyN2UyNTEyNmUyMDU4NmRiYWVhYTJhYmIzZDEzMGM2NzU1ZmMwYjJlYzA0N2MiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImI4NjcyNjY3NGNkMDNjNDhiNGVlNDQ0M2I4YmZjMDRmODE0NGQxNjIzYWMxNGUwNTcwZGUwYjQyMWUyODQ5ZDkifQ"
+          "resource": "repo://forms/DP/MS/DP-3/2026-01.md#L1796-L1814",
+          "version": "repo-lines-v1:sha256:ba1550367f74b09320bd817e7962c76a28a2fb452f8cffb15f1314a6c21c72aa:eyJzZWxlY3RlZExpbmVDb3VudCI6MTksImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijc1Y2Y0OTIwMzY1Y2M3NjZlZWJjNmVmYWFmZTYyNTI4YmMxNzRiMzFkOTE1ZWYyNzAwZjk3MzZiZmU4Yzg4ODIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImFmMTRjZTYzNmQ5MmM0ZmY3OGRiZWRjYjYwMmZkZTIyMmJjN2QxZTI4ZTE3NDY4NTI4NDRkYzliYTRhNjAwZWIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjMyNDQxNWVmNjc0NTNlOGY5MGEzODAzZmY2ZjA1Y2E0ZjkxMmRiYmRmZGM1MmFhYTFkMmE5MDdjMGIxMjQzYjgiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjFmNzhmMzUxN2MyODM2NjM2MWM1MDVlMDZhMjI4MTRhNDVlMmJjMTE3MWUzMGFjODI3OGZmZGY0MDA1NWY0OGMifQ"
+        },
+        {
+          "resource": "repo://forms/HO/MS/HO-23-74/2025-05.md#L145-L151",
+          "version": "repo-lines-v1:sha256:d9622b56f2c51e3a588c7486c23ca8aa474db3ccbf2ce689da1b6d8940a4faa6:eyJzZWxlY3RlZExpbmVDb3VudCI6NywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiOTEzYjMyNmUxNjVlNWRmOWFlYzM0NjczYjhlNGMyNDU2ZDY2MzQ4MWEyZWVjNjBjYjYzODA2MTQ2NGM3Nzc0NiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiOWFjM2ZiOTE4MTQ4OTEwMzI2NTRhN2FhNjk3ZDk0MjAwNDFkNGI0NGJiMWQ4NjE1MTk0M2EzMTZhN2U0YWYwOSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMWMxMDJiNmZmMWRhYzgxZTU2ZWJiMjE1MGI0Zjc4YjZkM2Y0MzNhNTVkMGM1N2NiYWVkNWNlYzMyYTM1Y2VmZCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNmNiOTA2MzI4NzA4MWNjOGE5ZDFhMDM5M2M3ZDkyM2UzMDdiMzc1MmZhYmE4NmJhMTdlNzMxYzY5ZDMzN2NlMyJ9"
+        },
+        {
+          "resource": "repo://forms/HO/MS/HO-3/2024-03.md#L769-L779",
+          "version": "repo-lines-v1:sha256:b9092cde36c8abc7956f59fd2710438e8d0a7ea523575fd888534069b8eec449:eyJzZWxlY3RlZExpbmVDb3VudCI6MTEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImQ4M2U0ODIyNmU4ZmIxYWZkYWMzOGM5ZDk0MGVkZWM3MzhkNWNmNTY0NDZiZTgxMThlMjQzNjcyZjQwY2IyN2YiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImYzZmU3NDZlNWU3ZmU4NTAzZmU3OGEzOTRlYzE0ODQ0MDQ0YWIwNDZiNmI2OWJkOTU0NmQ5MmY0YWY0M2EwZGUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjFlM2QyYTc0ZmU0ZDA2NTBmOWJkMWNlZmRhYjVjYjg5YTEwZGRkNzUzM2U1NTdkZWFlNmMxYjZjYTVjNGZmNzEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImZhZWM0MzU3Nzk0ZTM5ODM5MzA4ZmRlNTY0Y2E4ZjhiMGVmYWYxYjdhNzYyMDZlMjY1YzFiOGMzY2U1NmZiY2EifQ"
         }
       ]
     },
     {
-      "id": "claim_50687db8f6c041d2b3e986c853d60889",
-      "statement": "The 2025-05 form states both a 20% payable percentage for composition shingle subject to an age-based adjustment and a separate minimum payment of 30% of applicable replacement cost, creating an apparent internal drafting conflict that should not be resolved by assumption.",
+      "id": "claim_ecbae49bdbae4f649fb4cba4b9a85c98",
+      "statement": "Colorado DOI-2022-08 requires clear roof-settlement disclosures identifying the valuation method, roof surfacing scope, depreciation, deductible, and roof-age evidence; it permits an ACV roof schedule only at 15 years or older and requires at least 25% of applicable roof-surfacing replacement cost when the roof surfacing is replaced, subject to the policy deductible.",
       "evidence": [
         {
-          "resource": "repo://forms/HO/MS/HO-23-74/2025-05.md#L236-L246",
-          "version": "repo-lines-v1:sha256:88e40024e4ea2c024f77eaeee7f4278c672f1a9760739f3abbaec3b6ce76d009:eyJzZWxlY3RlZExpbmVDb3VudCI6MTEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjExODJmMWIwOTI3YWIyZDY3MWVhMWFkMmE2MWEwYjAxZjVhMzEwNWIyM2FhYTMyNGNlZWM2NjNkNTllN2VkMDAiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjdmYTNkNGNlMWE2YWNiYjg2ZmM1OGM4NWE4ZWUxZmI1MWI0ZTEzYmFiZGVkODc3M2UyZTRhOWFkY2FlMWQ5ZDciLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjM1MDEyNzg1MWUxYWY5YjBhMjU5MTZhYTMzNTczYTM5MmNmZmQ0ZmIxMzYwNDY2ZWVhNWJiZTM3ZGM3MDg5ZDMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjEwMDk3ODU0ZWQyOTViZTQ0NzYxYjBjNDk2N2UwNTRhYzA5MmZkOTliNzY2Mjg0ZWM2ZWJlOWRkMjE4YzMzM2IifQ"
+          "resource": "repo://bulletins/CO/doi-2022-08-roof-settlement.md#L109-L176",
+          "version": "repo-lines-v1:sha256:bd6b1aacc86a4e664a19ceed28923045d4125c60211e94dd9b6fe427764fef66:eyJzZWxlY3RlZExpbmVDb3VudCI6NjgsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjY2NWRkMDQxZTUzOThmNTA4NGEyY2I0ZWU0MDQzODVmNWUyZGQ0MmZmYzAzZDM1Y2QxZjE2NDhmNTI3ZmJmMjciLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjRjZmMwMjI0MWMzMDdlN2U3ODE4NmRiNzJiODQ0YTNiYjQwZjczYTg4NTllZDA4OWFmMWQ3OTgxYWM1MmRiZjIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjcwNzY2NmE4Nzc2ZWQ3ZTEyNjVjNWM4NmZiMDMwN2E0ZDlmZTYyOTlhMjYzNWQ4NmI0NDM5NjFjZjc5YWQyYmUifQ"
         },
         {
-          "resource": "repo://forms/HO/MS/HO-23-74/2025-05.md#L578-L586",
-          "version": "repo-lines-v1:sha256:a16fc85728208ef6d63f45e82202cd661d46914080391b79cb8634b8f375ade9:eyJzZWxlY3RlZExpbmVDb3VudCI6OSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYmE3MjZjYThiNWZlYTUzY2ZhYmE0ZDg1ODZjZTU0YzM4OGM0Y2Q4MTg2NzMzOWE5OTg4ZWYwMjg1ZTMyOTI3MCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMjY1M2U1ZmFkNWFlODIwMThmZGExOTk3NDI3NTFmYTdmOWVlN2I5M2YwMDJhNWQ4OTM0ZTNkZjlmNjkzNWQwNSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNWU0MWQ2M2RmMGNkOWM1Nzg0ZTdlN2Q3ZTk1ZTJkYmRlOGEwODg5MzIxNjg5ZDFhZmE3MTViZWNhNzRjODMzNiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZjdmYWM1MGZlNWViOGUyNjU3MTE3ZmJmMDU5NGVhM2Y3NTQyMWI2ODE0MGY3YTliMzRjMjNiZGJhMTk4ZDJkNCJ9"
+          "resource": "repo://bulletins/CO/doi-2022-08-roof-settlement.md#L128-L145",
+          "version": "repo-lines-v1:sha256:aaaa647b2527771148fb0079bf772af59adb4ba198211fc8cde2b0931b555255:eyJzZWxlY3RlZExpbmVDb3VudCI6MTgsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImE2Yjg5OThiOTFkM2U1Zjk4Yzc0NWYzMTBhY2Q3ZDhkZmIwZTQyZDI1M2MxODgzNTU3OTg5NDk2NzhjODk5NzEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImMwZDYzNDg5NTk0ZjdlMDZmZDVjNWM2NTcwOTk5YTFmOWNkMDM4ZDM0Y2ZjZGJmY2UwNTQyYWI3N2MyZTdjYjIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjJlYzk2ZDQ0ZjY2NTQ2YWQyOTExYTM2ZmI5NzNkNTVjMTE3NzRjZmFhZDdhNWFhYWRlNDE2ZDM2YjVlMTU1MGMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjA4NWNjZjAyYzNjNDAyYWRlMjE5NTgzMTA3ZWQwZjA4YTc3ZDhkMjBmNmNhMTllMjFhZmI3YTVkYTVmZDFhMTEifQ"
         },
         {
-          "resource": "repo://forms/HO/MS/HO-23-74/2025-05.md#L718-L735",
-          "version": "repo-lines-v1:sha256:767b6b048900c6c5d794b6533a888b818fd018de0bf9a0fbeb978a2ee783221d:eyJzZWxlY3RlZExpbmVDb3VudCI6MTgsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijc3MDUwMTJiMWRmZDhjNzY0NTZjN2M0NzRlNmI0N2JlNmFhMjI0MTk1YmRiMTRmMWUyMzgwZjExMzJkZDFjM2MiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjIxZGZhMWU1YzU1NTYyMzJiMTc2MGYwZTBkZGU0NWI0MmEzYjI0MzUxZDczYzc3ZTY5YzhmZjZjOTdjYjcyOTYiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImNkNjQ2YzNlMzRkNTc3YjljY2RlZjY1NDk4Y2E2NWMyOTYwMDQ5NTk1NDZmYTAyOTMxZjRlZmYzZDg5ZTEwYTYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImE0YzhhNmUxZDJjYTcyNmY4YjQ1ZGQ4NTgwZDMxNjg4OGQ4YjYxM2MyMTNkODI1Mzk3MTQ1OGRhN2I4ZmE5NjUifQ"
+          "resource": "repo://bulletins/CO/doi-2022-08-roof-settlement.md#L225-L234",
+          "version": "repo-lines-v1:sha256:b3148ec3e5c8fbc85fe96627b73d4ef23b523eeddd8b6110b01632f2a1ecfb52:eyJzZWxlY3RlZExpbmVDb3VudCI6MTAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImZmMTdkM2QzMzgyNDFkNDNhYzI2YTc4YjZlNGZiMWMyOWU3NmM3NDg1MjQ1N2RlMDYzOGI0MGZlOTI2MjQ2NzIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImJjYjA0NThlMTM4YjdjMzczNzE3YWEzMTdlNTY3ZTg0MjNmZGQ3ODQ0OGUxY2I0ZTkwZTE0YTlhZDljYjBjYTYiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjM1M2IwOTNhOGEwMWM3MjMwZjU4ZDAzNzNhZDdmZTYzNTY5MTQyMDE5Y2VhNmJmZTNkMzQyYmI2OGNjYmRmZjAiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImY0NGQ2OWVjODY4ZDc2YzJhMDgxNWRiMDJkOWU5NzY2YzQ4MjhlMTBmZDU0MmIxMGIxM2VkMjljNGY4MzFkMGIifQ"
         }
       ]
     },
     {
-      "id": "claim_e71d1348e3b54a57b96a0d210890ef8f",
-      "statement": "Under HO 23 74 2025-05, labor depreciation is not applied unless the law applicable to the loss permits it; when permitted, it must be reasonable and consistent with the damaged property's condition.",
+      "id": "claim_e5a5a651124045ddb6bc851b3b3f8de7",
+      "statement": "Florida OIR-2019-11 is superseded by OIR-2023-04 for policies effective on or after 2023-04-11; the Florida materials distinguish roof-age underwriting and nonrenewal from claim valuation, require policy terms in force at the time of loss to govern the claim, and prohibit using an underwriting guideline alone to deny, limit, or delay a claim.",
       "evidence": [
         {
-          "resource": "repo://forms/HO/MS/HO-23-74/2025-05.md#L248-L254",
-          "version": "repo-lines-v1:sha256:0c67cc3ca0f92ce3f8b3ac3ec05af6ccbc3cee854f955cf32258d2a54e69c977:eyJzZWxlY3RlZExpbmVDb3VudCI6NywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMDA5NDkyOGI3ZWRmNTQ2N2NjOWU4MDQxOTEwZmMxNTE4YjQ4MmMxODk1ZjlhMTc5ZDUzOTEwMmY4OTAwOWQ5NSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMmY2ZTJmZDA3ODAwNDFlYTRiNDAzZmE1MmZhYWY3ZmNjMzk0ZjFkMDhiYzI0NzA5YWY3YzlmM2RjNGVlNWVjNyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNWU0YjIzOGMzNDliODhlMTFkYWFhYjI5MDNhMDNhNjg5ZThlMWY3MTcxY2M3NmNjMTJjZWFkMTk4ODY4YWM2NSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNDE3MTA0NDMyNGIwZWY4YjE5ZTE0MTRlNzc0NTI3MzM3NDk2MzEyZDk4MzdlODg2MTc1MjE2NWI3Nzg2YjExZiJ9"
+          "resource": "repo://bulletins/FL/oir-2019-11-roof-age.md#L1-L9",
+          "version": "repo-lines-v1:sha256:647f602fe78da7a6cbfa2b743eff6ac160a178214d527455d40451e9ba5f179d:eyJzZWxlY3RlZExpbmVDb3VudCI6OSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZjUyZDcxMTEwM2Q1MGE0Mzc4MzBjNmZiY2QwNGZiNGJhYjQ5YTBmODJmNmQyNmQxYzc5MWM2ZTg0ODhkZDA5MCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZDc3ZTVmMzI4NjY1MzNjNTUyMGE4MjdiMTMzNDEzNTJkOWZhNDU2NGRjYzg4MjY5MWFkYzgzZjY2NmJmZjI0ZCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjAsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNmEzY2Y1MTkyMzU0ZjcxNjE1YWM1MTAzNGIzZTk3YzIwZWRhOTk2NDNmY2FmNWJiZTZkNDFhZDU5YmQxMjE2NyJ9"
+        },
+        {
+          "resource": "repo://bulletins/FL/oir-2019-11-roof-age.md#L221-L237",
+          "version": "repo-lines-v1:sha256:a1e7fef260a055e1b60176fb0a1f1875541e03670dc0dcdea7316a54a9076c43:eyJzZWxlY3RlZExpbmVDb3VudCI6MTcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImYwY2YwZDViZWExY2IxNGUzZTgxOTQ0OWY0NzA4NjFkZjg4NWY3NzBjMmNlYjIzNTZjODk0YzAzYmQ3MTZiYmIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAwNWUyY2MxZTU4ZDhlZDAwMTIyZjRlODM0ZWVhOWFhZGJlYzJiMmRkMDlhN2RiMDlmYWEyMDI4ZThmZGM5YWIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImM1YjE1ZTAzNGQxNGY2ZDQ3YjRmZGMyYWIyYWNkYjRlYjE0OWI1ODdmOWZjM2IxYTFjNTU1MjRhMDczZTg1NzMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjI5ZjdmMTdmYTY3N2Y0NWEyOThiMWM1MDAxNWVjOTdhYjQwODJhZjI4MmJjZDk3M2FkOTI3MDJkZDhlMWM4NjkifQ"
+        },
+        {
+          "resource": "repo://bulletins/FL/oir-2023-04-roof-age-nonrenewal.md#L163-L181",
+          "version": "repo-lines-v1:sha256:861317437f3813a67b74b1ba602943176da15ffde73ea1c5406b2b85af878057:eyJzZWxlY3RlZExpbmVDb3VudCI6MTksImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImI5YmI4OTA3ZTAxMTE3MWE5Njg4MjhhOWRlMzUzMzI5ZjIxZjMzYThmNjFiYWQ3ZDQ2NWE2MDEzY2I5YjJkODMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijk1NGYwMmJjOWJiYTc4YTUwMWFmMDU0NDc3MWFkMGY3NzE4OWJjOWUzN2I0MDQwNWY1OTRhMmJmNDQ3YmI1NTQiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjEzYjZmNTIzODU1NGM1MTc0NmE5MjdhN2JhZWZkYzA4OGM0NzdiMDZkMjdlZjgyM2ZiNmIwNjFmODlkZDNiZTQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImE5OWYxMmUwYzEzZDM2Y2IwMjNlZWM0Nzk0ODUyMGY0ZjMwMjg5YTVlMjI5OWMzZGVkMmNkM2UyN2EzMzU3MGQifQ"
         }
       ]
     },
     {
-      "id": "claim_df21589bcd014dc0b0b2a62a8159214e",
-      "statement": "Roof surfacing is the exterior weather-exposed covering, while the roof system may also include deck, underlayment, flashing, ventilation components, fasteners, and roof accessories; the 2025 endorsement separately addresses related components only when they are covered, damaged by the covered loss, and necessary to complete covered repairs.",
+      "id": "claim_84a04f25d6784944b7929bcd3d66f74c",
+      "statement": "The roof claim-handling guide is internal direction rather than part of the insurance contract; it directs personnel to identify applicable coverages, exclusions, limits, deductibles, and endorsements, document cause and scope evidence, explain depreciation adjustments, and document deductible calculations and ACV or replacement-cost conditions.",
       "evidence": [
         {
-          "resource": "repo://forms/HO/MS/HO-23-74/2025-05.md#L256-L267",
-          "version": "repo-lines-v1:sha256:f4f0728b4b97b9999070a28485475ea7d58bdecfbb3fec37426eac4bef712b27:eyJzZWxlY3RlZExpbmVDb3VudCI6MTIsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQ2MzdlMjkzY2E4ODU3OWZhMWQzYjA3Y2U4ZDg3YTA1YzcyMDcwYTcyYWU3MGZiN2JiMjFlMjFhYjY1OGIxZWQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImE1NzdiOWI3YjlhZjUyYzIyOTAyNTNlZWRkNzY0NjY4ODE1YmJiZGYyYWVhZmVkYzUzNzUwNmQ5YTIwOTQ3ZWEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6Ijk3NjkyNTM3YjM0YThmNzMyNjBkYzY5MzFmOWEzYWRjMDU3NTBkNDcyYWVkZmQ4YTQwMTkwYTZiMGNmZTJjZWUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImZmZDU3MjM5MWFkMGYyYmQ4NDVkOTUyYTU0ZDEyM2EzY2JlZThjMTlmMTU0OGNhNTFmNjdkZjJhMzAzOTZiNjUifQ"
+          "resource": "repo://guidelines/claims/roof-claim-handling.md#L15-L39",
+          "version": "repo-lines-v1:sha256:008e849479f925a1d766a85fe16248ddd8e8b03ca524aa333d87ea24438e5128:eyJzZWxlY3RlZExpbmVDb3VudCI6MjUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjI3Y2Y3ODBiZTFjODQyYjEwYzcyZWY4NjFkMzRmOGFkYjk2MmZjMzU0OWVmZGZiMWQ3YzI5MTg3M2E2ZWI2MWYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjlmMzk2YjcyMTUwOTFhOWMyYWE2YTE1ZjZmYmYzZGIxMjk2YjRhNDBjZDJmNWZjNGQ1MTY0N2M5MTU0ZmJjY2IiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImY5YzJiZGY1NjUxOTY1MjFlMzcxMjRiZjMwNGM4NmNlMzA4Zjc2MjU1YzJmNDQwODMzNTczMjE2Y2QxZjk3NGIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImNhMjIxOGZmYTBjMGYwMTA1MjFkZWExNmM5YzNhZGMyZjVhMmQ5MjkwYzEwYTFmYjA2NTMyNzI5NjAzMGYwOGMifQ"
         },
         {
-          "resource": "repo://forms/HO/MS/HO-23-74/2025-05.md#L94-L96",
-          "version": "repo-lines-v1:sha256:509ebcc1ae5b4e9a2e42e40baf5a446ffca1aea4a641862296d89b1281172f84:eyJzZWxlY3RlZExpbmVDb3VudCI6MywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMWM4NjE2OTBiNGY5NWMxZTA2MjRiZjMwMDJmODkzMzg2MmQzMGFkNTE4MGExYWNkNDQ1YWZjM2NkNzcwNTU5OSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNWZhYTU3OTc5MDIxMTQ2YmMwMTQyYmU3ZjU1ZWIwMzlkYzBlZDgxYjM3YWQyMzlkZGU2OTYzYjU2NzNmODJmMyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNTZlN2YyZGEwNDMyNTJjNmFmNmUzMzQ2MWQ5MWI3MWQxMjI3ODNmZmViMWE0MDFhNGVhNmZhNWRhYjY1MDcxZCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNmI3MTYzYTYzNzc0ZTc5NjE3MDNlMDY3OTc4OTBiOWRhOTQ4ZDA4YTM2ODFjMzZiMzdiZGMwYTNiMDc4OTE4NiJ9"
+          "resource": "repo://guidelines/claims/roof-claim-handling.md#L201-L240",
+          "version": "repo-lines-v1:sha256:1b581863e5bd0e92943ade7e4268f17fef4fd1b841ede23e83c9b8eb0d0315fa:eyJzZWxlY3RlZExpbmVDb3VudCI6NDAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjgwMjg1ZDI4MDY4MzQ0MjM1OGQxODI3MDY5N2UzMDVhMjdlZTI2ZmIzMWY2MTkwOGQ4YjBlMWE4ZmEzZjkzZDQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjY2YWY2YjY5Y2VmNTVkMGNmNjVlNzUyYjgyODY5ODAyYzAyOGViYjIzNWRlZTZiZDEzMzdjODlkZDgyMDQ1NDciLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjkzMWRkYWFhNWZhOTJhODY2OGE3MTgzMzlkNGYyNjgyZGQxYzZkNThmZjRhZDkyOTQ0OTFjMzc2YjJlZWRlYTIifQ"
+        },
+        {
+          "resource": "repo://guidelines/claims/roof-claim-handling.md#L277-L289",
+          "version": "repo-lines-v1:sha256:0885a6e7141a324e666e16db52556c1eb5f4f8bd5bcdfabfbc6b45ce534cf9b7:eyJzZWxlY3RlZExpbmVDb3VudCI6MTMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjE1ZTAyODI0NTFkNjI2YWEwMzc5ZjExMTE4MmEwODAyNDFkMzA2NmQzYzczZjZhYmNlZmJhZjczZGM5M2QwNmQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjI3NzZlMzE1NzM2N2M0MTNhNGM3NWYxNmU1MjUwOThhMTRjZjU3Y2RlZjIzMTNhMTAyNjdiZWZkMDI4MjNhOWIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6Ijk5MzM4MTU5ZjQ1NGUyMmJjZDAwNmVhYzEzYzUxMzE3YmFjYzkxMGUwODBlNDdlZmYxOTM2MmUyODdlMWRiM2EiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjhhNjNkZDE4ZGUyNDNiNmEyNjJlYjc3MjU5NGExOWE4NDViZGJlODZkZmI2MjI5ZmU2NGRjMDlhODk5OTZjZGUifQ"
+        },
+        {
+          "resource": "repo://guidelines/claims/roof-claim-handling.md#L309-L314",
+          "version": "repo-lines-v1:sha256:b5dd4033b73436d4a9111ee58668ef37c3034206561688df2af2ff6cff597280:eyJzZWxlY3RlZExpbmVDb3VudCI6NiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNDM0MzhkODA0NDk1NDhlZDRlYjM4ZmY3YzFmYzhhZjA0MjdhY2IxYTQyODk2ZjY0MGU3ODdlNzUxZjFhNjM5NiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMDFiYTQ3MTljODBiNmZlOTExYjA5MWE3YzA1MTI0YjY0ZWVlY2U5NjRlMDljMDU4ZWY4Zjk4MDVkYWNhNTQ2YiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYjQxMTE0ZWUyZDU0NDkxZWIyNzlhYmQ5ZTdlZTA1MmM2ODdlMjBmMzhiM2VhMWZjODM2MzdlNTUwOTVkNmE0YSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZGMyMTVjYTM2M2ViMjk0OWRkMTE1ZTBjODI2MDYxNDA2MmY5ZWVlM2M4ODlkY2E3MmM5NzlkNTgzMzBlYzU0NCJ9"
         }
       ]
     },
     {
-      "id": "claim_9b30396f044b4ea3a6ad430f7847e122",
-      "statement": "HO 23 74 does not cover age alone, pre-existing damage, wear, deterioration, defective installation or maintenance, gradual or repeated leakage, settling, or excluded water causes, and the 2025 endorsement preserves applicable policy exclusions and limitations.",
+      "id": "claim_52a3d2d847624764b3944145d35f709f",
+      "statement": "The 2023 HO-6 contains roof-covering limitations for wear, deterioration, mechanical damage, defective installation, and cosmetic damage, so its general ACV and deductible definitions do not independently establish that a roof claim is covered.",
       "evidence": [
         {
-          "resource": "repo://forms/HO/MS/HO-23-74/2025-05.md#L718-L778",
-          "version": "repo-lines-v1:sha256:31dec4c66061e0161385b73878ca389a411e297941ea7c1b3780918f354e7059:eyJzZWxlY3RlZExpbmVDb3VudCI6NjEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijc3MDUwMTJiMWRmZDhjNzY0NTZjN2M0NzRlNmI0N2JlNmFhMjI0MTk1YmRiMTRmMWUyMzgwZjExMzJkZDFjM2MiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjVkZjkxMmNlYjkyZGZmNDgwNGRhOGRiYTM2ZWVhZTdlNDIzZWJiYmYxMmQ4NWJlMDMxZjUwNWNiOWMxNTU4N2MiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImNkNjQ2YzNlMzRkNTc3YjljY2RlZjY1NDk4Y2E2NWMyOTYwMDQ5NTk1NDZmYTAyOTMxZjRlZmYzZDg5ZTEwYTYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjdiY2JjNDk0NTc3M2I0Y2E4MzViZjUxMGE5MWRiZDZlMzRmZTgzZWRmZjIxMDE4MjQ3ZWZkZGUzMDBjODUxYWUifQ"
+          "resource": "repo://forms/HO/MS/HO-6/2023-02.md#L37-L40",
+          "version": "repo-lines-v1:sha256:190a4ca197767749135f075448a5f14fee2b981b8f864517cbe3dd1a6d5c7854:eyJzZWxlY3RlZExpbmVDb3VudCI6NCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMzA1ZTk5NzEzMmJiMWNiYjRhZWNkYTY2M2ZiYjE4M2FmYjc5YmY4ZGE1ZjEyM2I3NDA2NzYxMTAzNzNmYWQxZSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMzA2YjA1YzBiZjRhYWZiYzk2YjZiY2E3ZGE4NGJkN2MxZWVkNDAwOWMyZWI2YWRhZDJjNDNlZGFkYzI1NDgxNyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiOTY3MzM0ZjVlNGU4MDgzNjgzYWU2YmVhYzRhMWM4ZTBmM2YyZGQ3MjQ1MzM2Y2FlMTMzMjc5ODg5MTEzYjY3ZCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiN2QxMDAzMWVlMTBhMmFjMWVhZmEzNTk3OTQ2ZWJhNmU4MDlkM2YwMzJlNTA1ZGFiZjA5YzIxZWU5ZmZiYjE0YSJ9"
         },
         {
-          "resource": "repo://forms/HO/MS/HO-23-74/2025-05.md#L976-L994",
-          "version": "repo-lines-v1:sha256:5026ab3ca28a1fc879405038a099f879b18bf98580abd656f51bb1538734061c:eyJzZWxlY3RlZExpbmVDb3VudCI6MTksImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijk4MmExODUyNmI3NzNkZDkxNWE5NGZmNGVhYjc5YTNiMDc1M2NkOGVlOTdhZDI5MTNhZTgyZDEyZjQ5OTg3NDQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjIyNWE1YjMzY2U0NTA0NGM4ZjM2MTAyOTAzYTliNGFkYWExYWFmYWY3ZGE2NWVjOTc5ZDlhZDExOTU1MzdlMjUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjRmYmEwMTIwNGNlYjZkMjE4NDVlZWRmZTZjODFlZTBmOWI1ZGM3YjcwOWRjNDg0ZGMyNzU2YzczNTYyMWRjMjEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImQ2MGYyYTA4ODgyMTQzNjljYzYxNmRmODVlNjY3YjZiOWU3MDYxZmQ5OGVlM2QyOWY1YTc4NDRhMWJlMzUyYzcifQ"
-        }
-      ]
-    },
-    {
-      "id": "claim_98d173688572411e8ad7cc8822728d03",
-      "statement": "Matching does not by itself justify replacing undamaged roof surfacing: the 2024-03 HO-3 form excludes replacement of undamaged property solely for unavailable like-kind materials, and the 2025 endorsement permits matching only as necessary to repair direct physical damage with like-kind-and-quality materials.",
-      "evidence": [
-        {
-          "resource": "repo://forms/HO/MS/HO-23-74/2025-05.md#L189-L200",
-          "version": "repo-lines-v1:sha256:30ab99931c3cb95e7749aedf6c8b4ca6e5bad0d4cfc0497ec7f760c80d6b0747:eyJzZWxlY3RlZExpbmVDb3VudCI6MTIsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjNkNWIyYmY0ZTY1MmQyNGI2NjQ3ZDA4ODRkYWI1ZDk2YzhiMzM5NGQ3ZWFjZWVjMzMyOTg2MTYzYTgxMWE4MzgiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImU5OWM2ZmVlNGZkMzk5MWJkZmNiODgxOWI2ZmJiNDQwMjcwODAyNDNjOWFiZjBiZmFiZGI4YWQyNWUzYmY3ODgiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjQ0MmYxMzc5MjMzZmQ0YzQ5MDdlYTc2OTVlMDY1YTExYmViMDY1YzMyOWNjMzRiYjA5NDljODIzNTZjOGMxZDEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6Ijk1NzkyNmYzZmM0NTU1ODdkNTk5NzNjNjc3OWM4ZDk0NjcxNjM3NzNjNTkzYjI0NzJkZjlmZGM0ODNkYjZmNjEifQ"
+          "resource": "repo://forms/HO/MS/HO-6/2023-02.md#L646-L650",
+          "version": "repo-lines-v1:sha256:77369db9290936702e07b2ccb33611364e2e8c291a1c56c97283787c17ee3c21:eyJzZWxlY3RlZExpbmVDb3VudCI6NSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNjM1NmVjZTZmNzY1NzIzYmM1YjE0OTg1YTM1YWJjNDA5NjU1ZjJjMjNiNWFmYTI5OGNjMWYwMTg2ZDdmNDdmZSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiOGNjN2Y0ODgyMzgyNTcyMTlkYmE1OGVkNWY1ZWQ0MDg5MTJhYWI2MWFjYmJhMmU2NTc3YTAzOWZmODU2OTAzMyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiODZjMzI3YTNmM2YwNjdhNWNiYWJiZDFmMjI2MmYxMWVhMzBkMDc4NzdlNDkxODdlMjc4YjZjOWViOTAwMzJjYiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiOTU4MjkxOWM5Zjc4YzQwMDEzYzRiYmM1MGRmNmUxYTcwYTA2YzVmZmFhNzllYThkYzU3YjYxNzBiZjMwNDMxNyJ9"
         },
         {
-          "resource": "repo://forms/HO/MS/HO-3/2024-03.md#L143-L147",
-          "version": "repo-lines-v1:sha256:aa627dd6ea61f284dc7a5e53da6a400d45f1fb12a9759972732e46c8a7e7c6ca:eyJzZWxlY3RlZExpbmVDb3VudCI6NSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNTcxNmQ5ZGFkNzFiMzRlNGRmZmJiMTAzZjBlMWNmNGY2N2U3NDY1ZTA0NjJjZmRmMTM2ZGY1MGE0N2UxOWEyNCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMmQ2OTRiOWNmM2JjYTZjMmVlYmRhNGQxYWQwYTM0YmMzMjg3ZDY5OTA4MGY4ZGIxNmNkNzJiN2Q2NTJmMjg4OSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNjVkNmUwOGRiNTczMzk3NmFiOGM2ZjM3ODQ2YjgxMzY4Y2JjZGRlYmNiNWNmZTg0NzJjNGRkYWRjYWYwYWQ1MSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNjM3MmY2OTk0NzM2MDQxMGNlYWFhNWQyZDYzNmM5N2ZiYzJlNWZiOGE2MGJhODE1NzhlYzVmZjE2NWNlZGVhNyJ9"
-        }
-      ]
-    },
-    {
-      "id": "claim_c32b07eaa44542b695f935e38d87bfb4",
-      "statement": "The deductible is applied to covered loss after the applicable roof-surfacing adjustment under the respective HO 23 74 edition and cannot create coverage for excluded or undamaged property; HO 23 77 separately applies a percentage deductible to covered windstorm or hail loss and does not create otherwise unavailable coverage.",
-      "evidence": [
-        {
-          "resource": "repo://forms/HO/MS/HO-23-74/2018-09.md#L235-L249",
-          "version": "repo-lines-v1:sha256:53431406931e4deb763b5a55964d7ee0714bd98f2e7d56eda75be2c7302868ab:eyJzZWxlY3RlZExpbmVDb3VudCI6MTUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjBhYmNjMzJlMWJiZDJlNDI1NDQ4OWJiODY3MTA0ZDcyODUxNDNmNGJiOTliMjUyZDEyNDc0ZTQyN2YyMjc0ZjUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjFmNmIwMjFlODRlY2NkZDM1ZmMxMzdiMGZiYzFmMzE1Y2Q4MGQ3ODJhY2Q4YTY4MDE1MWU3YzhkNWZjNmM4OGEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjNmZjBlYjk1YTJiNTY0OTc1MThiODU2ZDU3MmQ0ZGYzZGExYTJlMGJjNDkyYTU3ZDVhNzhmNWQyYmQyZDBiYzEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImIwM2IyYmVlY2FlYjUyMTUyYjc4ZmE2N2YxYjAwNzU5YjU4MzQ3YmM1MmI3ZGRhZWJhZjdlMjA1OWE4Y2EyMzEifQ"
-        },
-        {
-          "resource": "repo://forms/HO/MS/HO-23-74/2025-05.md#L568-L608",
-          "version": "repo-lines-v1:sha256:a16d8af92c9ad24858d57e9355a379ab3ace2508288260fca528b5f9d1dc903e:eyJzZWxlY3RlZExpbmVDb3VudCI6NDEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImI1NDVkNTk0YjRlNmRkODdiNjc0YmMxNjZiNjAzODZiOTQxM2Y1NTEzNTUwYzIzNTU0MTM3MDM5ZTVlZjhlOGQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjU1ZDczZTkwYWM0YWFkYmRiYmU1NzA5YThiNmY4MjFiM2QwOTRlYTExZWQ4NGY4ZmI4ZTBkNGJmNGM3ODhiYzQiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjE0ZDdmMjY3YzI5MDg5ZmE4YmI0NjFiODI3ZmZkNDhiN2NlNWM3M2MyYzM0NDMyZGMzOTQ5MjkyNWI0MmEzY2YiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjRiYmFlNDcyZjgxZmM5ZWFjNTNjZjNhZTI1ZDFhZDk5MjEzZDEwMmRlNWFlMDQzNGI1ZmIyYWE5YTNiNGZjYzgifQ"
-        },
-        {
-          "resource": "repo://forms/HO/MS/HO-23-77/2022-07.md#L13-L53",
-          "version": "repo-lines-v1:sha256:4622f92ee79601090ba3d739a42ee12e4007b7c1055c33270fb60ce5c1ae0b33:eyJzZWxlY3RlZExpbmVDb3VudCI6NDEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjBhZmU5NDcwZjliNzg3ODdiOTMyMmVlNjlkZWY4MTAyZDg1MmJiZTk2YTY0MDEyYTBmZmM5YTFiNzQ1NzAzZGUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImNmOTljOGNhZjQ0ZjIyNmQ5MTYxOWM3ODQ5MjdmMjdiNjliMTJhZTBiNGE2N2NiZTkxNDZkOWVjNmYyZjE5N2EiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjZhM2NmNTE5MjM1NGY3MTYxNWFjNTEwMzRiM2U5N2MyMGVkYTk5NjQzZmNhZjViYmU2ZDQxYWQ1OWJkMTIxNjciLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjgzZmIwODMzZjlkM2YxMDU1MjhmOWZmNzljNWU5M2QyYmJjNDRhZDRhMjFiM2JkYWQyMTBiNjZmNDk0YmVmN2EifQ"
-        },
-        {
-          "resource": "repo://forms/HO/MS/HO-23-77/2022-07.md#L171-L187",
-          "version": "repo-lines-v1:sha256:cb9be5f96faec2631b20bce8803679efbc7ec9deec84e552226eceb9a2a0d566:eyJzZWxlY3RlZExpbmVDb3VudCI6MTcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjE4ZDRhZTVhMmNmZjZlMjM0NGExYzRkZGY2NDI3MmJiZjNmMDVjZTBjODlmNTljYWM1NWU4OWFmNjZhZjE1ZWQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjdkMDYwNjA3YzRkM2ViYzA0ZjEwNTFkZjJhYzI1YmIxYzIwMGJhYTU4NzJiMGYzYzJiNjQ4Njc4ZTczN2FjNDgiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6Ijk2MjVmYmVkNjY1ZmRkZWZkZmM5YjgzOTAyNzViN2RiYWRkYmRiYjdlNWYzNmY1ZjQ1MGUwOGEwZjFkMWEzMGIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImQ5Y2UzNmY2OGY1OTc5ODcyNmMxZWU2NjQ1NDNkNDA0NjEwM2U5Nzc5MjQ3ZmJmZWNjZWMyYmE3OGYyMzcwN2MifQ"
-        }
-      ]
-    },
-    {
-      "id": "claim_83272d49ae6646d292daaf70bf88c245",
-      "statement": "Roof investigation may use safe inspections, photographs, samples, records, estimates, weather information, prior-loss evidence, and qualified opinions to establish cause, scope, age, condition, and value, but investigation evidence does not itself create coverage.",
-      "evidence": [
-        {
-          "resource": "repo://forms/HO/MS/HO-23-74/2025-05.md#L256-L267",
-          "version": "repo-lines-v1:sha256:f4f0728b4b97b9999070a28485475ea7d58bdecfbb3fec37426eac4bef712b27:eyJzZWxlY3RlZExpbmVDb3VudCI6MTIsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQ2MzdlMjkzY2E4ODU3OWZhMWQzYjA3Y2U4ZDg3YTA1YzcyMDcwYTcyYWU3MGZiN2JiMjFlMjFhYjY1OGIxZWQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImE1NzdiOWI3YjlhZjUyYzIyOTAyNTNlZWRkNzY0NjY4ODE1YmJiZGYyYWVhZmVkYzUzNzUwNmQ5YTIwOTQ3ZWEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6Ijk3NjkyNTM3YjM0YThmNzMyNjBkYzY5MzFmOWEzYWRjMDU3NTBkNDcyYWVkZmQ4YTQwMTkwYTZiMGNmZTJjZWUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImZmZDU3MjM5MWFkMGYyYmQ4NDVkOTUyYTU0ZDEyM2EzY2JlZThjMTlmMTU0OGNhNTFmNjdkZjJhMzAzOTZiNjUifQ"
-        },
-        {
-          "resource": "repo://forms/HO/MS/HO-23-74/2025-05.md#L94-L96",
-          "version": "repo-lines-v1:sha256:509ebcc1ae5b4e9a2e42e40baf5a446ffca1aea4a641862296d89b1281172f84:eyJzZWxlY3RlZExpbmVDb3VudCI6MywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMWM4NjE2OTBiNGY5NWMxZTA2MjRiZjMwMDJmODkzMzg2MmQzMGFkNTE4MGExYWNkNDQ1YWZjM2NkNzcwNTU5OSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNWZhYTU3OTc5MDIxMTQ2YmMwMTQyYmU3ZjU1ZWIwMzlkYzBlZDgxYjM3YWQyMzlkZGU2OTYzYjU2NzNmODJmMyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNTZlN2YyZGEwNDMyNTJjNmFmNmUzMzQ2MWQ5MWI3MWQxMjI3ODNmZmViMWE0MDFhNGVhNmZhNWRhYjY1MDcxZCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNmI3MTYzYTYzNzc0ZTc5NjE3MDNlMDY3OTc4OTBiOWRhOTQ4ZDA4YTM2ODFjMzZiMzdiZGMwYTNiMDc4OTE4NiJ9"
-        },
-        {
-          "resource": "repo://guidelines/claims/roof-claim-handling.md#L141-L179",
-          "version": "repo-lines-v1:sha256:6ef1d4afa55d0692a8dbdccad42682de4e6ea4246a0d28c5e1eac070ae9eb06e:eyJzZWxlY3RlZExpbmVDb3VudCI6MzksImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImFmMzBkZjk5MjM5ZDRkNGM5ZjAxZjIwYzFhMTdkOTZlYjc1YjE3MmNiM2YyZmEzMDA2YzQxYjJlNjU5NWMyYzUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImQ1YzNiYWE5Nzc2MjUyNDdjNDhmMmM1ODRkZjI1MTlkOTE5MWRjYTdlZmZiYmEwNTc2OGQwN2VkNGYwZWNmMGEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImRjNGJlNzVkZjIwM2M2MzBlMmMzNDFiNGMxN2ZlMWJiM2M4M2U5YjcyZjQ0Yjc4MTc3NDBjYjlmODMzZTE1MGYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjdkYWRjMWJhZTQzMGQyN2YyMmMzNWQ0ZDYwZTM5ZmU1Y2ZjOGZjNzM5ZTk4NGJhNzg3MWZkZDM2NzE0ZWM2NWUifQ"
-        },
-        {
-          "resource": "repo://manuals/claims/manual.md#L1289-L1311",
-          "version": "repo-lines-v1:sha256:d2ccb78fc8b032729d3e338f00b50e518f093938764fdb2b1637eaa0cbc30bb3:eyJzZWxlY3RlZExpbmVDb3VudCI6MjMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQ2OTQwYzg1YmNlMjIxOGNjNmM2MjBmYzNmZDI5Zjg0NDRmNDY5ZmVlMDNhNWJmYjM3Yjc1ZjRiM2M0YjBhOWMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjljYzA5YTlmNDc1MWEyMjU0M2EwOGM5MzA5ZjZjMTgwMzI4ZmNiZTE3NTk1YTFmYWNhZGUwNDYyMDJjYTY4M2IiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjY2NjFkYzU5Nzc5M2NjM2Q4MzIzMmE1NDM4NGFmMGQ4MmE2OTNjNjI4NzFmMzE1MzVmMDk3MDI4NTZhMzBjNGIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjExMDhmMDk3M2M4NDFlYjRmZDUzNDhmYzdhMTg4OWZkZDllNGFjOWFiMjhmYzk5MzNiNGVkYTU4MDA2NWNmYWEifQ"
-        }
-      ]
-    },
-    {
-      "id": "claim_dffa6b28ace24390bc2b4f98bd10b01d",
-      "statement": "The internal underwriting manual is not contractual and must not be used to alter coverage; Rule 210 requires a pre-binding inspection at roof age 15 or older, declines at or above 25 years, and requires reliable age and condition evidence.",
-      "evidence": [
-        {
-          "resource": "repo://manuals/underwriting/manual.md#L21-L35",
-          "version": "repo-lines-v1:sha256:98cd73efdbe1f80f5cf84f354081d8fd3bbaf8c48e48fc1daa986922477bdf2f:eyJzZWxlY3RlZExpbmVDb3VudCI6MTUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjViZmQyMWZkYTcwYmI1YzQ4YjE4OGI1ZWVjZDJlYzdhYjFmMjRlNjhmOThlNzM2MTE5ODk4YThhMmZjYjAzOTUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImVkYTU4MTRkNzUxOTVhN2I1YjZkMjg5Y2E1MTYwODA2N2YxMTM1MTA4NjBiY2M0NDJiOGJmNzllNTk2NjE4ODgiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjY4YjFhZWQ4YjE2MGFkYzlmNGZjZjhjYjc1NzcxOTI5ODBhYmUwMTQ2MzMxMWMxMDg2YzI2Nzk3YThiYmU5ZTkiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImU4NTI0MWFhNWY1NzQwYmU0YWRkNDQxZWQ4NmZiYWE0NzFkMWFlOTgzN2EzNjczNzEzMTE5ZjM3YTgyOWQ0YTQifQ"
-        },
-        {
-          "resource": "repo://manuals/underwriting/manual.md#L2211-L2235",
-          "version": "repo-lines-v1:sha256:a4afd84ee5831123d17d19d76913f711352261d4e21a0e51734a6c3e120f795a:eyJzZWxlY3RlZExpbmVDb3VudCI6MjUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjIxM2YwYjY0NTI1NzRlNmJmYTliNjkxOGIwMTQ0Y2YwZjk2NTUyNjIwZDI0NjZjZmQ3YTVhMTBiNGZjYjkzYmMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImVlNGVlNTIwZDliMWI3OTZkZGM1MWEyZWRiZmEyYTNmNDBkZWIwOTVkOTY3NzJmOWViMGI0YWIzNWY0MDVjZjQiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjQ1MWNhY2M3NjAyYzNjYzQ2MWI0MmNmN2Y3OGI5NGM5YTA0ZDZjYzJlM2MxNjQ1ZDJkMjc4Y2I4MWYyZTQ0MTIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImM1OWJmMDM0OTViMThiNGE3OTI5NWQ3YzlkMTdjMzI1ZDdhMDNlODUyMWU3Zjg3ODE4NWM0MzQ4OWM0NzQxNmUifQ"
-        }
-      ]
-    },
-    {
-      "id": "claim_b2489a1d225340fc9563df2fc4260f6a",
-      "statement": "Florida OIR-2023-04 supersedes OIR-2019-11 for actions on or after 2023-04-11 and constrains underwriting and disclosure practice by distinguishing roof age from condition, requiring reliable evidence, stating that an ACV schedule must be authorized by the policy form, and requiring inspection before binding coverage for a 15-year-old roof; it does not silently replace the attached claim-settlement endorsement.",
-      "evidence": [
-        {
-          "resource": "repo://bulletins/FL/oir-2019-11-roof-age.md#L2-L9",
-          "version": "repo-lines-v1:sha256:e95b56bf3d1bc6ff3f6838b59729c2b2c2832ce77a7ba850ca47abd15d59e6f4:eyJzZWxlY3RlZExpbmVDb3VudCI6OCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZDljNWJiMDkyM2E1NDcwOTZlZDgxYjM1MTcxNGQ1Y2NiOTJkYjc3MjlmYjgyNzhjMGIxZmU2MWRmOTE3ZDkzNiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZDc3ZTVmMzI4NjY1MzNjNTUyMGE4MjdiMTMzNDEzNTJkOWZhNDU2NGRjYzg4MjY5MWFkYzgzZjY2NmJmZjI0ZCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjEsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZjUyZDcxMTEwM2Q1MGE0Mzc4MzBjNmZiY2QwNGZiNGJhYjQ5YTBmODJmNmQyNmQxYzc5MWM2ZTg0ODhkZDA5MCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNmEzY2Y1MTkyMzU0ZjcxNjE1YWM1MTAzNGIzZTk3YzIwZWRhOTk2NDNmY2FmNWJiZTZkNDFhZDU5YmQxMjE2NyJ9"
-        },
-        {
-          "resource": "repo://bulletins/FL/oir-2023-04-roof-age-nonrenewal.md#L13-L29",
-          "version": "repo-lines-v1:sha256:935e8c924593c70200a176572c58ba4268fe23cf6bdffcced7472daa9cb70565:eyJzZWxlY3RlZExpbmVDb3VudCI6MTcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjZmMGZkYzM1M2ExZmNmMjcwNzk2NDNkNTQ0MjVkYmRkNDI2MmY3ZWQxOTAxOGI0YzQ0N2E3ZThhNzAxMzQzYTIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQ1NjRmZGU0YWU0N2UwMjQzNjMwYzJmYjA2YzY1MWVhNmZiYTE0YzljMjU2ZWQ0NjQ4ODgyNjIxYTQ0MWNkMTAiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjZhM2NmNTE5MjM1NGY3MTYxNWFjNTEwMzRiM2U5N2MyMGVkYTk5NjQzZmNhZjViYmU2ZDQxYWQ1OWJkMTIxNjciLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjhkNjNmZWY3NTllOTdiYzY3OTFmZmNhOGQ3YmRlMDQxMjU5ZjE4N2U2M2ZhZmRiYWUzM2UyZDFhZjRmMDY5MmEifQ"
-        },
-        {
-          "resource": "repo://bulletins/FL/oir-2023-04-roof-age-nonrenewal.md#L161-L167",
-          "version": "repo-lines-v1:sha256:55b96676739838d18317fc45f25399d282168846c7583eb89b9ac00114f1c7d2:eyJzZWxlY3RlZExpbmVDb3VudCI6NywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZTlmMTU4YjZjYzE2ZjM5NWY0ZmM3ZDc4OGY2MmYxMzU4MGQ1YzA2OGYwMDljZmNiNWYxNGRhOTgxOWUyOGQwNiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMzk2MTY5OTM1ZDBjNDVjMDkyYmZkNzkyZDljY2FhZWUzZmQyMDBiNDg1ZTJiN2JjYmI1NDQ0YzBlZDNkYjk0NCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNDU3NDZiYmMzYTNlMWJlNDhlMzllNzczNDhhNmRhNzY2N2I2YTJiMGNhZDU4ZWJmN2Q5ODM5ZDIwNDczMTEzZSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNGRkYTFlNTEwYjk2YTNmODhlODFkZjdhNzA5YmY5MjFhNDU0NzRjN2MwMThmMTU3NjE3MzQ0ZGRjMTlhMTNjZSJ9"
-        },
-        {
-          "resource": "repo://bulletins/FL/oir-2023-04-roof-age-nonrenewal.md#L69-L79",
-          "version": "repo-lines-v1:sha256:9e39b7bdbec2b128b7b82605e3c9aa5aeacbc49b10da7855a086abff3814cf8e:eyJzZWxlY3RlZExpbmVDb3VudCI6MTEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImMwN2YyOGZlYTljYjI2YzBiYzAzYzRkOTgyMTc1MWM5MzFlYjRhMmY4NTVkYWFjNTNjYzMxMGNlMTZmYWQ5NjMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjJmMzYxOTVmMjJhNzUzOWVjNzQ1ZDI0YzVjOWRmYzEwY2QzYjIyZGMxMWNlODlkMjYxOTAwYWVkYTExMzY4MWIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImZlNTVlNzEwYjdlM2Y2YThjYjc3NTE3MDljY2FmZmUzZWE4YTA0YTAwY2VmNzgyNmZmODgzYTQyZTQ0MGJmZDYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjIyNTUyYzUwZjhjMzk4YzRmZDljMmE1NDVhYWIyNGM1MDNiY2MwZjVhYWU3OTAyMmM0Y2IwYjhhNGFlODIxNTgifQ"
-        }
-      ]
-    },
-    {
-      "id": "claim_5e36f6aa30714eaf994b07e80316b7ba",
-      "statement": "Colorado DOI-2022-08 is effective August 9, 2022 and applies to Colorado roof-settlement communications and claim activity by admitted insurers handling Colorado property claims while the bulletin is effective; it requires clear explanation of method, depreciation, materials, labor, deductibles, exclusions, and age basis, states a 15-year schedule trigger and 25% minimum, and must be reconciled with the applicable filed policy and the 2025 form's conflicting schedule language rather than silently substituted for contract terms.",
-      "evidence": [
-        {
-          "resource": "repo://bulletins/CO/doi-2022-08-roof-settlement.md#L1-L8",
-          "version": "repo-lines-v1:sha256:549f997bd73233c00333067311698c58e3763b3aea82a5bbb543268bf121f2bb:eyJzZWxlY3RlZExpbmVDb3VudCI6OCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZjUyZDcxMTEwM2Q1MGE0Mzc4MzBjNmZiY2QwNGZiNGJhYjQ5YTBmODJmNmQyNmQxYzc5MWM2ZTg0ODhkZDA5MCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiYWUyZDRmNWEzMWI0ZWFmMTRiYjljMTI3ODEyZmNjYzlmNjU1MWIwMzVlMzVlOGRhMGMwNTVkOGFlYWMzNTAwMSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjAsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNmEzY2Y1MTkyMzU0ZjcxNjE1YWM1MTAzNGIzZTk3YzIwZWRhOTk2NDNmY2FmNWJiZTZkNDFhZDU5YmQxMjE2NyJ9"
-        },
-        {
-          "resource": "repo://bulletins/CO/doi-2022-08-roof-settlement.md#L114-L174",
-          "version": "repo-lines-v1:sha256:55ec84a3198eb7c7fb60531d92d03d36139a3b89e5d7dca4cfcc36858670d607:eyJzZWxlY3RlZExpbmVDb3VudCI6NjEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjZhN2ZlMDZlMjIyOGYzOGIwZThjODk2ZTc4ODcwOTYzMzAxY2UyNWVmYmE4M2YxNmI0MzJmMGJmZDcwMWMwZDYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjU1YTFiM2JkNWY0OWZlZGNkMzg1NTYxNTM0NTZiNmU3ZThjZWVkZTYyMmU1OTcxZGYwNDI5N2FjMTZhNmE2NTAiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImFkMjQzMGE4MDY0OGUzNzNmZDFmZGJkMDc0ZjA4OWI4NGI5NzVhMGFiNDRmNTgwNDk1YTQ2NzU0MWQ1NjdkMTciLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImM5Y2E0ZmQ2OTIwNDA0MWZkOTk3N2ZiM2YwYjkyNzhhYTUyNzZlY2NiNDNlZDIwNzQxZjE3NTI5NTM4N2VhODYifQ"
-        },
-        {
-          "resource": "repo://bulletins/CO/doi-2022-08-roof-settlement.md#L13-L31",
-          "version": "repo-lines-v1:sha256:1086a3c95ed0a8072a961ba3c46ed52bea0d4d529b9ab66078ecd2e8e0eda191:eyJzZWxlY3RlZExpbmVDb3VudCI6MTksImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjA5YTYxYjY0ZjZkMjMxNWY5NGY1OGMwMDMzZDQ1MDcwYmU4MWNjMTYxODUzNDYzNDVjMzYzNDYyNGZiOTY0YWUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjlmN2MxZjY2MzkxZDA2NmUyNjM1MWM0YTY4NTVlNDEwZDQ1MDY2YWMyY2NlNjk4NThiNDJiMWM4ZDI2Y2Q0OTMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjZhM2NmNTE5MjM1NGY3MTYxNWFjNTEwMzRiM2U5N2MyMGVkYTk5NjQzZmNhZjViYmU2ZDQxYWQ1OWJkMTIxNjciLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjVmN2UxYzg2ZGY2OTNiOTU3N2MzOTI4YzI3ZjZkYWQzMTUxNzVmYmM2ZDFkMzMzODUxODA1YWRmNTJjOWVlNmIifQ"
-        },
-        {
-          "resource": "repo://bulletins/CO/doi-2022-08-roof-settlement.md#L203-L240",
-          "version": "repo-lines-v1:sha256:e55be143d742944e60585b13778193014c12cf95df2b51a892d1cdf7bc4c699e:eyJzZWxlY3RlZExpbmVDb3VudCI6MzgsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjA4OWZjY2E0ODgwMWYzZTM1YWE4MGM5NWNlYjUxNzUxZDAyYzhjMWE3MTAyMmYyODA5ZGY3ZTRmZDEwYzRkZjgiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImViYThhYjc3Mzg3ZjgzNTEwYzk5MDU1NDFlYWViOTUyNDQ1ZTg4NDQ3MDNmODI0NWQ4M2IwM2MyYzY2MGY2YjEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjEyNmE3N2IyM2ViZWFjOWNiNmFlOGViMGQ0Yzk4ZjI0Y2UxNWJkYjBmZDk0OWU1ZWViYTUyY2NjNDcwMmI1NDEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjQ0NzVkZGY0MzdmMzNmMWEzYzRhYmY0YTgyNDU0NzE3YzMwZDhiYTA3NDg0OWVlMDk3MGUwNDFmNzk0YmVkZmMifQ"
-        },
-        {
-          "resource": "repo://bulletins/CO/doi-2022-08-roof-settlement.md#L464-L469",
-          "version": "repo-lines-v1:sha256:d705ececa2a7b72e0af2e5863355df4b03daac114ffdd149f2e1c30b428f8442:eyJzZWxlY3RlZExpbmVDb3VudCI6NiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNGZkMWU5YmU3MzRmNjQ0MmM3YWVlMmNkNmY5ZGY4N2QzYmQ5NGI4YjU0M2M3MzhjYTVlMzU1MWM2Zjc3YjZhZiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZGFkOGEzNjM3NTU4N2Y0NmU2NzFkODBmMWY5NjVkODYzYjRkN2RjZTNjZGFiNWYyNTZkMjUwMWY3ZmU1ZTgzNSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZDliNTllYmM0YTRlOGRmMGFjMDM4YmRkZDg2YmQ5MWJmNzE5ZWY3NjBkMGY0YmZhZjA0ZDQyOGViZjQ5N2RlNSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZmU0MWM1YWQzMjFkOWQxNjAxYjY0M2YwYWE2ZGMxMjdmNGVkN2Q0ODNhNjY1ODM4Nzg2NWE4ZjcyOTg2MTQ3OSJ9"
-        }
-      ]
-    },
-    {
-      "id": "claim_d0982138bf27440480ea962e019aa44d",
-      "statement": "A defensible roof claim record should identify the governing form editions, covered peril and physical damage, damaged materials and components, age and condition evidence, supported scope, matching analysis, labor-depreciation rule, schedule calculation, deductible, limits, exclusions, communications, and unresolved issues; the roof guidance and claims manual are operational directions and do not create coverage.",
-      "evidence": [
-        {
-          "resource": "repo://guidelines/claims/roof-claim-handling.md#L13-L45",
-          "version": "repo-lines-v1:sha256:6a1fc0993c36056f5855041db56c82f0955f8e0757be830c7486e8afecc78704:eyJzZWxlY3RlZExpbmVDb3VudCI6MzMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjI1ZDc4ZDdhZTNmOTExMjQ4ZjEyZTNhYTBkOWM2NDI0Yjg1YzRhY2RhM2ZjOWQxNDEzNTcxODdiODZiMzFiNmQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQ3MmJlMGE0MWUxNjk2NGQwMGEyYTljMmU0NDBiYjkwZDNhNTVjMWJmOWVlN2VmM2Q1ZmIxMjY5ZmVhNDUzOTUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjZhM2NmNTE5MjM1NGY3MTYxNWFjNTEwMzRiM2U5N2MyMGVkYTk5NjQzZmNhZjViYmU2ZDQxYWQ1OWJkMTIxNjciLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImU3MWRkNjRlN2RjM2ExNDYyZjE5NjQxOTdiMWY2ZTMzMjcwN2RmYmYwMzY2YzIwN2E1MjYxNjFjNjU5N2NkYzYifQ"
-        },
-        {
-          "resource": "repo://guidelines/claims/roof-claim-handling.md#L141-L221",
-          "version": "repo-lines-v1:sha256:8dc4c1604c3210d459996c0d6e7dd598b7250bde7566eef667ac7e2f77b47ecc:eyJzZWxlY3RlZExpbmVDb3VudCI6ODEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImFmMzBkZjk5MjM5ZDRkNGM5ZjAxZjIwYzFhMTdkOTZlYjc1YjE3MmNiM2YyZmEzMDA2YzQxYjJlNjU5NWMyYzUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjIwYzVjZjE1YWZhMzk1ODBhNWNiMzBmMTE1NzY1OTI5Y2M2OWZmMzdlYjRjMmEwOGU3ODU5MjI0ZjQ0MWYyODQiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImRjNGJlNzVkZjIwM2M2MzBlMmMzNDFiNGMxN2ZlMWJiM2M4M2U5YjcyZjQ0Yjc4MTc3NDBjYjlmODMzZTE1MGYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImU1NTJiMWVjMmRkNDI2NjNjNGQ0MTRhYTg4MGFmZDk1NDUxMWI5Yzg2MzQ3MWQ1YzQ4MTkxNDhkOWY4NjFiOWYifQ"
-        },
-        {
-          "resource": "repo://manuals/claims/manual.md#L1403-L1497",
-          "version": "repo-lines-v1:sha256:2f326269609ecb4dbabf66eec878105bf1e87525cfc5c844277cab9c014bfb99:eyJzZWxlY3RlZExpbmVDb3VudCI6OTUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjdmMjhjZjJlZTY4ZWQ0YzkyYzNkY2IxMTRiOGRhMjI5OTAwYjg4YTg0MDZjMDExMWU1MGJjMDg0N2FiOTMxNjQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImUxNTVmMjQ5ZjQ4NzU1NDc5OGM5YjQ5YWMyYTg4NGU5Y2YwMGUzYjcyMDFlMTM3ZDQ4ZjIwYWU2ZTRkN2E4NzkiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjU1ZGEwYTg4ODlkMmJlZjlmNjVjZDkyY2Q5NjU1MmE4MDQzMGU5ZWRlMjk1MmMzM2FmYzI2ZDYwNjFlZTg5ZGIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjQ0MzQxNTQ4YTBhMzRkMjdiM2JmZGNkYTQ2NTMzYmMyN2JhZDU0NGJhOTFhMGJhNmYwODY5MDIzNGE1MjgzZDgifQ"
-        }
-      ]
-    },
-    {
-      "id": "claim_2a4d50f384384a7da2c916309dd5d5df",
-      "statement": "Internal roof-claim controls remain separate from contract settlement terms: the claims manual allows emergency repair expense up to $5,000 without prior approval when immediate protection of covered property requires it, while roof guidance calls for referral before final payment above $10,000 and prompt payment of established undisputed amounts.",
-      "evidence": [
-        {
-          "resource": "repo://guidelines/claims/roof-claim-handling.md#L425-L437",
-          "version": "repo-lines-v1:sha256:e720873d63584ea5eecb60823c40d9810a1390340144a1c3106be854fc4e3700:eyJzZWxlY3RlZExpbmVDb3VudCI6MTMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjBjZjQxZTY2ZDAyY2U3NjJmYTczMTc3OWI4YWJkY2Q5MGUzMGEyYjcyMWI3OTc3YjBkMzY4MTI1YjBkZWY1M2EiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQzZmE1ZmQ2ZTNjNjE5NWRhMTY2ZmU2OGZhN2IwMGQ4NjM2MGVmNGRhZTY4ZWU5MmQ5OGIzMTExOWYzOGM1NzAiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjYzNDFiY2VhZGViODFlMTliYTlkZjgyNzJiNTZjOTliYzdlN2NhMWE2MTc3Yjc1MmMzMTU4ZTMwOTIyYTY5MzQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjA5YTkwMzE3NWViMGUwMzY5MDY4MTZkMzY3NTFiZmNlMWViM2VhYWI0ODRhZTFiYmNlMTBlYWUwMDRkNWE4MzMifQ"
-        },
-        {
-          "resource": "repo://manuals/claims/manual.md#L1157-L1179",
-          "version": "repo-lines-v1:sha256:8853dd7d989ca1d84dc3a61cff4a1568c0a6b7a668c52e27d4196b9e506031f0:eyJzZWxlY3RlZExpbmVDb3VudCI6MjMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImQ0ODU3Y2Q5Y2EyMTc1MGMzYzg1NWFhZjJkN2FkZmQyNjJkYTI0YTc3M2MzN2IxMzliNTVlMDAyYzdjZmM3ZjAiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImJlZjFkMjc1OWNmZDIzZDZjOGQwM2NmYWExZTVlYzliYWNhOGRhNDQ0NmY5NGI2NDJlOTA0ZGIzZGRhNDU4MDQiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6Ijg2N2EzMWVlODVhODA4Yzc0OGJlZWUwMWMyNWFlNTI4YzU3OGRjYTY1ZWVmMjVmNjhlOGQ0MzE3MDNhMWFlZWIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjFkMDMwODBmMGIzZmYxYjJmM2VjZmEwYzY4MDEzMWY2YzUwN2M3ZjQ4YzFjM2QyMjNkYjhhMTIzZjM3OWNlMjAifQ"
-        },
-        {
-          "resource": "repo://manuals/claims/manual.md#L1469-L1497",
-          "version": "repo-lines-v1:sha256:6f942a4e6df48039f64e9bf7a688238b55960b33fa63bc31905ddb7a358e0461:eyJzZWxlY3RlZExpbmVDb3VudCI6MjksImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImQzNTU3ZGIyNjFhMTAwMTc2MzdhYmQ3YThhMmU0YWUxZGIyYTA0YjM0ZTYzNDgyYzFlZmFjY2FmMmFlOTkzMzciLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImUxNTVmMjQ5ZjQ4NzU1NDc5OGM5YjQ5YWMyYTg4NGU5Y2YwMGUzYjcyMDFlMTM3ZDQ4ZjIwYWU2ZTRkN2E4NzkiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjI1YmU4ZTA2ZGU3MDJjZmI0NjBhYTIxZDhhNjVjOTg0MDQ2ZDlkNDRjNTZiZjFiOTg4NDFjOTY0MGQ4ZjBhODciLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjQ0MzQxNTQ4YTBhMzRkMjdiM2JmZGNkYTQ2NTMzYmMyN2JhZDU0NGJhOTFhMGJhNmYwODY5MDIzNGE1MjgzZDgifQ"
-        }
-      ]
-    },
-    {
-      "id": "claim_a96d93a06f564c61828ec97c9452de11",
-      "statement": "HO-4 2021-10 expressly provides no Coverage A for the dwelling, so its roof references do not by themselves insure a tenant's dwelling roof; its P.68 provision separately states that ACV roof age and the insured-to-value threshold do not determine whether a peril is covered.",
-      "evidence": [
-        {
-          "resource": "repo://forms/HO/MS/HO-4/2021-10.md#L611-L643",
-          "version": "repo-lines-v1:sha256:8f926cee8426e7f392a98ac1440232db7ac1c3d63d5bb27771f1d38bc2e4afc1:eyJzZWxlY3RlZExpbmVDb3VudCI6MzMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImE1ZGU5ZGE2N2I2ODNkMjU5ZmVkODA2OWMyNmRlNTlmYzkyOTFkMzFlMjk0MzVkYWY1ZjU5OGJmMTk4ZGJmNjMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImU5OWExMTkzZDEyMjAxODIwM2E4MzZjZjJjOWY1OTJhMTRkNjhlOTIxZjQwNTNkNDQyY2E5ZDkyMzQxMmVhODQiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjJmN2RmYTg1NjBmM2I5Zjk1OTA2NzdkODIwODk1MjE4OTg5ZTU3NTg5MWQyMTFiNzVmMGUyZDUyN2ZjMzQzMjAiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImY2YmRiMTRjNDgwMDQ3NWM5ZDllODVmMjQ4MWMxMDI1MjhiNWRlNjhlNDdjMjIxNmJiOTExOTBiYmQ3ZTkxZTEifQ"
-        },
-        {
-          "resource": "repo://forms/HO/MS/HO-4/2021-10.md#L71-L85",
-          "version": "repo-lines-v1:sha256:f27962490147ba00f74ba756b2078dad8324e2bca04283a5a1a2547c1eebeb5c:eyJzZWxlY3RlZExpbmVDb3VudCI6MTUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImM0YjU5MTNkNmYwZmY4YjJiZWM3YTQ4MDk5ZTVmZGMyY2ZkZDFiYzk2N2JlOWE3MzdiZjM1NTI0ZjgyNjBmMGQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImMzMTU5NGM1MDQ4Y2UxYmYxZTRlYTUxZTYxY2ZmZjdkOTg1MWJhNTZkYzUwZjlhNmQ5MGRmNmU1YmNkMzE4NTMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjMxNzRlYjFjNTQ2YjcwMmEyZjc4MTZhMTI5YTIwMWJmMDM5N2FiMzU0YWUwZjMxODljOWVkMmUwODRiZTQ0MjIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjBkNDYxNGFiODNhODdiYjhiMDFmMWM5N2JjMWEwMzE2YTBlNTQxMjdmZmNkN2M1Y2U5NWU3MWI4YTUwZDZkNWMifQ"
-        }
-      ]
-    },
-    {
-      "id": "claim_883ec9b880e741c1b9879e4035eacf2e",
-      "statement": "HO-5 2022-06 covers the dwelling and roof for direct physical loss caused by a covered peril, excludes cosmetic wind or hail damage that does not impair water shedding, and uses replacement-cost dwelling settlement when its 80% threshold is met.",
-      "evidence": [
-        {
-          "resource": "repo://forms/HO/MS/HO-5/2022-06.md#L107-L129",
-          "version": "repo-lines-v1:sha256:f587fdb04cfcb1feced6c8b9d80c1610c62929c0f2295bb51ed188e4f6da0372:eyJzZWxlY3RlZExpbmVDb3VudCI6MjMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjhjNDBiM2ZhMTZjZDdmMmExODk1NzBjNjgzMTU2MWIzY2I2ZGM1ZTQxYmUzYmYxMTljMDljZDE0NGQ2ODRiMDQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjIyNTdiYjA4NGI5YjVhY2IxY2EzODEyNmZhOGM1NDMyNjFjOGMxMDJjZmE0NWRhNjE2NWYzYjRhNTZmMTU3MTMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImRjNGFiZWRiNTQ5MjM0YzQzYTdkM2M3NTE1NzM4YjU5Mjc4NDA0NTgwYjlkZWVhYjMzYmNiMjhlM2FkMzUzNzciLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImE2NDc4YzJjYTVlMmE4NGRlMGEyNzZhNzk2ZWVmM2UzMDk1NzExN2FmZmZiZjAwMjU2YWU3YmRjNGQ4ZmMyYWYifQ"
-        },
-        {
-          "resource": "repo://forms/HO/MS/HO-5/2022-06.md#L177-L183",
-          "version": "repo-lines-v1:sha256:8d5a021a221b9d878908aea1ba09605ccad1d8d67c83d38391b6683f8c08c362:eyJzZWxlY3RlZExpbmVDb3VudCI6NywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMTdlMjJiNTliZTZkMTdiZDAzYzdkM2JjMjVmMmYwYzhlZGY3NWI1ODViNjYxM2FiZDUwZGY4MjdlYzE1Nzk1NiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZmE2MWE2Nzc0ZGFmNDhlYjBmYzI5NDU1ZDk2ZGY2YzRjZTU5MDk3ZDU4OTc2MmJjNWMwYWU4Y2VlNDEzMGQ1NCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYjI2MzhjZTA1ODMxZjcyYmFlMzBkOWJhMGJjMzViZjQ0MDIzODRiNDFhZDk3MTBhOTE4MGY4NGNmM2E4NjI0YiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMWM4MmViNTdhMmIxYWI2NTdmOWM1NjdmOGY0MWI2Mzk5M2ExNzNhMGY0NTEwOTg3YTQyN2NhYWZlYTZlMmRkMiJ9"
-        },
-        {
-          "resource": "repo://forms/HO/MS/HO-5/2022-06.md#L541-L549",
-          "version": "repo-lines-v1:sha256:367e4365a38d780b5fa85ecee633582e9ee220eb1e352f5cad6a735477b63b8d:eyJzZWxlY3RlZExpbmVDb3VudCI6OSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZWZmODIxZDdmZjhkY2Q5MDBlZTZkNjRjZmEwZGExNGNhZDIzMjY3NzExMmU4NGJjNzgxODg5YTA3MzYxNDEyNCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMzI1ZmY1NDNlMjBmMmJhMGU3MzlkYmY1MzdmOTg5OTM4YzBlMDgwMjlmZGQ1Mjc3ZDg2N2JiNjRlNjdkZmY3ZSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNjMzNjI4ZDYzNGZiMmJhZDE4NGVmYTZhMjg1YmRlMjI0NzBjNWViN2Y1NjMwZjU2OTk0MjYwZDQ2MjAxMTEyYyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNjVmYmY1NWE4ZWMyNzVkZGMyOGQ0NzUyNjczODcxNGNjMTk4MzkxNmI2NzAyNzAwOWY5ODFjMjc5ZmUwNTUyNyJ9"
-        }
-      ]
-    },
-    {
-      "id": "claim_eb1bd612a8b5446a8f6e57db165c10c6",
-      "statement": "The HO 23 74 source identifies its line as HO-3 and states that it changes the policy only as provided by the endorsement; the documented modifies relationship is therefore HO 23 74 to the applicable HO-3 roof-surfacing settlement provision, not an automatic schedule for every homeowners form.",
-      "evidence": [
-        {
-          "resource": "repo://forms/HO/MS/HO-23-74/2018-09.md#L1-L27",
-          "version": "repo-lines-v1:sha256:e69e9a3b9f2405b43c4c0dcb6d0ad8e918843e8d233bf751ebf96645eafba53a:eyJzZWxlY3RlZExpbmVDb3VudCI6MjcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImY1MmQ3MTExMDNkNTBhNDM3ODMwYzZmYmNkMDRmYjRiYWI0OWEwZjgyZjZkMjZkMWM3OTFjNmU4NDg4ZGQwOTAiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjRkOTg5OWFmYjIyNDk1NDdhM2FkNDk0NGQwYTNkNjFkODVkYTNkOTA4YjE3NDE2ZWVlYjliNDJkMjkyMDU1NmQiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjowLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImU1ZjYzMWFjNDhlZGFmNmM3ODZkOThlOGYxNDVlNTgzY2Q5ZmE1ZWYwMzkxZWRkNDQ4ZjFkOTg5YzEwNTQ2MzkifQ"
-        },
-        {
-          "resource": "repo://forms/HO/MS/HO-23-74/2025-05.md#L1-L27",
-          "version": "repo-lines-v1:sha256:a26f3f31a1fef821ad14086ede5cffbdbb8940d9983025b16a834e20bb157524:eyJzZWxlY3RlZExpbmVDb3VudCI6MjcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImY1MmQ3MTExMDNkNTBhNDM3ODMwYzZmYmNkMDRmYjRiYWI0OWEwZjgyZjZkMjZkMWM3OTFjNmU4NDg4ZGQwOTAiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImU5NjYwN2VmNjg3NzQ0MDA5ZjNhNjhmZGQ1MWFkZDEyZGFhNGQ1ZTk1MzkwYWM3MWMyMWZiNDliOTVmMjU2MDUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjowLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjFhODdmOTczNmM2MTBmZDEzMjNkZmVkODY1OWFmMDFmNGZmZjNlMzE4YzJhMjQzY2YxNzczYTM4M2FlOWRkNTcifQ"
-        }
-      ]
-    },
-    {
-      "id": "claim_3703f4d086b24975af204946eefce8d2",
-      "statement": "HO 04 90 2027-01 is labeled a filing memorandum and describes wording revisions concerning coverage order, repair versus replacement, valuation terminology, and claim conditions; it is explanatory filing context rather than the operative HO form or roof endorsement used to calculate settlement.",
-      "evidence": [
-        {
-          "resource": "repo://memoranda/HO-04-90-2027-01.md#L1-L6",
-          "version": "repo-lines-v1:sha256:57fcb23a2f2e20e6e75aa1176e3324bc575835760ac573159a3d9b1746972826:eyJzZWxlY3RlZExpbmVDb3VudCI6NiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZjUyZDcxMTEwM2Q1MGE0Mzc4MzBjNmZiY2QwNGZiNGJhYjQ5YTBmODJmNmQyNmQxYzc5MWM2ZTg0ODhkZDA5MCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiYWYzNzE5YzQzM2IyNjUyNDFhZWVhZjhjZTNlNGMyMzhhNDVmYWUwOGZmYTQ3YjE3YTZmZTQ0MDEwNzdhYmI3YiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjAsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNmEzY2Y1MTkyMzU0ZjcxNjE1YWM1MTAzNGIzZTk3YzIwZWRhOTk2NDNmY2FmNWJiZTZkNDFhZDU5YmQxMjE2NyJ9"
-        },
-        {
-          "resource": "repo://memoranda/HO-04-90-2027-01.md#L13-L55",
-          "version": "repo-lines-v1:sha256:e017f90c0e136d2c04b38cb3679b943bbd3aa4510629313ea6c56513a728d1d9:eyJzZWxlY3RlZExpbmVDb3VudCI6NDMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjRmM2UwMmMyNmNiMGQyZGQ2MjMyZDE0ODI5ZGZkNzgwZmJjNDY5ZDM4ZDJkY2NiMjcyMjRiMjcyMzUzMDBhZjIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjYwZjhlNTdjNWZkY2VkYTkyNzFmMjE0MjJmNmY5MTZlNzE0MzI0NmIxZGM1Y2ExYjM3NDUxNzliNWYzNDM3ZmMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjZhM2NmNTE5MjM1NGY3MTYxNWFjNTEwMzRiM2U5N2MyMGVkYTk5NjQzZmNhZjViYmU2ZDQxYWQ1OWJkMTIxNjciLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImQyYWVmODNlMzQzNTlkMmU5MmIwZDNhYzE1NzZjODYyOTRhOWU0ODYzZDVlMjQ0MTEyMTYxMGYwNTc0ODQ4ODYifQ"
-        },
-        {
-          "resource": "repo://memoranda/HO-04-90-2027-01.md#L519-L521",
-          "version": "repo-lines-v1:sha256:7050e38ae978a972aa78ab4d315777ec7daabf27900ce0c5fef81f5fb8af32b3:eyJzZWxlY3RlZExpbmVDb3VudCI6MywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNzgyN2FiYzMzNGQzMmFhYTY0ODNkNzhlYThlOWUxMzVhYTkxZjkyN2YyMThhMTYxYmRmZThiYjQ2ZWU2ZjVhYiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZmQxYWQ1NWE3ZWFjYzgzZTg0Yzg4MGE2ZGRlYTc4YjAyOGU2MjBlNjQ2OTlhZmRjZDQwNWE1ZTQzMWYxMWY2NSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYzI4ZDVlZDEwNTI1NzhhYWU4MzU1NzQ3YTExZmYwYTJhNjYxNTYxODI4ZjIxMDc1YzhlM2FjZmUxNjM3YmJkNSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiYTQ1YzQyYmJlODIwZGFhN2QwYzAyMmUwYWI3ZDUxYmQ0NWJiYjQ0MjRkZTJhNGQ4YzhlMDAyMzY3NGZlMzgxYyJ9"
+          "resource": "repo://forms/HO/MS/HO-6/2023-02.md#L916-L924",
+          "version": "repo-lines-v1:sha256:f5a6fb52d4da0ce22707104eeced222aff25cf455d9a71d8eae65129b9e56ba7:eyJzZWxlY3RlZExpbmVDb3VudCI6OSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiM2Q2YTU2MjJmOGQwY2NhOWE4NzIzNjE0ZjgxOGE5ZmExZDRlMThjMTUzOWE5NTU4NWVkZDM1NTlkZTljODQzMyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiYjhmZTQ3Mzg4MDBiNGMyMzUyODk1NTNlZWJiZTdkMGZmZjNmOGFhNGQ5ZjYwZDQxYjNhZDM5YTcxNzM3ZGE1ZiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNjk2NGZkNWE3MTA3YTJjNDkzNjg4OTAxM2IyZWIyMDY0NmFiODlkN2RiNjZmY2VkMzgxZGUyOTRlNDhjYjY4NCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNDlkOTg5Y2E5NjczZWZhYWJiYTNmNDM3YWQ5OGVjMTdlOTAzOWUzM2RlYmExNWE0YjQ5OTAyZjg0YjUwNWQyMiJ9"
         }
       ]
     }
   ],
   "verification": {
-    "by": "openwiki/0.5.2",
-    "at": "2026-09-19T07:29:25.602Z"
+    "by": "openwiki/0.10.0",
+    "at": "2026-12-19T07:25:32.455Z"
   }
 }

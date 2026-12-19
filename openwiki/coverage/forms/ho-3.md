@@ -1,132 +1,178 @@
 ---
 type: coverage
-title: HO-3 Form Editions
-description: Edition-aware reference for HO-3 Special Form 2011-05, 2018-09, and 2024-03. Compares their operative coverage language and explains how Declarations, attached endorsements, state forms, filing memoranda, and claim administration interact.
-tags: [homeowners insurance, HO-3, special form, policy editions, coverage comparison]
+title: HO-3 Homeowners 3 Form
+description: Comparison of the HO-3 Special Form editions 2011-05, 2018-09, and 2024-03, including supersession, property and liability coverages, exclusions, conditions, and endorsement interactions.
+tags: [homeowners, HO-3, property insurance, personal liability, policy forms]
+verified:
+  - by: openwiki/0.10.0
+    at: 2026-12-19T07:25:32.455Z
 sources:
-  - id: openwiki-source-38049e374f54d1eb9a15f4ef
-    resource: repo://bulletins/TX/b-2021-08-windstorm-deductibles.md
+  - id: openwiki-source-a8c95d71a2a2351aaf8e360c
+    resource: repo://forms/HO/FL/HO-01-09/2023-07.md
   - id: openwiki-source-cd26c30cc942869b52618f95
     resource: repo://forms/HO/MS/HO-04-90/2010-10.md
   - id: openwiki-source-6a71dbfe57881e21b8a0e5ea
     resource: repo://forms/HO/MS/HO-04-90/2027-01.md
-  - id: openwiki-source-a7812317f4b735061e88f5bb
-    resource: repo://forms/HO/MS/HO-23-74/2018-09.md
   - id: openwiki-source-5802aac0ff04777c19a4717f
     resource: repo://forms/HO/MS/HO-23-74/2025-05.md
-  - id: openwiki-source-884e0e1bd1dfb4241d618135
-    resource: repo://forms/HO/MS/HO-23-77/2014-02.md
-  - id: openwiki-source-a831e6cf8f75394917fb0dc8
-    resource: repo://forms/HO/MS/HO-23-77/2022-07.md
   - id: openwiki-source-e727058d16eee86c951e380a
     resource: repo://forms/HO/MS/HO-3/2011-05.md
   - id: openwiki-source-f4ebd2ece3eaf490178dfc41
     resource: repo://forms/HO/MS/HO-3/2018-09.md
   - id: openwiki-source-7176aead92778c93cb0441d2
     resource: repo://forms/HO/MS/HO-3/2024-03.md
-  - id: openwiki-source-ff7de1315ac46ce4dd65d251
-    resource: repo://forms/HO/TX/HO-01-45/2022-01.md
   - id: openwiki-source-7433017bf6321ec1bc9e4bb0
     resource: repo://memoranda/HO-3-2018-09.md
   - id: openwiki-source-9a9291b2de270f91ca242ea5
     resource: repo://memoranda/HO-3-2024-03.md
-generated: { by: "openwiki/0.5.2", at: "2026-09-19T07:29:25.602Z" }
-verified:
-  - by: openwiki/0.5.2
-    at: 2026-09-19T07:29:25.602Z
+generated: { by: "openwiki/0.10.0", at: "2026-12-19T07:25:32.455Z" }
 ---
 
-# HO-3 Form Editions
+# HO-3 Homeowners 3 Form
 
-## Scope and authority
+## Scope and edition status
 
-This page compares the HO-3 Homeowners 3—Special Form editions 2011-05, 2018-09, and 2024-03. The issued policy is assembled from the applicable base form, Declarations, attached endorsements, and any applicable state amendatory form. A base form supplies the grants, definitions, limits, exclusions, conditions, and settlement rules for its edition; an endorsement **modifies** the base form only within its stated terms and only when attached. The 2027 HO 04 90, for example, says that it modifies the policy, is effective only when attached, controls over conflicting policy language, and leaves unmodified terms unchanged. [HO-04-90 2027-01](repo://forms/HO/MS/HO-04-90/2027-01.md#L16-L36)
+The HO-3 is a homeowners policy form organized into an agreement and definitions, Section I property coverages, Section II liability coverages, and shared conditions. The three editions in this comparison are preserved as separate contracts:
 
-A filing memorandum is interpretation, not another policy form. The 2018-09 and 2024-03 memoranda explain the stated reasons for revisions; the filed form supplies the operative contract language. The 2024 form says coverage is determined from the facts, policy terms, and applicable law and that policy terms change only by authorized written action. Accordingly, a memorandum cannot rewrite a filed form, and an attached endorsement controls an inconsistent base-form term only within the endorsement's stated scope. [2024 form agreement](repo://forms/HO/MS/HO-3/2024-03.md#L15-L39) · [2024 memorandum](repo://memoranda/HO-3-2024-03.md#L13-L75)
+| Edition | Effective date | Status |
+|---|---:|---|
+| [HO-3 2011-05](../../../forms/HO/MS/HO-3/2011-05.md#L1-L9) | 2011-05-01 | Superseded for policies effective on or after 2018-09-01; remains in force for policies written under it. |
+| [HO-3 2018-09](../../../forms/HO/MS/HO-3/2018-09.md#L1-L9) | 2018-09-01 | Superseded for policies effective on or after 2024-03-01; remains in force for policies written under it. |
+| [HO-3 2024-03](../../../forms/HO/MS/HO-3/2024-03.md#L1-L8) | 2024-03-01 | Latest edition supplied here. |
 
-## Select the governing package
+A later edition does not retroactively replace the form governing an earlier policy. For a claim, first identify the policy edition and then apply that edition’s terms, endorsements, limits, and conditions. The forms themselves make this policy-effective-date relationship explicit for 2011-05 and 2018-09; the 2024-03 file is the later form but does not carry a supersession banner in its header.
 
-Use the policy effective date to select the candidate HO-3 edition, then verify the issued form labels, Declarations, attached endorsements, and state overlay. The repository marks 2011-05 as superseded by 2018-09 for policies effective on or after 2018-09-01; it marks 2018-09 as superseded by 2024-03 for policies effective on or after 2024-03-01. Each earlier edition remains in force for policies written under it. [2011-05 header](repo://forms/HO/MS/HO-3/2011-05.md#L2-L9) · [2018-09 header](repo://forms/HO/MS/HO-3/2018-09.md#L2-L9) · [2024-03 header](repo://forms/HO/MS/HO-3/2024-03.md#L2-L8)
+## Form architecture and the main edition change
 
-```mermaid
-flowchart TD
-    A["Policy effective date and issued package"] --> B{"Select base edition"}
-    B -->|"Before 2018-09-01"| C["HO-3 2011-05"]
-    B -->|"2018-09-01 through 2024-02-29"| D["HO-3 2018-09"]
-    B -->|"2024-03-01 or later"| E["HO-3 2024-03"]
-    C --> F["Read Declarations and attached endorsements"]
-    D --> F
-    E --> F
-    F --> G["Add applicable state form"]
-    G --> H["Apply exact grants, exclusions, limits, and conditions"]
-    H --> I["Use memorandum only to understand stated rationale"]
-```
+All three editions retain the same high-level map: Agreement; Definitions; Section I Coverage A—Dwelling, B—Other Structures, C—Personal Property, D—Loss of Use, and Additional Coverages; Perils Insured Against; Section I Exclusions and Conditions; Section II Coverage E—Personal Liability, F—Medical Payments to Others, Section II Exclusions and Additional Coverages, and Section II Conditions; followed by shared Sections I and II conditions. Compare the section maps in [2011-05](../../../forms/HO/MS/HO-3/2011-05.md#L13-L18), [2018-09](../../../forms/HO/MS/HO-3/2018-09.md#L13-L18), and [2024-03](../../../forms/HO/MS/HO-3/2024-03.md#L13-L18).
 
-*The diagram shows edition selection and policy assembly; it does not replace the issued policy or applicable law.*
+The drafting emphasis changes across editions:
 
-The selection date does not prove that an endorsement is attached. Confirm the complete issued package and use the endorsement edition applicable to that policy. Supersession is edition- and effective-date-specific: the 2025-05 HO 23 74 supersedes the 2018-09 edition for policies effective on or after 2025-05-01, and the 2027-01 HO 04 90 supersedes the 2010-10 edition for policies effective on or after 2027-01-01; each earlier endorsement remains in force for policies written under it. A later endorsement does not backdate its wording to an older policy. [Policy assembly guidance](repo://openwiki/policy-assembly/editions-and-state-attachments.md#L57-L66) · [HO 23 74 supersession](repo://forms/HO/MS/HO-23-74/2018-09.md#L2-L9) · [HO 04 90 supersession](repo://forms/HO/MS/HO-04-90/2010-10.md#L2-L9)
+- **2011-05** states the basic bargain in compact terms: direct physical loss to covered property caused by a covered cause of loss, damages for which an insured is legally responsible, a defense where required, cooperation, protection of property after loss, and no payment for excluded or otherwise unavailable loss. Its agreement and definitions are comparatively short and its Section I perils and exclusions carry much of the operative detail ([2011-05](../../../forms/HO/MS/HO-3/2011-05.md#L13-L61)).
+- **2018-09** expands the agreement into explicit policy mechanics: Declarations identify insureds, premises, limits, and deductible; coverage is evaluated under the terms in effect when the loss occurs; concealment or misrepresentation can void the policy; assignment requires written consent; legal action is conditioned on compliance; and conflicts with law conform to law ([2018-09](../../../forms/HO/MS/HO-3/2018-09.md#L13-L39)). It also adds a “named storm” definition ([2018-09](../../../forms/HO/MS/HO-3/2018-09.md#L41-L83)).
+- **2024-03** keeps the same architecture but makes the agreement more operational: it separately states property-loss and liability grants, a defense against a suit potentially covered, prejudice language for post-loss duties, policy-period and limit rules, risk/occupancy/use changes, written modification, and severability-like treatment of invalid terms ([2024-03](../../../forms/HO/MS/HO-3/2024-03.md#L13-L39)). Its definitions add permission-based insured status and broader insured-location language, and its “sudden and accidental” definition contains an explicit cross-reference to a claims-manual duration test; that cross-reference is interpretation/handling material, not a replacement for the form text ([2024-03](../../../forms/HO/MS/HO-3/2024-03.md#L41-L95)).
 
-## Common structure and stable limits
+## Core property coverages
 
-All three editions divide Section I into Coverages A–D, Additional Coverages, perils, exclusions, and conditions, and Section II into Coverage E—Personal Liability and Coverage F—Medical Payments to Others. The recurring structure is open-peril property coverage subject to exclusions and limitations, together with liability and no-fault medical-payments coverage. Similar headings do not make the wording interchangeable across editions.
+### Coverage A — Dwelling
 
-Coverage B is 10% of Coverage A and Coverage C is 50% of Coverage A in all three editions. The 2018 and 2024 forms express the applicable Coverage B and Coverage C limits in their operative provisions; their Coverage C language also makes the special limits subject to the Coverage C limit and other policy terms. [2011 B and C](repo://forms/HO/MS/HO-3/2011-05.md#L121-L125) · [2011 C](repo://forms/HO/MS/HO-3/2011-05.md#L183-L187) · [2018 B and C](repo://forms/HO/MS/HO-3/2018-09.md#L143-L147) · [2018 C](repo://forms/HO/MS/HO-3/2018-09.md#L209-L215) · [2024 B and C](repo://forms/HO/MS/HO-3/2024-03.md#L155-L159) · [2024 C](repo://forms/HO/MS/HO-3/2024-03.md#L217-L223)
+Coverage A insures the dwelling at the residence premises, including attached structures and permanently installed fixtures. Across the editions, materials and supplies intended for construction, alteration, or repair are addressed, and an 80% insured-to-value threshold controls replacement-cost settlement. In 2011 the threshold and covered dwelling components appear in A.1–A.7 ([2011-05](../../../forms/HO/MS/HO-3/2011-05.md#L63-L76)); 2018 repeats the 80% threshold and adds duties concerning changes in use, occupancy, condition, or ownership and protection of vacant or unoccupied property ([2018-09](../../../forms/HO/MS/HO-3/2018-09.md#L85-L109)); 2024 expressly covers temporary unoccupancy, repair/renovation/remodeling, and replacement-cost settlement at 80% ([2024-03](../../../forms/HO/MS/HO-3/2024-03.md#L97-L120)).
 
-Coverage D is 20% of Coverage A in each edition, but the operative tests differ. The 2011 form requires a covered loss that makes the residence premises uninhabitable and addresses additional living expense and fair rental value. The 2018 form uses the same 20% limit, covers additional living expense and fair rental value when the premises is unfit, and separately addresses civil-authority damage to neighboring premises. The 2024 form requires a covered loss, expressly lists temporary living arrangements, meals, transportation, rental value, moving, storage, and direct causation, and excludes expenses caused by an excluded loss. [2011 Coverage D](repo://forms/HO/MS/HO-3/2011-05.md#L305-L341) · [2018 Coverage D](repo://forms/HO/MS/HO-3/2018-09.md#L327-L375) · [2024 Coverage D](repo://forms/HO/MS/HO-3/2024-03.md#L355-L397) · [2024 memorandum M.1.12](repo://memoranda/HO-3-2024-03.md#L35-L39)
+The basic settlement logic is replacement cost for covered dwelling damage when the threshold and loss-settlement requirements are met, without depreciation, limited to like kind and quality and the amount necessary to restore the pre-loss condition. The forms also preserve the distinction between covered resulting damage and the excluded defective work itself. See 2018 A.9–A.20 ([2018-09](../../../forms/HO/MS/HO-3/2018-09.md#L105-L125)) and 2024 A.10–A.12 and A.27–A.28 ([2024-03](../../../forms/HO/MS/HO-3/2024-03.md#L107-L125)).
 
-## Edition comparison: Coverages A–D
+The 2024 form expressly addresses roof surfacing: Coverage A.13 says roof surfacing is settled on the dwelling’s applicable basis unless an actual-cash-value roof schedule endorsement is attached, and cross-references the [HO 23 74 roof-surfacing form](../../../forms/HO/MS/HO-23-74/2025-05.md#L1-L12). The endorsement interaction is therefore two-sided: the base form supplies the default dwelling/replacement-cost treatment, while an attached HO 23 74 changes the roof-surfacing settlement basis. Under the supplied 2025-05 endorsement, roof surfacing aged **12 years or more** is settled at actual cash value whether or not it is repaired or replaced; the endorsement also says it does not create otherwise unavailable coverage and controls only for roof surfacing ([HO 23 74](../../../forms/HO/MS/HO-23-74/2025-05.md#L1-L19), [HO 23 74](../../../forms/HO/MS/HO-23-74/2025-05.md#L39-L59)). The 2024 base exclusion also says that a roof-surfacing age threshold does not itself create coverage ([2024-03](../../../forms/HO/MS/HO-3/2024-03.md#L125-L127), [2024-03](../../../forms/HO/MS/HO-3/2024-03.md#L517-L521)).
 
-| Area | 2011-05 | 2018-09 | 2024-03 |
-|---|---|---|---|
-| **Coverage A—Dwelling** | Covers direct physical loss to the dwelling and attached property; replacement-cost settlement uses an 80% insured-to-value threshold. [A.1–A.7](repo://forms/HO/MS/HO-3/2011-05.md#L63-L79) | States the 80% replacement-cost threshold, direct-physical-loss grant, dwelling-service equipment, and related duties and exclusions. [A.1–A.10](repo://forms/HO/MS/HO-3/2018-09.md#L85-L105) | Uses the Declarations-based residence-premises description, states direct physical loss and replacement-cost terms, and adds a roof-surfacing settlement rule. [A.1–A.13](repo://forms/HO/MS/HO-3/2024-03.md#L97-L123) |
-| **Coverage B—Other Structures** | 10% of Coverage A for qualifying detached structures. [B.1–B.4](repo://forms/HO/MS/HO-3/2011-05.md#L121-L129) | 10% of Coverage A with detailed private-use, rental, business, and structure classifications. [B.1–B.8](repo://forms/HO/MS/HO-3/2018-09.md#L143-L171) | 10% of Coverage A; distinguishes structures by separation, connection, insurable interest, use, and location. [B.1–B.8](repo://forms/HO/MS/HO-3/2024-03.md#L155-L171) |
-| **Coverage C—Personal Property** | 50% of Coverage A with the 2011 special-limit schedule. [C.1–C.3](repo://forms/HO/MS/HO-3/2011-05.md#L183-L189) | 50% of Coverage A with a reorganized personal-property schedule and named-peril details. [C.1–C.3](repo://forms/HO/MS/HO-3/2018-09.md#L209-L215) | 50% of Coverage A with revised category limits and direct-loss, ownership, and location wording. [C.1–C.3](repo://forms/HO/MS/HO-3/2024-03.md#L217-L223) |
-| **Coverage D—Loss of Use** | 20% of Coverage A; additional living expense and fair rental value follow uninhabitability and mitigation provisions. [D.1–D.5](repo://forms/HO/MS/HO-3/2011-05.md#L305-L315) | 20% of Coverage A; covers necessary living-expense increases, fair rental value, civil-authority loss of use, and records. [D.1–D.13](repo://forms/HO/MS/HO-3/2018-09.md#L327-L353) | 20% of Coverage A; makes lodging, meals, transportation, rental income, civil-authority access, moving, storage, and direct causation explicit. [D.1–D.20](repo://forms/HO/MS/HO-3/2024-03.md#L355-L391) |
+### Coverage B — Other Structures
 
-The 2018 filing memorandum is a rationale document describing intended clarification and alignment of coverage, definitions, valuation, exclusions, conditions, and insured responsibilities. Its M.3.32 discusses connecting fair rental value to the rented portion of the premises; it does not supply a percentage limit. The filed 2018 D.1 states the operative 20% limit, so that form—not a memorandum summary—controls. [2018 memorandum summary](repo://memoranda/HO-3-2018-09.md#L13-L99) · [2018 memorandum M.3.31–M.3.38](repo://memoranda/HO-3-2018-09.md#L211-L225) · [2018 D.1–D.3](repo://forms/HO/MS/HO-3/2018-09.md#L327-L333)
+Coverage B covers structures separated from the dwelling by clear space, or connected only by a fence, utility line, or similar connection. The standard limit is **10% of Coverage A** in all three editions: 2011 B.1–B.2 ([2011-05](../../../forms/HO/MS/HO-3/2011-05.md#L121-L128)), 2018 B.1–B.2 ([2018-09](../../../forms/HO/MS/HO-3/2018-09.md#L143-L150)), and 2024 B.1–B.5 ([2024-03](../../../forms/HO/MS/HO-3/2024-03.md#L155-L175)).
 
-## Special limits and Additional Coverages
+The treatment becomes more explicit over time. The 2011 text describes detached garages, pools, fences, construction, temporary removal, and business/agricultural/animal-use exclusions ([2011-05](../../../forms/HO/MS/HO-3/2011-05.md#L121-L181)). The 2018 text enumerates private-use structures such as garages, driveways, pools, tennis courts, playgrounds, workshops, and offices, with rental, business, and contractor-property limitations ([2018-09](../../../forms/HO/MS/HO-3/2018-09.md#L143-L206)). The 2024 text keeps private-use coverage but more directly excludes structures rented or held for rental, structures used for business, business property storage, land/landscaping, and farm-animal or livestock use ([2024-03](../../../forms/HO/MS/HO-3/2024-03.md#L155-L181)).
 
-Coverage C special limits are edition-specific. In 2011, the form states $200 for money, $1,000 for jewelry theft, $2,000 for firearms theft, $1,000 for watercraft, $2,500 for silverware theft, $2,500 for business property on the premises, and $1,000 for electronic apparatus in a motor vehicle. In 2018 those amounts are $250, $1,500, $2,500, $1,500, $2,500, $3,000, and $1,500 respectively. In 2024, cash, jewelry theft, firearms theft, and silverware theft rise to $300, $2,000, $3,000, and $3,000, while watercraft, business property, and electronic apparatus remain at their 2018 levels. [2011 special limits](repo://forms/HO/MS/HO-3/2011-05.md#L225-L239) · [2018 special limits](repo://forms/HO/MS/HO-3/2018-09.md#L241-L255) · [2024 special limits](repo://forms/HO/MS/HO-3/2024-03.md#L261-L285) · [2024 memorandum M.3.1–M.3.5](repo://memoranda/HO-3-2024-03.md#L123-L133)
+### Coverage C — Personal Property
 
-Additional Coverages also change. The 2011 form provides 5% debris removal, 5% vegetation with a $500 per-item cap, and a $500 fire-department cap. The 2018 form keeps debris removal at 5% and uses $750 vegetation and fire-department caps. The 2024 form raises debris removal to 10%, vegetation to 10% of Coverage A with a $1,000 per-item cap, and the fire-department cap to $1,000; it also states $1,500 for card or forgery loss, $2,000 for loss assessment, 15% of Coverage A for ordinance or law, and $7,500 for grave markers. [2011 Additional Coverages](repo://forms/HO/MS/HO-3/2011-05.md#L355-L373) · [2018 Additional Coverages](repo://forms/HO/MS/HO-3/2018-09.md#L377-L425) · [2024 Additional Coverages](repo://forms/HO/MS/HO-3/2024-03.md#L405-L447) · [2024 memorandum M.3.6–M.3.13](repo://memoranda/HO-3-2024-03.md#L135-L149)
+All three editions provide a **50% of Coverage A** personal-property limit ([2011-05](../../../forms/HO/MS/HO-3/2011-05.md#L183-L188); [2018-09](../../../forms/HO/MS/HO-3/2018-09.md#L209-L215); [2024-03](../../../forms/HO/MS/HO-3/2024-03.md#L217-L224)). All also provide worldwide or away-from-premises concepts, subject to the form’s special limits and exclusions. The class of covered property is framed differently:
 
-## Water, perils, roof, and endorsements
+- 2011 covers personal property owned or used by an insured anywhere in the world and separately addresses household, student, temporary-residence, storage, vehicle, watercraft, aircraft, hobby, and business property ([2011-05](../../../forms/HO/MS/HO-3/2011-05.md#L183-L221)).
+- 2018 covers property owned or used by an insured, some property of others at the occupied residence premises, and a long list of household and away-from-premises situations ([2018-09](../../../forms/HO/MS/HO-3/2018-09.md#L209-L243)).
+- 2024 centers Coverage C on property “usual to a household,” owned by the insured or a resident household member, with separate treatment of guests, household employees, students, new acquisitions, storage, temporary residences, and electronic or recreational property ([2024-03](../../../forms/HO/MS/HO-3/2024-03.md#L217-L261)).
 
-The water analysis is edition-specific. The 2011 form excludes sewer, drain, sump, and related-equipment backup, repeated seepage, subsurface water, and flood. The 2018 form excludes backup and repeated seepage but separately covers sudden and accidental system discharge and freezing subject to its terms. The 2024 form excludes flood, surface water, below-ground water, backup, sump discharge, repeated seepage, and system or opening leakage; its form also contains distinct direct-loss provisions for covered water events. [2011 water provisions](repo://forms/HO/MS/HO-3/2011-05.md#L493-L509) · [2018 water provisions](repo://forms/HO/MS/HO-3/2018-09.md#L551-L567) · [2024 direct-loss water provisions](repo://forms/HO/MS/HO-3/2024-03.md#L523-L533) · [2024 water exclusions](repo://forms/HO/MS/HO-3/2024-03.md#L481-L511) · [2024 exclusion provisions](repo://forms/HO/MS/HO-3/2024-03.md#L579-L601)
+The editions change several special limits, so the edition cannot be inferred from the coverage label alone. Examples are:
 
-The 2018 form contains general dwelling replacement-cost and actual-cash-value provisions but no separate 2024-style roof-surfacing settlement floor. The 2024 base form adds that rule: covered damage follows the dwelling settlement basis unless an actual-cash-value roof schedule endorsement is attached. It separately excludes cosmetic wind or hail damage that does not impair water shedding and covers direct roof loss that does impair that function. The 2024 memorandum identifies the roof payment floor as a stated revision reason, but the form controls. [2018 A.1–A.10](repo://forms/HO/MS/HO-3/2018-09.md#L85-L105) · [2024 A.10–A.13](repo://forms/HO/MS/HO-3/2024-03.md#L117-L123) · [2024 roof perils](repo://forms/HO/MS/HO-3/2024-03.md#L545-L555) · [2024 memorandum M.1.20–M.1.21](repo://memoranda/HO-3-2024-03.md#L53-L55)
+| Coverage C item | 2011-05 | 2018-09 | 2024-03 |
+|---|---:|---:|---:|
+| Money and precious metals | $200 | $250 | $300 |
+| Jewelry theft | $1,000 | $1,500 | $2,000 |
+| Firearms theft | $2,000 | $2,500 | $3,000 |
+| Watercraft including trailers | $1,000 | $1,500 | $1,500 |
+| Business property on premises | $2,500 | $3,000 | $3,000 |
 
-HO 23 74 **modifies** the roof settlement provision only when attached and does not itself broaden a covered peril. The 2018-09 endorsement applies ACV when roof surfacing is 15 years old at loss; the 2025-05 endorsement applies ACV when Roof Age is 12 years or greater. The 2025-05 text also states a 20% payable percentage for an applicable composition-shingle category but later states that the amount payable will not be less than 30% of applicable replacement cost. That apparent internal conflict must be escalated to the carrier or legal authority rather than resolved by assumption. These endorsement editions do not change the base form for a policy to which they are not attached. [HO 23 74 2018-09](repo://forms/HO/MS/HO-23-74/2018-09.md#L13-L27) · [2018 threshold](repo://forms/HO/MS/HO-23-74/2018-09.md#L45-L53) · [HO 23 74 2025-05](repo://forms/HO/MS/HO-23-74/2025-05.md#L13-L23) · [2025 threshold](repo://forms/HO/MS/HO-23-74/2025-05.md#L88-L109) · [2025 20% provision](repo://forms/HO/MS/HO-23-74/2025-05.md#L568-L586) · [2025 30% floor](repo://forms/HO/MS/HO-23-74/2025-05.md#L716-L735)
+The figures are stated in 2011 C.21–C.28 ([2011-05](../../../forms/HO/MS/HO-3/2011-05.md#L201-L215)), 2018 C.16–C.23 ([2018-09](../../../forms/HO/MS/HO-3/2018-09.md#L225-L243)), and 2024 C.22–C.35 ([2024-03](../../../forms/HO/MS/HO-3/2024-03.md#L237-L263)). The 2024 form also treats some property—such as separately described property, borrowed or rented property, plants, animals, documents, and media—through more specific grants and limitations ([2024-03](../../../forms/HO/MS/HO-3/2024-03.md#L267-L285)).
 
-Water-backup coverage is also endorsement-dependent. HO 04 90 **writes back** the base-form backup boundary only within its attached coverage: the 2010-10 edition covers specified backup or sump discharge/overflow with a $5,000 limit and a $500 deductible, while the 2027-01 edition covers its stated Water Backup and Sump Discharge or Overflow events with a $10,000 limit and a $1,000 deductible. The 2011 base form excludes sewer, drain, sump, and related-equipment backup; the 2024 base form excludes sewer, drain, and sump water unless a water-backup endorsement is attached. Unmodified flood, surface-water, and other policy exclusions remain applicable. [HO 04 90 2010-10 acting document](repo://forms/HO/MS/HO-04-90/2010-10.md#L13-L47) · [2010 limit and deductible](repo://forms/HO/MS/HO-04-90/2010-10.md#L107-L115) · [2010 deductible](repo://forms/HO/MS/HO-04-90/2010-10.md#L157-L167) · [HO 04 90 2027-01 acting document](repo://forms/HO/MS/HO-04-90/2027-01.md#L16-L60) · [2027 coverage](repo://forms/HO/MS/HO-04-90/2027-01.md#L64-L83) · [2027 limit](repo://forms/HO/MS/HO-04-90/2027-01.md#L254-L276) · [2027 deductible](repo://forms/HO/MS/HO-04-90/2027-01.md#L391-L412) · [2011 exclusion](repo://forms/HO/MS/HO-3/2011-05.md#L493-L499) · [2024 exclusions](repo://forms/HO/MS/HO-3/2024-03.md#L591-L601)
+### Coverage D — Loss of Use
 
-HO 23 77 is a deductible endorsement, not a roof valuation schedule. Its 2014-02 edition applies a percentage deductible to covered windstorm or hail loss and controls conflicting policy text only within that scope. When attached, the 2022-07 edition applies the percentage deductible to covered windstorm or hail loss, preserves the remaining policy provisions, and covers wind-driven rain only when wind or hail first creates the opening. The base form and the endorsement must still establish covered direct physical loss; the deductible does not create coverage. [HO 23 77 2014-02](repo://forms/HO/MS/HO-23-77/2014-02.md#L13-L29) · [HO 23 77 2022-07 preamble](repo://forms/HO/MS/HO-23-77/2022-07.md#L13-L77) · [wind-driven opening](repo://forms/HO/MS/HO-23-77/2022-07.md#L83-L95)
+Each edition provides Coverage D at **20% of Coverage A** ([2011-05](../../../forms/HO/MS/HO-3/2011-05.md#L305-L309); [2018-09](../../../forms/HO/MS/HO-3/2018-09.md#L327-L333); [2024-03](../../../forms/HO/MS/HO-3/2024-03.md#L355-L365)). The coverage addresses the necessary increase in living expenses when a covered loss makes the residence premises unfit or uninhabitable, and fair rental value or lost rental income for affected portions rented to others.
 
-## State forms and memoranda are different overlays
+The 2011 text supplies the basic additional-living-expense/fair-rental-value framework and ordinary mitigation duties ([2011-05](../../../forms/HO/MS/HO-3/2011-05.md#L305-L353)). The 2018 form is more explicit about temporary housing, meals, transportation, storage, civil-authority restrictions, records, and the period of unfitness ([2018-09](../../../forms/HO/MS/HO-3/2018-09.md#L327-L375)). The 2024 form preserves the 20% limit, emphasizes the necessary increase over normal expenses, and expressly addresses civil-authority restrictions, moving and storage, service transfers, transportation, meals, return to occupancy, and recovery rights ([2024-03](../../../forms/HO/MS/HO-3/2024-03.md#L355-L403)).
 
-A state amendatory form is contract language, not a bulletin or filing memorandum. It may supply a precedence rule for matters within its scope, while nonconflicting base-form and endorsement terms remain applicable; it does not provide coverage unless it expressly does so. Texas HO 01 45 2022-01 states those rules and implements a declared Windstorm and Hail Deductible between 1% and 10%, calculated from the applicable limit. [HO 01 45 scope and precedence](repo://forms/HO/TX/HO-01-45/2022-01.md#L13-L23) · [HO 01 45 deductible](repo://forms/HO/TX/HO-01-45/2022-01.md#L59-L91)
+### Additional Coverages
 
-A regulator bulletin constrains issuance, disclosure, and administration; it does not silently add a policy deductible or coverage term. Texas Bulletin B-2021-08 requires policy-consistent identification and application of separate windstorm and hail deductibles, consistent records and communications, and prohibits applying a deductible not permitted by the policy or law. Read the applicable state form with the selected HO-3 edition and attached endorsements, then apply the bulletin to the carrier's operations. [B-2021-08](repo://bulletins/TX/b-2021-08-windstorm-deductibles.md#L15-L43) · [B-2021-08 requirements](repo://bulletins/TX/b-2021-08-windstorm-deductibles.md#L47-L73) · [policy assembly authority model](repo://openwiki/policy-assembly/editions-and-state-attachments.md#L42-L55)
+Additional Coverages are not a general expansion of the insuring agreement; they remain subject to the applicable peril, exclusion, limit, deductible, and condition. Common subjects across the editions include debris removal, reasonable protective repairs, trees and plants, fire-department charges, property removed for safety, loss assessments, ordinance-or-law costs, landlord furnishings, grave markers, and refrigerated property. Compare the broad 2011 list ([2011-05](../../../forms/HO/MS/HO-3/2011-05.md#L355-L455)), the 2018 list ([2018-09](../../../forms/HO/MS/HO-3/2018-09.md#L377-L521)), and the 2024 list ([2024-03](../../../forms/HO/MS/HO-3/2024-03.md#L405-L465)).
 
-## Conditions and claim lifecycle
+Material numerical differences include tree/plant limits, fire-department service charges, credit-card/forgery losses, loss assessments, ordinance-or-law costs, landlord furnishings, grave markers, and refrigerated property. The 2024 form, for example, states a 10% debris-removal additional amount, 10% tree/shrub/plant aggregate, $1,000 per tree, $1,000 fire-department charge, 15% ordinance-or-law limit, $3,000 landlord-furnishings limit, $7,500 grave-marker limit, and $1,500 refrigerated-property limit ([2024-03](../../../forms/HO/MS/HO-3/2024-03.md#L467-L515)). Those values should not be projected backward onto 2011-05 or 2018-09.
 
-For a claim, select the edition and package first; identify the covered property and asserted cause; apply the grant and exact edition's exclusions; then apply limits, deductibles, settlement rules, and duties after loss. Conditions support notice, mitigation, inspection, records, proof of loss, appraisal, payment, and recovery; they are not independent grants of coverage.
+## Perils and principal exclusions
 
-The proof-of-loss deadline is edition-specific: 2018-09 requires a signed, sworn proof within 60 days after request, while 2024-03 requires it within 90 days. The 2024 form also states the information required, including time and cause, interested persons, actual cash value, amount of loss, liens, and encumbrances. Both forms preserve the distinction between appraisal of amount and questions of coverage or interpretation. [2018 proof of loss](repo://forms/HO/MS/HO-3/2018-09.md#L863-L913) · [2024 proof of loss](repo://forms/HO/MS/HO-3/2024-03.md#L731-L805) · [2024 memorandum M.4.67–M.4.80](repo://memoranda/HO-3-2024-03.md#L487-L515)
+The HO-3 property grant is not all-risk payment without qualification. The editions describe direct physical loss to covered/insured property only to the extent the loss is accidental, occurs in the policy period, and is not excluded or limited. The 2011 wording states this in P.1–P.4 ([2011-05](../../../forms/HO/MS/HO-3/2011-05.md#L457-L465)); 2018 states the open-peril formulation in P.1–P.3 and then lists exclusions ([2018-09](../../../forms/HO/MS/HO-3/2018-09.md#L523-L531)); 2024 does the same while tying property to an insured location ([2024-03](../../../forms/HO/MS/HO-3/2024-03.md#L467-L479)).
 
-The 2011, 2018, and 2024 conditions should not be silently substituted for one another. For example, the 2011 proof deadline is also 60 days but its information and appraisal provisions are differently organized; 2018 uses a 20-day appraiser-selection period, while 2024 uses 30 days. [2011 conditions](repo://forms/HO/MS/HO-3/2011-05.md#L803-L855) · [2018 appraisal](repo://forms/HO/MS/HO-3/2018-09.md#L903-L915) · [2024 appraisal](repo://forms/HO/MS/HO-3/2024-03.md#L795-L805)
+The recurring exclusion families are:
 
-## Section II remains edition-specific
+- ordinance or law, governmental action, and increased compliance costs;
+- earth movement, flood/surface water, water below ground, and sewer/drain/sump backup;
+- power or utility failure away from the premises;
+- neglect, intentional loss, fraud, criminal or unlawful conduct;
+- war, nuclear hazard, and pollutants;
+- wear, deterioration, corrosion, latent defect, mechanical breakdown, and faulty or defective work;
+- mold, fungi, wet/dry rot, bacteria, dampness, condensation, and repeated seepage/leakage;
+- animals, birds, vermin, insects, and infestation;
+- collapse or structural movement except where the form provides covered resulting loss;
+- theft, vandalism, vacancy, and construction/renovation limitations; and
+- business, farming, motor-vehicle, aircraft, watercraft, electronic-data, and other specialized risks.
 
-Coverage E is liability coverage for damages because of bodily injury or property damage caused by an occurrence; Coverage F pays necessary medical expenses for accidental bodily injury without requiring legal liability. The grants, territories, exclusions, and duties differ by edition. [2011 Section II](repo://forms/HO/MS/HO-3/2011-05.md#L947-L1015) · [2018 Section II](repo://forms/HO/MS/HO-3/2018-09.md#L973-L1059) · [2024 Section II](repo://forms/HO/MS/HO-3/2024-03.md#L933-L1015)
+The exact scope and exceptions are edition-specific. The 2018 perils section, for example, expressly addresses sudden accidental plumbing discharge, freezing precautions, earth movement, power failure, smoke, vacancy, theft during construction, and concurrent-causation treatment ([2018-09](../../../forms/HO/MS/HO-3/2018-09.md#L523-L623)). The 2024 perils section adds explicit positive treatment for sudden accidental plumbing discharge, freezing, off-premises plumbing discharge damaging covered property, electrical current, roof-surfacing cosmetic versus functional damage, collapse causes, and a 30-day vacancy rule for vandalism/malicious mischief ([2024-03](../../../forms/HO/MS/HO-3/2024-03.md#L467-L567)).
 
-The 2024 liability grant uses payment “on behalf of” an insured, expressly provides defense expenses and bond premiums, and has a Section II exclusion lead-in that includes personal injury and denies a duty to defend excluded claims. The 2011 and 2018 forms use their own grants and exclusion structures; a later Section II wording must not be back-projected onto an earlier policy. [2024 Coverage E and Section II lead-in](repo://forms/HO/MS/HO-3/2024-03.md#L933-L981) · [2018 Coverage E](repo://forms/HO/MS/HO-3/2018-09.md#L973-L1037) · [2011 Coverage E](repo://forms/HO/MS/HO-3/2011-05.md#L947-L995)
+The 2024 Section I exclusions then consolidate or extend many of those families, including water damage, fungi/bacteria, electronic data and cyber events, business/farming, roof and weather entry, vacancy, defective work, and concurrent causation ([2024-03](../../../forms/HO/MS/HO-3/2024-03.md#L579-L709)). Read the specific edition’s Perils and Section I Exclusions together; a limit or endorsement reference does not create coverage where the base exclusion remains applicable.
 
-## Text-integrity notes
+## Section I conditions and claim duties
 
-The repository's 2024 source contains apparent duplicated or malformed phrases, including the duplicated claims-manual phrase in DEF.12, duplicated “unless an actual cash value roof schedule endorsement is attached” in A.13, and duplicated endorsement cross-reference wording in the exclusion section. These are source-text defects to flag or quote, not silently repair in a coverage decision. The memorandum may explain stated intent, but it cannot rewrite the controlling contract. [2024 DEF.12](repo://forms/HO/MS/HO-3/2024-03.md#L83-L95) · [2024 A.13](repo://forms/HO/MS/HO-3/2024-03.md#L117-L123) · [2024 exclusions](repo://forms/HO/MS/HO-3/2024-03.md#L579-L601)
+The conditions operationalize the claim: prompt notice; notice to law enforcement where applicable; reasonable measures to protect property; preservation and inspection of damaged property; records, receipts, photographs, and proof of loss; examination under oath; cooperation; appraisal or settlement mechanics; other insurance; subrogation; assignment; death, bankruptcy, severability, written waiver, and conformity to law.
 
-## Decision rule
+The 2011 Section I conditions begin with policy-period coverage, deductible, prompt notice, law-enforcement reporting, protection of property, repair records, and inspection ([2011-05](../../../forms/HO/MS/HO-3/2011-05.md#L785-L805)). The 2018 conditions add more explicit information, proof-of-loss, appraisal, payment, other-insurance, subrogation, assignment, death, and severability mechanics ([2018-09](../../../forms/HO/MS/HO-3/2018-09.md#L811-L971)). The 2024 conditions retain those claim duties and expressly use prejudice language in multiple places: a failure affects coverage to the extent it materially prejudices the insurer, while concealment, misrepresentation, preservation, inspection, records, and proof-of-loss duties remain material ([2024-03](../../../forms/HO/MS/HO-3/2024-03.md#L711-L931)).
 
-For every claim, use the policy effective date to select 2011-05, 2018-09, or 2024-03; verify the Declarations and endorsements actually attached; add the applicable state form; and apply the exact edition's grants, definitions, perils, exclusions, limits, conditions, and Section II text. Use filing memoranda only to understand the stated rationale for their respective revisions. Use bulletins and internal guidance for their regulatory or operational function. If a memorandum differs from the filed form, the form controls. If an attached endorsement differs from the base form, the endorsement controls only to the extent its attachment and text provide.
+The practical invariant is that an endorsement or an additional coverage does not eliminate these duties unless it expressly changes them. A claimant should use the conditions from the same edition as the grant and endorsement, not a later edition’s deadlines or terminology.
+
+## Section II — Liability and medical payments
+
+### Coverage E — Personal Liability
+
+All editions cover damages for which an insured is legally liable because of bodily injury or property damage caused by an occurrence, and provide a defense for a claim or suit within the coverage. Coverage ends when the applicable liability limit is exhausted under the form’s terms. The 2011 grant and defense are stated in E.1–E.4 ([2011-05](../../../forms/HO/MS/HO-3/2011-05.md#L947-L957)); 2018 states the same core grant and defines coverage territory and occurrence mechanics ([2018-09](../../../forms/HO/MS/HO-3/2018-09.md#L973-L991)); 2024 expressly covers occurrences at an insured location or personal activities and keeps separate-insured treatment ([2024-03](../../../forms/HO/MS/HO-3/2024-03.md#L933-L950)).
+
+The common liability boundaries are expected or intended injury, business and professional services, motor vehicles, aircraft, watercraft, contractual liability, injury to an insured, workers compensation/employment, and damage to property owned, rented, used, or controlled by an insured. The wording and exceptions change by edition. Compare the 2011 liability exclusions ([2011-05](../../../forms/HO/MS/HO-3/2011-05.md#L965-L995)), the 2018 exclusions ([2018-09](../../../forms/HO/MS/HO-3/2018-09.md#L1095-L1195)), and the 2024 exclusions ([2024-03](../../../forms/HO/MS/HO-3/2024-03.md#L1025-L1135)).
+
+### Coverage F — Medical Payments to Others
+
+Coverage F pays necessary medical expenses arising from accidental bodily injury without requiring legal liability, subject to the applicable limit and the form’s three-year expense/medical-ascertainment rule where stated. It is for persons other than insureds, with recurring extensions for an insured location, an insured’s activities, residence employees, and insured animals. Compare 2011 ([2011-05](../../../forms/HO/MS/HO-3/2011-05.md#L997-L1033)), 2018 ([2018-09](../../../forms/HO/MS/HO-3/2018-09.md#L1039-L1093)), and 2024 ([2024-03](../../../forms/HO/MS/HO-3/2024-03.md#L983-L1023)).
+
+### Section II Additional Coverages and conditions
+
+Section II Additional Coverages address claim expenses, emergency aid, damage to property of others, loss assessments, civil-authority expenses, debris/tree removal, protective repairs, fire-department charges, and related claim expenses. Limits and triggers vary materially. For example, 2011 states a $1,000 property-damage-to-others limit ([2011-05](../../../forms/HO/MS/HO-3/2011-05.md#L1177-L1195)); 2018 states a $1,000 limit ([2018-09](../../../forms/HO/MS/HO-3/2018-09.md#L1197-L1251)); and 2024 states a $2,000 limit and more detailed conditions ([2024-03](../../../forms/HO/MS/HO-3/2024-03.md#L1137-L1209)).
+
+The Section II conditions consistently require prompt occurrence/claim/suit notice, forwarding legal papers, cooperation, no voluntary payment or assumption without consent, preservation of recovery rights, other-insurance information, and written consent for assignment or policy change. The 2024 form also expressly addresses settlements, appointed counsel, admissions, recovery, separate insureds, contact information, evidence, and consent to legal expenses ([2024-03](../../../forms/HO/MS/HO-3/2024-03.md#L1211-L1291)).
+
+## What the memoranda add
+
+The memoranda are filing explanations, not amendments. The 2018-09 memorandum describes the revision as clarification and alignment of the agreement, definitions, exclusions, valuation, roof settlement, deductibles, claim duties, appraisal, subrogation, and legal-action provisions; it specifically identifies the Coverage C changes to $250 money/precious-metals, $1,500 jewelry-theft, $2,500 firearms-theft, and $1,500 watercraft limits ([HO-3 2018-09 memorandum](../../../memoranda/HO-3-2018-09.md#L13-L43), [HO-3 2018-09 memorandum](../../../memoranda/HO-3-2018-09.md#L121-L151)). The 2024-03 memorandum similarly characterizes the revision as a reorganization and clarification of property grants, resulting loss, water damage, exclusions, roof settlement, claim duties, and mortgage/recovery language ([HO-3 2024-03 memorandum](../../../memoranda/HO-3-2024-03.md#L13-L43)). It confirms the 2024 Coverage C and Additional Coverage changes, including $300 money/precious-metals, $2,000 jewelry theft, $3,000 firearms theft, 10% debris removal, 10% landscaping, $1,000 per tree, $1,000 fire-department service charges, $2,000 loss assessment, 15% ordinance-or-law, $7,500 grave markers, and $1,500 refrigerated property ([HO-3 2024-03 memorandum](../../../memoranda/HO-3-2024-03.md#L121-L151)). These explanations help locate material changes but cannot override the applicable form or endorsement.
+
+## Endorsement and amendatory-form interactions
+
+An endorsement changes the base form only to the extent its own wording says so. The safe reading sequence is: identify the HO-3 edition; identify the attached endorsement’s edition and effective date; read the base grant and exclusion; read the endorsement’s Coverage Provided and exclusions/limitations; then apply the HO-3 conditions unless the endorsement changes them.
+
+The 2024 HO-3 contains direct base-form interaction signals:
+
+- **Roof surfacing / HO 23 74.** Base Coverage A.13 supplies ordinary dwelling settlement unless an actual-cash-value roof schedule endorsement is attached; the roof endorsement supplies the exception. The base Perils section distinguishes cosmetic roof-surfacing damage from damage impairing water-shedding ability, while the endorsement must be read for the schedule, valuation, and any resulting-loss treatment ([HO-3 2024-03](../../../forms/HO/MS/HO-3/2024-03.md#L107-L127), [HO-3 2024-03](../../../forms/HO/MS/HO-3/2024-03.md#L507-L521), [HO 23 74 2025-05](../../../forms/HO/MS/HO-23-74/2025-05.md#L1-L12)).
+- **Water backup / HO 04 90.** The 2024 Section I exclusion says sewer/drain/sump backup remains excluded unless a water-backup endorsement is attached, and says the backup limit itself does not create coverage. The attached [HO 04 90 2027-01](../../../forms/HO/MS/HO-04-90/2027-01.md#L1-L12) must therefore be read as the grant/limit exception to the base exclusion, with its own water-source definition, conditions, and exclusions. Its limit is **$10,000** and its water-backup deductible is **$1,000** ([HO 04 90 2027-01](../../../forms/HO/MS/HO-04-90/2027-01.md#L251-L260), [HO 04 90 2027-01](../../../forms/HO/MS/HO-04-90/2027-01.md#L283-L291)). The older [HO 04 90 2010-10](../../../forms/HO/MS/HO-04-90/2010-10.md#L1-L12) is not interchangeable: it states a **$5,000** limit and **$500** deductible, and remains in force only for policies written under that edition ([HO 04 90 2010-10](../../../forms/HO/MS/HO-04-90/2010-10.md#L1-L9), [HO 04 90 2010-10](../../../forms/HO/MS/HO-04-90/2010-10.md#L109-L116), [HO 04 90 2010-10](../../../forms/HO/MS/HO-04-90/2010-10.md#L159-L166)).
+- **Florida amendatory treatment / HO 01 09.** The Florida [HO-01-09 2023-07](../../../forms/HO/FL/HO-01-09/2023-07.md#L1-L12) is a jurisdiction-specific amendatory form, not a substitute HO-3 edition. It applies only to Florida property/interests, changes only conflicting terms, gives the endorsement precedence over a conflicting policy provision, and leaves unchanged policy limitations, conditions, exclusions, and duties unless it expressly changes them ([HO 01 09](../../../forms/HO/FL/HO-01-09/2023-07.md#L13-L37)). Its windstorm-and-hail deductible is **2% minimum and 15% maximum**, applies only to otherwise covered windstorm/hail loss, and does not create coverage ([HO 01 09](../../../forms/HO/FL/HO-01-09/2023-07.md#L39-L57), [HO 01 09](../../../forms/HO/FL/HO-01-09/2023-07.md#L65-L75)). It should not be used to rewrite the Mississippi HO-3 comparison without confirming Florida applicability.
+- **Limited fungi / HO 04 81.** The 2024 HO-3’s fungi, wet-rot, dry-rot, and bacteria exclusion expressly preserves only the coverage provided by an attached limited-fungi endorsement; the stated microbial-remediation limit does not independently create coverage ([HO-3 2024-03](../../../forms/HO/MS/HO-3/2024-03.md#L625-L637)). The supplied [HO 23 74](../../../forms/HO/MS/HO-23-74/2025-05.md#L1-L12), [HO 04 90](../../../forms/HO/MS/HO-04-90/2027-01.md#L1-L12), and Florida HO-01-09 files do not replace HO 04 81, so its detailed grant is deliberately not inferred here.
+
+## Related reading
+
+- [Property A–D](../parts/property-a-d.md)
+- [Liability E–F](../parts/liability-e-f.md)
+- [Water damage](../perils/water-damage.md)
+- [Roof settlement](../settlement/roof-settlement.md)
+- [HO-3 2011-05](../../../forms/HO/MS/HO-3/2011-05.md)
+- [HO-3 2018-09](../../../forms/HO/MS/HO-3/2018-09.md)
+- [HO-3 2024-03](../../../forms/HO/MS/HO-3/2024-03.md)
+- [HO-3 2018-09 memorandum](../../../memoranda/HO-3-2018-09.md)
+- [HO-3 2024-03 memorandum](../../../memoranda/HO-3-2024-03.md)
+
+> **Interpretation note:** The memoranda are useful for interpretation and implementation context, but the controlling text for coverage is the applicable HO-3 edition and attached endorsement. They are not treated as amendments to the form.

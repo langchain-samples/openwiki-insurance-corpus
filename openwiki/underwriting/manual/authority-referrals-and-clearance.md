@@ -1,163 +1,118 @@
 ---
-type: "Reference"
-title: "Manual Binding Authority, Referrals, and Unclearable Conditions"
-openwiki_generated: true
+type: underwriting-guidance
+title: Underwriting Authority, Referrals, and Clearance
+description: Internal underwriting controls for delegated authority, mandatory referral timing, uncleared conditions, referral-matrix thresholds, and auditable decisions under Rules 300, 310, 320, and 900. Distinguishes underwriting workflow controls from policy coverage and regulatory requirements.
+tags: [underwriting, delegated authority, referrals, clearance, records]
 verified:
-  - by: openwiki/0.5.2
-    at: 2026-09-18T05:47:51.376Z
+  - by: openwiki/0.10.0
+    at: 2026-12-19T07:25:32.455Z
 sources:
-  - id: openwiki-source-7176aead92778c93cb0441d2
-    resource: repo://forms/HO/MS/HO-3/2024-03.md
-  - id: openwiki-source-da67a262bebb42780999bd2a
-    resource: repo://guidelines/appetite/tx-homeowners.md
+  - id: openwiki-source-e3f8eeadc60c530791e87a00
+    resource: repo://guidelines/authority/binding-authority.md
   - id: openwiki-source-c7690df4255f266075cd43d2
     resource: repo://guidelines/authority/referral-matrix.md
   - id: openwiki-source-2b86de67275893a8b33d953b
     resource: repo://manuals/underwriting/manual.md
-generated: { by: "openwiki/0.6.1", at: "2026-10-07T07:41:42.292Z" }
+generated: { by: "openwiki/0.10.0", at: "2026-12-19T07:25:32.455Z" }
 ---
 
-# Manual Binding Authority, Referrals, and Unclearable Conditions
+# Underwriting Authority, Referrals, and Clearance
 
-## Scope and governing boundary
+## Purpose and boundaries
 
-This page consolidates the authority and escalation controls in **Personal Lines Underwriting Manual Rules 300–320 and Rule 900**. The Manual is internal carrier direction: it governs who may act, when action must stop for review, what evidence belongs in the file, and when a condition requires decline. It is not a policy term, a coverage grant, a coverage limitation, or state law. The referral matrix is likewise internal underwriting and claims guidance, not an insurance contract. Apply the controlling policy form, declarations, endorsements, and applicable state requirements separately. [Manual Rule 100.A–100.D](repo://manuals/underwriting/manual.md#L13-L37) [Matrix H.0.1–H.0.5](repo://guidelines/authority/referral-matrix.md#L13-L23) [HO-3 2024-03 AGR.1–AGR.3](repo://forms/HO/MS/HO-3/2024-03.md#L13-L19)
+This page consolidates the operating controls in Rules 300, 310, 320, and 900 for deciding whether a risk may be bound, must be referred, or must be declined. It is internal underwriting guidance: it allocates decision authority and defines evidence and file practices; it does not create, expand, restrict, or waive insurance coverage. The policy language controls coverage, and this guidance must not be presented as a coverage promise or as a substitute for applicable legal or regulatory requirements ([Binding Authority and Exceptions](../../../guidelines/authority/binding-authority.md#L2-L21); [Underwriting Referral and Authority Matrix](../../../guidelines/authority/referral-matrix.md#L2-L22)).
 
-A referral is a request for authorized direction, not an automatic approval or declination and not a transfer of responsibility for the accuracy of the file. Do not infer approval from silence, delay, informal discussion, or an incomplete response. Preserve the material facts, requested action, referral reason, response, approver, conditions, and communications. [Matrix H.0.7–H.0.11](repo://guidelines/authority/referral-matrix.md#L27-L35) [Matrix H.0.16–H.0.19](repo://guidelines/authority/referral-matrix.md#L45-L51)
+A referral is a request for direction, not an approval and not a transfer of responsibility for an accurate file. Obtain enough facts to let the recipient decide, raise material inconsistencies rather than selecting the favorable interpretation, communicate the need promptly, and preserve the supporting information and material communications ([Underwriting Referral and Authority Matrix](../../../guidelines/authority/referral-matrix.md#L7-L22)).
 
-## Decision flow
+## Decision path
 
 ```mermaid
 flowchart TD
-    A["Receive submission change or referral question"] --> B["Collect material facts and verify sources"]
-    B --> C{"Within appetite and active authority"}
-    C -->|"yes"| D["Record basis and act only on supported terms"]
-    C -->|"no or unclear"| E["Hold action and submit a documented referral"]
-    E --> F{"Authorized direction recorded"}
-    F -->|"no"| G["Continue permitted fact gathering and keep the matter on hold"]
-    G --> E
-    F -->|"yes"| H{"Terms and conditions match approval"}
-    H -->|"yes"| D
-    H -->|"no"| E
-    D --> I["Retain the file and reassess material changes"]
+    Start["Start underwriting review"] --> Facts["Gather and verify material facts"]
+    Facts --> Authority{"Within active authority?"}
+    Authority -->|No| Referral["Refer before offering or binding"]
+    Authority -->|Yes| Trigger{"Rule 310 or 900 trigger?"}
+    Trigger -->|Yes| Referral
+    Trigger -->|No| Clearable{"Condition can be corrected before binding?"}
+    Clearable -->|No| Decline["Decline under Rule 320"]
+    Clearable -->|Yes| Evidence["Obtain and record evidence"]
+    Evidence --> NeedApproval{"Referral required?"}
+    NeedApproval -->|Yes| Approved{"Approval and terms recorded?"}
+    Approved -->|No| Referral
+    Approved -->|Yes| Bind["Bind only approved terms"]
+    NeedApproval -->|No| Bind
 ```
 
-*This flow shows the underwriting control path; it does not decide coverage or override the policy.*
+*This flow shows the source rules' order: establish facts and authority, stop for a mandatory referral, decline an uncleared Rule 320 condition, or bind only after the required evidence and approval are recorded.*
 
 ## Rule 300 — delegated binding authority
 
-Rule 300 establishes the Manual’s binding ceilings and the control sequence around them:
+### Limits and ownership
 
-- A line underwriter may bind **Coverage A up to and including $800,000**; a request above that ceiling must be referred. A senior underwriter may bind **Coverage A up to and including $1,500,000**; a request above senior authority must be referred. These are separate authority levels, not a combined allowance. Record the requested limit and the authority used. **Manual Rule 300.A–300.B.** [Rule 300.A–300.B](repo://manuals/underwriting/manual.md#L3991-L4003)
-- The risk must fall within the underwriter’s active delegation. A risk requiring authority beyond that delegation goes for independent review; a pending referral is not approval. **Manual Rule 300.C–300.D and 300.X.** [Rule 300.C–300.D](repo://manuals/underwriting/manual.md#L4005-L4015) [Rule 300.X](repo://manuals/underwriting/manual.md#L4131-L4135)
-- Before binding, confirm effective date, identity, insurable interest, occupancy, location, territory, material risk information, property condition, valuation, coverage fit, deductible, and material rating information. Unclear or conflicting information is a referral condition rather than a basis for assumption. **Manual Rule 300.E–300.T and 300.AC.** [Rule 300.E–300.T](repo://manuals/underwriting/manual.md#L4017-L4111) [Rule 300.AC](repo://manuals/underwriting/manual.md#L4161-L4165)
-- A referred risk may be bound only within the expressly approved terms. Do not change approved conditions, rely on undocumented verbal approval, use inactive authority, backdate coverage, or split or sequence a transaction to evade a ceiling. **Manual Rule 300.Y–300.AD and 300.BC.** [Rule 300.Y–300.AD](repo://manuals/underwriting/manual.md#L4137-L4171) [Rule 300.BC](repo://manuals/underwriting/manual.md#L4317-L4321)
-- Do not let an exception for one risk become authority for another. Reassess authority when material information changes before issuance, and escalate a bound risk that may need cancellation, restriction, or another corrective action. **Manual Rule 300.BG–300.BN.** [Rule 300.BG–300.BN](repo://manuals/underwriting/manual.md#L4341-L4387)
+- A line underwriter may bind Coverage A up to and including **$800,000**. A request above $800,000 is referred ([manual Rule 300.A](../../../manuals/underwriting/manual.md#L3991-L3997); [authority matrix H.7.1-H.7.2](../../../guidelines/authority/referral-matrix.md#L697-L704)).
+- A senior underwriter may bind Coverage A up to and including **$1,500,000**. A request above that limit is referred to the appropriate authorized decision maker ([manual Rule 300.B](../../../manuals/underwriting/manual.md#L3998-L4004); [authority matrix H.7.3-H.7.4](../../../guidelines/authority/referral-matrix.md#L701-L708)).
+- The dollar limit is not the only test. Bind only within the underwriter's active delegation, and do not approve a risk requiring authority beyond that delegation. The assigned authority level, referral reason, and approving authority belong in the account record ([manual Rule 300.C-300.D](../../../manuals/underwriting/manual.md#L4005-L4012)).
+- Apply the limit to the Coverage A amount actually requested at binding. Do not split related transactions, reduce the stated limit informally, or use a producer statement, special wording, or another coverage decrease to evade referral ([authority matrix H.7.5-H.7.8](../../../guidelines/authority/referral-matrix.md#L705-L716); [authority matrix H.7.27-H.7.30](../../../guidelines/authority/referral-matrix.md#L749-L758)).
 
-### What the authority check owns
+### Preconditions to binding
 
-The authority check answers **who may bind what terms at what limit**. It does not answer whether a policy covers a loss. For example, the HO-3 form’s base wording excludes sewer, drain, and sump backup unless an endorsement is attached; that contract question remains separate from the Manual’s operational referral for a requested water-backup limit. [HO-3 2024-03 X.7–X.10](repo://forms/HO/MS/HO-3/2024-03.md#L683-L691) [Manual Rule 900.E](repo://manuals/underwriting/manual.md#L9891-L9895)
+Before binding, confirm the effective date, identity, insurable interest, occupancy, location and territory, material risk information, property condition, valuation, requested coverage, deductible, and any material rating information. The manual requires referral when these facts are unclear, conflicting, unsupported, or outside accepted risk; examples include unusual occupancy, vacant premises, unresolved claims, material hazards, mismatched coverage, and requests to change exclusions or limitations ([manual Rule 300.E-300.V](../../../manuals/underwriting/manual.md#L4013-L4101)). The dedicated authority guidance likewise requires clear information, prohibits binding on an expectation that missing facts will later support eligibility, and requires the facts supporting an exception to be documented ([Binding Authority and Exceptions](../../../guidelines/authority/binding-authority.md#L8-L21)).
+
+A pending referral is not approval. Do not bind until required approval is obtained and recorded; bind a referred risk only within the approved terms. Verbal approval alone is insufficient without a clear account record, and a material change before binding requires renewed review ([manual Rule 300.X-300.Z](../../../manuals/underwriting/manual.md#L4112-L4123); [authority matrix H.7.13-H.7.18](../../../guidelines/authority/referral-matrix.md#L725-L739)).
 
 ## Rule 310 — mandatory referral conditions
 
-Rule 310 requires a hold or referral before underwriting action when the trigger is present. The trigger is not cleared merely because the applicant gives an explanation; the explanation and supporting evidence belong in the referral package.
+Rule 310 is a stop-and-refer rule. Unless the rule expressly permits another direction, hold binding, renewal, issuance, or coverage-broadening activity until the referral disposition is received. The exact monetary trigger is a **reported loss at or above $100,000**; record the loss facts, source, and disposition ([manual Rule 310.A](../../../manuals/underwriting/manual.md#L4413-L4421)).
 
-### Loss, claim, liability, and legal triggers
+The enumerated triggers cover these groups:
 
-- Refer a reported loss **at or above $100,000** and hold binding authority pending disposition. Refer open or disputed claims, bodily-injury or property-damage liability allegations, negligent-supervision or intentional-conduct allegations, pending litigation, and demands for damages that indicate a potential claim. **Manual Rule 310.A–310.I.** [Rule 310.A–310.I](repo://manuals/underwriting/manual.md#L4413-L4467)
-- Refer prior underwriting action for underwriting reasons, hazard-related declines by another carrier, materially inconsistent application information, suspected material misrepresentation, unverifiable ownership, and trust, estate, or similar ownership arrangements. **Manual Rule 310.J–310.P.** [Rule 310.J–310.P](repo://manuals/underwriting/manual.md#L4469-L4509)
+- **Claims and liability:** open or disputed claims; bodily-injury or property-damage allegations; negligent supervision or intentional-conduct allegations; pending litigation; and demands for damages. Criminal-conduct indicators require immediate escalation ([manual Rule 310.B-310.I](../../../manuals/underwriting/manual.md#L4422-L4473)).
+- **Adverse insurance and information:** prior underwriting cancellation or nonrenewal, a hazard-related decline by another carrier, materially inconsistent application information, suspected material misrepresentation, unverifiable ownership, and trust, estate, or similar ownership arrangements ([manual Rule 310.J-310.P](../../../manuals/underwriting/manual.md#L4474-L4530)).
+- **Use, occupancy, and operations:** business activity, commercial storage, manufacturing/repair/processing, regular public access, vacant or unoccupied locations, renovation or major repair, rental or short-term lodging use, undisclosed shared occupancy, and organized events or gatherings ([manual Rule 310.Q-310.V](../../../manuals/underwriting/manual.md#L4531-L4572); [manual Rule 310.AU-310.AX](../../../manuals/underwriting/manual.md#L4660-L4691)).
+- **Property condition and hazards:** unrepaired structural or foundation problems, roof damage or leakage, recurring water intrusion, unresolved plumbing or sewer issues, mold/fungi/rot, electrical or heating hazards, fuel leakage, solid-fuel heating, unsafe water features or recreational apparatus, and aggressive, exotic, wild, or restricted animals ([manual Rule 310.W-310.AK](../../../manuals/underwriting/manual.md#L4573-L4642)).
+- **Vehicle and integrity concerns:** nonpersonal firearm activity, commercial recreational-vehicle use, delivery or passenger carriage, invalid or restricted driving privileges, serious or alcohol-related driving conduct, material vehicle modifications, unusual vehicles, fraud indicators, identity concerns, adverse credit-related information, prior investigations, adverse inspections, unverifiable protective features, unusual construction, and any material hazard not handled by routine underwriting ([manual Rule 310.AL-310.BF](../../../manuals/underwriting/manual.md#L4643-L4770)).
 
-### Occupancy, use, property, and systems triggers
-
-- Refer business activity, commercial storage, manufacturing, repair, processing, or regular public access at the location. Also refer vacant or unoccupied premises, ongoing renovation or major repair, unrepaired structural damage, foundation movement or settlement, roof damage or leakage, recurring water intrusion, unresolved plumbing leakage, sewer or drain backup, sanitation concerns, mold, fungi, or rot. **Manual Rule 310.Q–310.AC.** [Rule 310.Q–310.AC](repo://manuals/underwriting/manual.md#L4511-L4587)
-- Refer electrical hazards or outdated components, heating concerns, fuel storage or leakage, wood-burning or solid-fuel heating, pools and similar water features, trampolines and climbing structures, aggressive or biting animals, exotic or restricted animals, and nonpersonal firearm activity. **Manual Rule 310.AD–310.AL.** [Rule 310.AD–310.AL](repo://manuals/underwriting/manual.md#L4589-L4641)
-- Refer commercial recreational-vehicle use, delivery or passenger carriage, invalid or restricted driving privileges, serious moving violations, alcohol-related driving conduct, vehicle modifications, collector or unusual vehicles, rental or short-term lodging use, undisclosed shared occupancy, organized events, and gatherings. **Manual Rule 310.AM–310.AX.** [Rule 310.AM–310.AX](repo://manuals/underwriting/manual.md#L4643-L4713)
-- Refer fraud indicators, identity concerns, materially adverse credit information used in underwriting, prior carrier investigations, adverse inspection findings, unverified protective features, unusual construction, nonstandard materials or design, and any material hazard not addressed by routine underwriting. **Manual Rule 310.AY–310.BF.** [Rule 310.AY–310.BF](repo://manuals/underwriting/manual.md#L4715-L4761)
-
-For each Rule 310 referral, record the trigger, source, relevant facts, verification efforts, requested decision, authority response, imposed conditions, and final action. Do not bind, renew, broaden, or otherwise complete the action when the rule says to hold it pending disposition. This file discipline is consistent with the Manual’s requirement to retain the referral reason and direction and with the Matrix’s requirement that a referral remain an accountable request for direction. [Manual Rule 310.A, 310.B, and 310.BF](repo://manuals/underwriting/manual.md#L4415-L4425) [Matrix H.0.8 and H.0.11](repo://guidelines/authority/referral-matrix.md#L29-L35)
+Referral timing is part of the control, not an administrative afterthought. For example, Rule 310.B bars binding, renewal, or broader coverage while an open claim is pending; Rule 310.U bars issuing or continuing coverage for a vacant or unoccupied location without approval; and Rule 310.Y bars binding with roof damage, leakage, or unresolved roof repairs pending disposition ([manual Rule 310.B](../../../manuals/underwriting/manual.md#L4422-L4429); [manual Rule 310.U](../../../manuals/underwriting/manual.md#L4566-L4572); [manual Rule 310.Y](../../../manuals/underwriting/manual.md#L4609-L4615)). Do not infer approval from silence, delay, informal discussion, or an incomplete response ([Underwriting Referral and Authority Matrix](../../../guidelines/authority/referral-matrix.md#L15-L22)).
 
 ## Rule 320 — conditions that cannot be cleared
 
-Rule 320 is the **no-clearance path**. Its baseline is to decline a known condition that materially increases expected loss and cannot be corrected before binding; underwriting notes do not cure it. The rule then identifies conditions requiring decline, including:
+Rule 320 produces a decline when a known condition materially increases expected loss and cannot be corrected before binding. The rule requires the file to state the condition, information source, and decline action; it is not satisfied by an underwriting note that merely acknowledges the problem ([manual Rule 320.1](../../../manuals/underwriting/manual.md#L4770-L4778)).
 
-- unrepaired structural damage; compromised foundation, settlement, active movement, or material cracking; unresolved roof damage, deterioration, active leakage, missing covering, unsecured materials, or openings; active water intrusion; and unrepaired plumbing failure. **Manual Rule 320.1–320.7.** [Rule 320.1–320.7](repo://manuals/underwriting/manual.md#L4763-L4805)
-- defective wiring, unsafe electrical equipment, recalled panels, unsafe heating or venting, fuel leaks, unsafe solid-fuel appliances, open ignition or combustibles hazards, unsafe fireplaces, chimneys, or flues, and unrepaired fire damage. **Manual Rule 320.8–320.14.** [Rule 320.8–320.14](repo://manuals/underwriting/manual.md#L4807-L4847)
-- unresolved mold, fungal growth, rot, or moisture damage; deteriorated siding or unsecured building-envelope components; unsafe decks, porches, balconies, stairs, railings, or elevated surfaces; unsafe pools or water features; unsecured recreational hazards; aggressive or injury-involved animals; and other foreseeable bodily-injury hazards that cannot be corrected before binding. **Manual Rule 320.15–320.21.** [Rule 320.15–320.21](repo://manuals/underwriting/manual.md#L4849-L4889)
-- abandoned vehicles or hazardous debris; ongoing construction, demolition, major renovation, or material alteration; vacant, neglected, or materially unoccupied premises; unlawful occupancy, disputed possession, or unresolved ownership conflict; unrepaired prior-loss damage; and recurring loss causes that remain unresolved. **Manual Rule 320.22–320.27.** [Rule 320.22–320.27](repo://manuals/underwriting/manual.md#L4891-L4925)
-- evidence of misrepresentation or altered records; refusal of access; material information that cannot be obtained or verified; criminal activity; hazardous materials, unlawful substances, contamination, underground storage, or petroleum release. **Manual Rule 320.28–320.34.** [Rule 320.28–320.34](repo://manuals/underwriting/manual.md#L4927-L4967)
-- unresolved flood, drainage, standing-water, retaining-wall, slope, grading, vegetation, or weather damage; and restricted or blocked emergency access. **Manual Rule 320.35–320.41.** [Rule 320.35–320.41](repo://manuals/underwriting/manual.md#L4969-L5009)
-- inoperable or impaired protective devices; an unresolvable protection gap; unresolved replacement-cost or coinsurance concerns; and material commercial activity. **Manual Rule 320.42–320.47.** [Rule 320.42–320.47](repo://manuals/underwriting/manual.md#L5011-L5045)
-- manufacturing, repair, storage, or service activity creating commercial exposure; unacceptable short-term or unverified tenant use; material neglect; missing evidence of required professional repair; or a disputed material condition that reliable evidence cannot resolve. **Manual Rule 320.48–320.53.** [Rule 320.48–320.53](repo://manuals/underwriting/manual.md#L5047-L5081)
+The 54 numbered provisions address, among other things:
 
-The catch-all is important: a condition outside the listed examples is still referred when it cannot be cleared before binding; it is not silently accepted as a local exception. **Manual Rule 320.54.** [Rule 320.54](repo://manuals/underwriting/manual.md#L5083-L5087)
+- structural damage, foundation movement or cracking, roof damage or openings, active water intrusion, plumbing failure, electrical defects, unsafe heating or fuel conditions, fire hazards, fireplaces and venting, unrepaired fire or weather damage, mold, rot, and deteriorated building envelopes;
+- unsafe decks, stairs, pools, trampolines, animals, premises conditions, abandoned property, construction or demolition, vacancy, unlawful occupancy, ownership disputes, recurring losses, misrepresentation, unavailable verification, criminal activity, hazardous materials, contamination, fuel release, sinkholes, earth movement, drainage, standing water, retaining walls, slopes, and immediate exterior hazards; and
+- restricted emergency access, blocked fire access, inoperable or impaired protective systems, unresolved valuation or coinsurance adequacy, commercial activity, unapproved or short-term occupancy, material neglect, unverified professional repairs, and unresolved disputes ([manual Rule 320.2-320.54](../../../manuals/underwriting/manual.md#L4779-L5180)).
 
-### Referral versus no clearance
+Two distinctions matter:
 
-Use the distinction deliberately:
+1. **The source gives a specific time threshold only for the storm hold:** suspend binding for a storm-exposed risk when forecast landfall is within **48 hours** ([manual Rule 320.39](../../../manuals/underwriting/manual.md#L4960-L4968)). It does not state a numeric value for the “applicable coinsurance threshold” in Rule 320.46; apply the applicable underwriting requirement and record the determination rather than inventing a number ([manual Rule 320.46](../../../manuals/underwriting/manual.md#L5017-L5025)).
+2. **Not every unresolved condition is an automatic Rule 320 decline:** Rule 320.54 sends an unlisted condition that cannot be cleared before binding to referral. A decline is required where the condition falls within a numbered non-clearable condition or otherwise meets Rule 320.1; referral is the path for an unlisted condition requiring judgment ([manual Rule 320.1](../../../manuals/underwriting/manual.md#L4770-L4778); [manual Rule 320.54](../../../manuals/underwriting/manual.md#L5171-L5180)).
 
-1. **Refer and hold** when Rule 310 makes review mandatory, when Rule 300 places the transaction outside active delegation, or when facts are material but may be resolved or assessed by an authorized reviewer.
-2. **Decline under Rule 320** when the known condition materially increases expected loss and cannot be corrected before binding, including the listed structural, roof, water, electrical, occupancy, access, protection, valuation, commercial-use, and information failures.
-3. **Do not convert a Rule 320 decline into a documentation-only exception.** If the condition is unlisted and cannot be cleared, Rule 320.54 sends it to referral for an underwriting decision, while the listed Rule 320 conditions state the decline outcome. [Rule 320.1](repo://manuals/underwriting/manual.md#L4765-L4769) [Rule 320.54](repo://manuals/underwriting/manual.md#L5083-L5087)
+Evidence must be proportionate to the condition. Retain inspection findings, photographs, professional evaluations, repair or contractor records, valuation support, occupancy evidence, and other source material where the rule calls for them. The file should make clear what was observed or reported, what could or could not be corrected, and why the decision followed ([manual Rule 320.2-320.10](../../../manuals/underwriting/manual.md#L4779-L4849); [manual Rule 320.42-320.53](../../../manuals/underwriting/manual.md#L4997-L5170)).
 
-## Rule 900 — appendix referral matrix
+## Rule 900 — referral matrix thresholds and interfaces
 
-Rule 900 is a compact operational appendix. It repeats high-value and common referral checks rather than replacing Rules 300–320.
+Rule 900 is an appendix matrix. It adds precise referral thresholds and recurring evidence requirements; it does not replace the authority limits or turn internal handling into coverage terms.
 
-### Numeric and timing positions
-
-| Topic | Rule 900 position | Separate related source position |
+| Matrix item | Required control | Evidence and record |
 |---|---|---|
-| **Reported loss** | Refer a reported loss **exceeding $25,000** to designated claims authority and do not approve settlement outside delegated authority. **Manual Rule 900.A.** [Rule 900.A](repo://manuals/underwriting/manual.md#L9865-L9871) | Rule 310 separately requires underwriting referral for a reported loss **at or above $100,000** and a hold pending disposition. **Manual Rule 310.A.** [Rule 310.A](repo://manuals/underwriting/manual.md#L4413-L4419) These are different source positions and functions; this page does not collapse them into one threshold. |
-| **Coverage A** | Refer new business **above $1,500,000** to senior underwriting and record authority before binding confirmation. **Manual Rule 900.B.** [Rule 900.B](repo://manuals/underwriting/manual.md#L9873-L9877) | Rule 300 gives line authority through **$800,000** and senior authority through **$1,500,000**. **Manual Rule 300.A–300.B.** [Rule 300.A–300.B](repo://manuals/underwriting/manual.md#L3993-L4003) The Texas appetite guide separately permits a Coverage A range of **$150,000–$1,200,000**. [Texas guide H.1.1](repo://guidelines/appetite/tx-homeowners.md#L59-L63) Eligibility, delegated capacity, and escalation are separate checks. |
-| **Loss history** | Obtain **3 years** of loss history before eligibility and refer incomplete history. **Manual Rule 900.C.** [Rule 900.C](repo://manuals/underwriting/manual.md#L9879-L9883) | The referral matrix and Texas appetite guide state a separate **2 paid property claims** trigger within the preceding **3 years**. [Matrix H.5.1–H.5.4](repo://guidelines/authority/referral-matrix.md#L499-L507) [Texas guide H.5.1–H.5.4](repo://guidelines/appetite/tx-homeowners.md#L447-L455) The Manual appendix does not state that claim-count threshold. |
-| **Roof** | Refer roof age **at or beyond 25 years** for declination processing; do not bind absent an authorized exception recorded in the file. **Manual Rule 900.D.** [Rule 900.D](repo://manuals/underwriting/manual.md#L9885-L9889) | The Texas appetite guide requires inspection at **15 years** and says a roof at or above **25 years may not be bound**. [Texas guide H.2.3–H.2.6](repo://guidelines/appetite/tx-homeowners.md#L155-L165) The matrix also uses a 25-year referral position. [Matrix H.2.1–H.2.7](repo://guidelines/authority/referral-matrix.md#L199-L213) Record these as separate source positions rather than treating the inspection threshold as a binding ceiling. |
-| **Water backup** | Refer requested water-backup coverage **above $25,000** and do not quote the requested limit as available pending review. **Manual Rule 900.E.** [Rule 900.E](repo://manuals/underwriting/manual.md#L9891-L9895) | The referral matrix uses the same **above $25,000** underwriting referral trigger and requires documented approval before binding. [Matrix H.4.1–H.4.4](repo://guidelines/authority/referral-matrix.md#L395-L409) The HO-3 base form separately excludes sewer, drain, and sump backup unless an endorsement is attached. [HO-3 2024-03 X.8–X.9](repo://forms/HO/MS/HO-3/2024-03.md#L685-L687) |
+| **900.A** | Refer a reported loss **exceeding $25,000** to the designated claims authority; do not approve settlement activity outside delegated authority. | Claim-file referral and available loss evaluation. This is a claims-authority threshold, distinct from Rule 310.A’s underwriting referral at or above $100,000. |
+| **900.B** | Refer new business with Coverage A **above $1,500,000** to senior underwriting; do not issue binding confirmation before authority is recorded. | Requested Coverage A amount and senior-underwriting disposition. |
+| **900.C** | Obtain loss history covering **3 years** before completing an eligibility decision; refer incomplete history. | Loss-history source, unavailable information, and disposition. |
+| **900.D** | Refer roof age **at or beyond 25 years** for declination processing; bind only with an authorized exception recorded. | Roof-age support and declination or exception. |
+| **900.E** | Refer water-backup coverage **above $25,000**; do not quote the requested limit as available while review is pending. | Requested limit and referral response. |
 
-### Non-numeric appendix triggers
+These exact controls are in the matrix ([manual Rule 900.A-900.E](../../../manuals/underwriting/manual.md#L9865-L9915)). The remaining matrix entries reinforce the same evidence-led pattern: refer discrepancies between application and inspection, unrepaired damage, vacancy or unoccupancy, business or rental activity, valuation conflicts, deferred maintenance, structural movement, unsafe water features, unclear animal exposure, adverse insurance history, omissions, identity or prior-coverage verification problems, repeated water or prior fire damage, unsupported protective devices or mitigation, adverse inspection recommendations, unusual construction, access concerns, and material changes after binding ([manual Rule 900.F-900.AL](../../../manuals/underwriting/manual.md#L9916-L10093)).
 
-Rule 900 also requires referral for material application-versus-inspection discrepancies and unrepaired damage. **Manual Rule 900.F–900.G.** [Rule 900.F–900.G](repo://manuals/underwriting/manual.md#L9897-L9907)
+## Evidence and records checklist
 
-It also covers vacancy or unoccupancy; business, rental, or short-term rental indicators. **Manual Rule 900.H–900.L.** [Rule 900.H–900.L](repo://manuals/underwriting/manual.md#L9909-L9937)
+For every bind, referral, exception, or decline, the underwriting record should allow another reviewer to reconstruct the decision without unsupported assumptions:
 
-It covers valuation conflicts, deferred maintenance, structural movement, unsafe water features, and unclear animal exposures. **Manual Rule 900.M–900.Q.** [Rule 900.M–900.Q](repo://manuals/underwriting/manual.md#L9939-L9967)
+1. **Facts and source:** record the material risk facts, requested action, source of each important item, and any conflicting or missing information.
+2. **Authority:** record the requested Coverage A limit, authority level used, active delegation, and—when referred—the authorized approver, approval terms, conditions, and date or source of confirmation.
+3. **Referral control:** record the trigger, reason for referral, information sent, requested decision, status, disposition, and imposed conditions. Keep the referral request, supporting information, approval response, and material communications in the underwriting record ([authority matrix H.7.9-H.7.25](../../../guidelines/authority/referral-matrix.md#L719-L749); [Binding Authority and Exceptions](../../../guidelines/authority/binding-authority.md#L31-L39)).
+4. **Clearance or decline:** identify the condition, corrective action, evidence of completion or verification, and why it was accepted, referred, or declined. Do not treat applicant assurances, silence, an old approval, or an unrelated exception as clearance.
+5. **Final consistency check:** before binding, confirm the final effective date, Coverage A amount, named insured, property, terms, conditions, and approval match the reviewed risk. If a material fact or requested limit changes, reassess authority and obtain renewed approval before binding ([authority matrix H.7.13-H.7.21](../../../guidelines/authority/referral-matrix.md#L725-L746)).
 
-The appendix further covers prior cancellation, nonrenewal, or decline; material omissions; conflicting identity; unverifiable prior insurance or unexplained lapse. **Manual Rule 900.R–900.V.** [Rule 900.R–900.V](repo://manuals/underwriting/manual.md#L9969-L9997)
-
-It also covers unclear loss cause; repeated water damage; prior fire, smoke, heat, theft, vandalism, or malicious damage. **Manual Rule 900.W–900.Z.** [Rule 900.W–900.Z](repo://manuals/underwriting/manual.md#L9999-L10021)
-
-It also covers unrepaired electrical, plumbing, heating, or cooling; unsupported protective devices; inactive alarms or monitoring; adverse inspection recommendations; and materially mismatched requested coverage. **Manual Rule 900.AA–900.AE.** [Rule 900.AA–900.AE](repo://manuals/underwriting/manual.md#L10023-L10051)
-
-Finally, it covers unusual construction; unclear detached-structure use; access conditions affecting emergency response; unverifiable mitigation; requested exceptions; material post-bind changes; and any file that does not support a clear eligibility decision. **Manual Rule 900.AF–900.AL.** [Rule 900.AF–900.AL](repo://manuals/underwriting/manual.md#L10053-L10093)
-
-The appendix’s normal control is to document the evidence, hold the affected action, obtain direction, and record the disposition. For example, Rule 900.G requires referral for unrepaired property damage and allows action only when repair status is acceptable or an authorized exception is recorded. That appendix position must be read alongside the stricter Rule 320 no-clearance provisions; neither source is silently rewritten here. [Rule 900.F–900.G](repo://manuals/underwriting/manual.md#L9897-L9907) [Rule 320.1–320.7](repo://manuals/underwriting/manual.md#L4765-L4805)
-
-## Operating the referral record
-
-A usable referral package should contain:
-
-1. **The requested action and authority question:** the limit, endorsement, exception, renewal, decline, settlement-related action, or other decision that needs direction.
-2. **The trigger and source:** the applicable Rule 300, 310, 320, or 900 provision; the reported facts; the source record; and the date or status of the information.
-3. **Material evidence:** application, inspection, photographs, loss history, claim information, repair records, valuation support, occupancy and ownership information, and relevant communications.
-4. **Conflicts and unresolved items:** what differs, what verification was attempted, why the favorable interpretation was not selected, and how the issue could affect eligibility, terms, pricing, authority, or handling.
-5. **The response and lifecycle:** authorized decision maker, approval or decline, exact approved terms, conditions, follow-up, and the final binding or file disposition.
-
-Rules 300 and 900 require the authority, requested amount, referral reason, evidence, response, and disposition to be recorded; the Matrix separately requires the referral request, supporting information, approval response, approver, and conditions to remain with the file. [Manual Rule 300.A–300.D and 300.X–300.Z](repo://manuals/underwriting/manual.md#L3993-L4015) [Manual Rule 900.A–900.E](repo://manuals/underwriting/manual.md#L9867-L9895) [Manual Rule 900.AJ–900.AL](repo://manuals/underwriting/manual.md#L10077-L10093) [Matrix H.7.9–H.7.18 and H.7.25](repo://guidelines/authority/referral-matrix.md#L721-L749) [Matrix H.7.25](repo://guidelines/authority/referral-matrix.md#L769-L770)
-
-While a referral is pending, hold the action that requires authority, communicate the status accurately as pending, and continue permitted fact gathering unless a handling hold applies. Once direction is recorded, compare the requested transaction with the approval and satisfy every condition before binding. If the facts or terms change, obtain renewed direction. [Matrix H.7.8 and H.7.12–H.7.24](repo://guidelines/authority/referral-matrix.md#L718-L767) [Manual Rule 300.X–300.Y and 300.BG](repo://manuals/underwriting/manual.md#L4131-L4141) [Manual Rule 300.BG](repo://manuals/underwriting/manual.md#L4341-L4345)
-
-## Related control points
-
-<!-- openwiki: broken internal link [/openwiki/underwriting/guidelines/referral-authority.md] link "/openwiki/underwriting/guidelines/referral-authority.md" is root-absolute, which no real consumer resolves against the repository root (not a coding agent reading the page, not GitHub's Markdown renderer, not a local viewer); use a path relative to this file instead. Fix the href or restore the target, then delete this comment. -->
-- Use [Underwriting Referral and Authority Guidance](/openwiki/underwriting/guidelines/referral-authority.md) for the broader referral lifecycle and the distinction between appetite, authority, and contract terms.
-<!-- openwiki: broken internal link [/openwiki/underwriting/manual/eligibility-and-product-lines.md] link "/openwiki/underwriting/manual/eligibility-and-product-lines.md" is root-absolute, which no real consumer resolves against the repository root (not a coding agent reading the page, not GitHub's Markdown renderer, not a local viewer); use a path relative to this file instead. Fix the href or restore the target, then delete this comment. -->
-- Use [Eligibility and Product Lines](/openwiki/underwriting/manual/eligibility-and-product-lines.md) for product and appetite eligibility before applying the Rule 300 authority ceiling.
-<!-- openwiki: broken internal link [/openwiki/underwriting/manual/inspection-and-records.md] link "/openwiki/underwriting/manual/inspection-and-records.md" is root-absolute, which no real consumer resolves against the repository root (not a coding agent reading the page, not GitHub's Markdown renderer, not a local viewer); use a path relative to this file instead. Fix the href or restore the target, then delete this comment. -->
-- Use [Inspection and Records](/openwiki/underwriting/manual/inspection-and-records.md) for evidence currency, inspection findings, and record retention.
-<!-- openwiki: broken internal link [/openwiki/underwriting/manual/renewal-and-adverse-action.md] link "/openwiki/underwriting/manual/renewal-and-adverse-action.md" is root-absolute, which no real consumer resolves against the repository root (not a coding agent reading the page, not GitHub's Markdown renderer, not a local viewer); use a path relative to this file instead. Fix the href or restore the target, then delete this comment. -->
-- Use [Renewal and Adverse Action](/openwiki/underwriting/manual/renewal-and-adverse-action.md) when a referral or unclearable condition affects continuation, restriction, cancellation, or nonrenewal.
-<!-- openwiki: broken internal link [/openwiki/claims/guidelines/water-loss-handling.md] link "/openwiki/claims/guidelines/water-loss-handling.md" is root-absolute, which no real consumer resolves against the repository root (not a coding agent reading the page, not GitHub's Markdown renderer, not a local viewer); use a path relative to this file instead. Fix the href or restore the target, then delete this comment. -->
-- Use [Water Loss Claim Handling Guidance](/openwiki/claims/guidelines/water-loss-handling.md) when the trigger is a claim or water-loss handling issue. Rule 900.A’s claims-authority trigger is not a substitute for the applicable form, endorsement, declarations, or claims authority process.
-
-When sources use different thresholds or different outcomes for similar facts, preserve the source positions in the file, identify the applicable business function, and obtain authorized direction. This page intentionally does not convert the $25,000, $100,000, $800,000, $1,200,000, or $1,500,000 positions into a single universal rule, and it does not convert roof inspection, roof-age, loss-count, or water-backup referral triggers into policy terms.
-0 positions into a single universal rule, and it does not convert roof inspection, roof-age, loss-count, or water-backup referral triggers into policy terms.
-single universal rule, and it does not convert roof inspection, roof-age, loss-count, or water-backup referral triggers into policy terms.
+The dedicated [Binding Authority and Exceptions](../../../guidelines/authority/binding-authority.md) and [Underwriting Referral and Authority Matrix](../../../guidelines/authority/referral-matrix.md) pages provide the detailed controls; the related [binding authority guide](../guidelines/binding-authority.md), [referral authority guide](../guidelines/referral-authority.md), and [state exceptions](state-exceptions.md) pages provide the surrounding underwriting context. When an internal rule and a policy or jurisdictional requirement appear to conflict, stop and refer to the appropriate underwriting, compliance, or legal authority rather than treating this page as controlling coverage or law.

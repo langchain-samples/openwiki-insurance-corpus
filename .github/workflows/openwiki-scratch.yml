@@ -18,7 +18,9 @@ permissions:
   contents: write
 
 env:
-  OPENWIKI_COMMIT: 45309835d956b0fbc3c6ebd8a7bb998453cd1132
+  OPENWIKI_COMMIT: 7a64bff12a60ecfc789f4fe95604645d2941122a
+  # Open PRs merged onto OPENWIKI_COMMIT in order, each pinned to its head SHA.
+  OPENWIKI_PRS: '1266:45309835d956b0fbc3c6ebd8a7bb998453cd1132 1267:7881f6c8865b126000558b5415f8c8829082d222 1268:e5abafa007e94ad10d1109044516195e2352a1c6'
   OPENWIKI_COMMAND: --init
 
 jobs:
@@ -36,10 +38,18 @@ jobs:
         with:
           node-version: '22'
 
-      - name: Install OpenWiki at the pinned main commit
+      - name: Install OpenWiki at the pinned main commit plus the pinned PRs
         run: |
           git clone --quiet --no-checkout https://github.com/langchain-ai/openwiki.git /tmp/openwiki
           git -C /tmp/openwiki checkout --quiet "$OPENWIKI_COMMIT"
+          for entry in $OPENWIKI_PRS; do
+            pr=${entry%%:*}; sha=${entry#*:}
+            git -C /tmp/openwiki fetch --quiet origin "pull/$pr/head"
+            test "$(git -C /tmp/openwiki rev-parse FETCH_HEAD)" = "$sha" || { echo "::error::PR #$pr head moved off $sha"; exit 1; }
+            # Only test files conflict between these PRs; -X ours keeps the earlier side there.
+            git -C /tmp/openwiki -c user.name=scratch -c user.email=scratch@local merge --quiet --no-edit -X ours "$sha"
+          done
+          git -C /tmp/openwiki log --oneline -5
           corepack enable
           (cd /tmp/openwiki && pnpm install --frozen-lockfile && pnpm run build)
           npm install --global /tmp/openwiki mermaid@11.16.0 jsdom@29.1.1

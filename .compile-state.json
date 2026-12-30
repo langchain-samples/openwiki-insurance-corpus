@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "compiled_from": "c139666f5272bd471e069b71228e806d729a5ff2",
+  "compiled_from": "bf0d8445d7f1670966bf4a7e0ef608ba9afc7ec1",
   "status": "complete",
-  "compiled_at": "2026-12-29T07:24:50Z",
+  "compiled_at": "2026-12-30T07:24:24Z",
   "attempts": 1,
-  "workflow_run_url": "https://github.com/langchain-samples/openwiki-insurance-corpus/actions/runs/52472435690",
+  "workflow_run_url": "https://github.com/langchain-samples/openwiki-insurance-corpus/actions/runs/52702549199",
   "claims": {
     "total": 1094,
     "added": 0,
